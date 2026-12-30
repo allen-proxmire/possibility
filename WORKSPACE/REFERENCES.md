@@ -40,6 +40,12 @@
 - A. Omran et al., "Generation and manipulation of Schrödinger cat states in Rydberg atom arrays," *Science* 365, 570 (2019). arXiv:1905.05721. — GHZ states of up to 20 atoms, |0101…⟩ + |1010…⟩; all atoms homogeneously coupled, nearest-neighbour blockade, optimal-control pulse, local addressing on specific sites; fidelity ≥ 0.542(18); parity oscillations. Used in RESULTS 31.
 - T. Monz et al., "14-qubit entanglement: creation and coherence," *Phys. Rev. Lett.* 106, 130506 (2011). arXiv:1009.6126. — GHZ states of up to 14 ions; coherences from parity oscillations. *(Journal reference from memory.)*
 
+**Persistence**
+- T. Kovachy et al., "Quantum superposition at the half-metre scale," *Nature* 528, 530 (2015). — Interference with wave packets separated by up to 54 cm on a timescale of 1 second; contrast 28%. Used in RESULTS 36.
+- D. M. Stamper-Kurn, G. E. Marti, H. Müller, "Verifying quantum superpositions at metre scales," arXiv:1607.01454, and the authors' response, arXiv:1607.03485. — The dispute over whether that result proves a superposition. Recorded, not evaluated.
+- W. M. Itano, D. J. Heinzen, J. J. Bollinger, D. J. Wineland, "Quantum Zeno effect," *Phys. Rev. A* 41, 2295 (1990). — Inhibition of a driven transition in trapped beryllium ions by frequent measurement pulses; good agreement with calculation. Used in RESULTS 40.
+- M. C. Fischer, B. Gutiérrez-Medina, M. G. Raizen, "Observation of the quantum Zeno and anti-Zeno effects in an unstable system," *Phys. Rev. Lett.* 87, 040402 (2001). — Decay suppressed or enhanced by repeated measurement during the non-exponential period.
+
 **Size of things that still interfere**
 - Y. Y. Fein et al., "Quantum superposition of molecules beyond 25 kDa," *Nature Physics* 15, 1242 (2019). — Molecules beyond 25,000 Da, up to 2,000 atoms.
 

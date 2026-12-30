@@ -269,6 +269,41 @@ Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are 
 - **Rejected repair.** Removing one of a pair that passes, and leaving the third, changes the third's odds from 1/3 to 1/2.
 - Limits: consistency only. Neither survivor has been tested against experiment.
 
+**36. An isolated thing is not repeatedly committing to a location.** *(Experiment)*
+- Says: if location were settled at a steady rate while two routes are held apart, cancellation would fall off as the expected number of settlings grows: one settling leaves 37%, three leave 5%. Cancellation is seen after long flights with widely separated routes.
+- Experiment: atoms with wave packets separated by up to 54 cm for about a second still interfered, with 28% contrast (Kovachy et al. 2015). Electrons arriving one at a time build up two-slit fringes *(from memory)*.
+- Limits: the reading of the half-metre experiment as a superposition has been challenged in print and defended by its authors. The bound is on location settled finely enough to tell the routes apart. Coarser settlings are not excluded.
+- Rules out: persistence as frequent recommitment to location.
+
+**37. Under R22 an isolated pattern has nothing available to settle.** *(Deduction)*
+- Says: R22 takes the alternatives of a commitment to be those the surroundings would respond to differently. An isolated electron has no surroundings responding. So between preparation and detection there is no alternative on offer. Its persistence cannot consist of commitments.
+- Rests on: R22 (on trial).
+- Tension: R27 (carrier by carrier, by chance) would have to act without surroundings, or not act on isolated things at all.
+
+**38. Existence can be settled without location.** *(Deduction)*
+- Says: the preparation is a fact, for example that the source fired. By R20, whatever must be true given that fact is settled. That there is one electron of this kind must be true. That it is at any particular place need not be. So existence is settled once, at preparation, with location left open.
+- Committing to "it exists" again later, where "it exists" has no rival, settles nothing and changes nothing: the odds at every spot are exactly as before (checked). Such commitments are allowed, idle and undetectable.
+- Rests on: R20 in Allen's wording, R29, result 16.
+- Bears on G3, which Allen asked to keep open: supported.
+
+**39. What persists is the pattern and its conserved total.** *(Deduction)*
+- Says: between preparation and detection,
+  - what is **settled** is the preparation fact and what must be true given it: one electron, of this kind;
+  - what is **open** is the pattern: where it could be found and the relationships among those possibilities, mixing gradually;
+  - what is **conserved** is the total: one electron's worth of possibility, neither more nor less.
+- Rests on: R14, R20, R29; results 7–9.
+- Credit: R14 was brought in to fix the square rule. Here it does a second job with nothing adjusted. One assumption, two jobs.
+- Status: this is standard physics (the conservation that goes by the name unitarity does both jobs there too). A familiar result by our route, not a new one.
+- Limits: R29 is borrowed. "Between" uses laboratory time (R4); see OPEN_QUESTIONS Q27.
+
+**40. Where existence is open, settling it is a real act.** *(Calculation + Experiment)*
+- A third case, not used above: something whose continued existence in a condition *is* open, because it can change or decay.
+- Calculation: settle "has it changed yet?" N times, evenly, during a change that would otherwise complete. The chance that it never changed is 0% for N = 1, 53% for 4, 86% for 16, 96% for 64. Settled without pause, it would never change.
+- Experiment: frequent checking held back a driven transition in trapped beryllium ions, in good agreement with calculation (Itano et al. 1990). In a truly unstable system, repeated checking during the brief early period either suppressed or enhanced the decay, depending on how often (Fischer et al. 2001).
+- So: settling existence has consequences when existence is open, and nature is not doing it without pause, or nothing would decay.
+- Limits: for ordinary spontaneous decay the early period is extremely short, so re-settling at any slower pace would leave no mark. The experiment excludes only continual re-settling.
+- Rules out: persistence as continual recommitment to existence.
+
 ---
 
 ## Conjectures

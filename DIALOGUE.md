@@ -301,3 +301,34 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - Noted a possible link between carrier-by-carrier commitment and Allen's persistence lead (Q24). A maybe.
 
 **Asked of Allen:** whether to keep R27 or R28; which lead to take up next.
+
+---
+
+## 13. Persistence of an isolated electron
+
+**Allen:**
+
+> Yes, take up persistence next. Leave the carrier-by-carrier candidate open without choosing a rate.
+>
+> Consider an isolated electron pattern between preparation and detection. Does its continued existence require repeated commitments? If so, what alternative is settled each time? If nothing is settled, what exactly persists?
+>
+> Also keep open the possibility that committing to existence doesn't necessarily mean committing to a particular location.
+
+**Recorded decisions**
+
+- R27 stays open with no rate chosen.
+- "Committing to existence need not mean committing to a location" is kept open (G3).
+
+**Claude**
+
+- **Does continued existence require repeated commitments? No**, and under the trial rule R22 it cannot consist of them: an isolated pattern has no surroundings responding, so no alternative is on offer (result 37).
+- **What would be settled each time?** Two candidates were tested.
+  - *Location.* Ruled out by long-lived interference: atoms with routes up to 54 cm apart for about a second still interfered (result 36). Caveat recorded: that reading has been challenged and defended.
+  - *Existence.* For a stable electron "it exists" has no rival, so settling it again changes nothing. Allowed, idle, undetectable (result 38).
+- **Allen's possibility holds up.** The preparation is a fact. Given it, "there is an electron" must be true. No location must be. So existence is settled once, at preparation, without location. This comes straight from Allen's wording of R20.
+- **A third case, where existence is open (result 40).** Things that can change or decay. If "still there?" were settled without pause they would never change: 64 settlings during a change leave 96% unchanged. Frequent checking does hold transitions back in experiment, and ordinary decay proceeds otherwise. So settling existence is a real act, and nature is not doing it continually.
+- **What persists (result 39).** Settled: the preparation fact and what must be true given it. Open: the pattern. Conserved: the total, one electron's worth. This is Allen's conservation hunch (R14) doing a second job with nothing adjusted. Borrowed: that an electron's pattern never mixes into "no electron" (R29). Standard physics by our route.
+- **A flag (Q27).** "Between preparation and detection" uses laboratory time. If time comes from becoming and nothing becomes for the isolated electron, it has no "between" of its own. Persistence may be a relationship between two facts and not a lasting through time. A maybe.
+- **A neighbouring question (Q28).** The pattern's angle keeps turning though nothing commits. Is that what Allen means by becoming, in the shared-budget lead?
+
+**Asked of Allen:** whether to take up time and the shared budget next.

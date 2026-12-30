@@ -13,6 +13,7 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/07-plate-detector-and-a-third-case.md](notes/07-plate-detector-and-a-third-case.md) | Three propositions about a fact; what differs at plate and detector; the multiplicity rule and its third-case test. Results 26–28. |
 | [notes/08-multiplying-and-the-fourth-case.md](notes/08-multiplying-and-the-fourth-case.md) | How the 120-qubit state was made; a system that multiplies a distinction by itself; "keeps going" tested on a fourth case and retired. Results 28–32. |
 | [notes/09-three-alternatives.md](notes/09-three-alternatives.md) | The count rule with three or more alternatives, tested without a threshold value; why the sharp pairwise form fails; what survives. Results 32–35. |
+| [notes/10-persistence.md](notes/10-persistence.md) | An isolated electron between preparation and detection: is anything settled, what persists, existence without location. Results 36–40. |
 | [checks/three_alternatives.py](checks/three_alternatives.py) | Results 33–35. Needs numpy. Output in three_alternatives_output.txt. |
 | [checks/self_multiplying.py](checks/self_multiplying.py) | Result 30: the star and chain calculations. Needs numpy. Output in self_multiplying_output.txt. |
 | [checks/checks.py](checks/checks.py) | Numerical checks. Standard library only. |

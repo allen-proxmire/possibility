@@ -137,3 +137,17 @@ for n in (1, 5, 20, 120):
     all_read = fringe(lambda b: abs(1 + b) ** 2 / 2.0 ** n)
     one_left = fringe(lambda b: (abs(1 + b) ** 2 + abs(1 - b) ** 2) / 2.0 ** n)
     print(" carriers", n, " all recombined: fringe", round(all_read, 3), "  one left out:", round(one_left, 3))
+
+print("\n== Result 36: location settled at a steady rate while two routes are held apart ==")
+for k in (0.1, 1, 3, 10):
+    print(" expected settlings during the flight: %4.1f -> cancellation left %.3f" % (k, math.exp(-k)))
+
+print("\n== Result 38: settling 'it exists' when 'it exists' has no rival ==")
+ra, rb = 1 / math.sqrt(2), cmath.exp(0.7j) / math.sqrt(2)
+p_exists = abs(ra) ** 2 + abs(rb) ** 2
+print(" odds of 'exists': %.3f ; odds at a spot before %.4f, after %.4f" % (
+    p_exists, abs(ra + rb) ** 2, abs(ra + rb) ** 2 / p_exists))
+
+print("\n== Result 40: 'has it changed yet?' settled N times during a change that would complete ==")
+for n in (1, 4, 16, 64, 1000):
+    print(" settled %4d times: chance it never changed = %.3f" % (n, math.cos(math.pi / (2 * n)) ** (2 * n)))

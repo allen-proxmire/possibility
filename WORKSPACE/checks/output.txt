@@ -72,3 +72,19 @@
  carriers 5  all recombined: fringe 1.0   one left out: 0.0
  carriers 20  all recombined: fringe 1.0   one left out: 0.0
  carriers 120  all recombined: fringe 1.0   one left out: 0.0
+
+== Result 36: location settled at a steady rate while two routes are held apart ==
+ expected settlings during the flight:  0.1 -> cancellation left 0.905
+ expected settlings during the flight:  1.0 -> cancellation left 0.368
+ expected settlings during the flight:  3.0 -> cancellation left 0.050
+ expected settlings during the flight: 10.0 -> cancellation left 0.000
+
+== Result 38: settling 'it exists' when 'it exists' has no rival ==
+ odds of 'exists': 1.000 ; odds at a spot before 1.7648, after 1.7648
+
+== Result 40: 'has it changed yet?' settled N times during a change that would complete ==
+ settled    1 times: chance it never changed = 0.000
+ settled    4 times: chance it never changed = 0.531
+ settled   16 times: chance it never changed = 0.857
+ settled   64 times: chance it never changed = 0.962
+ settled 1000 times: chance it never changed = 0.998

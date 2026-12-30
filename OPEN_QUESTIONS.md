@@ -7,8 +7,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 
 ## Waiting for Allen's decision
 
-- **R27 and R28.** Keep either descendant of the count as a candidate, or set both aside?
-- **Which lead next.** The number is left open at your direction (Q22). Claude suggests persistence (Q24).
+- **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
+- **Q27 / Q28.** Take up time and the shared budget next?
 
 Decided in exchange 8: R15, R19, R17 and R20 are on trial. R20 is in Allen's wording.
 Decided in exchange 9: R22 is on trial in its "capable" form. "Necessarily follows" means "whatever must be true given the fact that occurred." Retroactive actuality stays open.
@@ -84,6 +84,17 @@ Result 32: the one candidate standing needs a number. Options, none chosen:
 **Q24. Does carrier-by-carrier commitment connect to persistence?**
 R27 has commitments happening one carrier at a time, each settling only that carrier's condition. Allen's lead: "If a particle becomes actual at a commitment, what accounts for its persistence? Does it keep committing? What, exactly, would be settled each time?" The two may be the same question. A *maybe*. Not pursued.
 
+*Q24 update (exchange 13):* for an isolated electron the answer under the trial rules is no. Persistence does not consist of commitments (results 37, 39). Whether carrier-by-carrier commitment bears on persistence for things that are *not* isolated is untouched.
+
+**Q27. What does "between" mean if time comes from becoming?**
+Result 39 speaks of the electron "between preparation and detection." That uses laboratory time (R4). Allen's hunch: "time comes from becoming, from things actually happening and having consequences." For the isolated electron nothing happens in between. So it has no "between" of its own. Its persistence may be a relationship between two facts, the preparation and the detection, and not a lasting through time. The time that passes is supplied by other things committing elsewhere. A *maybe*. Raised by Claude in exchange 13.
+
+**Q28. Is the turning of the angle a kind of becoming?**
+In the rules, a pattern's angle turns steadily with delay (R8, R12) though nothing commits. For a thing with mass the angle turns even at rest. It is not a commitment: it can cancel, and facts cannot. But it is the only thing that "goes on" for an isolated pattern, and only differences in it ever show. This sits next to Allen's shared-budget lead: "I've pictured travel and becoming as sharing a budget." Is the turning what he means by becoming, or something else? Not pursued.
+
+**Q29. Why are there kinds, and why do some persist?**
+R29 is borrowed: an electron's pattern never mixes into "no electron." Nothing in the picture says why there are electrons, why they are alike, or why they are stable.
+
 **Q25. What other kinds of rule are independent of the future?**
 Allen, exchange 12: "Keep other possibilities open." Listed under result 32: accumulation of earlier interactions; present conditions elsewhere; the structure of the alternatives; the kind of interaction; many small commitments. None beyond R27 and R28 has been formulated.
 
@@ -135,7 +146,7 @@ No wave equation. No rule for the exact odds beyond the square. No account of sp
 
 From START_HERE. These are leads. "Keep them open." Each stays a *maybe*.
 
-- **Persistence.** "If a particle becomes actual at a commitment, what accounts for its persistence? Does it keep committing? What, exactly, would be settled each time?"
+- **Persistence.** "If a particle becomes actual at a commitment, what accounts for its persistence? Does it keep committing? What, exactly, would be settled each time?" *Taken up in exchange 13 (results 36–40). For an isolated electron: no repeated commitment is needed, and under R22 none is available. Not to location (interference). Existence is settled once, at preparation, without location. What persists is the pattern and its conserved total. Open parts: Q27, Q28, Q29.*
 - **A shared budget.** "Could there be a common reason why light travels as it does, matter has mass and clocks run as they do? I've pictured travel and becoming as sharing a budget."
 - **Space from relationships.** "Could the relationships that allow possibility to pass from here to there be what we eventually call space? If so, where did the first relationships come from?"
 - **Time from becoming.** "My hunch is that time comes from becoming, from things actually happening and having consequences."
@@ -176,3 +187,5 @@ Full entries are under "Retired and superseded" in RULES.md.
 | The sharp pairwise count (X14) | With three alternatives it can cut one relationship while keeping two that bridge it, giving negative odds. Fails at every threshold of 2 or more. Found by Allen's test. |
 | Remove one of a pair that passes, leave the rest | Changes the odds of the alternative left alone. |
 | "Independence from the future leaves only a threshold or a chance on a present amount" | Overclaim. It excludes future-dependence and selects nothing. |
+| Persistence as repeated commitment to location | Long-lived interference with widely separated routes (result 36). |
+| Persistence as continual commitment to existence | Idle for stable things; for unstable ones it would stop all decay (result 40). |

@@ -144,7 +144,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Says: as a pattern changes continuously, the odds over all alternatives still add to the same total.
 - From: motivated by Allen's tentative remark, "I picture possibility as conserved." He adds: "I don't yet know what conservation could mean here, whether there is an amount to count." The specific form here is Claude's.
 - Why: to fix the rule from size to odds.
-- Also explains: with linearity, the square rule (RESULTS 9), and through it the three-route rule (RESULTS 10).
+- Also explains: with linearity, the square rule (RESULTS 9), and through it the three-route rule (RESULTS 10). **A second job, nothing adjusted (exchange 13):** with R20 and R29 it carries the persistence of an isolated electron without any repeated commitment (RESULTS 39).
 - Replaceable: possibly, once "conserved possibility" has a meaning.
 - Status: Working (Claude). Allen's remark stays a *maybe*.
 
@@ -268,7 +268,8 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - From: Claude, exchange 12. It is what is left of the count after the three-alternative test.
 - Why: the sharp pairwise count is inconsistent for three alternatives (X14). This form is consistent for any number.
 - Also explains: nothing yet. It passed a consistency test, not an experimental one.
-- Introduces: an unknown rate. **Left open at Allen's direction** (exchange 12, "Leave the number open").
+- Introduces: an unknown rate. **Left open at Allen's direction** (exchange 12, "Leave the number open"; exchange 13, "Leave the carrier-by-carrier candidate open without choosing a rate").
+- Found in exchange 13: for an *isolated* thing this rule sits awkwardly with R22. If the alternatives must be ones the surroundings would respond to, an isolated carrier has none to settle. If instead an isolated carrier can commit to a location by itself, long-lived interference bounds how often (RESULTS 36).
 - Replaceable: unknown. It resembles known "spontaneous collapse" proposals.
 - Status: Working (Claude). Allen has not ruled.
 
@@ -281,7 +282,20 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Note: it depends on the *structure* of the alternatives, not on an amount. It is an example of the "other possibilities" Allen asked to keep open.
 - Status: Working (Claude). Allen has not ruled.
 
+**R29. A stable thing's existence is closed under gradual mixing.** *(Physical, borrowed)*
+- Says: for a stable isolated thing such as an electron, the pattern's gradual mixing never connects "it exists" with "it does not." Mixing only moves possibility among the ways it could exist.
+- From: borrowed from known physics (conservation of electric charge and of kind). Exchange 13.
+- Why: R14 conserves the total over *all* alternatives. To get persistence of the electron in particular, "no electron" must not be among the alternatives its pattern can mix into.
+- Also explains: why existence stops being closed for unstable things, where settling "still there?" is a real act (RESULTS 40).
+- Replaceable: it must be, eventually. Why there are kinds at all, and why some are stable, is untouched (OPEN_QUESTIONS Q29).
+- Status: Working (Claude). Borrowed and flagged.
+
 ### F. Identified but not adopted
+
+**G3. Committing to existence need not mean committing to a location.**
+- From: Allen, exchange 13: "keep open the possibility that committing to existence doesn't necessarily mean committing to a particular location."
+- Where it stands: it fits R20 directly. The preparation is a fact; given it, "there is an electron" must be true; no location must be (RESULTS 38). It is also consistent with every interference experiment, since a commitment that does not tell routes apart leaves them open (RESULTS 16).
+- Status: **kept open at Allen's direction.** Supported, not adopted as a rule.
 
 **G1. Devices respect the angle.**
 - Says: a device treats all directions alike and does not, for example, mirror-flip the angle.
