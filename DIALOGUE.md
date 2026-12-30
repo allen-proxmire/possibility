@@ -204,3 +204,39 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **What a rule must now satisfy (result 25):** fixed there and then; about what the alternatives could do, not traces already made; not triggered by a single response. What survives is a local measure of *how much* difference the alternatives are capable of making. Standard quantum mechanics has no such rule, so a definite version would be a prediction. A gravity-based proposal of this type, with no new number, has had its natural version ruled out underground.
 - Claude noted it had used "fixed when and where" as a requirement although Allen asked it as a question (G2), and asked whether he means it as one.
 - **Next proposed:** work backward from two anchor cases (a photon's polarization turned by a plate does not commit; a detector firing does) to find what local quantity separates them (Q17).
+
+---
+
+## 10. Locality on trial; three propositions; plate, detector and a third case
+
+**Allen:**
+
+> Take locality on trial. I want to distinguish between a fact being irreversible, a fact being independent of future events, and a fact being determined entirely by local conditions. Those are three separate propositions.
+>
+> Also, something being capable of consequences doesn't necessarily exclude previous interactions contributing to its commitment.
+>
+> Go ahead with the plate and detector. But consider that a single photon could potentially determine something enormous. What physically distinguishes its capacity for consequences at the plate from its capacity at the detector?
+>
+> Once you've proposed a quantity, hold it fixed and test it against a third case that wasn't used to choose it.
+
+**Recorded decisions**
+
+- Locality is on trial (R24, formerly G2).
+- Three propositions kept apart: irreversible (F1), independent of future events (F2), determined entirely by local conditions (F3). Only F3 is on trial.
+- Capability does not exclude previous interactions contributing. Claude's condition "not on traces already made" was too strong and is corrected to "not on what happens afterwards."
+
+**Claude**
+
+- **The three propositions (result 26).** Entirely local implies independent of the future. The reverse fails. Irreversible follows from neither. Flagged a tension: if previous interactions contribute and what they affected has moved away, the commitment is independent of the future without being entirely local (Q18).
+- **Plate and detector (result 27).** Allen's point stands: eventual consequences cannot be what differs. A photon at the plate may be headed for a detector wired to anything, and that depends on what lies ahead, so it is not local. What differs locally:
+  - at the plate, the plate comes out the same either way and the difference stays in one carrier, the photon;
+  - at the detector, the difference is copied into a very large number of charges, each alone telling the alternatives apart, powered by stored energy that earlier interactions put there.
+  The capacity belongs to the photon together with its immediate surroundings.
+- **The quantity (R25).** Multiplicity: the number of separate carriers present there and then, each of which alone tells the alternatives apart. Commitment past a threshold. Chosen to separate plate from detector, so those two earn it nothing.
+- **Third case (result 28).** Cat states in a quantum processor: every qubit alone tells "all 0" from "all 1." 120 qubits, coherence certified. So a multiplicity of about 120 does not commit.
+  - A bound: the threshold is above about 120.
+  - No credit: a free threshold could have absorbed either outcome.
+  - What it shows: a count may be the wrong quantity. In the processor the carriers are held still; in a detector each makes more.
+- **Not adopted:** replacing the count by "multiplication that keeps going," which echoes Allen's "a consequence that can itself have consequences." That would be changing the rule after the test (Q19).
+
+**Asked of Allen:** keep the count with an unknown threshold, or test the "keeps going" version against a fourth case; and whether "entirely local" or "independent of the future" is what he wants on trial, given that previous interactions may contribute.

@@ -34,6 +34,10 @@
 - S. Donadi et al., "Underground test of gravity-related wave function collapse," *Nature Physics* 17, 74 (2021). — Rules out the natural parameter-free version of the Diósi–Penrose model.
 - arXiv:2301.12306. — Argues that what was refuted is a specific Diósi model and not Penrose's criterion. Recorded as a dispute; not evaluated here.
 
+**Many separate carriers that still cancel**
+- A. Javadi-Abhari, S. Martiel, A. Seif, M. Takita, K. X. Wei, "Big cats: entanglement in 120 qubits and beyond," arXiv:2510.09520 (2025). — 120-qubit GHZ state on a superconducting processor; fidelity 0.56(3), above the 0.5 threshold for genuine entanglement of all qubits; certified by direct fidelity estimation and parity oscillations. Used in RESULTS 28.
+- T. Monz et al., "14-qubit entanglement: creation and coherence," *Phys. Rev. Lett.* 106, 130506 (2011). arXiv:1009.6126. — GHZ states of up to 14 ions; coherences from parity oscillations. *(Journal reference from memory.)*
+
 **Size of things that still interfere**
 - Y. Y. Fein et al., "Quantum superposition of molecules beyond 25 kDa," *Nature Physics* 15, 1242 (2019). — Molecules beyond 25,000 Da, up to 2,000 atoms.
 

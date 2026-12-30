@@ -10,6 +10,7 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/04-faint-record-and-commitment.md](notes/04-faint-record-and-commitment.md) | The faint record, erasure, and what a commitment settles. Results 12–16. |
 | [notes/05-what-fixes-the-alternatives.md](notes/05-what-fixes-the-alternatives.md) | What fixes the alternatives with no experimenter; many records; the meteor; what is still missing. Results 17–22. |
 | [notes/06-escape-beyond-recall.md](notes/06-escape-beyond-recall.md) | The "escape beyond recall" candidate tested and retired; capable against already had; what a rule for commitment must satisfy. Results 23–25. |
+| [notes/07-plate-detector-and-a-third-case.md](notes/07-plate-detector-and-a-third-case.md) | Three propositions about a fact; what differs at plate and detector; the multiplicity rule and its third-case test. Results 26–28. |
 | [checks/checks.py](checks/checks.py) | Numerical checks. Standard library only. |
 | [checks/output.txt](checks/output.txt) | Output of the last run. |
 | [REFERENCES.md](REFERENCES.md) | Sources, marked as checked or quoted from memory. |

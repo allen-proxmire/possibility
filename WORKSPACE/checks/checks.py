@@ -129,3 +129,11 @@ print("\n== Result 20: which alternatives survive another 'where' record ==")
 print(" 'where' alternative, read again: same answer with chance 1.0")
 # plus = (m_A + m_B)/sqrt2; after a where-record: r|A>|nA> + r|B>|nB>; chance of 'plus' again:
 print(" blurred alternative, read again: same answer with chance", round(abs(r * r) ** 2 * 2, 3))
+
+print("\n== Result 28: many separate carriers, each alone telling the alternatives apart ==")
+# a|A, 0...0> + b|B, 1...1>. Blurred reading of every carrier, all signs '+': weight (a + b)/2^(N/2).
+# Leaving one carrier unread sums over its two signs.
+for n in (1, 5, 20, 120):
+    all_read = fringe(lambda b: abs(1 + b) ** 2 / 2.0 ** n)
+    one_left = fringe(lambda b: (abs(1 + b) ** 2 + abs(1 - b) ** 2) / 2.0 ** n)
+    print(" carriers", n, " all recombined: fringe", round(all_read, 3), "  one left out:", round(one_left, 3))

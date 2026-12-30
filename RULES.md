@@ -8,7 +8,7 @@ Start with [START_HERE.md](START_HERE.md). Results that rest on these rules are 
 - **Premise** — one of Allen's starting premises.
 - **Physical** — an assumption about how things behave.
 - **Math** — borrowed mathematics.
-- **Measured** — a measured number supplied by hand. *(None so far.)*
+- **Measured** — a measured number supplied by hand. *(None so far. R25 introduces an unknown number, its threshold, which is not measured.)*
 - **Fit** — chosen because it reproduces an observation. Earns no credit for that observation.
 
 **Status words**
@@ -219,6 +219,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Allen's distinction (exchange 9): "distinguish between something capable of having consequences and something that must already have had consequences." Two forms, kept apart:
   - **R22a, capable.** The surroundings *would* respond differently, whether or not anything has yet. This is the form on trial. It matches R3: every trace "might eventually disappear," and "it will still have happened."
   - **R22b, already had.** Something *has* responded differently; records exist. Claude's account of the meteor in exchange 8 leaned on this form. It explains why cancellation is gone. It is **not** what makes something a fact.
+- Allen's qualification (exchange 10): "something being capable of consequences doesn't necessarily exclude previous interactions contributing to its commitment." So R22a does not rule out earlier interactions playing a part. What it rules out is making a fact wait on what comes after it.
 - Limit: R22a fixes the *kind* of alternative. It cannot be the trigger. A marker's route difference is capable of consequences, has had one, and is still not a commitment to the route (RESULTS 13).
 
 **R23. Things respond to where other things are.** *(Physical, borrowed)*
@@ -228,6 +229,29 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Also explains: why facts in the everyday world are facts about where and when (RESULTS 20).
 - Replaceable: it must be, if space is to be accounted for. It may connect to Allen's lead that the relationships letting possibility pass from here to there are what we call space (OPEN_QUESTIONS Q15).
 - Status: Working (Claude). Borrowed and flagged.
+
+**R24. Locality: a commitment is determined entirely by local conditions.** *(Physical)*
+- Says: whether something commits is fixed by the physical conditions present when and where it occurs.
+- From: Allen's question in exchange 9, used by Claude as a test (formerly G2). Allen, exchange 10: "Take locality on trial."
+- Why: it eliminated the escape candidate (X10) and shapes any replacement.
+- Also explains: nothing further yet.
+- Replaceable: unknown.
+- Status: **On trial (Allen)**, exchange 10.
+- Allen's distinction (exchange 10): "I want to distinguish between a fact being irreversible, a fact being independent of future events, and a fact being determined entirely by local conditions. Those are three separate propositions." Kept apart:
+  - **F1. Irreversible.** Once a fact, it cannot be undone. *Not adopted as a rule.* R18 is a working form of it.
+  - **F2. Independent of future events.** Whether it is a fact does not depend on what happens later. *Not adopted separately.*
+  - **F3. Determined entirely by local conditions.** *This is R24, on trial.*
+- How they relate (RESULTS 26): F3 implies F2. F2 does not imply F3. F1 follows from neither and implies neither.
+- Tension to watch: if previous interactions contribute to a commitment (Allen's qualification under R22) and the things they affected have since moved away, the commitment is not determined *entirely* locally (OPEN_QUESTIONS Q18).
+
+**R25. Multiplicity, with a threshold.** *(Fit)*
+- Says: count the separate carriers present there and then, each of which alone would tell the alternatives apart. Call this the multiplicity. An alternative commits when the multiplicity passes some threshold.
+- From: Claude, exchange 10. Chosen to separate two anchor cases: a plate turning a photon's polarization (multiplicity 1, no commitment) and a detector firing (multiplicity in the millions, commitment).
+- Why: Allen asked what physically distinguishes the photon's capacity for consequences at the plate from its capacity at the detector, and asked for a quantity to hold fixed and test.
+- Also explains: nothing yet. Tested against a third case, it was not refuted, but only because its threshold is free (RESULTS 28). **No credit earned.**
+- Introduces: an unknown number, the threshold. Experiment puts it above about 120.
+- Replaceable: possibly by "multiplication that keeps going" (OPEN_QUESTIONS Q19). Not adopted: that would change the rule after the test.
+- Status: Working (Claude). Held fixed for the test. Allen has not ruled.
 
 ### F. Identified but not adopted
 
@@ -239,7 +263,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 **G2. A commitment is fixed by the physical conditions present when and where it occurs.**
 - From: Allen's question in exchange 9: "Can a trace escaping beyond recall be determined by the physical conditions present when and where the commitment occurs?" He asked it as a question. Claude used it as a test.
 - Why it matters: it eliminates any rule that makes a fact depend on the far future or on distant places (RESULTS 23).
-- Status: used as a test. **Not yet declared a rule by Allen.**
+- Status: **moved.** Allen took it on trial in exchange 10. It is now R24.
 
 ---
 

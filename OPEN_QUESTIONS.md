@@ -7,11 +7,12 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 
 ## Waiting for Allen's decision
 
-- **G2.** You asked whether escape can be "determined by the physical conditions present when and where the commitment occurs." Do you mean that as a requirement on any rule for commitment?
-- **Q17.** What in the picture could measure how much difference the alternatives are capable of making?
+- **R25 or Q19.** Keep the plain count with an unknown threshold, or test "multiplication that keeps going" against a fourth case?
+- **Q18.** If previous interactions contribute, is "entirely local" still what you want on trial, or "independent of the future"?
 
 Decided in exchange 8: R15, R19, R17 and R20 are on trial. R20 is in Allen's wording.
 Decided in exchange 9: R22 is on trial in its "capable" form. "Necessarily follows" means "whatever must be true given the fact that occurred." Retroactive actuality stays open.
+Decided in exchange 10: locality (R24) is on trial. Irreversible, independent of the future, and entirely local are kept as three separate propositions. Capability does not exclude previous interactions contributing.
 
 ---
 
@@ -28,6 +29,7 @@ Allen, exchange 6: "Before choosing either, consider a third question." That is 
 - **Escape beyond recall.** *Failed* (result 23, X10). Not fixed there and then; the local form is refuted by delayed erasure.
 - **A count of records already made.** Puts the fact after its consequences (result 24). Set aside in that form.
 - **A local measure of how much difference the alternatives are capable of making.** The surviving family (result 25). The old "count" and "size" candidates merge into it. Bounded below by result 15. Would be a prediction beyond standard quantum mechanics. See Q17.
+  - First definite version, **multiplicity with a threshold** (R25): threshold above about 120 (result 28). Unrefuted and uncredited. See Q19.
 
 **Q12. What does a commitment settle, and what fixes the alternatives it picks from?**
 Allen's question: "Can something definitely happen at the marker without settling which route was taken? Does a commitment necessarily settle everything about the pattern, or only the particular alternative that became actual?"
@@ -49,7 +51,21 @@ Allen, exchange 9: "distinguish between something capable of having consequences
 Kept apart as R22a and R22b. R3's wording is the "capable" form. Open: what, physically, is a capacity for consequences when nothing has yet responded? Is it a feature of the pattern (R2)?
 
 **Q17. What measures how much difference the alternatives can make?**
-Result 25 leaves a local measure of "how much" as the surviving kind of rule for commitment. Nothing in the picture supplies one yet. Two anchor cases to work backward from: one photon's polarization turned by a plate does not commit; a detector firing, or a meteor striking, does. What local quantity separates them? Possible links, each a *maybe*: Allen's conserved possibility ("whether there is an amount to count"); his shared budget for travel and becoming.
+Result 25 leaves a local measure of "how much" as the surviving kind of rule for commitment. Two anchor cases: one photon's polarization turned by a plate does not commit; a detector firing, or a meteor striking, does.
+- Tried in exchange 10: **multiplicity** (R25), the number of separate carriers each alone telling the alternatives apart. Third-case test against 120-qubit cat states: not refuted, threshold above about 120, no credit (result 28).
+- Still open: where the threshold is, why there should be one, and whether a count is the right quantity at all (Q19).
+- Possible links, each a *maybe*: Allen's conserved possibility ("whether there is an amount to count"); his shared budget for travel and becoming.
+
+**Q18. Entirely local, or only independent of the future?**
+Allen has locality on trial (R24) and also holds that previous interactions may contribute to a commitment. If the things those interactions affected have since moved away, their contribution is not present there and then. Then the commitment is independent of the future (F2) without being entirely local (F3). Which is wanted? With "same in everything" (R17) the pattern belongs to the whole arrangement, which makes this tension sharper.
+
+**Q19. Count, or multiplication that keeps going?**
+The cat-state test suggests a difference a plain count misses. In the processor the carriers are held isolated and their number stays put. In a detector, and in a meteor strike, each carrier goes on to make more. Allen's own phrase is "a consequence that can itself have consequences." Candidate, **not adopted**: what matters is whether the local conditions let the multiplying continue, not how far it has got.
+- Recorded before any change, as START_HERE asks: R25 said commitment occurs past a fixed count. It was not refuted. It was toothless, because its threshold could absorb either outcome.
+- A fourth case would be needed to test the candidate fairly.
+
+**Q20. Why does a single photon "potentially determine something enormous" not count?**
+Allen raised it in exchange 10. Under locality the answer given is that eventual consequences depend on what lies downstream (result 27). If locality were dropped, this would have to be reopened.
 
 **Q15. Why do things respond to *where*?**
 R23 is borrowed. If the alternatives that become facts are the ones things respond to, and those are "where" alternatives, is "place" just the name for the kind of difference things respond to? Possibly connected to Allen's lead on space from relationships. A *maybe*, not pursued.

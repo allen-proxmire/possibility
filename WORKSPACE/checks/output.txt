@@ -66,3 +66,9 @@
 == Result 20: which alternatives survive another 'where' record ==
  'where' alternative, read again: same answer with chance 1.0
  blurred alternative, read again: same answer with chance 0.5
+
+== Result 28: many separate carriers, each alone telling the alternatives apart ==
+ carriers 1  all recombined: fringe 1.0   one left out: 0.0
+ carriers 5  all recombined: fringe 1.0   one left out: 0.0
+ carriers 20  all recombined: fringe 1.0   one left out: 0.0
+ carriers 120  all recombined: fringe 1.0   one left out: 0.0
