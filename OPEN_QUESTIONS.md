@@ -7,11 +7,11 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 
 ## Waiting for Allen's decision
 
-- **R22.** Is "a commitment picks among alternatives that have different consequences" a fair reading of "a consequence that can itself have consequences"?
-- **Q14.** Does "whatever necessarily follows" include things earlier in time that are strictly tied to what became actual?
-- **Q1.** Which candidate for "one commitment somewhere" to test first?
+- **G2.** You asked whether escape can be "determined by the physical conditions present when and where the commitment occurs." Do you mean that as a requirement on any rule for commitment?
+- **Q17.** What in the picture could measure how much difference the alternatives are capable of making?
 
 Decided in exchange 8: R15, R19, R17 and R20 are on trial. R20 is in Allen's wording.
+Decided in exchange 9: R22 is on trial in its "capable" form. "Necessarily follows" means "whatever must be true given the fact that occurred." Retroactive actuality stays open.
 
 ---
 
@@ -24,10 +24,10 @@ Allen's premise is that a commitment is a sharp fact (R3). Erasure shows a recor
 Not yet chosen. Neither is Allen's claim.
 Allen, exchange 6: "Before choosing either, consider a third question." That is Q12. Its answer changes this fork: the question is no longer only *when* something commits, but *what* each commitment settles.
 
-**Where Q1 stands after exchange 8.** Result 21 shrinks the question: one commitment anywhere among an event's consequences settles the event. Result 22 says the rules do not yet supply even one. Candidates for what does:
-- **A count of records.** Past some number of independent traces, an alternative is actual. Predicts no revival past that number even if every trace could be recombined. Needs a new number.
-- **Escape beyond recall.** A trace that can never be brought back (light leaving for good, say) makes the alternative actual. Needs no new number, but depends on what "never" means. Claude's suggestion, untested.
-- **Size or mass**, as in option 1 above. Bounded below by result 15. Big isolated molecules still cancel, which favours "records" over "size" as far as it goes.
+**Where Q1 stands after exchange 9.** The rules do not yet say when a commitment occurs (result 22). Candidates:
+- **Escape beyond recall.** *Failed* (result 23, X10). Not fixed there and then; the local form is refuted by delayed erasure.
+- **A count of records already made.** Puts the fact after its consequences (result 24). Set aside in that form.
+- **A local measure of how much difference the alternatives are capable of making.** The surviving family (result 25). The old "count" and "size" candidates merge into it. Bounded below by result 15. Would be a prediction beyond standard quantum mechanics. See Q17.
 
 **Q12. What does a commitment settle, and what fixes the alternatives it picks from?**
 Allen's question: "Can something definitely happen at the marker without settling which route was taken? Does a commitment necessarily settle everything about the pattern, or only the particular alternative that became actual?"
@@ -40,8 +40,16 @@ Allen's question: "Can something definitely happen at the marker without settlin
 **Q13. Do the remaining relationships stay intact after a commitment?**
 Allen, exchange 8: "Whether the remaining relationships stay intact is a separate question." Kept separate as R21. Evidence so far: in the erasure experiments the sorted piles show complete cancellation, so in that case they do. Not established in general. What would it look like if they did not?
 
-**Q14. What does "necessarily follows" cover?**
-Claude reads it as "strictly tied to what became actual, in the pattern of the whole arrangement." On that reading a commitment now settles things earlier in time (a flash seen here settles that the impact was here). Allen has not confirmed this reading.
+**Q14. Does a fact make an earlier event actual retroactively?**
+Allen, exchange 9: "By 'whatever necessarily follows,' I mean whatever must be true given the fact that occurred. Whether that makes an earlier event actual retroactively is a separate question. Keep it open."
+So: given that the flash came from here, it must be true that the impact was here. Open: was the impact already actual at its own time and place, or is it made actual by the later fact? Delayed erasure bears on this and does not settle it.
+
+**Q16. Capable of consequences, or already had them?**
+Allen, exchange 9: "distinguish between something capable of having consequences and something that must already have had consequences."
+Kept apart as R22a and R22b. R3's wording is the "capable" form. Open: what, physically, is a capacity for consequences when nothing has yet responded? Is it a feature of the pattern (R2)?
+
+**Q17. What measures how much difference the alternatives can make?**
+Result 25 leaves a local measure of "how much" as the surviving kind of rule for commitment. Nothing in the picture supplies one yet. Two anchor cases to work backward from: one photon's polarization turned by a plate does not commit; a detector firing, or a meteor striking, does. What local quantity separates them? Possible links, each a *maybe*: Allen's conserved possibility ("whether there is an amount to count"); his shared budget for travel and becoming.
 
 **Q15. Why do things respond to *where*?**
 R23 is borrowed. If the alternatives that become facts are the ones things respond to, and those are "where" alternatives, is "place" just the name for the kind of difference things respond to? Possibly connected to Allen's lead on space from relationships. A *maybe*, not pursued.
@@ -115,3 +123,5 @@ Full entries are under "Retired and superseded" in RULES.md.
 | The bundle clause alone gives linearity (X7) | A device that cubes the total satisfies it. Found by Allen. |
 | A commitment settles everything (X8) | A blurred reading of the marker leaves cancellation intact. |
 | Nothing became actual at the marker (X9) | Too strong. Only: nothing that tells the route. |
+| Escape beyond recall makes a fact (X10) | Depends on the far future, not on conditions there and then. Local form refuted by delayed erasure. |
+| The many traces are what make the meteor's impact a fact | Backwards. A commitment is capable of consequences; it does not wait for them (result 24). |

@@ -27,6 +27,13 @@
 - K. Hornberger, S. Uttenthaler, B. Brezger, L. Hackermüller, M. Arndt, A. Zeilinger, "Collisional decoherence observed in matter wave interferometry," *Phys. Rev. Lett.* 90, 160401 (2003). arXiv:quant-ph/0303093. — Gradual suppression of fullerene interference with increasing gas pressure, in quantitative agreement with decoherence theory.
 - W. H. Zurek, "Decoherence, einselection, and the quantum origins of the classical," *Rev. Mod. Phys.* 75, 715 (2003). — Environment-selected "pointer states" are stable; the redundancy of their records in the environment is a measure of their classicality. The standard counterpart of RESULTS 20.
 
+**Delayed erasure**
+- Y.-H. Kim, R. Yu, S. P. Kulik, Y. Shih, M. O. Scully, "Delayed 'choice' quantum eraser," *Phys. Rev. Lett.* 84, 1 (2000). arXiv:quant-ph/9903047. — Which-path information marked or erased by the entangled twin even after the first photon is registered. Used in RESULTS 23.
+
+**A local rule for commitment (proposals in the literature)**
+- S. Donadi et al., "Underground test of gravity-related wave function collapse," *Nature Physics* 17, 74 (2021). — Rules out the natural parameter-free version of the Diósi–Penrose model.
+- arXiv:2301.12306. — Argues that what was refuted is a specific Diósi model and not Penrose's criterion. Recorded as a dispute; not evaluated here.
+
 **Size of things that still interfere**
 - Y. Y. Fein et al., "Quantum superposition of molecules beyond 25 kDa," *Nature Physics* 15, 1242 (2019). — Molecules beyond 25,000 Da, up to 2,000 atoms.
 

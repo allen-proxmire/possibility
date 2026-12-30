@@ -173,3 +173,34 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **What Allen's wording adds.** Traces of one event are strictly tied in the pattern of the whole arrangement. So one commitment anywhere among the meteor's consequences settles the impact (result 21). Claude flagged that this reads "necessarily follows" as "is strictly tied to," which reaches back in time (Q14).
 - **What is not delivered.** This is the standard account (decoherence) again. It fixes the set and makes undoing ever harder. It does not make one alternative actual or undoing impossible. Under the rules so far the impact is a fact only for all practical purposes, and Allen's premise says more (result 22).
 - **Next.** What makes one commitment happen somewhere in the web? Candidates: a count of records; a trace escaping beyond recall; size (Q1).
+
+---
+
+## 9. Escape beyond recall tested; capable against already had
+
+**Allen:**
+
+> Yes, try the second candidate first. Take the surroundings responding differently as a trial assumption.
+>
+> By "whatever necessarily follows," I mean whatever must be true given the fact that occurred. Whether that makes an earlier event actual retroactively is a separate question. Keep it open.
+>
+> Also distinguish between something capable of having consequences and something that must already have had consequences.
+>
+> Can a trace escaping beyond recall be determined by the physical conditions present when and where the commitment occurs?
+
+**Recorded decisions**
+
+- R22 is on trial.
+- "Necessarily follows" means "whatever must be true given the fact that occurred." Claude's reading ("strictly tied, earlier or later") is replaced. Retroactive actuality is open (Q14).
+- The distinction between capable of consequences and already had consequences is kept as R22a and R22b.
+
+**Claude**
+
+- **Answer to the question: no.** Whether a trace is ever brought back depends on what it meets later and far away. Two impacts alike in every local respect could differ only in whether a mirror sits far ahead. Nothing at the place and time fixes it.
+- A local form was tried: "nothing starting from here afterwards can catch it." It is refuted by delayed erasure, where the marker is already in flight and a device ahead of it still erases the record.
+- **The escape candidate is retired (X10)**, with what it predicted and what went wrong recorded. Not rescued.
+- **Allen's distinction cuts deeper.** Both record-based candidates define a fact by consequences it has already had. Allen's premise runs the other way: a commitment is "a consequence that can itself have consequences," and every trace might disappear while "it will still have happened." Claude's meteor account in exchange 8 had this backwards. The traces explain why cancellation is gone and which kind of alternative is in play, not why the impact is a fact (result 24).
+- R22 is recorded in the "capable" form. But capability alone cannot be the trigger: a marker's route difference is capable of consequences and still does not commit.
+- **What a rule must now satisfy (result 25):** fixed there and then; about what the alternatives could do, not traces already made; not triggered by a single response. What survives is a local measure of *how much* difference the alternatives are capable of making. Standard quantum mechanics has no such rule, so a definite version would be a prediction. A gravity-based proposal of this type, with no new number, has had its natural version ruled out underground.
+- Claude noted it had used "fixed when and where" as a requirement although Allen asked it as a question (G2), and asked whether he means it as one.
+- **Next proposed:** work backward from two anchor cases (a photon's polarization turned by a plate does not commit; a detector firing does) to find what local quantity separates them (Q17).

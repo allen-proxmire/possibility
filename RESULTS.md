@@ -143,15 +143,38 @@ Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are 
 - Status: this is the standard account of how definite alternatives are selected (decoherence; Zurek's pointer states and redundant records). Reached here from R22 and R23. Not new.
 - Limits: R23 is borrowed.
 
-**21. One commitment settles everything strictly tied to it.** *(Deduction)*
-- Says: in a pattern of the whole arrangement, traces of the same event are strictly tied. By R20, a commitment of any one of them settles the rest. The meteor's impact is a fact as soon as any one of its consequences commits.
-- Rests on: R17, R20, and the reading of "necessarily follows" flagged under R20.
-- Consequence: the question "when does the impact commit?" reduces to "does anything, anywhere among its consequences, commit?"
+**21. Given one fact, what must be true of the rest.** *(Deduction)*
+- Says: in a pattern of the whole arrangement, traces of the same event are strictly tied. By R20, once one of them is a fact, it must be true that the others agree with it. If the flash arrived from here, it must be true that the impact was here.
+- Rests on: R17, R20 in Allen's meaning ("whatever must be true given the fact that occurred").
+- Left open, by Allen's ruling in exchange 9: whether this makes the earlier event *actual* retroactively, or only fixes what is true of it (OPEN_QUESTIONS Q14).
+- History: stated in exchange 8 as "one commitment settles everything strictly tied to it," with the reduction "the impact is a fact as soon as any one of its consequences commits." That went further than Allen's meaning (X11).
 
 **22. What the rules still do not deliver.** *(Deduction)*
 - Says: results 18–20 fix the *set* of alternatives and make undoing ever harder. They do not make one alternative actual, and they never make undoing impossible. Under the rules so far, the meteor's impact is a fact only for all practical purposes. Allen's premise (R3) says more than that.
 - Rests on: results 14, 18, 19.
-- Consequence: something must still be added. By result 21 it can be small: a rule for one commitment somewhere in the web of consequences (OPEN_QUESTIONS Q1).
+- Consequence: something must still be added: a rule for when a commitment occurs (OPEN_QUESTIONS Q1).
+
+**23. Escape beyond recall is not fixed there and then.** *(Deduction + Experiment)*
+- Says: whether a trace is ever brought back depends on what it meets later, far away. Two impacts alike in every local respect could differ only in whether a mirror sits far ahead. So "escaped beyond recall" is not determined by the conditions present when and where a commitment would occur.
+- A local form fails too. "Nothing that starts from here afterwards can catch it" is fixed locally by the speed limit. But in delayed erasure the marker is already in flight, a device ahead of it erases the record, and cancellation returns in the sorted counts, even after the other particle has been registered (Kim et al. 2000).
+- Rests on: G2 used as a test; results 12, 19.
+- Rules out: X10.
+- Answers Allen's question in exchange 9: no.
+
+**24. Record-based rules put the fact after its consequences.** *(Deduction)*
+- Says: "a count of records" and "a trace has escaped" both define a commitment by consequences it has already had (R22b). Allen's premise has the order the other way: a commitment is "a consequence that can itself have consequences," and every trace might disappear while "it will still have happened."
+- Rests on: R3, Allen's distinction in exchange 9.
+- Correction: Claude's meteor account in exchange 8 had this backwards. The many traces explain why cancellation is gone and which kind of alternative is in play. They do not explain why the impact is a fact.
+- Consequence: results 18–20 stand as results about cancellation and about the set of alternatives. They are not an account of commitment.
+
+**25. What a rule for commitment must now satisfy.** *(Deduction, conditional)*
+- Says: three conditions.
+  1. Fixed by conditions when and where it occurs (G2, if Allen adopts it).
+  2. Depends on what the alternatives are capable of, not on traces already made (R22a).
+  3. Not triggered by a single response, since one marker's response can be erased (result 13).
+- What survives: some local measure of *how much* difference the alternatives are capable of making, there and then. A meteor striking rock: enormous. One photon's polarization turned by a plate: tiny. The earlier "count" and "size" candidates merge into this.
+- Status: standard quantum mechanics contains no such rule. Any definite version would be a prediction that differs from it. Proposals of this type exist. One, tying the rule to gravity with no new number, has been tested underground, and its natural parameter-free version was ruled out (Donadi et al. 2021); whether that touches the underlying idea is disputed.
+- Limits: conditional on G2. No measure has been proposed from within the picture.
 
 ---
 

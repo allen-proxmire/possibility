@@ -199,7 +199,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Replaceable: unknown.
 - Status: **On trial (Allen)**, exchange 8.
 - Not included, by Allen's ruling: "Whether the remaining relationships stay intact is a separate question." See R21.
-- Reading to confirm: Claude takes "necessarily follows" to mean "is strictly tied to it in the pattern," which includes things earlier in time (OPEN_QUESTIONS Q14).
+- Allen's clarification (exchange 9): "By 'whatever necessarily follows,' I mean whatever must be true given the fact that occurred. Whether that makes an earlier event actual retroactively is a separate question. Keep it open." Claude's earlier reading ("strictly tied to it in the pattern") is replaced by this. Retroactive actuality is open (OPEN_QUESTIONS Q14).
 
 **R21. Relationships among what remains stay intact.** *(Fit)*
 - Says: after a commitment, the alternatives still open keep the same relationships to one another that they had before.
@@ -209,13 +209,17 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Replaceable: unknown.
 - Status: Working (Claude). **Kept apart as a separate question at Allen's direction** (OPEN_QUESTIONS Q13). Supported in the one case tested; not established in general.
 
-**R22. A commitment picks among alternatives that have different consequences.** *(Physical)*
-- Says: the alternatives a commitment chooses among are the ones that the surroundings respond to differently. A difference that makes no difference to anything else is not something that can be settled.
-- From: Claude's reading of Allen's own description of a commitment as "a consequence that can itself have consequences" (R3). Exchange 8.
+**R22. The alternatives are those the surroundings would respond to differently.** *(Physical)*
+- Says: the alternatives a commitment chooses among are the ones that the surroundings are **capable** of responding to differently. A difference that could make no difference to anything else is not something that can be settled.
+- From: Claude's reading of Allen's description of a commitment as "a consequence that can itself have consequences" (R3). Exchange 8.
 - Why: to say what fixes the alternatives when no experimenter is choosing.
-- Also explains: why an experimenter's "choice of reading" is really a choice of which device the marker meets next (RESULTS 17).
+- Also explains: why an experimenter's "choice of reading" is really a choice of which device the marker meets next (RESULTS 17); which alternatives can gather agreeing traces (RESULTS 20).
 - Replaceable: it may already be contained in R3.
-- Status: Working (Claude). Allen has not ruled.
+- Status: **On trial (Allen)**, exchange 9: "Take the surroundings responding differently as a trial assumption."
+- Allen's distinction (exchange 9): "distinguish between something capable of having consequences and something that must already have had consequences." Two forms, kept apart:
+  - **R22a, capable.** The surroundings *would* respond differently, whether or not anything has yet. This is the form on trial. It matches R3: every trace "might eventually disappear," and "it will still have happened."
+  - **R22b, already had.** Something *has* responded differently; records exist. Claude's account of the meteor in exchange 8 leaned on this form. It explains why cancellation is gone. It is **not** what makes something a fact.
+- Limit: R22a fixes the *kind* of alternative. It cannot be the trigger. A marker's route difference is capable of consequences, has had one, and is still not a commitment to the route (RESULTS 13).
 
 **R23. Things respond to where other things are.** *(Physical, borrowed)*
 - Says: how one thing nudges another depends on their positions.
@@ -231,6 +235,11 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Says: a device treats all directions alike and does not, for example, mirror-flip the angle.
 - Why it matters: R15 with R19 gives linearity over ordinary numbers only. This would be needed for linearity over complex numbers.
 - Status: not adopted. Belongs with OPEN_QUESTIONS Q2 and Q3.
+
+**G2. A commitment is fixed by the physical conditions present when and where it occurs.**
+- From: Allen's question in exchange 9: "Can a trace escaping beyond recall be determined by the physical conditions present when and where the commitment occurs?" He asked it as a question. Claude used it as a test.
+- Why it matters: it eliminates any rule that makes a fact depend on the far future or on distant places (RESULTS 23).
+- Status: used as a test. **Not yet declared a rule by Allen.**
 
 ---
 
@@ -263,6 +272,19 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 
 **X8. A commitment settles everything about the pattern.**
 - Never adopted. Raised by Allen as one side of a question in exchange 6. Ruled out by erasure: a definite reading of the marker leaves cancellation intact in each pile (RESULTS 16).
+
+**X10. A trace escaping beyond recall is what makes an alternative actual.**
+- Claude's candidate, exchange 8. Tested in exchange 9 at Allen's direction.
+- What it said would happen: an alternative becomes actual once some trace of it can never be brought back and recombined. It needed no new number.
+- What went wrong:
+  1. Whether a trace is ever brought back depends on what it meets later and far away. It is not fixed when and where the commitment would occur (fails G2).
+  2. It gives the commitment no time or place of its own.
+  3. A local form, "nothing starting from here can catch it," is refuted by delayed erasure: the marker is already flying away at light speed and a device ahead of it still erases the record.
+  4. It defines a fact by consequences it has already had (R22b), which puts the fact after its own traces.
+- Retired in exchange 9. A clean failure, not rescued.
+
+**X11. "One commitment settles everything strictly tied to it, earlier or later."**
+- Claude's reading of R20, exchange 8. Narrowed in exchange 9 by Allen. What follows is what "must be true given the fact that occurred." Whether an earlier event is thereby made actual is left open.
 
 **X9. Nothing became actual at the marker.**
 - Claude's conclusion, exchange 4. Narrowed in exchange 6. Erasure shows only that nothing *that tells the route* became actual there. Something that does not tell the route could have.
