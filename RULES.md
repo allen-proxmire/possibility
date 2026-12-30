@@ -239,7 +239,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Status: **On trial (Allen)**, exchange 10.
 - Allen's distinction (exchange 10): "I want to distinguish between a fact being irreversible, a fact being independent of future events, and a fact being determined entirely by local conditions. Those are three separate propositions." Kept apart:
   - **F1. Irreversible.** Once a fact, it cannot be undone. *Not adopted as a rule.* R18 is a working form of it.
-  - **F2. Independent of future events.** Whether it is a fact does not depend on what happens later. *Not adopted separately.*
+  - **F2. Independent of future events.** Whether it is a fact does not depend on what happens later. *Now R26, a working requirement (exchange 11).*
   - **F3. Determined entirely by local conditions.** *This is R24, on trial.*
 - How they relate (RESULTS 26): F3 implies F2. F2 does not imply F3. F1 follows from neither and implies neither.
 - Tension to watch: if previous interactions contribute to a commitment (Allen's qualification under R22) and the things they affected have since moved away, the commitment is not determined *entirely* locally (OPEN_QUESTIONS Q18).
@@ -250,8 +250,17 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: Allen asked what physically distinguishes the photon's capacity for consequences at the plate from its capacity at the detector, and asked for a quantity to hold fixed and test.
 - Also explains: nothing yet. Tested against a third case, it was not refuted, but only because its threshold is free (RESULTS 28). **No credit earned.**
 - Introduces: an unknown number, the threshold. Experiment puts it above about 120.
-- Replaceable: possibly by "multiplication that keeps going" (OPEN_QUESTIONS Q19). Not adopted: that would change the rule after the test.
-- Status: Working (Claude). Held fixed for the test. Allen has not ruled.
+- Replaceable: "multiplication that keeps going" was tried as a rival and failed (X12, X13).
+- Status: **Competing candidate, kept at Allen's direction** (exchange 11: "Keep the plain count as a competing candidate"). Unrefuted and uncredited.
+- Limit found in exchange 11: the cat-state experiments rule out a threshold below about 120 that commits *every time*. They do not rule out a rule that commits with some chance (OPEN_QUESTIONS Q21).
+
+**R26. A fact is independent of future events.** *(Physical)*
+- Says: whether something is a fact does not depend on what happens later.
+- From: Allen's three propositions in exchange 10 (this is F2). Allen, exchange 11: "Take independence from the future as a working requirement. Keep entirely local determination on trial separately."
+- Why: it is the weaker and safer of the two conditions. It does not exclude previous interactions contributing.
+- Also explains: it excludes any rule phrased in the future tense, including "the multiplying will keep going" (X13) and escape beyond recall (X10).
+- Replaceable: implied by R24 if R24 survives.
+- Status: **Working requirement (Allen)**, exchange 11. R24 stays on trial separately.
 
 ### F. Identified but not adopted
 
@@ -306,6 +315,17 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
   3. A local form, "nothing starting from here can catch it," is refuted by delayed erasure: the marker is already flying away at light speed and a device ahead of it still erases the record.
   4. It defines a fact by consequences it has already had (R22b), which puts the fact after its own traces.
 - Retired in exchange 9. A clean failure, not rescued.
+
+**X12. A distinction commits once it is multiplying through the carriers' own interactions.**
+- Claude's candidate, raised in exchange 10 as "multiplication that keeps going" and put in present-tense form in exchange 11 so that it could satisfy R26.
+- What it said would happen: as soon as a distinction is being passed on by the carriers' own interactions, with no outside step-by-step control, it is a fact, whatever the count. The relationship between the alternatives could not be shown afterwards.
+- Fourth case, fixed before checking: a distinction created across many separate carriers by their mutual interactions, then checked.
+- What went wrong: in a 20-atom Rydberg array the two alternatives arise through the atoms' own interactions under one uniform laser pulse, and the relationship between them is then demonstrated (RESULTS 31). Also, calculation shows such multiplying can undo itself (RESULTS 30).
+- Caveats kept: a uniform outside drive was present throughout; Claude knew of the experiment beforehand.
+- Retired in exchange 11. With a threshold added it becomes R25, so it is not a separate candidate.
+
+**X13. A distinction commits if its multiplying will keep going.**
+- The future-tense form of X12. Excluded in exchange 11 by R26 before any test: whether multiplying continues depends on what the carriers meet later.
 
 **X11. "One commitment settles everything strictly tied to it, earlier or later."**
 - Claude's reading of R20, exchange 8. Narrowed in exchange 9 by Allen. What follows is what "must be true given the fact that occurred." Whether an earlier event is thereby made actual is left open.

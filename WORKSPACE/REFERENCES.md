@@ -36,6 +36,8 @@
 
 **Many separate carriers that still cancel**
 - A. Javadi-Abhari, S. Martiel, A. Seif, M. Takita, K. X. Wei, "Big cats: entanglement in 120 qubits and beyond," arXiv:2510.09520 (2025). — 120-qubit GHZ state on a superconducting processor; fidelity 0.56(3), above the 0.5 threshold for genuine entanglement of all qubits; certified by direct fidelity estimation and parity oscillations. Used in RESULTS 28.
+  Preparation details read from the paper's text in exchange 11: root qubit, breadth-first gates, depth 18, the root uncomputed early and recomputed in the final layer, 28% of shots kept, parity oscillations 0.536(8) at 100 qubits. *(About the first half of the page was read.)*
+- A. Omran et al., "Generation and manipulation of Schrödinger cat states in Rydberg atom arrays," *Science* 365, 570 (2019). arXiv:1905.05721. — GHZ states of up to 20 atoms, |0101…⟩ + |1010…⟩; all atoms homogeneously coupled, nearest-neighbour blockade, optimal-control pulse, local addressing on specific sites; fidelity ≥ 0.542(18); parity oscillations. Used in RESULTS 31.
 - T. Monz et al., "14-qubit entanglement: creation and coherence," *Phys. Rev. Lett.* 106, 130506 (2011). arXiv:1009.6126. — GHZ states of up to 14 ions; coherences from parity oscillations. *(Journal reference from memory.)*
 
 **Size of things that still interfere**

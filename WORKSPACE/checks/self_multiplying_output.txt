@@ -1,0 +1,12 @@
+== Star: if the seed is on, each of N others steadily turns. One fixed interaction. ==
+ fringe left on the seed = |cos(g t)|^N ; time shown in units of T (T = quarter period)
+ time:      0     T/4    T/2   3T/4     T    5T/4   3T/2   7T/4    2T
+  N =   1  1.000  0.924  0.707  0.383  0.000  0.383  0.707  0.924  1.000
+  N =   5  1.000  0.673  0.177  0.008  0.000  0.008  0.177  0.673  1.000
+  N =  20  1.000  0.205  0.001  0.000  0.000  0.000  0.001  0.205  1.000
+  N = 120  1.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  1.000
+ at T every carrier alone tells the alternatives apart; at 2T the distinction is back in the seed.
+
+== Chain: nearest neighbours only, fixed interaction, nothing done from outside ==
+ sites 4: seed's fringe falls to 0.000, and later returns unaided to 0.931
+ sites 8: seed's fringe falls to 0.000, and later returns unaided to 0.443

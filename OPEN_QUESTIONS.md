@@ -7,12 +7,12 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 
 ## Waiting for Allen's decision
 
-- **R25 or Q19.** Keep the plain count with an unknown threshold, or test "multiplication that keeps going" against a fourth case?
-- **Q18.** If previous interactions contribute, is "entirely local" still what you want on trial, or "independent of the future"?
+- **Q22.** Where should the count's number come from: something in the picture, known constants, or leave it open and turn to another lead?
 
 Decided in exchange 8: R15, R19, R17 and R20 are on trial. R20 is in Allen's wording.
 Decided in exchange 9: R22 is on trial in its "capable" form. "Necessarily follows" means "whatever must be true given the fact that occurred." Retroactive actuality stays open.
 Decided in exchange 10: locality (R24) is on trial. Irreversible, independent of the future, and entirely local are kept as three separate propositions. Capability does not exclude previous interactions contributing.
+Decided in exchange 11: the plain count (R25) is kept as a competing candidate. Independence from the future (R26) is a working requirement. Entirely local determination (R24) stays on trial separately. This settles Q18 for now.
 
 ---
 
@@ -63,6 +63,20 @@ Allen has locality on trial (R24) and also holds that previous interactions may 
 The cat-state test suggests a difference a plain count misses. In the processor the carriers are held isolated and their number stays put. In a detector, and in a meteor strike, each carrier goes on to make more. Allen's own phrase is "a consequence that can itself have consequences." Candidate, **not adopted**: what matters is whether the local conditions let the multiplying continue, not how far it has got.
 - Recorded before any change, as START_HERE asks: R25 said commitment occurs past a fixed count. It was not refuted. It was toothless, because its threshold could absorb either outcome.
 - A fourth case would be needed to test the candidate fairly.
+
+*Q19 outcome (exchange 11):* tested and failed. The future-tense form is excluded by R26 (X13). The present-tense form is refuted by the fourth case (X12, result 31). The plain count stands alone.
+
+**Q21. Every time, or by chance?**
+The cat-state experiments rule out a threshold below about 120 that commits every time. Fidelity was 0.56, not 1, so they leave room for a rule that commits with some chance, growing with the count. Ordinary noise explains the shortfall in standard terms. Which form does Allen's "sharp fact" need? A sharp fact can still arrive at an unpredictable moment.
+
+**Q22. Where does the number come from?**
+Result 32: the one candidate standing needs a number. Options, none chosen:
+- something in the picture: Allen's conserved possibility ("whether there is an amount to count"), or his shared budget;
+- known constants, as in the gravity-based proposals, whose simplest version has been ruled out;
+- leave it open, record it as an addition, and return to another lead.
+
+**Q23. Can a self-undoing system be told from a committed one?**
+Result 30: under the rules, a closed system's multiplying undoes itself. Any commitment rule predicts that at some size the return fails. That is where a commitment rule and standard physics part. Is there any arrangement where this could be checked?
 
 **Q20. Why does a single photon "potentially determine something enormous" not count?**
 Allen raised it in exchange 10. Under locality the answer given is that eventual consequences depend on what lies downstream (result 27). If locality were dropped, this would have to be reopened.
@@ -141,3 +155,6 @@ Full entries are under "Retired and superseded" in RULES.md.
 | Nothing became actual at the marker (X9) | Too strong. Only: nothing that tells the route. |
 | Escape beyond recall makes a fact (X10) | Depends on the far future, not on conditions there and then. Local form refuted by delayed erasure. |
 | The many traces are what make the meteor's impact a fact | Backwards. A commitment is capable of consequences; it does not wait for them (result 24). |
+| Commits if the multiplying will keep going (X13) | About the future. Excluded by the working requirement R26. |
+| Commits once it is multiplying by its own interactions (X12) | 20-atom array: such a distinction still shows the relationship between its alternatives. Calculation: such multiplying can undo itself. |
+| "In the processor the carriers are held still" | Wrong about preparation. The distinction multiplied through 18 layers. Found by Allen's question. |

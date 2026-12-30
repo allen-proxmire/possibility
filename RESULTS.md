@@ -206,8 +206,43 @@ Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are 
   - **A bound.** The threshold is above about 120.
   - **No credit.** With a free threshold the rule could have absorbed either outcome.
   - **Not refuted.** A threshold of a few would have been. Nothing forces a finite threshold at all: every experiment so far is consistent with no commitment rule.
-- What it shows about the quantity: count alone may be the wrong thing. In the processor the carriers are held isolated and stay 120. In a detector each carrier makes more.
+- What it shows about the quantity: count alone may be the wrong thing. In a detector each carrier makes more.
 - Rests on: R25, R24, result 19.
+- **Corrected in exchange 11**, after Allen asked how the state was prepared. Claude had written that in the processor "the carriers are held isolated and stay 120." Checked against the paper:
+  - One root qubit is put in superposition. Gates then pass the distinction outward along the chip's couplings, breadth-first, through 18 layers. So the distinction **was multiplying during preparation.** Each step is an outside gate.
+  - The root qubit was disentangled early and re-entangled only in the final layer. Carriers can be taken out and put back.
+  - Runs flagged by error checks were discarded; 28% were kept. The checks do not detect the kind of error a commitment would be.
+  - Fidelity 0.56 means the relationship between the alternatives survived in part, not in full.
+- So the bound is narrower than first stated: a rule that commits **every time** below about 120 carriers is ruled out. A rule that commits with some chance is not (OPEN_QUESTIONS Q21).
+
+**29. Multiplying, even while under way, did not commit.** *(Experiment)*
+- Says: in the 120-qubit preparation the distinction passed from 1 carrier to 120 over 18 layers and the relationship between the alternatives was still demonstrable afterwards.
+- Rests on: the paper's description of the preparation (Javadi-Abhari et al. 2025).
+- Limits: every step was an outside gate. Says nothing about multiplying by the carriers' own interactions. See 30 and 31.
+
+**30. A distinction that multiplies through a system's own interactions need not commit.** *(Calculation)*
+- Says: take a seed and N other carriers with one fixed interaction that is never switched: if the seed is "on," each other carrier turns. At time T all N carry the distinction and each alone tells the alternatives apart. At 2T the same interaction has undone it and cancellation on the seed is complete again. Holds for any N (checked to 120).
+- A nearest-neighbour chain behaves less cleanly but the same way: with 4 sites the seed's cancellation falls to zero and later returns to 93% with nothing done from outside; with 8 sites, to 44% within the time examined. A finite closed system keeps coming back.
+- Rests on: results 7–9 (adding, linear mixing, the square) applied to the whole system as one arrangement (R17).
+- Answers Allen's question in exchange 11 ("Would that necessarily commit?"): **no.** Nothing in the rules so far makes it commit. A rule that says it does is an addition, and it would predict that the return at 2T fails.
+- Limits: calculation only. The clean case is a star, not a chain.
+
+**31. Fourth-case test of "commits once it is multiplying by its own interactions."** *(Experiment)*
+- Candidate (X12), fixed first: a distinction commits once it is being multiplied by the carriers' own interactions, whatever the count.
+- Case, fixed by its structure before checking the paper: many separate carriers whose mutual interactions create the two alternatives, then a check of the relationship between them.
+- Predictions: the candidate says the relationship is gone. The plain count (threshold above 120) says it is intact. So does standard quantum mechanics.
+- Outcome: 20 atoms in a Rydberg array. The alternatives "0101…" and "1010…" arise through the atoms' own blockade interaction under a uniform laser pulse, and parity oscillations demonstrate the relationship (Omran et al. 2019).
+- Verdict: **the candidate fails.**
+- Caveats:
+  - A uniform outside drive acted throughout, and addressing beams were used on particular sites. It is not a case with no outside influence at all. No laboratory case found is.
+  - Claude knew this experiment existed. "In advance" means only that the candidate's wording and prediction were fixed before the paper was checked.
+  - 20 is below the count's bound, so the plain count is not tested by this case.
+
+**32. What kind of rule is left.** *(Deduction)*
+- Says: with R26, a rule for commitment can use only what is present, not what will happen. "Is multiplying" has failed (31). What remains is a threshold, or a chance, on some present amount. The plain count (R25) is the one candidate standing.
+- Cost: it needs a number that nothing in the picture supplies. This is the first thing the investigation has had to add that is not already in standard physics.
+- Rests on: R26, results 28–31.
+- Limits: "the only candidate standing" means the only one proposed and not refuted, not the only one possible.
 
 ---
 

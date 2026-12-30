@@ -240,3 +240,33 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Not adopted:** replacing the count by "multiplication that keeps going," which echoes Allen's "a consequence that can itself have consequences." That would be changing the rule after the test (Q19).
 
 **Asked of Allen:** keep the count with an unknown threshold, or test the "keeps going" version against a fourth case; and whether "entirely local" or "independent of the future" is what he wants on trial, given that previous interactions may contribute.
+
+---
+
+## 11. The 120 qubits checked; a self-multiplying chain; the fourth case
+
+**Allen:**
+
+> Keep the plain count as a competing candidate. Test multiplication that keeps going against a fourth case, chosen in advance.
+>
+> Check how IBM actually prepared those 120 qubits. Wasn't the distinction multiplying during preparation?
+>
+> Also consider a chain that multiplies a distinction through its own internal interactions, without further external intervention. Would that necessarily commit?
+>
+> Take independence from the future as a working requirement. Keep entirely local determination on trial separately.
+
+**Recorded decisions**
+
+- The plain count (R25) is kept as a competing candidate.
+- Independence from the future is a working requirement (R26).
+- Entirely local determination (R24) stays on trial, separately.
+
+**Claude**
+
+- **The 120 qubits: Allen is right.** Checked against the paper. One root qubit is put in superposition and gates pass the distinction outward, breadth-first, through 18 layers. The distinction was multiplying during preparation. Claude's "the carriers are held still" was wrong about preparation. Also found: the root qubit was disentangled early and re-entangled at the end; only 28% of runs were kept; fidelity 0.56 means the relationship survived in part. So the experiment rules out a threshold below about 120 that commits every time, not a rule that commits by chance (results 28, 29).
+- **The chain: no, not necessarily (result 30).** Calculation: a seed and N others with one fixed interaction, never switched. At time T all N carry the distinction, each alone telling. At 2T the same interaction has undone it and cancellation on the seed is complete. A nearest-neighbour chain of 4 returns to 93% unaided. Under the rules so far, self-multiplying can self-undo. A rule that makes it commit is an addition and predicts the return fails.
+- **"Keeps going" split in two.** The future-tense form ("will keep going") is excluded by Allen's new requirement before any test (X13). The present-tense form ("is multiplying by its own interactions, whatever the count") was fixed as the candidate (X12).
+- **Fourth case (result 31).** Fixed by structure: many separate carriers whose mutual interactions create the alternatives, then a check. Candidate predicts the relationship is gone; the plain count predicts it is intact. Outcome, 20 Rydberg atoms: intact. The candidate fails. Caveats: a uniform outside drive acted throughout; Claude knew of the experiment, so "in advance" means the prediction was fixed before the paper was checked.
+- **What is left (result 32).** With independence from the future, a rule can use only what is present: a threshold or a chance on a present amount. The plain count is the one candidate standing, and it needs a number nothing in the picture supplies. That is the first addition not already in standard physics.
+
+**Asked of Allen:** where the number should come from (Q22).
