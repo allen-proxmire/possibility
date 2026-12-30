@@ -132,3 +132,44 @@ Its three return questions: "What did we start with? What did we have to add? Wh
   - The fork in Q1 changes. The prior question is what fixes the set of alternatives a commitment picks from (Q12). Nothing in the picture says yet.
 
 **Not yet decided by Allen:** R15 with R19, R17, R20, and how to proceed on Q12 and Q1.
+
+---
+
+## 7. A clean session
+
+Claude had written "My first-session idea, that a record is what commits, is wrong."
+
+**Allen:**
+
+> by this: My first-session idea, that a record is what commits, is wrong. you mean you went into other repos or what? I was aiming for a clean session. I reset the memory.
+
+**Claude:** No. The phrase meant Claude's first reply in this conversation (exchange 1), where the idea was offered as a trial. No other repository and no earlier version of CO has been consulted. Sources are START_HERE.md, this conversation and the published papers in WORKSPACE/REFERENCES.md. The repository uses "exchange 1" throughout.
+
+---
+
+## 8. Decisions on trial rules; what fixes the alternatives; the meteor
+
+**Allen:**
+
+> Yes to all three on trial. For the third, a commitment settles what became actual and whatever necessarily follows from it. What remains possible stays open. Whether the remaining relationships stay intact is a separate question.
+>
+> Go ahead. What determines the alternatives a commitment picks from when there is no experimenter choosing? Remember that a meteor hitting the Moon is a fact.
+
+**Recorded decisions**
+
+- R15 and R19 (the two halves of linearity): on trial.
+- R17 (same in everything): on trial.
+- R20: on trial, **in Allen's wording**, which replaces Claude's. Claude's phrase "with its relationships intact" is removed from R20 and kept apart as R21, a separate open question (Q13).
+
+**Claude**
+
+- **Nothing chooses.** The alternatives are fixed by what the surroundings respond differently to. This is a reading of Allen's own description of a commitment as "a consequence that can itself have consequences": only a difference that makes a difference to something else can be what is settled (R22).
+- **The experimenter never chose them either.** In the eraser the experimenter chooses which device the marker meets. The device's response fixes the alternatives (result 17).
+- **The meteor.** Moon rock, dust and sunlight respond to where the meteor is (R23, borrowed). Each grain and each bit of scattered light is a marker of "where."
+  - Faint records multiply: 1,000 markers each 99% alike leave 0.004% of the cancellation (result 18).
+  - Erasing needs every marker. One unread marker caps what returns (result 19).
+  - Only "where" alternatives survive being recorded again, so only they gather many agreeing traces (result 20).
+  - So the alternatives are "hit here" against "hit there," and no one need know.
+- **What Allen's wording adds.** Traces of one event are strictly tied in the pattern of the whole arrangement. So one commitment anywhere among the meteor's consequences settles the impact (result 21). Claude flagged that this reads "necessarily follows" as "is strictly tied to," which reaches back in time (Q14).
+- **What is not delivered.** This is the standard account (decoherence) again. It fixes the set and makes undoing ever harder. It does not make one alternative actual or undoing impossible. Under the rules so far the impact is a fact only for all practical purposes, and Allen's premise says more (result 22).
+- **Next.** What makes one commitment happen somewhere in the web? Candidates: a count of records; a trace escaping beyond recall; size (Q1).

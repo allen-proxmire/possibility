@@ -106,3 +106,26 @@ print(" marker read blurred, pile 'minus':       fringe", round(fringe(lambda b:
 print(" marker read route-telling, pile 'A':     fringe", round(fringe(lambda b: 1.0), 3))
 print(" committed to the route, then read blurred: fringe",
       round(fringe(lambda b: (abs(1) ** 2 + abs(b) ** 2) / 2), 3))
+
+print("\n== Result 18: faint records multiply ==")
+print(" likeness per marker, markers, cancellation left")
+for like, n in ((0.99, 1), (0.99, 10), (0.99, 100), (0.99, 1000), (0.999, 10000)):
+    ln = like ** n
+    # only the outcome 'every marker like A's' receives both routes; B's weight there is like**n
+    f = fringe(lambda b: abs(1 + b * ln) ** 2 + (1 - ln * ln) * abs(b) ** 2)
+    print("  ", like, n, round(f, 6))
+
+print("\n== Result 19: erasing needs every marker ==")
+both = lambda s1, s2: (lambda b: abs((1 + s1 * s2 * b) / 2) ** 2)
+print(" two perfect markers, both read blurred, pile (+,+): fringe", round(fringe(both(1, 1)), 3))
+print(" one read blurred, the other unread, pile (+):       fringe",
+      round(fringe(lambda b: both(1, 1)(b) + both(1, -1)(b)), 3))
+for like in (0.9, 0.5, 0.1):
+    rest = math.sqrt(1 - like * like)
+    f = fringe(lambda b: abs(1 + like * b) ** 2 / 2 + abs(rest * b) ** 2 / 2)
+    print(" unread marker of likeness", like, "-> pile fringe", round(f, 3))
+
+print("\n== Result 20: which alternatives survive another 'where' record ==")
+print(" 'where' alternative, read again: same answer with chance 1.0")
+# plus = (m_A + m_B)/sqrt2; after a where-record: r|A>|nA> + r|B>|nB>; chance of 'plus' again:
+print(" blurred alternative, read again: same answer with chance", round(abs(r * r) ** 2 * 2, 3))

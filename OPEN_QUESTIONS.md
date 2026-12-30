@@ -7,10 +7,11 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 
 ## Waiting for Allen's decision
 
-- **The two halves of linearity (R15 and R19).** Accept on trial?
-- **Same in everything (R17).** Accept on trial?
-- **A commitment settles only its own alternative (R20).** Is this the answer you had in mind to your own question?
-- **Q12, then Q1.** Allen asked that Q12 be considered before choosing either option in Q1.
+- **R22.** Is "a commitment picks among alternatives that have different consequences" a fair reading of "a consequence that can itself have consequences"?
+- **Q14.** Does "whatever necessarily follows" include things earlier in time that are strictly tied to what became actual?
+- **Q1.** Which candidate for "one commitment somewhere" to test first?
+
+Decided in exchange 8: R15, R19, R17 and R20 are on trial. R20 is in Allen's wording.
 
 ---
 
@@ -23,11 +24,27 @@ Allen's premise is that a commitment is a sharp fact (R3). Erasure shows a recor
 Not yet chosen. Neither is Allen's claim.
 Allen, exchange 6: "Before choosing either, consider a third question." That is Q12. Its answer changes this fork: the question is no longer only *when* something commits, but *what* each commitment settles.
 
+**Where Q1 stands after exchange 8.** Result 21 shrinks the question: one commitment anywhere among an event's consequences settles the event. Result 22 says the rules do not yet supply even one. Candidates for what does:
+- **A count of records.** Past some number of independent traces, an alternative is actual. Predicts no revival past that number even if every trace could be recombined. Needs a new number.
+- **Escape beyond recall.** A trace that can never be brought back (light leaving for good, say) makes the alternative actual. Needs no new number, but depends on what "never" means. Claude's suggestion, untested.
+- **Size or mass**, as in option 1 above. Bounded below by result 15. Big isolated molecules still cancel, which favours "records" over "size" as far as it goes.
+
 **Q12. What does a commitment settle, and what fixes the alternatives it picks from?**
 Allen's question: "Can something definitely happen at the marker without settling which route was taken? Does a commitment necessarily settle everything about the pattern, or only the particular alternative that became actual?"
-- Answered so far: yes to the first; only the particular alternative (result 16, R20).
-- Still open: a commitment picks one alternative *out of some set*. Read the marker one way and the route is settled; read it another way and it is not. What decides which set? Nothing in the picture says yet.
+- Answered so far: yes to the first; "what became actual and whatever necessarily follows from it" (R20, Allen's wording; result 16).
+- Allen, exchange 8: "What determines the alternatives a commitment picks from when there is no experimenter choosing? Remember that a meteor hitting the Moon is a fact."
+- Answered in part (results 17–20): the set is fixed by what the surroundings respond differently to (R22). With R23 these are "where" alternatives, and only they can gather many agreeing traces.
+- Still open: this fixes the set, not which alternative is actual, and not that undoing is impossible (result 22). That is Q1.
 - Possible opening: commitments could be frequent and sharp and still leave cancellation alone, if what they settle does not tell the routes apart. This may connect to Allen's persistence lead below. A *maybe*.
+
+**Q13. Do the remaining relationships stay intact after a commitment?**
+Allen, exchange 8: "Whether the remaining relationships stay intact is a separate question." Kept separate as R21. Evidence so far: in the erasure experiments the sorted piles show complete cancellation, so in that case they do. Not established in general. What would it look like if they did not?
+
+**Q14. What does "necessarily follows" cover?**
+Claude reads it as "strictly tied to what became actual, in the pattern of the whole arrangement." On that reading a commitment now settles things earlier in time (a flash seen here settles that the impact was here). Allen has not confirmed this reading.
+
+**Q15. Why do things respond to *where*?**
+R23 is borrowed. If the alternatives that become facts are the ones things respond to, and those are "where" alternatives, is "place" just the name for the kind of difference things respond to? Possibly connected to Allen's lead on space from relationships. A *maybe*, not pursued.
 
 **Q2. Why one angle?**
 One angle is sufficient for the two-route delay, not shown necessary (result 4). A richer three-part direction (quaternions) also works. The Peres test bears on it; the photon version is disputed.

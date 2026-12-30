@@ -155,7 +155,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Also explains: with R19 and R10, linear mixing over ordinary numbers. **Not by itself.**
 - Correction (exchange 6): Claude first said this clause supplies linearity. Allen pointed out that the cubing device satisfies it. He is right. A device that cubes the total sees only the total. Linearity needs R15 and R19 together.
 - Replaceable: possibly by an extended form of R9 (no *stage* singled out).
-- Status: **Proposed.** Allen has not ruled.
+- Status: **On trial (Allen)**, exchange 8.
 
 **R19. Whole routes add.** *(Physical)*
 - Says: each complete route, from source through any devices to the spot, has its own contribution, built up stage by stage from that route alone. The spot's total is the sum over complete routes.
@@ -163,7 +163,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: it is the other half of linearity. A device that cubes the total satisfies R15 and breaks this rule, because route A's share then depends on whether B is open. A device that cubes each route satisfies this rule and breaks R15.
 - Also explains: R15 + R19 say (device on the sum) = (sum of device on each). With R10 that is linear mixing over ordinary numbers.
 - Replaceable: it may already be contained in R6 and R9. Not settled (OPEN_QUESTIONS Q5).
-- Status: **Proposed.** Allen has not ruled.
+- Status: **On trial (Allen)**, exchange 8.
 
 **R16. Power-rule form.** *(Math)*
 - Says: odds = size raised to some fixed power.
@@ -181,7 +181,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: separate patterns for separate things would leave cancellation untouched.
 - Also explains: the fringe/record trade-off and erasure, with nothing further adjusted (RESULTS 12).
 - Replaceable: unknown (OPEN_QUESTIONS Q8).
-- Status: Working (Claude). Allen has not ruled.
+- Status: **On trial (Allen)**, exchange 8.
 
 **R18. Working meaning of commitment.** *(Physical)*
 - Says: a commitment is what no later recombining can undo.
@@ -191,14 +191,39 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Replaceable: must be. It does not say *when* a commitment happens, or among which alternatives.
 - Status: Working (Claude). Circularity not yet removed (OPEN_QUESTIONS Q7).
 
-**R20. A commitment settles only its own alternative.** *(Fit)*
-- Says: when something commits, one alternative out of some set becomes actual. Everything consistent with that alternative stays open, with its relationships intact. A commitment at a marker need not settle which route was taken.
-- From: Allen's question in exchange 6: "Can something definitely happen at the marker without settling which route was taken? Does a commitment necessarily settle everything about the pattern, or only the particular alternative that became actual?" He asked it as a question. The rule is Claude's answer.
-- Why: the erasure experiments show exactly this. The blurred reading of the marker is a definite event, and cancellation survives in each sorted pile.
-- Also explains: sharp commitments and smooth fading can coexist. Commitments could be frequent without destroying cancellation, provided what they settle does not tell the routes apart.
+**R20. What a commitment settles.** *(Premise, refined by Allen)*
+- Says, in Allen's words (exchange 8): "a commitment settles what became actual and whatever necessarily follows from it. What remains possible stays open."
+- From: Allen's question in exchange 6 ("Does a commitment necessarily settle everything about the pattern, or only the particular alternative that became actual?"), Claude's answer, and Allen's rewording in exchange 8. Allen's wording replaces Claude's.
+- Why: the erasure experiments. A blurred reading of the marker is a definite event, and the route stays open.
+- Also explains: sharp commitments and smooth fading can coexist. With R17, one commitment anywhere among strictly tied traces settles all of them (RESULTS 21).
 - Replaceable: unknown.
+- Status: **On trial (Allen)**, exchange 8.
+- Not included, by Allen's ruling: "Whether the remaining relationships stay intact is a separate question." See R21.
+- Reading to confirm: Claude takes "necessarily follows" to mean "is strictly tied to it in the pattern," which includes things earlier in time (OPEN_QUESTIONS Q14).
+
+**R21. Relationships among what remains stay intact.** *(Fit)*
+- Says: after a commitment, the alternatives still open keep the same relationships to one another that they had before.
+- From: Claude, exchange 6, as part of the first wording of R20. Allen separated it in exchange 8.
+- Why: in the erasure experiments, cancellation in each sorted pile is complete, not reduced.
+- Also explains: nothing further yet.
+- Replaceable: unknown.
+- Status: Working (Claude). **Kept apart as a separate question at Allen's direction** (OPEN_QUESTIONS Q13). Supported in the one case tested; not established in general.
+
+**R22. A commitment picks among alternatives that have different consequences.** *(Physical)*
+- Says: the alternatives a commitment chooses among are the ones that the surroundings respond to differently. A difference that makes no difference to anything else is not something that can be settled.
+- From: Claude's reading of Allen's own description of a commitment as "a consequence that can itself have consequences" (R3). Exchange 8.
+- Why: to say what fixes the alternatives when no experimenter is choosing.
+- Also explains: why an experimenter's "choice of reading" is really a choice of which device the marker meets next (RESULTS 17).
+- Replaceable: it may already be contained in R3.
 - Status: Working (Claude). Allen has not ruled.
-- Leaves open: what fixes the set of alternatives a commitment picks from (OPEN_QUESTIONS Q12).
+
+**R23. Things respond to where other things are.** *(Physical, borrowed)*
+- Says: how one thing nudges another depends on their positions.
+- From: borrowed from known physics. Exchange 8.
+- Why: needed to get from R22 to "the meteor hit *here*" as the kind of alternative that is settled.
+- Also explains: why facts in the everyday world are facts about where and when (RESULTS 20).
+- Replaceable: it must be, if space is to be accounted for. It may connect to Allen's lead that the relationships letting possibility pass from here to there are what we call space (OPEN_QUESTIONS Q15).
+- Status: Working (Claude). Borrowed and flagged.
 
 ### F. Identified but not adopted
 

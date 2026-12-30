@@ -23,6 +23,10 @@
 - S. Dürr, T. Nonn, G. Rempe, "Origin of quantum-mechanical complementarity probed by a 'which-way' experiment in an atom interferometer," *Nature* 395, 33 (1998).
 - S. P. Walborn, M. O. Terra Cunha, S. Pádua, C. H. Monken, "Double-slit quantum eraser," *Phys. Rev. A* 65, 033818 (2002). arXiv:quant-ph/0106078.
 
+**Many records and the selection of alternatives**
+- K. Hornberger, S. Uttenthaler, B. Brezger, L. Hackermüller, M. Arndt, A. Zeilinger, "Collisional decoherence observed in matter wave interferometry," *Phys. Rev. Lett.* 90, 160401 (2003). arXiv:quant-ph/0303093. — Gradual suppression of fullerene interference with increasing gas pressure, in quantitative agreement with decoherence theory.
+- W. H. Zurek, "Decoherence, einselection, and the quantum origins of the classical," *Rev. Mod. Phys.* 75, 715 (2003). — Environment-selected "pointer states" are stable; the redundancy of their records in the environment is a measure of their classicality. The standard counterpart of RESULTS 20.
+
 **Size of things that still interfere**
 - Y. Y. Fein et al., "Quantum superposition of molecules beyond 25 kDa," *Nature Physics* 15, 1242 (2019). — Molecules beyond 25,000 Da, up to 2,000 atoms.
 

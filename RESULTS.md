@@ -62,7 +62,7 @@ Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are 
 - The cubing device against each:
   - cube the **total**: two routes of 1 give 8. Satisfies R15 (a single route carrying 2 also gives 8). Breaks R19 (each route alone gives 1, and 1 + 1 is not 8).
   - cube **each route**: gives 2. Satisfies R19. Breaks R15.
-- Rests on: result 7, R10, R15 and R19 (both proposed).
+- Rests on: result 7, R10, R15 and R19 (both on trial).
 - Limits: gives linearity over ordinary numbers only. A device could still mirror-flip the angle (G1).
 - Corrects: X5. **Itself corrected in exchange 6 (X7):** Claude first claimed R15 alone was the missing assumption. Allen checked and found the cubing device satisfies it.
 
@@ -120,6 +120,38 @@ Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are 
 - Consequence: sharp commitment and smooth fading are compatible. A marker could even commit among alternatives that only partly tell the route; part of the cancellation would then be lost for good and the rest kept.
 - Limits: says nothing about what fixes the set of alternatives (OPEN_QUESTIONS Q12).
 - Origin: Allen's question in exchange 6.
+
+**17. The experimenter never chooses the alternatives directly.** *(Deduction)*
+- Says: in the eraser, the experimenter chooses which device the marker meets next. The device responds differently to some alternatives and not others, and that fixes what is settled. "No experimenter choosing" is the ordinary case.
+- Rests on: R22.
+- Limits: R22 is Claude's reading of R3 and has not been ruled on.
+
+**18. Faint records multiply.** *(Calculation + Experiment)*
+- Says: if a route nudges many markers, the overall likeness is the product of the individual ones. 1,000 markers each 99% alike leave 0.004% of the cancellation.
+- Rests on: result 12, R17.
+- Experiment: fullerene fringes fade progressively as background gas is added, in quantitative agreement with the theory (Hornberger et al. 2003).
+- Rules out: the idea that a record must be strong to matter.
+
+**19. Erasing needs every marker.** *(Calculation)*
+- Says: cancellation returns in sorted piles only if every marker is read in the blurred way. One unread marker caps what comes back at that marker's own likeness. One unread perfect marker leaves nothing.
+- Rests on: result 12, R17.
+
+**20. Only some alternatives survive being recorded again.** *(Deduction + Calculation)*
+- Says: let further things respond to "where." A "where" answer, read again after another record, is the same with certainty. A blurred answer is the same only half the time. So only "where" alternatives can pile up independent, agreeing traces.
+- Rests on: results 12 and 18, R22, R23.
+- For the meteor: the alternatives are "hit here" against "hit there," fixed by what Moon rock, dust and sunlight respond to. The impact is recorded in an enormous number of traces that agree. Any one could be consulted and none needs to be.
+- Status: this is the standard account of how definite alternatives are selected (decoherence; Zurek's pointer states and redundant records). Reached here from R22 and R23. Not new.
+- Limits: R23 is borrowed.
+
+**21. One commitment settles everything strictly tied to it.** *(Deduction)*
+- Says: in a pattern of the whole arrangement, traces of the same event are strictly tied. By R20, a commitment of any one of them settles the rest. The meteor's impact is a fact as soon as any one of its consequences commits.
+- Rests on: R17, R20, and the reading of "necessarily follows" flagged under R20.
+- Consequence: the question "when does the impact commit?" reduces to "does anything, anywhere among its consequences, commit?"
+
+**22. What the rules still do not deliver.** *(Deduction)*
+- Says: results 18–20 fix the *set* of alternatives and make undoing ever harder. They do not make one alternative actual, and they never make undoing impossible. Under the rules so far, the meteor's impact is a fact only for all practical purposes. Allen's premise (R3) says more than that.
+- Rests on: results 14, 18, 19.
+- Consequence: something must still be added. By result 21 it can be small: a rule for one commitment somewhere in the web of consequences (OPEN_QUESTIONS Q1).
 
 ---
 

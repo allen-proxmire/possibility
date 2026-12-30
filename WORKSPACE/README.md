@@ -8,6 +8,7 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/02-adding-linearity-square.md](notes/02-adding-linearity-square.md) | "Add first" from order and grouping; the two halves of linearity; the square rule. Results 6–9. |
 | [notes/03-three-routes.md](notes/03-three-routes.md) | The two three-route rules and their experimental status. Results 10–11. |
 | [notes/04-faint-record-and-commitment.md](notes/04-faint-record-and-commitment.md) | The faint record, erasure, and what a commitment settles. Results 12–16. |
+| [notes/05-what-fixes-the-alternatives.md](notes/05-what-fixes-the-alternatives.md) | What fixes the alternatives with no experimenter; many records; the meteor; what is still missing. Results 17–22. |
 | [checks/checks.py](checks/checks.py) | Numerical checks. Standard library only. |
 | [checks/output.txt](checks/output.txt) | Output of the last run. |
 | [REFERENCES.md](REFERENCES.md) | Sources, marked as checked or quoted from memory. |

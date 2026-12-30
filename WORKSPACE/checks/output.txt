@@ -47,3 +47,22 @@
  marker read blurred, pile 'minus':       fringe 1.0
  marker read route-telling, pile 'A':     fringe 0.0
  committed to the route, then read blurred: fringe 0.0
+
+== Result 18: faint records multiply ==
+ likeness per marker, markers, cancellation left
+   0.99 1 0.99
+   0.99 10 0.904382
+   0.99 100 0.366032
+   0.99 1000 4.3e-05
+   0.999 10000 4.5e-05
+
+== Result 19: erasing needs every marker ==
+ two perfect markers, both read blurred, pile (+,+): fringe 1.0
+ one read blurred, the other unread, pile (+):       fringe 0.0
+ unread marker of likeness 0.9 -> pile fringe 0.9
+ unread marker of likeness 0.5 -> pile fringe 0.5
+ unread marker of likeness 0.1 -> pile fringe 0.1
+
+== Result 20: which alternatives survive another 'where' record ==
+ 'where' alternative, read again: same answer with chance 1.0
+ blurred alternative, read again: same answer with chance 0.5
