@@ -51,6 +51,8 @@
 - R. D. Sorkin, "Quantum mechanics as quantum measure theory," *Mod. Phys. Lett. A* 9, 3119 (1994). Origin of the hierarchy of sum rules behind RESULTS 10. *(Citation appears in the Sinha papers; content not checked.)*
 - B.-G. Englert, "Fringe visibility and which-way information: an inequality," *Phys. Rev. Lett.* 77, 2154 (1996). The trade-off in RESULTS 12. *(Citation appears in the Dürr papers; content not checked.)*
 - The rule that a measurement outcome leaves the part of the state consistent with it (Lüders). The standard counterpart of R20.
+- The Schur product theorem: the entry-by-entry product of two positive semidefinite matrices is positive semidefinite. Used in RESULTS 33 to turn "the pattern stays consistent" into a condition on the table of kept relationships. The 0-and-1 case was also checked numerically (22,230 cases).
+- Quantum recurrence: a closed system with finitely many conditions returns arbitrarily close to its starting pattern. Background to RESULTS 30.
 
 ## Not consulted
 

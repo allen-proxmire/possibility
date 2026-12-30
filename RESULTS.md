@@ -239,10 +239,35 @@ Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are 
   - 20 is below the count's bound, so the plain count is not tested by this case.
 
 **32. What kind of rule is left.** *(Deduction)*
-- Says: with R26, a rule for commitment can use only what is present, not what will happen. "Is multiplying" has failed (31). What remains is a threshold, or a chance, on some present amount. The plain count (R25) is the one candidate standing.
-- Cost: it needs a number that nothing in the picture supplies. This is the first thing the investigation has had to add that is not already in standard physics.
+- Says: with R26, a rule for commitment cannot look to the future. "Is multiplying" has failed (31).
+- **Corrected in exchange 12.** Claude first concluded that what remains is "a threshold, or a chance, on some present amount." Allen: "independence from the future doesn't necessarily imply a threshold or a chance based on some present amount. Keep other possibilities open." He is right. R26 excludes one thing and selects nothing. Rules it leaves open include ones that depend on:
+  - earlier interactions and how they accumulate;
+  - present conditions elsewhere (if R24 fails);
+  - the *structure* of the alternatives and not any amount (R28 is an example);
+  - the kind of interaction and not how much of it;
+  - many small commitments, each settling little (R27 is an example).
+- Cost of the candidates so far: each needs a number that nothing in the picture supplies. Left open at Allen's direction.
 - Rests on: R26, results 28–31.
-- Limits: "the only candidate standing" means the only one proposed and not refuted, not the only one possible.
+
+**33. When a sharp rule for several alternatives is consistent.** *(Deduction, using borrowed mathematics)*
+- Says: suppose a rule keeps some pairs' relationships in full and cuts the others. The whole pattern stays consistent, meaning no way of reading the arrangement gets negative odds, exactly when "kept" is transitive: if A–C is kept and C–B is kept, A–B must be kept. Then the alternatives fall into blocks.
+- A test that needs no threshold value: the rule is consistent at **every** threshold exactly when the counts are tree-like, meaning that among any three alternatives the two largest counts are equal.
+- Rests on: results 7 and 9; the Schur product theorem (from memory).
+- Checked: agreement in all 22,230 random cases tried; all 1,014 tree-like arrangements consistent at every threshold.
+
+**34. The sharp pairwise count fails for three alternatives.** *(Calculation)*
+- Arrangement: two detectors, each responding weakly with n carriers. A: left fired. B: right fired. C: neither fired.
+- Counts: A–B differ in 2n carriers. A–C and B–C differ in n each. Not tree-like.
+- For any threshold above n and up to 2n, the rule cuts A–B and keeps A–C and B–C. Starting from equal odds with every relationship intact, one way of reading the arrangement (C against A and B together) then has odds of −14%.
+- For every threshold of 2 or more there is such an arrangement. So the failure does not depend on the threshold's value.
+- Answers Allen's questions in exchange 12: different pairs **do** reach the threshold independently; the whole pattern is then **not** consistent; and this **can** be tested without knowing the threshold.
+- Rules out: X14 (R25 as stated).
+
+**35. What survives the three-alternative test.** *(Calculation)*
+- **Gradual, carrier by carrier.** If each telling carrier reduces a pair's relationship by a fixed factor, the whole pattern is consistent for any number of alternatives (4,000 random arrangements, never a negative value). This is how ordinary records behave (result 18). Turned into a commitment rule it becomes R27: commitment one carrier at a time, by chance.
+- **Blocks.** Committing only between blocks (R28) is consistent at any threshold. In the two-detector case it gives either three separate blocks or one block, never the inconsistent in-between. Cost: an unlikely in-between alternative holds everything together.
+- **Rejected repair.** Removing one of a pair that passes, and leaving the third, changes the third's odds from 1/3 to 1/2.
+- Limits: consistency only. Neither survivor has been tested against experiment.
 
 ---
 

@@ -270,3 +270,34 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **What is left (result 32).** With independence from the future, a rule can use only what is present: a threshold or a chance on a present amount. The plain count is the one candidate standing, and it needs a number nothing in the picture supplies. That is the first addition not already in standard physics.
 
 **Asked of Allen:** where the number should come from (Q22).
+
+---
+
+## 12. Three or more alternatives
+
+**Allen:**
+
+> Option 3. Leave the number open. But before moving on, test whether the count is mathematically consistent when there are three or more alternatives instead of two. Can different pairs of alternatives reach the commitment threshold independently while maintaining a consistent whole pattern? Can you test that without knowing the threshold?
+>
+> Also, independence from the future doesn't necessarily imply a threshold or a chance based on some present amount. Keep other possibilities open.
+
+**Recorded decisions**
+
+- The number is left open.
+- Independence from the future is not to be read as selecting a kind of rule. Claude's conclusion in exchange 11 is corrected (result 32).
+
+**Claude**
+
+- **Yes, it can be tested without the threshold, and the sharp count fails.**
+- The test (result 33): a rule that keeps some relationships in full and cuts others is consistent exactly when "kept" is transitive. It is consistent at every threshold exactly when the counts are tree-like: among any three alternatives, the two largest counts are equal.
+- The failure (result 34): two detectors each responding weakly with n carriers. A: left fired. B: right fired. C: neither. A–B differ in 2n carriers, each differs from C in n. For any threshold above n and up to 2n the rule cuts A–B and keeps both links to C. One way of reading the arrangement then has odds of −14%. Such an arrangement exists for every threshold of 2 or more.
+- So pairs do reach the threshold independently, and that is exactly what breaks the whole pattern.
+- **What survives (result 35):**
+  - commitment carrier by carrier, by chance (R27): consistent for any number of alternatives; the count becomes the number of chances;
+  - commitment between blocks (R28): consistent, but an unlikely in-between alternative holds well-separated ones together.
+- A repair tried and rejected: remove one of the pair, leave the third. It changes the third's odds.
+- The plain count as stated is retired (X14), although Allen had asked to keep it as a competing candidate. Its two consistent descendants are recorded as Claude's, not ruled on.
+- On the correction: R28 depends on the structure of the alternatives and not on an amount, which is one of the other possibilities Allen asked to keep open.
+- Noted a possible link between carrier-by-carrier commitment and Allen's persistence lead (Q24). A maybe.
+
+**Asked of Allen:** whether to keep R27 or R28; which lead to take up next.

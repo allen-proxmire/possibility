@@ -7,12 +7,14 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 
 ## Waiting for Allen's decision
 
-- **Q22.** Where should the count's number come from: something in the picture, known constants, or leave it open and turn to another lead?
+- **R27 and R28.** Keep either descendant of the count as a candidate, or set both aside?
+- **Which lead next.** The number is left open at your direction (Q22). Claude suggests persistence (Q24).
 
 Decided in exchange 8: R15, R19, R17 and R20 are on trial. R20 is in Allen's wording.
 Decided in exchange 9: R22 is on trial in its "capable" form. "Necessarily follows" means "whatever must be true given the fact that occurred." Retroactive actuality stays open.
 Decided in exchange 10: locality (R24) is on trial. Irreversible, independent of the future, and entirely local are kept as three separate propositions. Capability does not exclude previous interactions contributing.
 Decided in exchange 11: the plain count (R25) is kept as a competing candidate. Independence from the future (R26) is a working requirement. Entirely local determination (R24) stays on trial separately. This settles Q18 for now.
+Decided in exchange 12: the number is left open (Q22, option 3). Independence from the future is not to be read as selecting a threshold or a chance on a present amount; other kinds of rule stay open.
 
 ---
 
@@ -74,6 +76,19 @@ Result 32: the one candidate standing needs a number. Options, none chosen:
 - something in the picture: Allen's conserved possibility ("whether there is an amount to count"), or his shared budget;
 - known constants, as in the gravity-based proposals, whose simplest version has been ruled out;
 - leave it open, record it as an addition, and return to another lead.
+
+*Q22 outcome (exchange 12):* Allen chose to leave the number open. It is recorded as an addition that nothing yet supplies.
+
+*Q21 update (exchange 12):* the three-alternative test favours the chance form. A sharp pairwise threshold is inconsistent (result 34); a carrier-by-carrier chance is consistent (result 35).
+
+**Q24. Does carrier-by-carrier commitment connect to persistence?**
+R27 has commitments happening one carrier at a time, each settling only that carrier's condition. Allen's lead: "If a particle becomes actual at a commitment, what accounts for its persistence? Does it keep committing? What, exactly, would be settled each time?" The two may be the same question. A *maybe*. Not pursued.
+
+**Q25. What other kinds of rule are independent of the future?**
+Allen, exchange 12: "Keep other possibilities open." Listed under result 32: accumulation of earlier interactions; present conditions elsewhere; the structure of the alternatives; the kind of interaction; many small commitments. None beyond R27 and R28 has been formulated.
+
+**Q26. Are real arrangements tree-like?**
+Result 33: a sharp threshold is consistent at every value only when the counts are tree-like. Successive branching, where each new carrier records only what earlier ones already settled, gives tree-like counts. Two detectors responding side by side do not. Is there a physical reason the alternatives that matter would be tree-like? If so a sharp rule could survive.
 
 **Q23. Can a self-undoing system be told from a committed one?**
 Result 30: under the rules, a closed system's multiplying undoes itself. Any commitment rule predicts that at some size the return fails. That is where a commitment rule and standard physics part. Is there any arrangement where this could be checked?
@@ -158,3 +173,6 @@ Full entries are under "Retired and superseded" in RULES.md.
 | Commits if the multiplying will keep going (X13) | About the future. Excluded by the working requirement R26. |
 | Commits once it is multiplying by its own interactions (X12) | 20-atom array: such a distinction still shows the relationship between its alternatives. Calculation: such multiplying can undo itself. |
 | "In the processor the carriers are held still" | Wrong about preparation. The distinction multiplied through 18 layers. Found by Allen's question. |
+| The sharp pairwise count (X14) | With three alternatives it can cut one relationship while keeping two that bridge it, giving negative odds. Fails at every threshold of 2 or more. Found by Allen's test. |
+| Remove one of a pair that passes, leave the rest | Changes the odds of the alternative left alone. |
+| "Independence from the future leaves only a threshold or a chance on a present amount" | Overclaim. It excludes future-dependence and selects nothing. |

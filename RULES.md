@@ -251,7 +251,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Also explains: nothing yet. Tested against a third case, it was not refuted, but only because its threshold is free (RESULTS 28). **No credit earned.**
 - Introduces: an unknown number, the threshold. Experiment puts it above about 120.
 - Replaceable: "multiplication that keeps going" was tried as a rival and failed (X12, X13).
-- Status: **Competing candidate, kept at Allen's direction** (exchange 11: "Keep the plain count as a competing candidate"). Unrefuted and uncredited.
+- Status: **Retired as stated, exchange 12 (see X14).** It had been kept as a competing candidate at Allen's direction (exchange 11). His three-alternative test showed the sharp pairwise form is mathematically inconsistent. Two consistent descendants are R27 and R28.
 - Limit found in exchange 11: the cat-state experiments rule out a threshold below about 120 that commits *every time*. They do not rule out a rule that commits with some chance (OPEN_QUESTIONS Q21).
 
 **R26. A fact is independent of future events.** *(Physical)*
@@ -261,6 +261,25 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Also explains: it excludes any rule phrased in the future tense, including "the multiplying will keep going" (X13) and escape beyond recall (X10).
 - Replaceable: implied by R24 if R24 survives.
 - Status: **Working requirement (Allen)**, exchange 11. R24 stays on trial separately.
+- Allen's caution (exchange 12): "independence from the future doesn't necessarily imply a threshold or a chance based on some present amount. Keep other possibilities open." Claude had concluded exactly that (RESULTS 32, since corrected). R26 excludes rules that look to the future. It does not select a kind of rule.
+
+**R27. Commitment carrier by carrier, by chance.** *(Physical)*
+- Says: a commitment happens to one carrier at a time and settles that carrier's own condition, and with it whatever must be true given that (R20). It happens by chance. Two whole alternatives are separated to the extent that carriers telling them apart have committed. The count is then the number of chances, not a threshold.
+- From: Claude, exchange 12. It is what is left of the count after the three-alternative test.
+- Why: the sharp pairwise count is inconsistent for three alternatives (X14). This form is consistent for any number.
+- Also explains: nothing yet. It passed a consistency test, not an experimental one.
+- Introduces: an unknown rate. **Left open at Allen's direction** (exchange 12, "Leave the number open").
+- Replaceable: unknown. It resembles known "spontaneous collapse" proposals.
+- Status: Working (Claude). Allen has not ruled.
+
+**R28. Commitment between blocks.** *(Physical)*
+- Says: group the alternatives so that two are in the same block if they are joined by a chain of alternatives, each within the threshold of the next. A commitment picks one block. Alternatives inside a block stay open.
+- From: Claude, exchange 12. The other consistent repair of the count.
+- Why: it keeps a sharp threshold and is consistent for any number of alternatives and any threshold.
+- Also explains: nothing yet.
+- Cost: an in-between alternative, however unlikely, holds two well-separated alternatives in one block. With a continuous range of in-between alternatives nothing would ever commit.
+- Note: it depends on the *structure* of the alternatives, not on an amount. It is an example of the "other possibilities" Allen asked to keep open.
+- Status: Working (Claude). Allen has not ruled.
 
 ### F. Identified but not adopted
 
@@ -323,6 +342,13 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - What went wrong: in a 20-atom Rydberg array the two alternatives arise through the atoms' own interactions under one uniform laser pulse, and the relationship between them is then demonstrated (RESULTS 31). Also, calculation shows such multiplying can undo itself (RESULTS 30).
 - Caveats kept: a uniform outside drive was present throughout; Claude knew of the experiment beforehand.
 - Retired in exchange 11. With a threshold added it becomes R25, so it is not a separate candidate.
+
+**X14. The sharp pairwise count (R25 as stated).**
+- What it said: any two alternatives told apart by at least a threshold number of separate carriers lose their relationship; pairs below the threshold keep it in full.
+- Tested in exchange 12 at Allen's direction, for three or more alternatives, without assuming a value for the threshold.
+- What went wrong: pairs do reach the threshold independently, and that is the trouble. One alternative can sit within the threshold of two others that are beyond it from each other. The rule then cuts one relationship and keeps the two that bridge it, and some way of reading the whole arrangement gets negative odds (RESULTS 34). This happens for every threshold of 2 or more. A threshold of 1 is consistent but is "a single record commits," already refuted (X6).
+- A repair tried and rejected: when a pair passes, remove one of the two and leave the rest. That changes the odds of the untouched alternative, breaking conserved odds (R14).
+- Retired in exchange 12. Consistent descendants: R27, R28.
 
 **X13. A distinction commits if its multiplying will keep going.**
 - The future-tense form of X12. Excluded in exchange 11 by R26 before any test: whether multiplying continues depends on what the carriers meet later.

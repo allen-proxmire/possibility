@@ -1,0 +1,41 @@
+== Two weak detectors, n carriers each. A: left fired. B: right fired. C: neither. ==
+ n=1 counts: A-B 2, A-C 1, B-C 1 ; tree-like: False
+   threshold   1: kept pairs []  transitive True   lowest odds of any reading +0.333
+   threshold   2: kept pairs ['AC', 'BC']  transitive False  lowest odds of any reading -0.138
+   threshold   3: kept pairs ['AB', 'AC', 'BC']  transitive True   lowest odds of any reading +0.000
+ n=3 counts: A-B 6, A-C 3, B-C 3 ; tree-like: False
+   threshold   1: kept pairs []  transitive True   lowest odds of any reading +0.333
+   threshold   3: kept pairs []  transitive True   lowest odds of any reading +0.333
+   threshold   4: kept pairs ['AC', 'BC']  transitive False  lowest odds of any reading -0.138
+   threshold   6: kept pairs ['AC', 'BC']  transitive False  lowest odds of any reading -0.138
+   threshold   7: kept pairs ['AB', 'AC', 'BC']  transitive True   lowest odds of any reading +0.000
+ n=5 counts: A-B 10, A-C 5, B-C 5 ; tree-like: False
+   threshold   1: kept pairs []  transitive True   lowest odds of any reading +0.333
+   threshold   5: kept pairs []  transitive True   lowest odds of any reading +0.333
+   threshold   6: kept pairs ['AC', 'BC']  transitive False  lowest odds of any reading -0.138
+   threshold  10: kept pairs ['AC', 'BC']  transitive False  lowest odds of any reading -0.138
+   threshold  11: kept pairs ['AB', 'AC', 'BC']  transitive True   lowest odds of any reading +0.000
+ n=50 counts: A-B 100, A-C 50, B-C 50 ; tree-like: False
+   threshold   1: kept pairs []  transitive True   lowest odds of any reading +0.333
+   threshold  50: kept pairs []  transitive True   lowest odds of any reading +0.333
+   threshold  51: kept pairs ['AC', 'BC']  transitive False  lowest odds of any reading -0.138
+   threshold 100: kept pairs ['AC', 'BC']  transitive False  lowest odds of any reading -0.138
+   threshold 101: kept pairs ['AB', 'AC', 'BC']  transitive True   lowest odds of any reading +0.000
+ the reading with negative odds combines A,B,C with weights [-0.707 -0.707  1.   ]  odds -0.138
+
+== For every threshold from 2 up, is there such an arrangement? ==
+ thresholds 2..199 with no counterexample of this kind: []
+
+== General check: sharp rule consistent  <=>  'kept' is transitive  (random arrangements) ==
+ agreement in 22230/22230 cases; tree-like arrangements consistent at every threshold: 1014/1014
+
+== Gradual version: each telling carrier multiplies the pair's relationship by f ==
+ lowest eigenvalue over 4000 random arrangements: -1.43e-15 (never negative => always consistent)
+
+== Repair tried: when a pair passes, eliminate one of the two and leave the rest ==
+ equal odds 1/3 each; A-B passes; after eliminating A or B, C's odds become 1/2, not 1/3 -> breaks conserved odds
+
+== Block rule: commit only between groups with no bridging alternative ==
+ threshold  4: blocks [['A'], ['B'], ['C']]  consistent True
+ threshold  7: blocks [['A', 'B', 'C']]  consistent True
+ threshold 11: blocks [['A', 'B', 'C']]  consistent True
