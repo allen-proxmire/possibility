@@ -1,0 +1,137 @@
+# RESULTS
+
+What we have established, what each result rests on, its limits and what it rules out. Updated in place.
+Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are in [WORKSPACE/](WORKSPACE/README.md).
+
+**Kinds**
+
+- **Deduction** — follows from the listed rules by argument.
+- **Calculation** — worked or checked numerically.
+- **Experiment** — agreement with a published measurement.
+- **Conjecture** — believed, not shown.
+
+**Overall status so far.** Everything below is standard quantum mechanics, reached by routes that are already known in the literature. "Possibility" and "commitment" motivated the steps. They have not yet forced any of them. No new prediction. No measured constants used.
+
+---
+
+## Established
+
+**1. Simple adding of odds fails.** *(Experiment)*
+- Says: opening a second route can lower the odds of arrival at a spot.
+- Rests on: R4, R5, R6.
+- Limits: the experiment was used to choose the rules, so it earns no credit as a prediction.
+- Rules out: X1, "only an amount."
+
+**2. Cancellation needs an opposite.** *(Deduction)*
+- Says: odds are never negative, so whatever cancels is not odds. Contributions must be combined first and turned into odds afterwards.
+- Rests on: R5, R7.
+- Rules out: any picture in which a route carries only a chance.
+
+**3. A sign is not enough.** *(Deduction)*
+- Says: a plus-or-minus contribution cannot satisfy R8. Holds with or without linearity.
+- Why: a step that keeps size can only keep or flip a signed number, and no such step done twice is a reversal. Without the size condition, a smooth step on a line done twice can never reverse the line either. A random flip, done twice, is not a certain reversal.
+- Rests on: R8.
+- Rules out: X2.
+
+**4. One angle is sufficient for the two-route delay.** *(Deduction)*
+- Says: size plus one direction angle satisfies R8. A quarter turn, twice, is a reversal.
+- Rests on: R8, R12.
+- Limits: **not shown necessary.** Directions in a larger space also work. Claude overclaimed this in exchange 2 and corrected it in exchange 3 at Allen's prompting.
+
+**5. Same odds, different pattern.** *(Deduction)*
+- Says: two patterns can give the same odds for each route alone and differ only in the angle between routes. They then give different odds when both routes are open.
+- Rests on: R12, result 7.
+- Answers Allen's lead: "Could two patterns give the same odds at every place and still differ in the relationships among the possibilities?" Within this model, yes.
+- Limits: shown for routes. Not yet stated for "every place" in a full pattern.
+
+**6. Order alone does not give adding.** *(Calculation)*
+- Says: the rule x + y + xy(x + y) ignores order, has a "nothing," and has opposites, yet 1, 1, −1 gives −9 or 1 depending on grouping.
+- Rules out: X4.
+
+**7. "Add first" follows from order and grouping.** *(Deduction, using borrowed mathematics)*
+- Says: if combining ignores order and grouping, is smooth, has a "nothing," has opposites and does not wrap around, then after relabeling the contributions it is ordinary addition.
+- Rests on: R7, R9, R10, R11.
+- Limits: conditional on R9, which is on trial. The theorem is quoted from memory and not yet checked against a source (WORKSPACE/REFERENCES.md). Opposites are still supplied by observation.
+- Supersedes: X3.
+
+**8. Grouping does not give linearity. Two further assumptions together do, over ordinary numbers.** *(Deduction + Calculation)*
+- Says: let contributions add but let a device cube what passes. Grouping holds at every spot; linearity fails. Linearity needs both of:
+  - **R15**, devices see only the total;
+  - **R19**, whole routes add.
+  Together they say (device on the sum) = (sum of device on each). With R10 the device must then act linearly.
+- The cubing device against each:
+  - cube the **total**: two routes of 1 give 8. Satisfies R15 (a single route carrying 2 also gives 8). Breaks R19 (each route alone gives 1, and 1 + 1 is not 8).
+  - cube **each route**: gives 2. Satisfies R19. Breaks R15.
+- Rests on: result 7, R10, R15 and R19 (both proposed).
+- Limits: gives linearity over ordinary numbers only. A device could still mirror-flip the angle (G1).
+- Corrects: X5. **Itself corrected in exchange 6 (X7):** Claude first claimed R15 alone was the missing assumption. Allen checked and found the cubing device satisfies it.
+
+**9. Odds = size squared.** *(Deduction, using borrowed mathematics)*
+- Says: with linear mixing, conserved total odds and gradual mixing, the only power rule is the square. Every other power allows only reshuffles and sign or angle changes.
+- Rests on: result 8, R13, R14, R16.
+- Limits: linearity is essential. Without it any power can be conserved: stretch the weights, rotate, stretch back (checked). For plus/minus contributions the power-rule restriction can be dropped, by a sketch that is not yet a proof. For contributions with an angle it has not been dropped.
+- History: stated in exchange 2 without the linearity condition. Corrected in exchange 3.
+
+**10. Pairs fix the triple.** *(Deduction + Experiment)*
+- Says: with three routes, all-three = (sum of the three pairs) − (sum of the three singles). Example: singles 1 each, pairs 2, 2 and 0, so all three must give 1. Simple adding says 3.
+- Rests on: results 7 and 9, R6. **Does not need R12.**
+- Experiment: a 2010 three-slit photon experiment bounded any extra three-way effect to under 1% of the two-way effect (Sinha et al.).
+- Limits: R6 is not exact for real slits. A published analysis argues the three-way term is generally nonzero for realistic slit devices for that reason (De Raedt et al.). So a small measured deviation would not by itself break results 7 and 9.
+- Not put in: this rule was not used to choose anything.
+
+**11. Two pairs limit the third — only when a single angle is all that distinguishes the routes.** *(Deduction)*
+- Says: singles 1 each, pairs AB = 2 and BC = 2, then AC must be 0 or 4.
+- Rests on: R12 exactly, plus results 7 and 9.
+- Limits: fails when routes differ in something else. Counterexample with polarization: A horizontal, B vertical, C horizontal with a quarter-turn delay gives 2 for every pair, AC included.
+- Experiment: this is the idea of the Peres test (1979) for one angle against a richer three-part one. What the photon version rules out is disputed (Adler). **Open.**
+- History: stated too generally in exchange 2. Narrowed in exchange 3.
+
+**12. A faint record: fading, trade-off and erasure.** *(Calculation + Experiment)*
+- Says: let each route leave a marker in a condition, and let the two conditions be partly alike. Then
+  - cancellation fades in step with how alike the conditions are;
+  - (fringe strength)² + (how well the marker tells the route)² cannot exceed 1;
+  - reading the marker in a way that blurs the two routes, and sorting arrivals by the reading, gives piles that each show cancellation.
+- Rests on: results 7 and 9, R17.
+- Experiment: trade-off measured in an atom interferometer in 1998 (Dürr, Nonn, Rempe). Marking and erasing shown with a real double slit in 2002 (Walborn et al.).
+- Limits: R17 was chosen to reproduce the fading. The trade-off and erasure then follow with nothing adjusted.
+- Rules out: separate patterns for separate things. Rules out the need for "partial commitment."
+
+**13. A record of the route is not a commitment to the route.** *(Deduction from 12 and the erasure experiments)*
+- Says: if the marker had committed to a route-telling condition, the sorted piles would show no cancellation. They do. So a record that can still be erased is not a commitment to what it records.
+- Rests on: result 12, R18.
+- Rules out: X6.
+- Limits: narrowed in exchange 6 (X9). It does **not** show that nothing became actual at the marker. See result 16.
+- Bears on Allen's own question: "Where did I establish that nothing became actual along the way?" The erasure experiments show that nothing telling the route did, at the marker.
+
+**14. This experiment cannot locate commitment.** *(Deduction)*
+- Says: the odds at the spot, taken over all marker readings, are the same whether or not the marker committed, and whichever alternatives it committed among. Only recombining the marker's alternatives can tell.
+- Rests on: results 7, 9, 12.
+- Consequence: the faint record does not break R9, and it does not say when a commitment happens.
+
+**15. A lower bound, if commitment has a size trigger.** *(Experiment)*
+- Says: molecules of up to about 2,000 atoms (over 25,000 atomic mass units) still show cancellation (Fein et al. 2019). Any size trigger lies above that.
+- Rests on: option 1 of OPEN_QUESTIONS Q1, which has not been chosen.
+
+**16. Something can definitely happen at the marker without settling the route.** *(Calculation + Experiment)*
+- Says: read the marker in a way that blurs the two routes. The reading is a definite event. Cancellation is complete in each sorted pile. Read it in a way that tells the route, and cancellation is gone. So a commitment settles the alternative that became actual, and not everything about the pattern.
+- Rests on: results 7, 9, 12; that a detector reading is a commitment if anything is.
+- Experiment: the erasure experiments (Walborn et al. 2002).
+- Rules out: X8, "a commitment settles everything about the pattern."
+- Consequence: sharp commitment and smooth fading are compatible. A marker could even commit among alternatives that only partly tell the route; part of the cancellation would then be lost for good and the rest kept.
+- Limits: says nothing about what fixes the set of alternatives (OPEN_QUESTIONS Q12).
+- Origin: Allen's question in exchange 6.
+
+---
+
+## Conjectures
+
+None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
+
+## Withdrawn or narrowed claims
+
+- "One angle is needed" (exchange 2) → narrowed to "one angle is sufficient" (result 4).
+- "AC must be 0 or 4" as a general rule (exchange 2) → narrowed to result 11.
+- "Only the square conserves odds under gradual mixing" (exchange 2) → true only with linear mixing (result 9).
+- "Commitment is what ends the relationship between routes" (exchange 1) → withdrawn (result 13).
+- "The bundle clause is the missing assumption for linearity" (exchange 4) → needs R19 as well (result 8).
+- "Nothing became actual at the marker" (exchange 4) → narrowed to "nothing that tells the route" (results 13, 16).

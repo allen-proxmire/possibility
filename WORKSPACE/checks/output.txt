@@ -1,0 +1,49 @@
+== Result 6: order alone does not give adding ==
+ order ignored:       True
+ nothing does nothing: True
+ opposites cancel:    True
+ (1 with 1) with -1 = -9
+ 1 with (1 with -1) = 1
+
+== Result 8: the cubing device against the two halves of linearity ==
+ cube the total, bundle of 1 and 1:    8
+ cube the total, one route carrying 2: 8  -> R15 holds
+ whole routes would add to:            2  -> R19 broken by cube-the-total
+ cube each route, then add:            2  -> R19 holds, R15 broken
+
+== Result 9: which power is conserved ==
+ linear rotation-like mixing, worst change in total of |w|^p:
+   p = 1  worst change 1.0
+   p = 1.5  worst change 0.5858
+   p = 2  worst change 0.0
+   p = 3  worst change 2.0
+   p = 4  worst change 6.0
+ non-linear mixing (stretch, rotate, stretch back), worst change:
+   p = 1  worst change 0.0
+   p = 3  worst change 0.0
+   p = 4  worst change 0.0
+
+== Result 10: pairs fix the triple ==
+ angles 0, 90, 180: pairs 2.0 2.0 0.0  all three 1.0
+ worst error of the rule over 100000 random angle sets: 5.329070518200751e-15
+
+== Result 11: two pairs limit the third (one angle only) ==
+ closure relation, worst error: 1.7763568394002505e-15
+ angles 0, 90, 0  : AB 2.0  BC 2.0  AC 4.0
+ angles 0, 90, 180: AB 2.0  BC 2.0  AC 0.0
+ polarization counterexample: AB 2  BC 2.0  AC 2.0
+
+== Result 12: a faint record ==
+ likeness  fringe  fringe^2+telling^2
+   1      1.0    1.0
+   0.9      0.9    1.0
+   0.6      0.6    1.0
+   0.3      0.3    1.0
+   0      0.0    1.0
+
+== Results 13, 16: what a marker event settles (perfect record) ==
+ no sorting:                              fringe 0.0
+ marker read blurred, pile 'plus':        fringe 1.0
+ marker read blurred, pile 'minus':       fringe 1.0
+ marker read route-telling, pile 'A':     fringe 0.0
+ committed to the route, then read blurred: fringe 0.0

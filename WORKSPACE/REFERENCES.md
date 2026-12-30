@@ -1,0 +1,40 @@
+# REFERENCES
+
+**Checked** means the claim we use was confirmed against the source's abstract or text during this work (30 December 2026).
+**From memory** means quoted from Claude's recollection and not yet checked. Treat as provisional.
+
+## Checked
+
+**Three routes**
+- U. Sinha, C. Couteau, T. Jennewein, R. Laflamme, G. Weihs, "Ruling out multi-order interference in quantum mechanics," *Science* 329, 418 (2010). arXiv:1007.4193. — Three-path term bounded to less than 10⁻² of the expected two-path term.
+- U. Sinha et al., "Testing Born's rule in quantum mechanics with a triple slit experiment," arXiv:0811.2068. — Earlier report; describes the sum rule being tested.
+- arXiv:1103.0121. — Finds third-order interference generally nonzero for realistic three-slit devices, from explicit solutions of Maxwell's equations. *(Authors and journal from memory: H. De Raedt, K. Michielsen, K. Hess, Phys. Rev. A 85, 012101, 2012.)*
+
+**The square rule**
+- S. Aaronson, "Is quantum mechanics an island in theoryspace?" arXiv:quant-ph/0401062 (2004). — For p ≠ 2, the only linear maps preserving the p-norm are permutations of diagonal matrices.
+
+**One angle against a richer one**
+- A. Peres, proposal of 1979 for a three-path test of complex against quaternionic quantum theory. *(Year and content checked through later papers; full citation from memory: Phys. Rev. Lett. 42, 683.)*
+- S. L. Adler, "Does the Peres experiment using photons test for hyper-complex (quaternionic) quantum theories?" arXiv:1604.04950. — Argues the photon experiment (Procopio et al.) does not test quaternionic effects within the standard framework.
+- E. İ. Saruhan, J. von Zanthier, M.-O. Pleinert, "Multi-path and multi-particle tests of complex versus hyper-complex quantum theory," arXiv:2405.00380. — States the Peres closed phase relation and its failure for quaternions.
+
+**Faint record and erasure**
+- S. Dürr, T. Nonn, G. Rempe, "Fringe visibility and which-way information in an atom interferometer," *Phys. Rev. Lett.* 81, 5705 (1998). — Incomplete which-way information; D and V measured independently; agreement with D² + V² ≤ 1.
+- S. Dürr, T. Nonn, G. Rempe, "Origin of quantum-mechanical complementarity probed by a 'which-way' experiment in an atom interferometer," *Nature* 395, 33 (1998).
+- S. P. Walborn, M. O. Terra Cunha, S. Pádua, C. H. Monken, "Double-slit quantum eraser," *Phys. Rev. A* 65, 033818 (2002). arXiv:quant-ph/0106078.
+
+**Size of things that still interfere**
+- Y. Y. Fein et al., "Quantum superposition of molecules beyond 25 kDa," *Nature Physics* 15, 1242 (2019). — Molecules beyond 25,000 Da, up to 2,000 atoms.
+
+## From memory (to check)
+
+- J. Aczél, the associativity equation: a continuous, cancellative, associative operation on a real interval is ordinary addition after relabeling. Used in RESULTS 7.
+- Classification of connected commutative Lie groups as products of lines and circles; and that a smooth group structure can be assumed. Used in RESULTS 7 for contributions in a plane.
+- Cauchy's functional equation: an additive, continuous map is linear over the real numbers. Used in RESULTS 8.
+- R. D. Sorkin, "Quantum mechanics as quantum measure theory," *Mod. Phys. Lett. A* 9, 3119 (1994). Origin of the hierarchy of sum rules behind RESULTS 10. *(Citation appears in the Sinha papers; content not checked.)*
+- B.-G. Englert, "Fringe visibility and which-way information: an inequality," *Phys. Rev. Lett.* 77, 2154 (1996). The trade-off in RESULTS 12. *(Citation appears in the Dürr papers; content not checked.)*
+- The rule that a measurement outcome leaves the part of the state consistent with it (Lüders). The standard counterpart of R20.
+
+## Not consulted
+
+By Allen's instruction, no earlier version of Commitment Ontology and no other repository of his has been consulted.
