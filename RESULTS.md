@@ -293,6 +293,7 @@ Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are 
   - what is **conserved** is the total: one electron's worth of possibility, neither more nor less.
 - Rests on: R14, R20, R29; results 7–9.
 - Credit: R14 was brought in to fix the square rule. Here it does a second job with nothing adjusted. One assumption, two jobs.
+- **Corrected in exchange 14.** The credit is R14's, conservation of total probability. Claude had called it "your conservation hunch." Allen: conservation of total probability, conservation of possibility and persistence of a particular pattern have not been shown to be the same. See result 41. Also, "what persists is the pattern" ran together two things: that the electron's existence stays certain (R14 with R29) and that it is the same pattern throughout (which rests on other rules).
 - Status: this is standard physics (the conservation that goes by the name unitarity does both jobs there too). A familiar result by our route, not a new one.
 - Limits: R29 is borrowed. "Between" uses laboratory time (R4); see OPEN_QUESTIONS Q27.
 
@@ -303,6 +304,54 @@ Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are 
 - So: settling existence has consequences when existence is open, and nature is not doing it without pause, or nothing would decay.
 - Limits: for ordinary spontaneous decay the early period is extremely short, so re-settling at any slower pace would leave no mark. The experiment excludes only continual re-settling.
 - Rules out: persistence as continual recommitment to existence.
+
+**41. Three things that are not the same.** *(Deduction + Calculation)*
+- Allen's three (exchange 14), and what each rests on:
+  - **Conservation of total probability (C1).** The odds over all alternatives add to the same total. This is R14.
+  - **Conservation of possibility (C2).** Allen's hunch. Not defined. Nothing below is claimed to be it.
+  - **Persistence of a particular pattern (C3).** The pattern at detection is the one prepared.
+- How C1 and C3 differ:
+  - A pattern does not stay the same in flight. Its relationships change (result 42). So C3 cannot mean "unchanged." It can mean that the pattern remains one pattern, traceable step by step to the one prepared. That needs gradual linear mixing (R15, R19) and isolation, not just C1.
+  - A commitment keeps C1 (the odds still total 1 afterwards) and breaks C3 (the pattern is narrowed to what became actual).
+- A deduction linking them part-way: if a gradual *linear* mixing conserves the total for **every** pattern, it also conserves the likeness between any two patterns. Different patterns stay exactly as different as they were. Checked: 2,000 such mixings changed no likeness. A mixing that conserves only one pattern's total need not.
+- At a commitment that fails: two patterns of likeness 0.05 both committed to the same alternative end up identical. Two possibilities have become one.
+- So three candidate meanings for "possibility is conserved," **none adopted**:
+  1. the total of the odds stays fixed (C1): holds in mixing, and trivially across a commitment;
+  2. distinctness is conserved, nothing merges or splits: holds in mixing, fails at a commitment;
+  3. something that would remain if all becoming ceased, as Allen pictures: not formulated.
+- Rests on: R14, R15, R19; results 7–9.
+
+**42. A pattern can change without anything becoming actual.** *(Experiment, already in hand)*
+- Says: yes. Increase a delay in one route and the odds at the spot slide smoothly from high to zero, with nothing committing along the way. That observation is what R8 was built on.
+- What changes: only relationships among the pattern's possibilities, and with them where a later commitment is likely. If the whole pattern turns together, no odds change at all (checked: 0.115 before and after). Unequal turning changes them (0.115 to 0.040).
+- What does not happen: nothing becomes actual. In Allen's terms there is change without becoming.
+- Rests on: R8, R12.
+
+**43. What "change" can mean for a pattern with no time of its own.** *(Deduction + Calculation)*
+- Three readings. All give the same odds for everything. They differ in what they say is going on.
+  1. **Borrowed time.** The pattern is described as a function of laboratory time (R4). The time is supplied from outside.
+  2. **A relation between two facts.** The pattern does not change. It is one standing relation from the preparation fact to possible later facts, and the odds of a later fact depend on how it is separated from the earlier one. "It changes" is shorthand for "a commitment further off has different odds."
+  3. **A relationship inside a larger pattern that does not change.** Tie the electron to a clock in one pattern of the whole arrangement (R17). Calculation: the whole pattern is exactly unchanged by "clock advances and electron steps together," yet the odds of finding the electron as it started, given the clock reads 0, 1, 2, 3, 4, are 100%, 85%, 50%, 15%, 0%.
+- Readings 2 and 3 need no time for the isolated pattern. In both, a time is fixed only when something becomes actual: the later fact in 2, the clock's reading in 3. That agrees with Allen's hunch that time comes from becoming, without equating turning with becoming.
+- Status: reading 3 is a known proposal (Page and Wootters), illustrated in the laboratory with two photons, one used as the clock (Moreva et al. 2014).
+- Limits: observation cannot choose among the three. No reading has been adopted.
+
+**44. The budget in known physics is between travel and turning.** *(Deduction)*
+- Says: in established physics, what shares a budget with travel is the turning of a pattern's angle along its route, not becoming. At rest all of the budget goes to turning. At the speed of light none does.
+- Allen does not equate turning with becoming, so his picture, "travel and becoming as sharing a budget," is not yet this.
+- Where becoming does follow the budget: in a clock. Each tick of a real clock is a fact, and the ticks are paced by turning. A moving clock turns less and so ticks less. For an isolated electron there is turning and no becoming.
+- So what can be said so far: turning shares a budget with travel; becoming inherits that budget only where commitments are happening and are paced by turning.
+- Rests on: R30; known behaviour of clocks.
+
+**45. The budget rule tested on a case not used to choose it.** *(Calculation + Experiment)*
+- The rule (R30), held fixed: turning along a route = (mass × c² ÷ ħ) × √(time² − distance² ÷ c²).
+- Chosen from: moving clocks run slow by the factor √(1 − v²/c²); a thing with mass turns even at rest.
+- Test case: the wavelength of matter. Compare the turning along neighbouring routes; the distance over which it differs by a full turn is the wavelength.
+- Prediction for an electron given 54 volts: 1.67 ångström.
+- Experiment: Davisson and Germer (1927), nickel crystal, spacing 2.15 ångström, strongest reflection at 50°: 1.65 ångström.
+- Also follows: light, having no mass, does not turn along its own route.
+- Credit and its limits: the wavelength was not put in. But this is de Broglie's own argument of 1924, the rule is borrowed whole from relativity, and it uses three measured numbers. A familiar result by a known route. One rule, three jobs (clocks, mass, matter waves).
+- Limits: says nothing about becoming. Takes space and time for granted.
 
 ---
 

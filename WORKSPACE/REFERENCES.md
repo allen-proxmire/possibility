@@ -46,6 +46,12 @@
 - W. M. Itano, D. J. Heinzen, J. J. Bollinger, D. J. Wineland, "Quantum Zeno effect," *Phys. Rev. A* 41, 2295 (1990). — Inhibition of a driven transition in trapped beryllium ions by frequent measurement pulses; good agreement with calculation. Used in RESULTS 40.
 - M. C. Fischer, B. Gutiérrez-Medina, M. G. Raizen, "Observation of the quantum Zeno and anti-Zeno effects in an unstable system," *Phys. Rev. Lett.* 87, 040402 (2001). — Decay suppressed or enhanced by repeated measurement during the non-exponential period.
 
+**Time and the shared budget**
+- C. Davisson, L. H. Germer, "The scattering of electrons by a single crystal of nickel," *Nature* 119, 558 (1927); *Phys. Rev.* 30, 705 (1927). — Electrons accelerated through 54 volts, strongest reflection at 50°; nickel spacing 0.215 nm. Used in RESULTS 45.
+- E. Moreva et al., "Time from quantum entanglement: an experimental illustration," *Phys. Rev. A* 89, 052122 (2014). arXiv:1310.4691. — Two photons in a static joint state; one used as a clock against which the other is seen to change. Illustrates Page and Wootters' mechanism. Used in RESULTS 43.
+- D. N. Page, W. K. Wootters, "Evolution without evolution," *Phys. Rev. D* 27, 2885 (1983). *(Citation from memory; the proposal's content is confirmed through Moreva et al.)*
+- L. de Broglie, 1924 thesis: matter waves from requiring a moving thing's internal periodicity to stay in step with a wave. The argument reproduced in RESULTS 45. *(From memory.)*
+
 **Size of things that still interfere**
 - Y. Y. Fein et al., "Quantum superposition of molecules beyond 25 kDa," *Nature Physics* 15, 1242 (2019). — Molecules beyond 25,000 Da, up to 2,000 atoms.
 

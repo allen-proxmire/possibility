@@ -14,6 +14,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/08-multiplying-and-the-fourth-case.md](notes/08-multiplying-and-the-fourth-case.md) | How the 120-qubit state was made; a system that multiplies a distinction by itself; "keeps going" tested on a fourth case and retired. Results 28–32. |
 | [notes/09-three-alternatives.md](notes/09-three-alternatives.md) | The count rule with three or more alternatives, tested without a threshold value; why the sharp pairwise form fails; what survives. Results 32–35. |
 | [notes/10-persistence.md](notes/10-persistence.md) | An isolated electron between preparation and detection: is anything settled, what persists, existence without location. Results 36–40. |
+| [notes/11-time-and-the-shared-budget.md](notes/11-time-and-the-shared-budget.md) | Change without becoming; three conservations kept apart; what "change" means with no time of its own; the budget rule and its test. Results 41–45. |
+| [checks/time_and_budget.py](checks/time_and_budget.py) | Results 41–45. Needs numpy. Output in time_and_budget_output.txt. |
 | [checks/three_alternatives.py](checks/three_alternatives.py) | Results 33–35. Needs numpy. Output in three_alternatives_output.txt. |
 | [checks/self_multiplying.py](checks/self_multiplying.py) | Result 30: the star and chain calculations. Needs numpy. Output in self_multiplying_output.txt. |
 | [checks/checks.py](checks/checks.py) | Numerical checks. Standard library only. |

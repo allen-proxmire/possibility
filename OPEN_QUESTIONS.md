@@ -8,7 +8,9 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **Q27 / Q28.** Take up time and the shared budget next?
+- **R30.** Take the budget rule for turning on trial?
+- **Q30.** What do you mean by possibility being conserved? Three candidate meanings are listed; none is adopted.
+- **Q31.** Does becoming itself share the budget, or only turning?
 
 Decided in exchange 8: R15, R19, R17 and R20 are on trial. R20 is in Allen's wording.
 Decided in exchange 9: R22 is on trial in its "capable" form. "Necessarily follows" means "whatever must be true given the fact that occurred." Retroactive actuality stays open.
@@ -92,6 +94,24 @@ Result 39 speaks of the electron "between preparation and detection." That uses 
 **Q28. Is the turning of the angle a kind of becoming?**
 In the rules, a pattern's angle turns steadily with delay (R8, R12) though nothing commits. For a thing with mass the angle turns even at rest. It is not a commitment: it can cancel, and facts cannot. But it is the only thing that "goes on" for an isolated pattern, and only differences in it ever show. This sits next to Allen's shared-budget lead: "I've pictured travel and becoming as sharing a budget." Is the turning what he means by becoming, or something else? Not pursued.
 
+*Q27 update (exchange 14):* three readings of "the pattern changes" are set out in result 43. Two of them need no time for the isolated pattern. None is adopted.
+
+*Q28 update (exchange 14):* Allen: "I don't yet equate turning with becoming. Becoming is possibility becoming actual." Kept distinct (G4). Turning is change in a pattern's relationships; becoming is commitment.
+
+**Q30. What does it mean for possibility to be conserved?**
+Allen, START_HERE: "I picture possibility as conserved. I can imagine all becoming eventually ceasing, with only absolute possibility remaining. I don't yet know what conservation could mean here, whether there is an amount to count, or whether that ending follows." Exchange 14: it is not established to be the same as conservation of total probability or persistence of a particular pattern.
+Candidate meanings from result 41, none adopted: (1) the odds total stays fixed; (2) distinctness is conserved, nothing merges or splits; (3) something that remains when becoming ceases.
+A sharper way to ask: a commitment narrows a pattern. Is possibility *used up* when something becomes actual, or not? Meanings 1 and 2 answer differently.
+
+**Q31. Does becoming share the budget?**
+Allen's picture: "travel and becoming as sharing a budget." Known physics gives a budget between travel and *turning* (R30, result 44). Becoming follows it only in clocks, where commitments are paced by turning. Open:
+- Is there any sense in which the *number of commitments* along a route is limited by its travel, apart from clocks?
+- Light does not turn along its own route. Can anything become actual *for* light in flight? If not, that would be the budget's extreme case stated in Allen's terms.
+- What paces commitment where there is no clock?
+
+**Q32. Where does the budget rule come from?**
+R30 is borrowed whole, with space, time and three measured numbers. START_HERE asks: "Could there be a common reason why light travels as it does, matter has mass and clocks run as they do?" R30 is one rule doing those three jobs, but it is not yet a *reason* from within the picture. Also untried: working backward from light bending near a mass, as START_HERE suggests.
+
 **Q29. Why are there kinds, and why do some persist?**
 R29 is borrowed: an electron's pattern never mixes into "no electron." Nothing in the picture says why there are electrons, why they are alike, or why they are stable.
 
@@ -147,7 +167,7 @@ No wave equation. No rule for the exact odds beyond the square. No account of sp
 From START_HERE. These are leads. "Keep them open." Each stays a *maybe*.
 
 - **Persistence.** "If a particle becomes actual at a commitment, what accounts for its persistence? Does it keep committing? What, exactly, would be settled each time?" *Taken up in exchange 13 (results 36–40). For an isolated electron: no repeated commitment is needed, and under R22 none is available. Not to location (interference). Existence is settled once, at preparation, without location. What persists is the pattern and its conserved total. Open parts: Q27, Q28, Q29.*
-- **A shared budget.** "Could there be a common reason why light travels as it does, matter has mass and clocks run as they do? I've pictured travel and becoming as sharing a budget."
+- **A shared budget.** "Could there be a common reason why light travels as it does, matter has mass and clocks run as they do? I've pictured travel and becoming as sharing a budget." *Taken up in exchange 14 (results 44–45, R30). A budget between travel and turning is established physics and passes a test it was not chosen from. Whether becoming shares it is open (Q31), since Allen does not equate turning with becoming.*
 - **Space from relationships.** "Could the relationships that allow possibility to pass from here to there be what we eventually call space? If so, where did the first relationships come from?"
 - **Time from becoming.** "My hunch is that time comes from becoming, from things actually happening and having consequences."
 - **Conservation.** "I picture possibility as conserved… I don't yet know what conservation could mean here, whether there is an amount to count, or whether that ending follows." *A specific form was tried as R14 and did work in result 9. That does not settle what Allen means.*
@@ -189,3 +209,5 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "Independence from the future leaves only a threshold or a chance on a present amount" | Overclaim. It excludes future-dependence and selects nothing. |
 | Persistence as repeated commitment to location | Long-lived interference with widely separated routes (result 36). |
 | Persistence as continual commitment to existence | Idle for stable things; for unstable ones it would stop all decay (result 40). |
+| "Your conservation hunch does a second job" | Ran three things together. The job is done by conservation of total probability. Whether that is conservation of possibility is not established. Corrected by Allen. |
+| Turning as becoming | Not equated, at Allen's direction. Turning can cancel; facts cannot. |

@@ -8,7 +8,7 @@ Start with [START_HERE.md](START_HERE.md). Results that rest on these rules are 
 - **Premise** — one of Allen's starting premises.
 - **Physical** — an assumption about how things behave.
 - **Math** — borrowed mathematics.
-- **Measured** — a measured number supplied by hand. *(None so far. R25 introduces an unknown number, its threshold, which is not measured.)*
+- **Measured** — a measured number supplied by hand. *(R30 uses the speed of light, Planck's constant and each kind's mass. R27 would need a rate, left open.)*
 - **Fit** — chosen because it reproduces an observation. Earns no credit for that observation.
 
 **Status words**
@@ -52,6 +52,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Also explains: makes commitment all-or-nothing, which is what the faint-record test probed (RESULTS 12–14).
 - Replaceable: no.
 - Status: Granted. *Sharpness of commitment is now under pressure: see OPEN_QUESTIONS Q1.*
+- Allen, exchange 14: "Becoming is possibility becoming actual." So becoming means commitment and nothing else. In particular, "I don't yet equate turning with becoming" (see G4).
 
 ### B. The stage (taken for granted)
 
@@ -144,8 +145,13 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Says: as a pattern changes continuously, the odds over all alternatives still add to the same total.
 - From: motivated by Allen's tentative remark, "I picture possibility as conserved." He adds: "I don't yet know what conservation could mean here, whether there is an amount to count." The specific form here is Claude's.
 - Why: to fix the rule from size to odds.
-- Also explains: with linearity, the square rule (RESULTS 9), and through it the three-route rule (RESULTS 10). **A second job, nothing adjusted (exchange 13):** with R20 and R29 it carries the persistence of an isolated electron without any repeated commitment (RESULTS 39).
+- Also explains: with linearity, the square rule (RESULTS 9), and through it the three-route rule (RESULTS 10). **A second job, nothing adjusted (exchange 13):** with R20 and R29 it keeps an isolated electron's existence certain without any repeated commitment (RESULTS 39).
 - Replaceable: possibly, once "conserved possibility" has a meaning.
+- **Allen's distinction (exchange 14):** "distinguish conservation of total probability from conservation of possibility and persistence of a particular pattern. We haven't established that they're the same thing." Kept apart:
+  - **C1. Conservation of total probability.** This rule, R14, and only this.
+  - **C2. Conservation of possibility.** Allen's hunch, in his words: "I picture possibility as conserved." **Not defined and not adopted.** R14 was motivated by it. It has not been shown to be it.
+  - **C3. Persistence of a particular pattern.** That the pattern at detection is the one prepared. Rests on other rules (RESULTS 41).
+- Correction: in exchange 13 Claude wrote that "your conservation hunch does a second job." The second job belongs to C1. Whether C1 is C2 is open (OPEN_QUESTIONS Q30).
 - Status: Working (Claude). Allen's remark stays a *maybe*.
 
 **R15. Devices see only the total (bundle clause).** *(Physical)*
@@ -290,7 +296,24 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Replaceable: it must be, eventually. Why there are kinds at all, and why some are stable, is untouched (OPEN_QUESTIONS Q29).
 - Status: Working (Claude). Borrowed and flagged.
 
+### E2. Time and the shared budget
+
+**R30. The budget rule for turning.** *(Fit, borrowed; uses measured inputs)*
+- Says: between two facts, the angle a pattern turns along a route equals a constant for its kind times √((time elapsed)² − (distance travelled ÷ c)²). The constant is mass × c² ÷ ħ. More travel in a given time means less turning. Light, with no mass, does not turn along its own route at all.
+- From: borrowed from known physics (relativity and de Broglie). Chosen in exchange 14 from two observations: moving clocks run slow, and a thing with mass has a pattern that turns even at rest.
+- Why: to give Allen's shared-budget picture a definite physical meaning that can be tested.
+- Also explains, with nothing adjusted: the wavelength of matter. For an electron given 54 volts it gives 1.67 ångström against 1.65 measured (RESULTS 45). That case was not used to choose the rule.
+- Measured inputs: the speed of light c, Planck's constant ħ, and each kind's mass. **These are the first measured numbers used in the investigation.**
+- Replaceable: it must be, if space and time are to be accounted for. It takes both for granted (R4).
+- Status: Working (Claude). Allen has not ruled.
+- **It is a rule about turning, not about becoming.** Allen does not equate the two (G4). Whether becoming shares the budget is a separate question (OPEN_QUESTIONS Q31).
+
 ### F. Identified but not adopted
+
+**G4. Turning is not equated with becoming.**
+- From: Allen, exchange 14: "I don't yet equate turning with becoming. Becoming is possibility becoming actual."
+- Where it stands: the rules agree they differ. Turning can cancel and facts cannot. Turning goes on for an isolated pattern, where nothing becomes actual.
+- Status: **kept distinct at Allen's direction.**
 
 **G3. Committing to existence need not mean committing to a location.**
 - From: Allen, exchange 13: "keep open the possibility that committing to existence doesn't necessarily mean committing to a particular location."

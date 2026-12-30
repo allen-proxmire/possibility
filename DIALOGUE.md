@@ -332,3 +332,35 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **A neighbouring question (Q28).** The pattern's angle keeps turning though nothing commits. Is that what Allen means by becoming, in the shared-budget lead?
 
 **Asked of Allen:** whether to take up time and the shared budget next.
+
+---
+
+## 14. Change without becoming; three conservations; the shared budget
+
+**Allen:**
+
+> Yes, take up time and the shared budget. But I don't yet equate turning with becoming. Becoming is possibility becoming actual.
+>
+> Can a pattern change without anything becoming actual? If so, what does it mean for a pattern to change when it has no time of its own?
+>
+> Also distinguish conservation of total probability from conservation of possibility and persistence of a particular pattern. We haven't established that they're the same thing.
+
+**Recorded**
+
+- "Becoming is possibility becoming actual." Becoming means commitment.
+- Turning is not equated with becoming (G4).
+- Conservation of total probability, conservation of possibility, and persistence of a particular pattern are kept as three things. Claude's phrase in exchange 13, "your conservation hunch does a second job," is corrected: the job belongs to conservation of total probability (R14).
+
+**Claude**
+
+- **Can a pattern change without anything becoming actual? Yes (result 42).** We already rely on it: lengthen a delay and the odds at the spot slide from high to zero with nothing committing. What changes is only the relationships among the possibilities. If the whole pattern turns together nothing observable changes.
+- **What that change means with no time of its own (result 43).** Three readings with identical odds:
+  1. borrowed time: the pattern as a function of laboratory time;
+  2. a relation between two facts: the pattern does not change; a commitment further off has different odds;
+  3. a relationship inside a larger unchanging pattern: tie the electron to a clock. Calculation: the whole pattern is exactly unchanged, yet given the clock's reading the electron's odds run 100%, 85%, 50%, 15%, 0%.
+  In 2 and 3 a time is fixed only when something becomes actual. That fits Allen's hunch without equating turning with becoming. None adopted.
+- **The three conservations (result 41).** Total probability is R14. A particular pattern's persistence needs more: gradual linear mixing and isolation; and a commitment keeps the total while narrowing the pattern. One deduction: linear mixing that conserves every pattern's total also conserves how different any two patterns are. A commitment does not: two different patterns can become one. Three candidate meanings of "possibility is conserved" listed; none adopted; Allen's own remains undefined.
+- **The shared budget (results 44, 45).** In known physics the budget is between travel and *turning*: at rest all turning, at light speed none. Since Allen does not equate turning with becoming, this is not yet his picture. Becoming follows the budget only in clocks, where ticks are facts paced by turning.
+- **A definite rule, held fixed and tested (R30).** Turning along a route = (mass × c² ÷ ħ) × √(time² − distance² ÷ c²). Chosen from slow-running moving clocks and from mass turning at rest. Test not used to choose it: matter's wavelength. Predicted 1.67 ångström for an electron given 54 volts; Davisson and Germer measured 1.65. Honest weight: de Broglie's own argument, borrowed from relativity, with three measured numbers. The first measured inputs in the investigation.
+
+**Asked of Allen:** what he means by possibility being conserved; whether becoming itself shares the budget; whether to take R30 on trial.

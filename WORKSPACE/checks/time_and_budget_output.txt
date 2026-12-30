@@ -1,0 +1,23 @@
+== Result 41: three different things ==
+ gradual linear mixing that conserves EVERY pattern's total:
+   total 1.000 -> 1.000 ; likeness of two patterns 0.047 -> 0.047
+   2000 such mixings: largest change in any likeness 6.7e-16
+ a mixing that conserves ONE pattern's total only: that total 1.00 -> 1.00 ; another's 1.00 -> 1.17
+ a commitment to one alternative: totals 1.00 and 1.00 ; likeness 0.047 -> 1.000 (two patterns have become one)
+ odds of some later reading: at first 0.115 ; after the whole pattern turns together 0.115 ; after unequal turning 0.040
+
+== Result 43: change inside a pattern that does not change ==
+ likeness of the whole pattern with itself after one joint step: 1.000000
+ odds the electron is found as it started, given the clock reads t:
+   t=0: 1.00  t=1: 0.85  t=2: 0.50  t=3: 0.15  t=4: 0.00  t=5: 0.15  t=6: 0.50  t=7: 0.85
+
+== Results 44-45: budget rule. turning along a route = (m c^2/hbar) * sqrt(dt^2 - dx^2/c^2) ==
+ a moving clock's turning per laboratory second, relative to one at rest:
+   speed 0.10 c: 0.9950
+   speed 0.60 c: 0.8000
+   speed 0.99 c: 0.1411
+   speed 1.00 c: 0.0000
+ electron given 54 volts: speed 4.358e+06 m/s
+   wavelength from the rule (turning compared across neighbouring routes): 1.669 angstrom
+   Davisson and Germer: crystal spacing 2.15 angstrom, peak at 50 degrees -> 1.647 angstrom
+ light, mass zero: turning along its own route is 0 whatever the route.
