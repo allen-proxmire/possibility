@@ -1987,3 +1987,35 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **What is counted (results 325–327).** Two readings tabulated. The budget acts on patterns that commit nowhere along their routes, so the count is not of a pattern's own commitments. A count of all commitments needs facts at one density everywhere, empty space included. A count of possible events gives amounts before becoming and narrows the supposition that time comes from becoming to direction and the present. A third reading offered as a maybe: the count is capacity for commitment.
 
 **Asked of Allen:** which reading to carry forward; whether completeness comes from the web or the responder.
+
+---
+
+## 59. Completeness, and two routes from order and number
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Carry forward possible events. Keep capacity as a candidate interpretation until we can distinguish it from possible events. Leave actual commitments as a separate question.
+>
+> GPT found that the immediate successors of a single emission form a complete, exclusive set of first steps, even in your scattered webs. Investigate whether completeness is relative to a pattern's origin. Also distinguish mutually exclusive outcomes from mutually unreachable places.
+>
+> Don't narrow my supposition about time yet. Time coming from becoming doesn't necessarily mean counting commitments.
+>
+> Next question: Take two possible routes between the same emission and reunion, with different amounts of turning. Can order and number recover the difference in duration between those routes, without borrowing the budget formula? Use the budget as the answer to check against.
+>
+> Keep exact conservation, relativity and separate places on trial. Leave threads paused.
+
+**Decisions recorded:** possible events carried forward; capacity a candidate interpretation; actual commitments a separate question. The supposition about time is not narrowed. Exact conservation, R80 and separate places stay on trial. Threads paused.
+
+**Claude**
+
+- **Completeness is relative to an origin (result 329).** GPT's finding confirmed: 7 first steps from O, none related; nothing from O gets past them, everything from a neighbouring origin does.
+- **Exclusive outcomes against unreachable places (result 330).** Different things. First-passage outcomes are exclusive although 6053 pairs of their places are reachable one from the other. My result 322 ran them together.
+- **Conservation (result 331).** The requirement is narrower than the one I tested: one outcome per succession from the origin.
+- **The power (result 332).** Half the longest succession holds a quarter of the places. The additive quantity is the square root of number, found without a formula.
+- **Two routes (result 333).** Ratios 0.800, 0.436, 0.872 by number against the budget's 0.800, 0.436, 0.873. By longest succession alone, 2% short at the highest density.
+- **What was put in (result 334).** The even scattering into a flat space and time. Agreement, not derivation.
+- **Additions identified (R83):** a route is given by places it passes; duration is the greatest and adds; the scatter is even.
+
+**Asked of Allen:** whether to put R83 on trial; whether to test the narrower conservation requirement.

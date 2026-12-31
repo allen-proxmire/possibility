@@ -1,0 +1,36 @@
+PART A
+ first steps from O: 7 places.  pairs of them with one reachable from the other: 0
+   every succession of direct steps from O begins with exactly one of them (by definition of a direct step).
+ places where a succession from O can first pass the dividing moment: 257.  pairs with one reachable from the other: 6053
+   'first passes the dividing moment at y' is one outcome per succession, yet these places are not mutually unreachable.
+ another origin O' beside O. Places in the future of both: 378.
+   reachable from O  by direct steps avoiding O's first steps: 0
+   reachable from O' by direct steps avoiding O's first steps: 378
+
+PART B
+ B1. Which function of number adds along the direct succession? (fixes the power without a formula)
+     O to P at rest, duration 2. M = the middle place of the longest succession.
+     density   N(O,P)    N(O,M)/N(O,P)   N(M,P)/N(O,P)    power p with r1^p + r2^p = 1
+        1000      2007          0.252           0.242              0.495 +- 0.004
+       10000     20037          0.253           0.244              0.498 +- 0.001
+      100000    200053          0.250           0.248              0.499 +- 0.000
+
+ B2. Two routes from O to P (P is O's place 2.0 later). Route 1 direct. Route 2 by way of a turning place W.
+     duration of a leg, two ways:  (i) longest succession L;  (ii) square root of the number of places between its ends.
+     Reported: route 2 / route 1.   The budget's ratio is the answer to check against.
+     density    W at (time, place)     by longest succession    by number     budget
+        1000      (1.0, 0.6)                  0.737              0.794       0.800
+        1000      (1.0, 0.9)                  0.402              0.432       0.436
+        1000      (0.5, 0.4)                  0.837              0.870       0.873
+       10000      (1.0, 0.6)                  0.778              0.800       0.800
+       10000      (1.0, 0.9)                  0.408              0.435       0.436
+       10000      (0.5, 0.4)                  0.845              0.872       0.873
+      100000      (1.0, 0.6)                  0.787              0.799       0.800
+      100000      (1.0, 0.9)                  0.420              0.436       0.436
+      100000      (0.5, 0.4)                  0.864              0.872       0.873
+      400000      (1.0, 0.6)                  0.797              0.800       0.800
+      400000      (1.0, 0.9)                  0.428              0.436       0.436
+      400000      (0.5, 0.4)                  0.862              0.872       0.873
+
+ B3. Two bent routes compared with each other (neither direct), density 100000: W1 = (1.0, 0.3), W2 = (1.0, 0.8).
+     route 2 / route 1:  by longest succession 0.620   by number 0.629   budget 0.629

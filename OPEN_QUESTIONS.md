@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **Results 325–327.** Possible events, actual commitments, or capacity for commitment: which reading of the count do you want carried forward?
-- **Result 323.** Is a complete set of alternatives supplied by the web (including relationships in mid-passage) or by the responder?
+- **R83.** Put any of its three parts on trial? In particular (b): duration between two places is the greatest available.
+- **Result 331.** Test whether a scattered web can meet the narrower conservation requirement (one outcome per succession from an origin)?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -353,13 +353,24 @@ Result 319. Order might follow from what a link is. Number is borrowed.
 Raised by G22. Not pursued: the count is on hold.
 
 **Q127. What makes a set of alternatives complete?**
+*Exchange 59 (results 329–330): one outcome per succession from the pattern's origin. Relative to the origin. Open: whether odds can be assigned over such sets consistently.*
 Result 323. In a scattered web no set of mutually unreachable places is crossed by every route. Either relationships in mid-passage count as alternatives, or the responder defines the set.
 
 **Q128. If the count is of possible events, what is left for becoming to supply?**
+*Allen, exchange 59: "Don't narrow my supposition about time yet. Time coming from becoming doesn't necessarily mean counting commitments." Left open; my narrowing withdrawn.*
 Result 325. Direction and the present, perhaps. Bears on START_HERE's supposition that time comes from becoming.
 
 **Q129. If the count is of actual commitments, what commits in empty space, and why at one density?**
 Result 326.
+
+**Q130. Why the greatest succession?**
+R83(b). Does it follow from adding contributions over all successions, as stationary travel time does for light?
+
+**Q131. Can possible events be distinguished from capacity for commitment?**
+G22. Allen keeps capacity as a candidate interpretation until they can be.
+
+**Q132. Does order and number give the right durations where places are unevenly scattered?**
+Result 335. Would touch gravity and the count on hold.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -645,6 +656,9 @@ Full entries are under "Retired and superseded" in RULES.md.
 | A left-right difference in mirror round trips as the sign of motion relative to the web | The two direct round trips are equal (0.076 and 0.070 at factor 2). The sign is in the web's own echo (0.238 against 0.057), and in the round trip's strength. |
 | "Exact conservation requires finitely many carriers" (results 317–318) | Infinitely many alternatives can conserve exactly. (GPT's challenge.) The pull is between normalised odds and an empty web with no direction of its own. |
 | Odds totalling one over each layer of intermediate places, as a requirement on a scattered web | Layers were my construction. Odds must total one only over a complete set of mutually exclusive alternatives; 63–81% of direct relationships jump over a set of mutually unreachable places. |
+| "No set of places is a complete set of alternatives" (result 323) | The first steps from one emission are complete and exclusive for that emission. (GPT's finding.) Completeness is relative to an origin. |
+| Mutually unreachable places as the meaning of mutually exclusive outcomes (result 322) | Neither necessary nor sufficient. First-passage outcomes are exclusive at places reachable from one another (6053 such pairs). |
+| "Possible events narrows time-from-becoming to direction and the present" (result 326) | Premature. Assumed that time from becoming means counting commitments. Allen: it needn't. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

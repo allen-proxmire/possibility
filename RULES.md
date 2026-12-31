@@ -770,6 +770,14 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Replaceable? Might follow from what a link is (R74). Open (Q125).
 - Status: **On trial.**
 
+**R83. What was needed to get a route's duration from order and number.** *(Identified additions; used for RESULTS 332–335)*
+- **(a) A route is given by places it passes.** Two routes between the same emission and reunion differ in at least one place that one passes and the other does not. Between the places given, nothing more is said.
+- **(b) Duration adds along a succession, and between two places it is the greatest available.** Stated without a formula: the duration between two places is that function of the number of places between them which adds up along the longest succession joining them.
+- **(c) The places are scattered evenly**, the same number per region for every observer. Scattered into a flat space and time, taken for granted.
+- (b) contains a choice: greatest, not least or typical. Least is always a single step. Greatest is what the direct route has. It plays the part that stationary travel time plays for light (R36). Whether it follows from adding contributions over all successions is not examined.
+- From: Claude, exchange 59. Not from the budget formula; the budget was used only to check.
+- Status: Working. Identified for one test. Not on trial.
+
 ### F. Identified but not adopted
 
 **G9. Where nothing is present, nothing is singled out.**
@@ -883,7 +891,10 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - What it would explain beyond its job: it bears directly on the count that is on hold (why gravity answers to volume). Not pursued; the count stays on hold.
 - What it costs: places counted this way have no finite set of neighbours and unequal numbers of ways in and out, so exact conservation is unprovided (RESULTS 290–297).
 - **Exchange 58:** two readings distinguished (RESULTS 325–327): the places counted are possible events, or they are actual commitments. They imply different things for time coming from becoming. Not chosen.
-- Status: **candidate** (Allen, exchange 58: "Keep number as a candidate.").
+- **Exchange 59 (Allen):** "Carry forward possible events. Keep capacity as a candidate interpretation until we can distinguish it from possible events. Leave actual commitments as a separate question." And: "Don't narrow my supposition about time yet. Time coming from becoming doesn't necessarily mean counting commitments."
+- So: the places counted are read as **possible events** (working reading). Capacity for commitment: candidate interpretation. Actual commitments: separate question (Q129).
+- **Exchange 59 (RESULTS 332–335):** with R83, order and number recover the ratio of durations of two routes to three figures.
+- Status: **candidate** (Allen, exchanges 58 and 59).
 
 
 **G6. The time quality and the space quality are equal in size.**

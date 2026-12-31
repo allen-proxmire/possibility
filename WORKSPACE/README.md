@@ -62,6 +62,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [checks/order_and_number.py](checks/order_and_number.py) | Result 320. Needs numpy. Output in order_and_number_output.txt. |
 | [notes/55-alternatives-and-counting.md](notes/55-alternatives-and-counting.md) | Intermediate places are not exclusive outcomes; what a complete set of alternatives is; possible events against actual commitments. Results 321–328. |
 | [checks/exclusive_alternatives.py](checks/exclusive_alternatives.py) | Results 322, 323. Needs numpy. Output in exclusive_alternatives_output.txt. |
+| [notes/56-routes-from-order-and-number.md](notes/56-routes-from-order-and-number.md) | Completeness relative to an origin; exclusive outcomes against unreachable places; durations of two routes from order and number. Results 329–335. |
+| [checks/routes_from_order_and_number.py](checks/routes_from_order_and_number.py) | Results 329, 330, 332, 333. Needs numpy. Output in routes_from_order_and_number_output.txt. |
 | [checks/thread_web_motion.py](checks/thread_web_motion.py) | Results 303, 304. Needs numpy. Output in thread_web_motion_output.txt. |
 | [checks/arrival_channels.py](checks/arrival_channels.py) | Results 296–300. Needs numpy. Output in arrival_channels_output.txt. |
 | [checks/all_destinations.py](checks/all_destinations.py) | Results 290, 291, 293, 294. Needs numpy. Output in all_destinations_output.txt. |

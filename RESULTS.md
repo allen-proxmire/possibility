@@ -3108,6 +3108,7 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 - The argument "as many ways out of a place as in" treated successive layers of the web as complete exclusive sets. In a regular web they are. In a scattered one the layers were my construction.
 - *Check.* Scattered places; take the last places before a dividing moment (no member can reach another). Of the direct relationships from before to after, the share that **jump over** this set without passing through it: 0.63, 0.76, 0.81 at densities 100, 267, 533. It grows with density.
 - So in a scattered web a set of mutually unreachable places is exclusive but **not complete**: most routes miss it. No set of places is a complete set of alternatives.
+  *Corrected in exchange 59 (results 329–331): too strong. The first steps from a single emission are a complete exclusive set, for that emission (GPT's finding). And "mutually unreachable" was wrongly run together with "mutually exclusive".*
 - Consequences:
   - the failure of exact conservation "at each layer" (result 290) was a failure of a requirement that need not hold;
   - the requirement that does hold needs a complete exclusive set, and a scattered web supplies none made of places alone. A complete set would have to include the relationships that jump over, in mid-passage. That is result 297's arrival channels again, reached from a different side;
@@ -3134,6 +3135,7 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 - That leaves, for the second reading, a count of **other** things' commitments in the region. Then a pattern's turning between two events would depend on how much else has become actual nearby. *Observation, from memory:* clocks and interference are not found to depend on how eventful their surroundings are, apart from gravity. For the second reading to survive, facts would have to occur at one fixed density everywhere, empty space included. That is a new and large assumption about what commits where nothing is.
 - **Circularity in the second reading:** commitment opportunities reckoned in turning (G19a, a candidate) with turning reckoned in commitments.
 - **A cost of the first reading:** it does not obtain time from becoming. It obtains the amounts from possibility and leaves becoming to explain direction and the present. Allen's supposition would be narrowed, not confirmed.
+  *Withdrawn as premature in exchange 59. Allen: "Don't narrow my supposition about time yet. Time coming from becoming doesn't necessarily mean counting commitments." I had assumed that if time comes from becoming, its amount must be a count of commitments. That was my assumption, not his.*
 - So: existing rules weigh against counting only the pattern's own commitments. They do not decide between possible events and a universal density of facts.
 
 **327. A third reading, as a suggestion.** *(Conjecture)*
@@ -3147,3 +3149,65 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 - **Could a pattern be at two mutually unreachable places?** A commitment at one excludes finding it at the other (odds of joint finding are nil for one pattern). Holds for a single pattern; for many, the alternatives are joint.
 - **Does result 323 depend on the particular exclusive set chosen?** One kind was tried. Others (thicker sets) would catch more routes; a set thick enough to catch all is no longer exclusive. Known difficulty in the causal-set literature (from memory).
 - **Does result 326 assume interference survives with facts nearby?** Yes: that facts elsewhere which do not distinguish the routes leave it intact (R9, R24).
+
+---
+
+## Completeness, and routes from order and number (exchange 59)
+
+**329. Completeness is relative to an origin.** *(Deduction + Calculation; GPT's finding confirmed)*
+- The places reachable from an emission O by one direct step: no one of them can reach another (if it could, the second would not be a direct step), and every succession of direct steps from O begins with exactly one. So they are an exclusive and complete set **for what comes from O**.
+- *Check.* A scattered web: O has 7 first steps; no pair related. Of 378 places in the common future of O and a neighbouring origin O', the number reachable while avoiding O's first steps: from O, 0; from O', all 378.
+- So the same set is complete for O and no barrier at all for O'. Result 323's "no set of places is complete" asked for a set complete for every origin at once. That was the wrong demand for a pattern with a particular origin (Allen's point about light in exchange 53, here for conservation).
+- Limits: in a web that looks the same to every observer the first steps are infinitely many, and sharing odds among them from the empty web alone has the preferred-direction problem (result 321). And this is the first step only.
+
+**330. Mutually exclusive outcomes are not the same as mutually unreachable places.** *(Deduction + Calculation; corrects results 322–323)*
+- **Unreachable** is a relation between places. **Exclusive** is a relation between outcomes: what would be settled if a commitment occurred.
+- *Exclusive outcomes at reachable places.* "The succession from O first passes the dividing moment at y." One such outcome per succession, so they are exclusive and complete for O. *Check:* 257 such places, and 6053 pairs among them with one reachable from the other.
+- *Unreachable places that are not exclusive outcomes.* For two patterns, or one pattern linked to another, being found at two mutually unreachable places is not excluded. And "found at y" excludes "found later at z" only if finding removes or stops the pattern.
+- So result 322(a) is corrected: exclusivity belongs to a set of outcomes, fixed by the question and by what commitment does. Unreachability is neither necessary nor sufficient for it.
+- What a complete exclusive set is, in general: **one outcome per succession from the origin.** First steps and first passages are two examples. Each is defined by the origin and a rule for where to stop, not by a layer of places.
+
+**331. What this does to exact conservation.** *(Deduction)*
+- Exact conservation is on trial. What it requires is now narrower: for a pattern from a given origin, odds total one over any set of outcomes that takes one per succession.
+- It does not require balance of ways in and out at each place, and it does not require any set of places complete for all origins.
+- Whether a scattered web can meet the narrower requirement is not tested. Results 290–297 tested the stronger one.
+
+**332. Which function of number adds.** *(Calculation; no formula used)*
+- Take O and P, and the middle place M of the longest succession between them. Compare the number of places between O and M, and between M and P, with the number between O and P.
+
+| density | N(O,P) | N(O,M)/N(O,P) | N(M,P)/N(O,P) | power that makes the two parts add to the whole |
+|---|---|---|---|---|
+| 1,000 | 2,007 | 0.252 | 0.242 | 0.495 ± 0.004 |
+| 10,000 | 20,037 | 0.253 | 0.244 | 0.498 ± 0.001 |
+| 100,000 | 200,053 | 0.250 | 0.248 | 0.499 |
+
+- Half the succession holds a quarter of the places. So the quantity that adds along a succession is the **square root** of the number. The power is found from the web. (In more dimensions it would be a different power; the same procedure would find it.)
+
+**333. Two routes, recovered.** *(Calculation; the budget used only as the answer)*
+- Route 1 direct from O to P. Route 2 by way of a turning place W. Duration of each leg by R83. Ratio of route 2 to route 1:
+
+| W (time, place) | by longest succession, density 10³ / 10⁴ / 10⁵ / 4×10⁵ | by number, 10³ / 10⁴ / 10⁵ / 4×10⁵ | budget |
+|---|---|---|---|
+| (1.0, 0.6) | 0.737 / 0.778 / 0.787 / 0.797 | 0.794 / 0.800 / 0.799 / 0.800 | 0.800 |
+| (1.0, 0.9) | 0.402 / 0.408 / 0.420 / 0.428 | 0.432 / 0.435 / 0.436 / 0.436 | 0.436 |
+| (0.5, 0.4) | 0.837 / 0.845 / 0.864 / 0.862 | 0.870 / 0.872 / 0.872 / 0.872 | 0.873 |
+
+- Two bent routes against each other, neither direct: 0.620 by longest succession, 0.629 by number, budget 0.629.
+- **By number: agreement to three figures.** By longest succession alone: right order, approaching slowly from below (2% short at the highest density).
+- So yes: order and number recover the difference in duration between two routes, and with R30's turning in proportion to duration, the difference in turning.
+
+**334. How much of that was put in.** *(Accounting)*
+- **Put in:** the places were scattered evenly into a flat space and time. In such a scatter the number of places between two events is fixed by the interval between them. So agreement "by number" is that geometry returned. It is a consistency check, not a derivation of the budget.
+- **Not put in:** the budget formula; the power (found in result 332); the rule that a route's duration is the sum over its legs; the longest-succession measure, which uses order only and no number.
+- **What is gained:** the budget's quantity has a statement with no ruler, clock or state of motion in it: the additive function of the number of possible events between. The direct route is longest because it has the most between.
+- **Credit:** none toward explaining the budget. Standard result of the causal-set programme by the same route (from memory).
+- **Space and time are taken for granted here**, in the scattering.
+
+**335. Assumptions, and attempts to break.** *(Accounting + Deduction)*
+- Used: R82, G22 (possible events), R83 (a)–(c), R30 for turning.
+- **Light-like leg.** Few or no places between its ends; duration nil. Agrees.
+- **Does the answer depend on the observer?** No. Both counts are of places and of order.
+- **Is "greatest" forced?** Least is one step regardless of separation, so it cannot be duration. Typical is not examined. So not forced.
+- **A route given by one turning place is hardly a route.** True. With many places given it becomes a sum over many short legs, and by longest succession each short leg carries the shortfall. So the order-only measure worsens for finely specified routes at fixed density. The number measure does not.
+- **A pattern is not on one succession.** An uncommitted pattern goes by all. This calculation gives durations of routes, not how a pattern weighs them. That needs a rule of passage, deliberately left out.
+- **The unevenly scattered case** (gravity) is not tried.
