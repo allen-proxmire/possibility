@@ -8,8 +8,9 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R27b.** The interaction-based chance survives with three costs. Keep it as the open candidate, put it on trial, or look for something else?
-- **Result 196.** Is "the occasion of commitment is fixed by what is physically present at a place, not by the pattern there" a direction you want pursued?
+- **R71.** Your turning supposition passes the tests applied. Put it on trial?
+- **R70.** Dividing an opportunity changes nothing: on trial?
+- **Result 202.** Turning can set the rate, not the alternatives. Accept that the interaction supplies the alternatives?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -282,6 +283,17 @@ R20 with result 143. Retroactivity is still open.
 
 *Q86, Allen (exchange 39):* "Yes to internal relationships counting as responders, when something physically distinguishes the alternatives." And: "We still need a rule for commitment."
 
+*Q88, amended in exchange 40.* Allen: "I'm reluctant to exclude the pattern from determining the chance." Result 198: the pattern is not excluded. It may enter as odds do. The interaction fixes the alternatives and the rate; the pattern fixes their odds.
+
+**Q90. Which alternatives, when rates are equal?**
+Result 202. An object on two routes of equal energy has no preferred division into components. What in the interaction picks the alternatives committed to? R22 says: those it is capable of responding to differently. Is that enough to make the rule definite?
+
+**Q91. Is energy conserved run by run when a commitment picks a component?**
+Result 204. On average yes. In a single run, no, unless something else takes up the difference. Bears on R48.
+
+**Q92. What is the constant, and does it depend on the interaction?**
+R71 leaves it open. It must be extremely small.
+
 **Q88. What fixes the occasion of a commitment, if not the pattern?**
 Results 193, 196. Every candidate tied to a feature of the pattern has failed. What survives is tied to the interaction. Is the cross part of an energy the occasion? If so, what sets the chance, and is it related to turning (Allen's "Perhaps turning determines how frequently something can commit," G5)?
 
@@ -473,6 +485,9 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "The pattern is excluded from determining the chance" (exchange 39's summary) | Too broad. A chance equal to the odds of a fixed alternative depends on the pattern and gives no signal. Only features that are not odds are excluded. |
+| A pattern left unchanged when an opportunity passes without commitment | With unequal chances, the readier component's total odds grow, and a linked partner's odds shift (0.459, 0.541 after time 2). |
+| A chance simply proportional to the time | One interval and two halves disagree (0.20 against 0.19). A waiting law is forced. |
 | A chance of commitment that depends on whether the carrier holds a record (R27a, X16) | A distant partner linked to the carrier chooses whether a record forms; the object's returning interference then shows the partner's choice. Fails for every chance above zero and every dependence on the degree of record. |
 | An energy valley under stretching as sufficient for binding | With a finite-depth attraction, patterns at a true minimum of average energy still have parts that leave (0.4%, 1.2%, 12%). Each part keeps its own energy. |
 | An isolated thing locating itself by internal activity (under the rules on trial) | Identical internal evolution on both routes: no alternatives exist. Differing: a record forms and the fringe goes, but no rule makes a record a fact (X6, X12). |

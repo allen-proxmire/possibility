@@ -1338,3 +1338,41 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 **Asked of Allen:** what to do with R27b; whether to pursue the direction of result 196.
 
 *(Allen's message for this exchange arrived a second time, word for word. The work was not repeated. Claude gave the summary again and the questions still waiting.)*
+
+---
+
+## 40. An unsuccessful opportunity, and turning
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> my bad
+>
+> Put the interaction supplying an opportunity on trial. Keep its actual probability open.
+>
+> I'm reluctant to exclude the pattern from determining the chance. You've excluded dependence on how distinguishable the record is under the tested rules. Have you excluded every dependence on the pattern?
+>
+> Yes, test turning. Suppose each component of a pattern has a chance of commitment proportional to its turning rate per unit time, while an interaction is present.
+>
+> But investigate this first. If an opportunity for commitment passes without anything committing, must the pattern remain unchanged?
+>
+> Consider a pattern containing two different turning rates. Does the faster component becoming less likely to survive an unsuccessful opportunity prevent signalling?
+>
+> Require that dividing one opportunity into two shorter intervals gives the same predictions. See what that forces.
+>
+> Don't assume the answer from standard quantum mechanics. Derive what you can from our existing rules, and identify every addition
+
+**Decisions recorded:** R27b (an interaction supplies the opportunity) on trial, probability open. Allen's reluctance to exclude the pattern recorded; exchange 39's summary corrected.
+
+**Claude**
+
+- **Unchanged? (result 197).** No. With unequal chances, leaving the pattern unchanged gives the readier component extra chances; its total odds grow and a linked partner's odds shift (0.459, 0.541; then 0.416, 0.584). The faster component becoming less likely to survive is exactly what prevents signalling.
+- **Every dependence excluded? (result 198).** No. A chance that is itself the odds of a fixed alternative, or an average rate, gives no signal. Degree of record, definiteness, and squares of odds do. The pattern may determine the chance as it determines all odds.
+- **Dividing (result 199).** A chance proportional to the time fails (0.20 against 0.19). A waiting law is forced, with a rate independent of the component's share.
+- **The relationship (result 200).** Survivors re-weighted with their relationship kept: passes. Scrambled: destroys the relationship in no time at all, against smooth change. Left unchanged: fails.
+- **Turning (result 201).** Passes the signalling test. Heavier things get more chances; moving things fewer per second, by the factor of result 47; light none of its own.
+- **Undetermined (result 202).** With equal rates the components are not unique. Turning can set the rate, not the alternatives.
+- **Additions (result 203)** listed. **Breaking (result 204):** energy conserved on average, not run by run.
+
+**Asked of Allen:** R71 and R70 on trial; whether the interaction supplies the alternatives.

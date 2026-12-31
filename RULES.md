@@ -291,7 +291,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Tested in exchange 39 at Allen's direction (RESULTS 190–195), probability left unspecified.** Split in two:
   - **R27a, chance tied to a record:** the chance of commitment depends on whether, or how far, the carrier holds a record of the alternatives. **Fails for every chance above zero:** a distant partner linked to the carrier can choose whether a record forms, and so can signal. Retired: X16.
   - **R27b, chance tied to the interaction:** the chance is supplied by the physical interaction between the alternatives and the carrier, the same whatever the carrier's pattern and whether or not a record results. **Survives** the signalling test. Its cost: commitments occur in interactions that leave no record at all, so every such interaction must degrade interference a little. Observation limits how much. *From memory.*
-- Status: R27a retired (X16). **R27b: surviving candidate, left open; no rate chosen. Allen has not ruled.**
+- Status: R27a retired (X16). **R27b on trial (Allen)**, exchange 40: "Put the interaction supplying an opportunity on trial. Keep its actual probability open." What the chance may depend on: R68.
 
 **R28. Commitment between blocks.** *(Physical)*
 - Says: group the alternatives so that two are in the same block if they are joined by a chain of alternatives, each within the threshold of the next. A commitment picks one block. Alternatives inside a block stay open.
@@ -656,6 +656,31 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Relationship and holding distinguished (Allen, exchange 38):** accepted. The relationship is in the pattern; the holding is in the energy's answer to stretching.
 - Status: **Accepted (Allen)**, exchange 38, "provided we mean that the separation itself remains confined over time."
 
+**R68. A chance of commitment may depend on the pattern only as odds do.** *(Result, conditional; RESULTS 198)*
+- Says: the chance that an opportunity ends in a given commitment is the odds, for the present pattern, of some alternative fixed by the interaction, times a fixed factor. It may not depend on features of the pattern that are not the odds of anything: how distinguishable a record is, how definite the pattern is, how related it is to something else.
+- From: Allen's challenge in exchange 40 ("Have you excluded every dependence on the pattern?"). The answer was no.
+- Follows from: no signalling (R62), order (R61), history-independence (R65), availability of a distant partner (R66 a).
+- Corrects RESULTS 195 and 196, which read as excluding the pattern altogether.
+- Status: Working (Claude), as a conditional result. Allen has not ruled.
+
+**R69. An unsuccessful opportunity changes the pattern.** *(Result, conditional; RESULTS 197, 200)*
+- Says: if an opportunity passes with nothing committing, and the components of the pattern had different chances, the components that were more likely to commit are now less likely to be there, in proportion to their chance of surviving. Their relationship is otherwise kept.
+- Needed for: each alternative's total odds to be conserved (R14) and the partner undisturbed (R62).
+- Adds: that the bare opportunity does nothing beyond what its chances require, and changes nothing in the limit of no duration (R10).
+- Status: Working (Claude). Allen has not ruled.
+
+**R70. Dividing an opportunity changes nothing.** *(Physical; Allen's requirement)*
+- Says: one opportunity of a given length and two of half the length, one after the other, give the same predictions.
+- From: Allen, exchange 40.
+- Forces: a waiting law. The chance that a component has committed by time t is 1 − exp(−rate × t), with a rate that does not depend on how much of the pattern that component is (RESULTS 199).
+- Status: Working. Allen's requirement; not declared on trial.
+
+**R71. Allen's supposition: the chance is proportional to turning.** *(Physical; supposed for investigation)*
+- Allen, exchange 40: "Suppose each component of a pattern has a chance of commitment proportional to its turning rate per unit time, while an interaction is present." It makes definite his earlier maybe (G5): "Perhaps turning determines how frequently something can commit."
+- Passes the signalling test, given R69 (RESULTS 197, 201). The constant of proportion is open.
+- Does not by itself say which alternatives are committed to when components turn at the same rate (RESULTS 202).
+- Status: **Supposed by Allen for investigation**, exchange 40. Not declared on trial.
+
 ### F. Identified but not adopted
 
 **G9. Where nothing is present, nothing is singled out.**
@@ -718,6 +743,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - From: Allen, exchange 15: "Perhaps turning determines how frequently something can commit, without every turn being a commitment." A *perhaps*.
 - Where it stands: supported in a specific form (RESULTS 50). It is *unequal* turning among a pattern's components, not turning as such, that sets the odds of when a change can become actual. A pattern that only turns as a whole offers nothing to commit to. Not every turn is a commitment; most turning leads to none.
 - Status: **Allen's maybe, kept as a maybe.**
+- **Exchange 40:** made definite by Allen as R71 and tested (RESULTS 197–203).
 
 **G4. Turning is not equated with becoming.**
 - From: Allen, exchange 14: "I don't yet equate turning with becoming. Becoming is possibility becoming actual."

@@ -1,0 +1,33 @@
+1. A pattern with two turning rates (1 and 3), each component linked to a distant partner's alternative a or b.
+   While an interaction is present for time t, component k commits at rate g*w_k (g = 0.05).
+   Partner's odds of (a, b), not sorted, according to what an unsuccessful opportunity does to the pattern:
+   t = 0:   pattern left unchanged [0.5 0.5]     faster component made less likely [0.5 0.5]
+   t = 2:   pattern left unchanged [0.459 0.541]     faster component made less likely [0.5 0.5]
+   t = 6:   pattern left unchanged [0.4164 0.5836]     faster component made less likely [0.5 0.5]
+   (0.5, 0.5) is what the partner must find whatever is done at the object.)
+
+2. Which dependences of the chance on the pattern are open to signalling?
+   A distant partner can leave a two-state marker as (0 or 1), or as (alike or opposed), or as a tilted pair:
+   chance depends on                              average over the partner's two answers, for each reading     signal
+   odds that the marker is '0'                    [0.5 0.5 0.5]   none
+   odds of 'alike'                                [0.5 0.5 0.5]   none
+   average turning rate (rates 1, 3 on '0', '1')  [2. 2. 2.]   none
+   degree of record under a flip                  [1.     0.     0.6967]   YES
+   square of the odds of '0'                      [0.5    0.25   0.3714]   YES
+   how definite the marker is as 0-or-1           [1.     0.     0.6967]   YES
+
+3. One opportunity of length t against two of length t/2  (t = 4; rates g*w_k = 0.05 and 0.15)
+   chance that a component of rate w_k has committed:
+   proportional to time (g*w*t)     one interval [0.2 0.6]   two halves [0.19 0.51]   same: False
+   waiting law (1 - exp(-g*w*t))    one interval [0.18127 0.45119]   two halves [0.18127 0.45119]   same: True
+   relationship between the two components left in the unsorted description (1 = intact):
+   survivors re-weighted, relationship kept       1, 2, 8 intervals: 0.6703, 0.6703, 0.6703   component odds after 8: [0.5 0.5]
+   survivors re-weighted, relationship scrambled  1, 2, 8 intervals: 0.0000, 0.0000, 0.0000   component odds after 8: [0.5 0.5]
+   pattern left unchanged                         1, 2, 8 intervals: 0.6838, 0.6715, 0.6609   component odds after 8: [0.4058 0.5942]
+   expected for the first: exp(-(rate1 + rate2) t / 2) = 0.6703
+
+4. Turning rates at rest, m c^2 / hbar:
+   electron               7.763e+20 per second
+   proton                 1.425e+24 per second
+   dust grain 1e-15 kg    8.522e+35 per second
+   light: no turning along its route (R34), so no chance of its own under this supposition.

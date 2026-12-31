@@ -85,6 +85,7 @@
 - Reported experiments on linked pairs excluding quantum theory built on real numbers alone (proposal by Renou and others, 2021). *From memory; not checked.*
 - That composite things interfere with a wavelength set by their total mass, and that pairs of light quanta give fringes of half the spacing. *From memory; not checked.*
 - Proposals that the dependence of internal rates on height removes the interference of a composite thing's centre (Zych and others, 2011; Pikovski and others, 2015). *From memory; not checked.*
+- The rate used in spontaneous-localisation proposals, about one event per 10¹⁶ seconds per heavy particle (Ghirardi, Rimini, Weber). *From memory; not checked.*
 - S. Bose et al., "Spin entanglement witness for quantum gravity," *Phys. Rev. Lett.* 119, 240401 (2017); C. Marletto, V. Vedral, "Gravitationally induced entanglement between two massive particles is sufficient evidence of quantum effects in gravity," *Phys. Rev. Lett.* 119, 240402 (2017). — Proposals to probe gravity with two masses each in a superposition of two locations, looking for entanglement produced by gravity alone. Proposed, not performed. Used in RESULTS 89 and OPEN_QUESTIONS Q55.
 - The form of a plane wave travelling at the limit speed, for both kinds of wave, and that its effect on a cloud's volume scales with the square of the Doppler factor. *From memory;* checked numerically in two_waves.py.
 - That gravitational waves carry energy (orbital decay of binary pulsars; direct detection). *From memory.*

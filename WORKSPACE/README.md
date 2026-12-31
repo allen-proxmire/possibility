@@ -40,6 +40,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/34-binding.md](notes/34-binding.md) | What binding means; bound pairs become related; related pairs need not be bound; what distinguishes holding. Results 175–181. |
 | [notes/35-valley-and-location.md](notes/35-valley-and-location.md) | An energy valley is not enough for binding; stretching against spreading; whether a bound thing can locate itself. Results 182–189. |
 | [notes/36-chance-and-signalling.md](notes/36-chance-and-signalling.md) | The carrier-by-carrier chance candidate tested with a linked marker; which versions signal; two kinds of opportunity. Results 190–196. |
+| [notes/37-opportunity-and-turning.md](notes/37-opportunity-and-turning.md) | What an unsuccessful opportunity does; which dependences on the pattern are allowed; the waiting law; the turning supposition. Results 197–204. |
+| [checks/opportunity_and_turning.py](checks/opportunity_and_turning.py) | Results 197–200. Needs numpy. Output in opportunity_and_turning_output.txt. |
 | [checks/chance_and_signalling.py](checks/chance_and_signalling.py) | Results 190–194. Needs numpy. Output in chance_and_signalling_output.txt. |
 | [checks/valley_and_location.py](checks/valley_and_location.py) | Results 182, 185, 187. Needs numpy. Output in valley_and_location_output.txt. |
 | [checks/binding.py](checks/binding.py) | Results 176–180. Needs numpy. Output in binding_output.txt. |
