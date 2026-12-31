@@ -1,0 +1,26 @@
+1. The shape-factor rule of exchange 28, along-the-field test at several gaps (plate 1 x 1)
+   gap    pull along / energy   cloud 0.6c / rest   0.9c / rest    (want -1, 1, 1)
+   0.05         -0.9753             1.0139         1.1053
+   0.1          -1.0000             1.0000         1.0000
+   0.2          -1.1905             0.8929         0.1880
+   0.4          -1.8276             0.5345        -2.5281
+
+2. A nonlinear way of combining contributions along a line:  a (+) b = cube root of (a^3 + b^3)
+   grouping:     (a+b)+c = 1.781183   a+(b+c) = 1.781183
+   order:        a+b = -1.867786   b+a = -1.867786
+   cancellation: a+(-a) = 0.000000
+   scale:        (ka)+(kb) = -6.910807   k(a+b) = -6.910807
+   N equal charges at one place, each contributing 1 to the push on a small test charge:
+      N = 1   cube rule 1.0000    plain adding 1
+      N = 2   cube rule 1.2599    plain adding 2
+      N = 8   cube rule 2.0000    plain adding 8
+      N = 27  cube rule 3.0000    plain adding 27
+
+3. Directions. Two equal contributions at angle t either side of a line: resultant = 2 x size x g(t).
+   Grouping requires g(s+t) + g(s-t) = 2 g(s) g(t). Candidates:
+   cos t                  equation error 2.2e-16   exact opposites cancel: yes   cancels before opposite: never
+   cos 3t                 equation error 1.1e-15   exact opposites cancel: yes   cancels before opposite: at 0.5341 rad
+   cos 5t                 equation error 4.4e-16   exact opposites cancel: yes   cancels before opposite: at 0.3142 rad
+   cosh t                 equation error 8.9e-16   exact opposites cancel: no    cancels before opposite: never
+   1 (ignore direction)   equation error 0.0e+00   exact opposites cancel: no    cancels before opposite: never
+   1 - 2t/pi              equation error 8.3e-01   exact opposites cancel: yes   cancels before opposite: never

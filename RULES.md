@@ -549,7 +549,21 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
   - **R55b, through the gap:** each additional thickness of gap contributes the same energy as the one before.
   - R55b is the same statement as agreement along the field at every gap (RESULTS 117). R55a is the one that carries the dependence on charge (RESULTS 118).
   - Neither follows from geometry. Both follow from G11 if that is granted (RESULTS 120).
-- Status: Working (Claude), as two separate assumptions. Not on trial. Allen judges it more than geometry.
+- Status: **R55a on trial (Allen)**, exchange 29, "in the ideal uniform limit." R55b is not separate: it is the along-the-field agreement. The assumption that the local pattern is unchanged by extension is recorded separately as R56.
+
+**R56. Extending the arrangement leaves the existing local pattern unchanged.** *(Physical)*
+- Says: add more identical arrangement beside what is there, or widen the gap, and the pattern at a place already in it stays as it was.
+- From: recorded separately at Allen's direction, exchange 29. It was hidden inside "every layer alike."
+- Not required by the earlier principles (RESULTS 119). True for contributions that add and thin as the inverse square, in three directions of space (RESULTS 120); false for other thinning.
+- Status: Working. Recorded as an assumption. Not on trial.
+
+**R57. What a contribution is, and that contributions act independently.** *(Physical)*
+- **Definition:** the contribution of a source at a place is the push, per unit of charge, on a small test charge held still there, when that source alone is present. The test is small enough not to disturb the source.
+- **Independence:** the push a source gives the test is not altered by the presence of other sources.
+- From: Claude, exchange 29, when Allen asked for an independent physical meaning and for what excludes a nonlinear rule.
+- With local conservation of momentum (R48), independence is what makes contributions add plainly (RESULTS 125). Without it they need not.
+- Same form as R6 (routes are independent). Assumed separately here. Known to fail slightly for electric fields at extreme strength, and to fail for gravity. *From memory.*
+- Status: Working (Claude). Allen has not ruled.
 
 ### F. Identified but not adopted
 
@@ -571,7 +585,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - In established physics this is the balance of momentum between the two. The picture has no rule about momentum yet. Taken for granted if used.
 
 **G11. Contributions add at a place; energy belongs to places.**
-- From: Claude, exchange 28. A candidate, not adopted. Offered as what lies under R55a and R55b.
+- From: Claude, exchange 28. A candidate. **Being pursued at Allen's direction (exchange 29).** Offered as what lies under R55a and R56.
 - Says, in three parts:
   1. each bit of charge makes a contribution to the pattern at every place, thinning with distance as no-scale requires (inverse square, RESULTS 114);
   2. at one place, contributions from different bits of charge **add**, with direction;

@@ -906,3 +906,41 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Breaking (result 122).** G11 is electromagnetism's structure restated. Adding of contributions is assumed, not justified.
 
 **Asked of Allen:** whether to take R55a on trial as it stands or pursue G11 beneath it.
+
+---
+
+## 29. Grouping for charges
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes to side-by-side addition on trial, in the ideal uniform limit. Record separately the assumption that extending the arrangement leaves the existing local pattern unchanged.
+>
+> Yes to pursuing contributions adding at a place, with energy belonging to places.
+>
+> First, recheck the shape-factor example. Can it really pass the along-field test at every gap while failing thickness addition?
+>
+> Then investigate grouping for charges.
+>
+> Define independently what a local field contribution means physically. Find a nonlinear combination rule that respects grouping, order, cancellation and changes of scale. What, if anything, in CO excludes it?
+>
+> Also consider contributions arriving from different directions. Can ordinary vector addition follow without assuming it?
+>
+> Finally, compare the necessary assumptions with those behind adding routes. Which are genuinely shared?
+>
+> Keep tension in empty space on hold.
+
+**Decisions recorded:** R55a on trial in the ideal uniform limit. R56 recorded separately. G11 being pursued. Tension in empty space on hold.
+
+**Claude**
+
+- **Shape factor (result 123).** No. It passes the along test at one gap only (−0.975, −1.000, −1.190, −1.828 at four gaps). Passing at every gap is thickness addition.
+- **Definition (R57).** A source's contribution at a place: the push per unit charge on a small test charge held still there, with that source alone present.
+- **A nonlinear rule (result 124).** Cube root of the sum of cubes. It respects grouping, order, cancellation and scale.
+- **What excludes it (result 125).** Eight equal charges at one place would push twice as hard as one, not eight times. Excluded by local conservation of momentum together with independence of sources. Independence is assumed.
+- **Directions (result 126).** Vector addition follows from grouping, plain adding along a line, no direction singled out, smoothness, and cancellation only for exact opposites. Without the last, a rule survives in which contributions 60° apart cancel.
+- **Shared with routes (result 127).** Genuinely shared: the grouping theorem and smoothness. The rest is parallel in form and separately assumed, or reached differently.
+- **Breaking (result 128).** Gravity's contributions do not add plainly, so this cannot be a general principle. Extreme electric fields fail slightly.
+
+**Asked of Allen:** R57 on trial; whether R56 should go on trial.
