@@ -1957,3 +1957,33 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **First test (result 320):** places between two events and the longest succession between them depend only on the budget's quantity. Agreement, not derivation: the places were scattered into a space and time taken for granted.
 
 **Asked of Allen:** whether to take order on trial, alone or with number.
+
+---
+
+## 58. Alternatives, and what is counted
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Put order on trial as reachability, subject to compatibility of successive passages. Keep arrival odds separate because routes can cancel.
+>
+> Keep number as a candidate.
+>
+> GPT challenges the claim that exact conservation requires finitely many carriers. Infinite alternatives can conserve exactly. However, assigning normalized odds to future destinations using an empty Lorentz-invariant scattered web alone has a preferred-direction problem.
+>
+> Before pursuing another mathematical construction, answer two questions.
+>
+> Are intermediate places mutually exclusive possible outcomes at all? Why must their individual odds total one if nothing commits along the way?
+>
+> When we count places to obtain spacetime volume or elapsed time, are we counting possible events or actual commitments? What would each reading imply for CO's supposition that time comes from becoming?
+
+**Decisions recorded:** order on trial as R82, with compatibility and with odds kept separate. Number (G22) stays a candidate.
+
+**Claude**
+
+- **GPT's challenge accepted (result 321).** "Finitely many" withdrawn. The pull is between normalised odds and an empty web with no direction of its own.
+- **Intermediate places (results 322–323).** No. They are places routes go by way of, and contributions through them are added. Odds must total one only over a complete set of mutually exclusive alternatives, because "one" says exactly one thing would become actual if a commitment were made. Chain check: totals of 4, 16, 64 over places along the way. In a scattered web 63–81% of direct relationships jump over a set of mutually unreachable places, so no set of places is complete. My layer-by-layer requirement need not hold.
+- **What is counted (results 325–327).** Two readings tabulated. The budget acts on patterns that commit nowhere along their routes, so the count is not of a pattern's own commitments. A count of all commitments needs facts at one density everywhere, empty space included. A count of possible events gives amounts before becoming and narrows the supposition that time comes from becoming to direction and the present. A third reading offered as a maybe: the count is capacity for commitment.
+
+**Asked of Allen:** which reading to carry forward; whether completeness comes from the web or the responder.

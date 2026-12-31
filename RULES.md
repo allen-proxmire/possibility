@@ -761,6 +761,15 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - From: Claude, exchange 56, at Allen's direction to identify any additional rules.
 - Status: Working. Identified for one test. Not on trial.
 
+**R82. Order, as reachability.** *(On trial, exchange 58; Allen's wording of the conditions)*
+- If possibility can pass from A to B and from B to C, then C is reachable from A, **provided the two passages are compatible**: what arrives at B by the first is something the second can carry on. And nothing is reachable from its own future.
+- **Reachable is not the same as arriving with any odds.** Allen: "Keep arrival odds separate because routes can cancel." Several routes may reach a place and their contributions sum to nothing.
+- Origin: proposed by Claude as G21 (exchange 57); put on trial by Allen with these two conditions.
+- Why introduced: to study what can influence what without specifying a web of passage.
+- What else it explains: nothing yet beyond its job.
+- Replaceable? Might follow from what a link is (R74). Open (Q125).
+- Status: **On trial.**
+
 ### F. Identified but not adopted
 
 **G9. Where nothing is present, nothing is singled out.**
@@ -865,13 +874,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Exchange 56 (RESULTS 309–313):** tested with instruments actually built in the web. The clock, measured, runs the same in every state of motion. With a mirror, the direct round trip is the same in both directions. But the echo from the web itself, registered at the observer's own place, is four times stronger one way than the other at factor 2. The conflict with R80 stands. Persistent thread identity kept open (Allen).
 - **Exchange 57: paused at Allen's direction.** "Keep it as a candidate and preserve both its successes and failures." Successes: exact conservation through any number of layers with nothing accumulating; a clock built from the web alone; arrival directions serving as the extra alternatives. Failures: a detectable rest (RESULTS 303, 310–312), conditional on instruments that were added (R81). What survives without the construction is in RESULTS 315–318.
 
-**G21. Possible passage has an order.** *(Proposed in exchange 57; awaiting Allen)*
-- If possibility can pass from A to B and from B to C, it can pass from A to C. And never back to where it began.
-- The second half is already held: no fact depends on its own future (R79, RESULTS 276–279). The first half is the addition.
-- Says nothing about how possibility passes, with what weight, or through how many neighbours. So it commits to no web.
-- What it would explain beyond its job: which places can influence which (the light lines) without a geometry put in.
-- Replaceable? It might follow from what a link is (R74): a succession of direct influences is an influence.
-- Status: **candidate.**
+**G21.** *(Moved: on trial as R82, exchange 58.)*
 
 **G22. Amount is number.** *(Proposed in exchange 57; awaiting Allen; borrowed)*
 - How much space and time lie between two events is how many places possibility could pass through between them.
@@ -879,7 +882,8 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why this one: number of places in a region is the only count found so far that every observer agrees on (RESULT 316).
 - What it would explain beyond its job: it bears directly on the count that is on hold (why gravity answers to volume). Not pursued; the count stays on hold.
 - What it costs: places counted this way have no finite set of neighbours and unequal numbers of ways in and out, so exact conservation is unprovided (RESULTS 290–297).
-- Status: **candidate.** With G21 it is the smallest addition I can identify that lets space be studied without a web.
+- **Exchange 58:** two readings distinguished (RESULTS 325–327): the places counted are possible events, or they are actual commitments. They imply different things for time coming from becoming. Not chosen.
+- Status: **candidate** (Allen, exchange 58: "Keep number as a candidate.").
 
 
 **G6. The time quality and the space quality are equal in size.**

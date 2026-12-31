@@ -60,6 +60,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [checks/web_instruments.py](checks/web_instruments.py) | Results 309–311. Needs numpy. Output in web_instruments_output.txt. |
 | [notes/54-stepping-back.md](notes/54-stepping-back.md) | What belongs to CO and what to the thread model; the general lesson; order and number as the smallest addition. Results 315–320. |
 | [checks/order_and_number.py](checks/order_and_number.py) | Result 320. Needs numpy. Output in order_and_number_output.txt. |
+| [notes/55-alternatives-and-counting.md](notes/55-alternatives-and-counting.md) | Intermediate places are not exclusive outcomes; what a complete set of alternatives is; possible events against actual commitments. Results 321–328. |
+| [checks/exclusive_alternatives.py](checks/exclusive_alternatives.py) | Results 322, 323. Needs numpy. Output in exclusive_alternatives_output.txt. |
 | [checks/thread_web_motion.py](checks/thread_web_motion.py) | Results 303, 304. Needs numpy. Output in thread_web_motion_output.txt. |
 | [checks/arrival_channels.py](checks/arrival_channels.py) | Results 296–300. Needs numpy. Output in arrival_channels_output.txt. |
 | [checks/all_destinations.py](checks/all_destinations.py) | Results 290, 291, 293, 294. Needs numpy. Output in all_destinations_output.txt. |

@@ -1,0 +1,13 @@
+1. Chain of 41 places, pattern released at the middle, nothing committing.
+   total of odds over all places at time 1.0, 2.0, 3.0: [1.0, 1.0, 1.0]
+   total of odds over every (place, time) pair with   4 times between 0 and 3:    4.0
+   total of odds over every (place, time) pair with  16 times between 0 and 3:   16.0
+   total of odds over every (place, time) pair with  64 times between 0 and 3:   64.0
+   total of odds of being at the middle place, over 64 times: 14.41
+
+2. Scattered places. 'Before' = places earlier than a dividing moment in one reckoning; the set S = the last of them
+   (those from which no other 'before' place can be reached). No member of S can reach another.
+   density   places   in S    direct relationships before->after    through S    jumping over S    share jumping
+       100      300     14                          199               73             126             0.63
+       267      800     22                          569              136             433             0.76
+       533     1600     30                         1068              203             865             0.81
