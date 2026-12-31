@@ -1,0 +1,37 @@
+Version 1: chance has the form of odds (no signalling), total rate = g x the pattern's average turning rate.
+   forced: outcome 'place 1' responds to 0.31583 x (place 1) -0.01583 x (place 2)
+   pattern                  rate of 'found at 1'   'found at 2'    total     g x turning rate
+   agreeing (rate 9)            0.045000       0.045000   0.090000     0.090000
+   opposing (rate 11)           0.055000       0.055000   0.110000     0.110000
+   wholly at place 1            0.099749       0.000251   0.100000     0.100000
+   wholly at place 2            0.000251       0.099749   0.100000     0.100000
+   A thing wholly at place 2 is found at place 1 at rate 2.51e-04 (g D^2 / (16 wbar) = 2.50e-04).
+
+Version 2: never find the thing at an empty place. Then each outcome's rate must be a fixed number x the odds of that place.
+   agreeing (rate 9)            0.050000       0.050000   0.100000
+   opposing (rate 11)           0.050000       0.050000   0.100000
+   wholly at place 1            0.100000       0.000000   0.100000
+   wholly at place 2            0.000000       0.100000   0.100000
+   Agreeing and opposing now commit equally often.
+
+Version 3: rate = g x the pattern's own turning rate; which place by the pattern's location odds (not of the odds form).
+   individual outcomes: agreeing -> place 1 or 2 at 0.045 each; opposing at 0.055 each; never an empty place.
+   A distant partner leaves the thing as (agreeing or opposing), or as (at 1 or at 2); same unsorted odds either way.
+   Odds of then finding 'agreeing', not sorted: 0.5050 against 0.5000   -> signal +0.0050 (= g D dt / 4 = 0.0050)
+
+Energy cost of settling location (units of the rate difference D between opposing and agreeing):
+   agreeing, the lowest   found at place 1: energy changes by +0.50 D
+   agreeing, the lowest   found at place 2: energy changes by +0.50 D
+   opposing               found at place 1: energy changes by -0.50 D
+   opposing               found at place 2: energy changes by -0.50 D
+   In open space: a thing placed to within a spread s gains at least hbar^2 / (8 m s^2):
+   electron  placed to 1e-07 m: 9.52e-07 eV
+   electron  placed to 1e-09 m: 9.52e-03 eV
+   proton    placed to 1e-07 m: 5.19e-10 eV
+   proton    placed to 1e-09 m: 5.19e-06 eV
+
+Whose turning? Rate operator proposed, and whether it is compatible with 'place j' outcomes that never pick an empty place:
+   the pattern's own turning (H)                                                NOT compatible;  agreeing/opposing rates 0.09 / 0.11
+   the thing's turning at rest only (its mass, same for every pattern)          compatible;  agreeing/opposing rates 1e+04 / 1e+04
+   the responder's turning (a fixed number as far as the thing is concerned)    compatible;  agreeing/opposing rates 0.37 / 0.37
+   the interaction's own energy, different at the two places (k1, k2)           compatible;  agreeing/opposing rates 0.35 / 0.35

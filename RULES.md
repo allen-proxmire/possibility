@@ -673,13 +673,16 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Says: one opportunity of a given length and two of half the length, one after the other, give the same predictions.
 - From: Allen, exchange 40.
 - Forces: a waiting law. The chance that a component has committed by time t is 1 − exp(−rate × t), with a rate that does not depend on how much of the pattern that component is (RESULTS 199).
-- Status: Working. Allen's requirement; not declared on trial.
+- Status: **On trial (Allen)**, exchange 41.
 
 **R71. Allen's supposition: the chance is proportional to turning.** *(Physical; supposed for investigation)*
 - Allen, exchange 40: "Suppose each component of a pattern has a chance of commitment proportional to its turning rate per unit time, while an interaction is present." It makes definite his earlier maybe (G5): "Perhaps turning determines how frequently something can commit."
 - Passes the signalling test, given R69 (RESULTS 197, 201). The constant of proportion is open.
 - Does not by itself say which alternatives are committed to when components turn at the same rate (RESULTS 202).
-- Status: **Supposed by Allen for investigation**, exchange 40. Not declared on trial.
+- **Where it breaks (exchange 41, RESULTS 205–209).** When the alternatives being settled do not each have a turning rate of their own (two connected places), a pattern's own turning rate cannot set how often it commits. Either a distant partner can signal, or a thing is sometimes found at a place where it had no odds of being, or the faster pattern commits no more often than the slower. No rule has been added to rescue it, at Allen's direction.
+- **What survives of it:** turning that is the same for every pattern of the thing (its turning at rest, its mass) can set the rate. So can the responder's turning, or the interaction's own energy at each alternative. Differences in turning between patterns cannot.
+- **Lost:** the consequence "moving things get fewer chances per second" (RESULTS 201), for commitments to a place.
+- Status: **A candidate (Allen)**, exchange 41: "Keep turning as a candidate." Broken as first stated; narrowed as above.
 
 ### F. Identified but not adopted
 

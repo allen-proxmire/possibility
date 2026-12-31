@@ -1376,3 +1376,39 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Additions (result 203)** listed. **Breaking (result 204):** energy conserved on average, not run by run.
 
 **Asked of Allen:** R71 and R70 on trial; whether the interaction supplies the alternatives.
+
+---
+
+## 41. Two connected places
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Take divisibility on trial. Keep turning as a candidate.
+>
+> Before investigating where the energy comes from, test whether turning and the interaction can independently determine the rate and the alternatives.
+>
+> Take two connected places. The agreeing and opposing patterns have identical location odds but different turning rates. Let an interaction settle location.
+>
+> Can the faster pattern commit more frequently without permitting signalling or occasionally selecting an empty place?
+>
+> Check the individual outcomes as well as the total commitment rate.
+>
+> Then start with the lowest-energy pattern and calculate the energy cost of settling its location.
+>
+> Finally, whose turning should count? The pattern being settled, the responder, or something belonging to their interaction?
+>
+> Don't rescue the turning supposition by adding another rule yet. Find exactly where it breaks
+
+**Decisions recorded:** R70 (divisibility) on trial. R71 (turning) kept as a candidate. No rescue rule to be added.
+
+**Claude**
+
+- **Can the faster commit more often? (result 206).** No. Three versions: with the chance in the form of odds and the total rate proportional to turning, totals and individual outcomes for the spread patterns come out right, but a thing wholly at one place is found at the other at a small rate (0.00025 against 0.0997). Forbidding that makes the two patterns commit equally often. Letting the rate be the pattern's own turning with the place chosen by location odds lets a distant partner signal (0.5050 against 0.5000).
+- **Where it breaks (result 207).** A place has no turning rate of its own. The rate belongs to the pattern, the outcome to the place. Turning and the interaction can independently fix rate and alternatives only when each alternative has a definite rate.
+- **Energy cost (result 208).** For the lowest pattern, settling location raises the energy by half the difference of the two rates, every time, whichever place. In open space a proton placed to 10⁻⁷ m gains 5 × 10⁻¹⁰ eV.
+- **Whose turning (result 209).** The pattern's own differences: incompatible. The thing's mass: compatible. The responder's: compatible. The interaction's own energy at each place: compatible, attached to the outcomes by construction, and a possible source of the energy.
+- **Withdrawn:** "moving things get fewer chances," for commitments to a place.
+
+**Asked of Allen:** which of the three compatible candidates to pursue; whether to investigate the energy.
