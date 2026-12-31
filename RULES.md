@@ -715,14 +715,21 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - "At rest" is fixed without reference to absolute motion: at rest relative to a free pattern travelling alongside.
 - Gives: no interaction can reveal absolute motion through any rate of turning of any arrangement (RESULTS 256–257).
 - **Exchange 49 (RESULTS 261–264):** by itself this does not fix every observable: two arrangements can have identical rates of turning and opposite passage. With the further condition that each alternative's energy can be adjusted separately (supplied by R8 and R22), a continuous change of motion cannot alter passage odds. It says nothing about the frequency of commitment (RESULTS 265).
-- Status: **On trial (Allen)**, exchange 49, "with interaction energy included."
+- **Exactness (Allen, exchange 51):** "Take the budget as exact on trial. If exactness produces a contradiction, we'll have learned something." Consequences so far: the web of relationships can have no grain that stays put (RESULTS 275); a place then has no finite set of nearest neighbours (RESULTS 281).
+- Status: **On trial (Allen)**, exchange 49, "with interaction energy included"; **as exact**, exchange 51.
 
 **R76. Alternatives can be closed off, leaving the survivors as they were.** *(Physical; conditionally derived)*
 - Says: some of an arrangement's alternatives can be closed off so that the remaining ones keep their own turning contributions and their relationships to one another unchanged. The result is an arrangement in its own right.
 - From: the condition of the shorter proof Allen reported from GPT, exchange 50. It replaces "every alternative's energy can be adjusted separately."
 - Follows from things on trial, in the limit (RESULTS 269): repeated ideal commitments to "among the survivors or not," each of which leaves the survivors as they are (R64 with R61, R62, R65), confine the pattern to the survivors and leave their evolution unchanged. Also approached by a wall: a very large energy on the closed alternatives.
 - Kin to what an ideal commitment preserves (RESULTS 159, 171): there the survivors' pattern is kept; here the survivors' arrangement is kept. The first, repeated, gives the second.
-- Status: Working (Claude), as a conditional result. Allen has not ruled.
+- Status: **Accepted as a conditional result (Allen)**, exchange 51. It rests on R77.
+
+**R77. Sufficiently frequent ideal commitments are available.** *(Physical; an assumption of availability)*
+- Says: an ideal commitment to "among these alternatives or not" can be repeated as often as needed, so that the limit used in RESULTS 269 can be taken.
+- From: recorded at Allen's direction, exchange 51. It was used and not stated in deriving R76.
+- Sits uneasily with the commitment question: how often commitments can occur is exactly what is unsettled (R27b, G19a). If there is a greatest frequency, closing off is approximate.
+- Status: Working. Recorded as an assumption.
 
 ### F. Identified but not adopted
 

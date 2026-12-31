@@ -51,6 +51,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/45-budget-for-composites.md](notes/45-budget-for-composites.md) | Whether an interaction can reveal absolute motion when composites obey the budget; not assuming the composite's rest energy. Results 255–260. |
 | [notes/46-passage-motion-and-commitment.md](notes/46-passage-motion-and-commitment.md) | Identical turning rates with opposite passage; the conditional proof and its condition; whether commitment frequency could reveal absolute motion. Results 261–267. |
 | [notes/47-closing-off-and-rest.md](notes/47-closing-off-and-rest.md) | The shorter proof by closing off; its kinship with what commitment preserves; three constructions of a preferred state of motion from relationships. Results 268–275. |
+| [notes/48-distant-links.md](notes/48-distant-links.md) | A hidden order of becoming against a detectable preferred motion; the loop two distant links make; what it requires; neighbours in a web with no preferred rest. Results 276–282. |
+| [checks/distant_links.py](checks/distant_links.py) | Results 277, 281. Needs numpy. Output in distant_links_output.txt. |
 | [checks/closing_off_and_rest.py](checks/closing_off_and_rest.py) | Results 268, 269, 272. Needs numpy. Output in closing_off_and_rest_output.txt. |
 | [checks/passage_and_motion.py](checks/passage_and_motion.py) | Results 261–263, 265. Needs numpy. Output in passage_and_motion_output.txt. |
 | [checks/budget_for_composites.py](checks/budget_for_composites.py) | Results 256, 259. Needs numpy. Output in budget_for_composites_output.txt. |

@@ -1717,3 +1717,39 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Summary (result 275).** A preferred state of motion can arise from relationships. If the budget is exact, the web has no grain that stays put.
 
 **Asked of Allen:** R76; whether the budget's exactness is held.
+
+---
+
+## 51. Distant links
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Accept closing off as a conditional result. Record the assumption that sufficiently frequent ideal commitments are available.
+>
+> Take the budget as exact on trial. If exactness produces a contradiction, we'll have learned something.
+>
+> Yes, pursue distant links now.
+>
+> First, distinguish a detectable preferred state of motion from an underlying order of becoming that produces no detectable preference.
+>
+> Then ask whether two things that are distant by every other relationship can share a direct link without allowing a fact to depend on its own future.
+>
+> Don't assume that every link can be reproduced at will in every state of motion. Establish whether the contradiction requires that assumption.
+>
+> Keep the random scattering result in mind, particularly its difficulty with finite numbers of neighbours
+
+**Decisions recorded:** R76 accepted as a conditional result. R77 recorded: sufficiently frequent ideal commitments are available. The budget on trial as exact.
+
+**Claude**
+
+- **The distinction (result 276).** A detectable preferred motion shows in some odds. An underlying order of becoming need not: with joint odds independent of order (R61) it is hidden, neither required nor forbidden.
+- **The loop (result 277).** Two pairs with direct links, each acting at once in its own terms, one pair moving at v along the line: A's message returns before it is sent, by v × L. For fast but not instant links the loop closes above a threshold speed.
+- **What it requires (result 278).** Not every link in every state of motion. Two links in relative motion, each acting in its own pair's terms, suitably placed to hand on.
+- **Ways out (result 279).** No distant links. Or all distant links share one "at once," which is then detectable; R75 as worded does not forbid that, a stronger symmetry would. Or distant links that never happen to form a loop.
+- **One nearness (result 280).** Conditionally derived: one limiting reach for all influence.
+- **Random scattering (result 281).** With an exact budget, places within a small interval of a given place grow without limit as more is examined (1.15, 1.85, 2.20, 2.42). No finite set of nearest neighbours. A tension between exactness and "passes only between neighbours."
+- **Breaking (result 282).** The contradiction needs at least one fact in the loop.
+
+**Asked of Allen:** which way out; what to give up in result 281.

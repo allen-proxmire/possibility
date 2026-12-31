@@ -1,0 +1,29 @@
+1. Two links, each acting 'at once' for its own pair. Pair 1 (A, B) at rest, a distance L apart.
+   Pair 2 (C, D) moves at speed v along the line from A to B. C meets B as B receives; D is where A is when D receives.
+   A sends at time 0. Reckoned by A and B's clocks:
+      L        v      B receives   C hands on   D receives (at A's place)   A gets its own message back
+        1.0    0.100      0.000        0.000              -0.1000 before sending, by 0.1
+        1.0    0.500      0.000        0.000              -0.5000 before sending, by 0.5
+        1.0    0.900      0.000        0.000              -0.9000 before sending, by 0.9
+       10.0    0.500      0.000        0.000              -5.0000 before sending, by 5
+   1000000.0    0.001      0.000        0.000           -1000.0000 before sending, by 1000
+   With one link only, or with both pairs at rest together (v = 0): D receives at time 0. Nothing precedes its cause.
+
+2. A link that is fast but not at once (speed w, the same for each pair in its own terms). Loop possible when v > 2w/(1 + w^2):
+      w =     2.0  v = 0.05   needs v > 0.8000:  A hears back at +0.9615  
+      w =     2.0  v = 0.20   needs v > 0.8000:  A hears back at +0.8333  
+      w =     2.0  v = 0.60   needs v > 0.8000:  A hears back at +0.3571  
+      w =    10.0  v = 0.05   needs v > 0.1980:  A hears back at +0.1503  
+      w =    10.0  v = 0.20   needs v > 0.1980:  A hears back at -0.0020  (before sending)
+      w =    10.0  v = 0.60   needs v > 0.1980:  A hears back at -0.4319  (before sending)
+      w =  1000.0  v = 0.05   needs v > 0.0020:  A hears back at -0.0480  (before sending)
+      w =  1000.0  v = 0.20   needs v > 0.0020:  A hears back at -0.1980  (before sending)
+      w =  1000.0  v = 0.60   needs v > 0.0020:  A hears back at -0.5984  (before sending)
+
+3. Neighbours in a web with no preferred rest: places scattered at random, one per unit of space-time on average (1 space dimension).
+   'Near' cannot mean near in some chosen frame. Take it as: later, and separated by less than a small interval (time^2 - distance^2 < 0.25).
+   region examined out to distance X     number of such near places found     expected (area of the strip)
+           10                           1.15                           1.05
+          100                           1.85                           1.62
+         1000                           2.20                           2.20
+        10000                           2.42                           2.77

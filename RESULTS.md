@@ -2608,3 +2608,72 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 - **Break: construction 2 smuggles in a stage?** "The state in which their momenta balance" uses momentum, hence the budget and some reckoning of time. Within the picture that is relational reckoning by clocks and light (R39). Time is taken for granted.
 - **Break: is rest relative to the totality really harmless?** If the chance of commitment depended on motion relative to the totality (through how often responders are met), that is still relative motion and still within the rules.
 - Verdict: constructed three ways. One is harmless, one is excluded by rules on trial, one is allowed only as an approximation to the budget.
+
+**276. A detectable preferred state of motion, and an underlying order of becoming.** *(Distinction)*
+- **A detectable preferred state of motion:** some observation comes out differently according to how fast one is going, with nothing else to be going relative to. On trial against it for reversible processes: the exact budget for every pattern (R75, results 263, 268).
+- **An underlying order of becoming with no detectable preference:** facts come to be in some one order, but every odds is the same whichever of two separated commitments is counted first (R61). Nothing observable depends on the order. Such an order is neither required nor forbidden by anything on trial. Allen: "There needn't be a physically meaningful first commitment." Needn't be; nothing shows there isn't.
+- The two are different claims. The second can hold without the first. It stays hidden only as long as nothing exposes it.
+
+**277. Two distant links can make a fact depend on its own future.** *(Calculation)*
+- Suppose two things, distant by every other relationship, share a direct link (R74): what is done to one alters the other's possibilities at once, "at once" being reckoned by the pair itself.
+- Two such pairs. A and B at rest, L apart. C and D moving together at speed v along the line from A to B. A sends at time 0; B receives at once; B hands to C as they pass; C sends to D at once *for C and D*; D is beside A when it receives.
+
+| L | v | D receives, by A's clock |
+|---|---|---|
+| 1 | 0.1 | −0.1 |
+| 1 | 0.5 | −0.5 |
+| 1 | 0.9 | −0.9 |
+| 10 | 0.5 | −5 |
+| 1,000,000 | 0.001 | −1,000 |
+
+- A's message is back with A before A sends it, by v × L. A could then decide not to send. A fact would depend on its own future, against R26.
+- The same with links that are fast and not at once, speed w each in its own pair's terms: the loop closes when v exceeds 2w ÷ (1 + w²). For w = 10, v above 0.198; for w = 1,000, v above 0.002. Any influence faster than the limit will do, with a large enough relative speed.
+- With one link, or with both pairs at rest together, D receives at time 0 and nothing precedes its cause.
+- Standard physics by this route.
+
+**278. Exactly what the contradiction requires.** *(Deduction)*
+- Not that every link can be reproduced at will in every state of motion. It requires:
+  1. **two** distant links (or one usable twice) whose "at once" differ: two pairs in relative motion along the line joining them;
+  2. each link's "at once" being its own pair's, not a common one;
+  3. the pairs so placed that one member of each meets a member of the other at each end, so that the message can be handed on by ordinary passage;
+  4. a relative speed above the threshold, which is zero for links that act at once.
+- So the assumption Allen warned against is stronger than needed. Two suitably moving and suitably placed links suffice. Conversely, if such a pair of links never occurs, there is no contradiction.
+
+**279. The ways out, and what each costs.** *(Deduction)*
+- **(i) No distant links.** A direct link joins only things that some passage, at up to the limit, could also join. Cost: none of the rules on trial. Gain: one nearness for every kind of link (result 280).
+- **(ii) Distant links, all with one common "at once."** No loop: every message goes forward in that common order. Cost: the common order is then **detectable.** Anyone can use a link to learn which distant events are "at once," and so their own motion relative to it. That is a detectable preferred state of motion. The underlying order of result 276 would no longer be hidden.
+  - Would the exact budget forbid this? As worded (R75), it concerns rates of turning. A turning-only link between steady alternatives has the same rates whatever its "at once" is. So R75's wording does not catch it. The stronger statement, that no experiment whatever distinguishes states of motion, would. That stronger statement is not on trial.
+  - The common order could be that of the totality of patterns (result 273). Then it is relative, not absolute, and nothing is contradicted. It would still be a second nearness.
+- **(iii) Distant links that happen never to form a loop.** Few of them, or all moving alike, or never suitably placed. Cost: an unexplained restriction on what can exist. This is the case Allen asked not to rule out by assumption. It is not ruled out.
+
+**280. One nearness for all links, conditionally derived.** *(Deduction)*
+- Given: a fact does not depend on its own future (R26); each link acts in its own pair's terms, with no common order showing (the stronger reading of exactness); and at least two links in suitable relative motion can occur.
+- Then no direct link joins things that passage at up to the limit could not join. Every kind of link, for stepping, for energy, for turning alone, respects one limit.
+- This is the universal geometry Allen asked to have derived if possible, in the form: **one limiting reach for all influence.** It is conditional on the three things above. The second is not on trial, and the third is the assumption result 278 isolates.
+- It does not give the shape or dimension of space. Only that there is one cone of reach for everything.
+
+**281. Random scattering, and the trouble with finitely many neighbours.** *(Calculation + Deduction; partly from memory)*
+- If the budget is exact, the web has no grain that stays put (result 275). A regular array of places is out. Places scattered at random single out no state of rest. *From memory.*
+- But then "the nearest places" cannot mean those within a small distance, since distance in whose reckoning? The only reckoning all states of motion share is the interval: time² − distance². Places a small interval away include ones arbitrarily far off in any one reckoning, close to the lines along which light travels.
+- Counted in a scattering with one place per unit of space-time (one space dimension), later places within interval² < 0.25:
+
+| region examined, out to distance | found | expected |
+|---|---|---|
+| 10 | 1.15 | 1.05 |
+| 100 | 1.85 | 1.62 |
+| 1,000 | 2.20 | 2.20 |
+| 10,000 | 2.42 | 2.77 |
+
+  The number grows without limit as more of the web is examined. In three space dimensions it grows faster. **A place has no finite set of nearest neighbours.**
+- So "possibility passes only between neighbours" (property 1 of G16) and "exact budget" cannot both hold with finitely many neighbours per place. Either the neighbours are infinitely many, most of them far away along the light lines; or the budget is not exact; or the web is not made of separate places at all.
+- This bears on distant links. "Distant by every other relationship" has to mean: outside the reach of anything travelling at up to the limit. Things far apart but joined by light are not distant in that sense. They are among each other's near neighbours. The forbidden links of result 280 are only those outside the cone.
+- Allen: "If exactness produces a contradiction, we'll have learned something." This is the first tension exactness has produced. It is a tension with G16, a candidate, not with a rule on trial.
+
+**282. Assumptions, and attempts to break.** *(Accounting + Deduction)*
+- Assumed: R26; R74; that messages can be handed on where things meet; that "at once for a pair" has a meaning (their own clocks and light, R39); time and motion taken for granted throughout.
+- **Could the handing-on fail?** If B could not pass anything to C, the loop is cut. But B and C meet, and things that meet can influence each other.
+- **Could a link carry no message?** A link that produced only a relationship, with nothing done to one end changing the other's unsorted odds, makes no loop. That is the related pair of result 143. It is not an influence, and by R74 not a link. So "link" here means something that can signal.
+- **The hidden order.** Way (ii) with a common order that no one can use is just way (i): a link no one can use to signal is not a link.
+- **Does the loop need facts?** Yes. "A decides not to send" requires that receiving and sending be facts. With no commitments anywhere a loop of pure possibility is a consistency condition on patterns, not a contradiction. R26 is about facts, so the contradiction needs at least one commitment in the loop.
+- **Finitely many neighbours.** The count in result 281 is of places within a small interval, not of places with nothing in between. The second count also grows without limit. *From memory.*
+- Verdict: the contradiction is real and needs less than Allen feared: two links in relative motion, suitably placed. Three ways out, at different costs. One nearness for all influence is conditionally derived.
