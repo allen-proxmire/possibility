@@ -1057,3 +1057,47 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Gravity (result 147).** With Allen's supposition, two masses on two routes each would acquire such a relationship. A connection to the proposed experiments, not a result.
 
 **Asked of Allen:** R60 as a definition.
+
+---
+
+## 33. Commitment in a related pair
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes to the definition of independence, provided we distinguish independently prepared patterns from patterns that have simply stopped interacting.
+>
+> Take up commitment next, before binding.
+>
+> First, check precisely what B records about A. Is it B's route that records A's route, or the relationship between B's possibilities?
+>
+> Then compare two cases.
+>
+> A commits to a particular route.
+>
+> A commits to a particular exit after recombination.
+>
+> In each case, what has actually become a fact? What remains open? What can now be predicted with certainty about B? Are those last two questions necessarily mutually exclusive?
+>
+> What if B never encounters anything that would settle the predicted alternative?
+>
+> Repeat with the order reversed.
+>
+> Then investigate whether the requirement that nothing done locally to A can change B's unconditioned observations forces any particular rule for what happens to the surviving relationships after commitment.
+>
+> Don't assume the standard quantum measurement update. See how much follows from our existing rules.
+
+**Decisions recorded:** R60 accepted with Allen's proviso. Binding deferred.
+
+**Claude**
+
+- **What B records (result 149).** The relationship between B's possibilities. A's route and B's route are unrelated (¼ each). A's route goes exactly with B's exit after recombination; A's exit goes with B's route. Claude's earlier wording is corrected.
+- **A commits to a route (result 150).** Fact: A's route. Open: B's route. Certain: B's exit if recombined.
+- **A commits to an exit (result 151).** Fact: A's exit. Open: B's exit. Certain: B's route.
+- **Exclusive? (result 152).** No. They concern different questions about B. And certain is not actual: a fact, a definite pattern and a certain prediction are three things. If B never meets anything that would settle the predicted alternative, nothing becomes actual about it, and there is no contradiction, since the prediction was conditional.
+- **Order reversed (result 153).** Mirror image. Joint odds the same either way. The zeros are plain cancellation of a joint alternative's contributions.
+- **Allen's requirement (result 154).** It does not by itself force the rule: "nothing follows for the rest" satisfies it, and fails by letting a cancelled alternative occur. It does exclude doing more than necessary. What forces the rule is joint odds from joint totals in either order. The result: the surviving part is kept exactly, relationships intact. The requirement then follows.
+- **Third things (result 155).** Relationships among the rest survive.
+
+**Asked of Allen:** R61, R62; whether a definite pattern at B is a fact about B.

@@ -208,6 +208,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: the erasure experiments. A blurred reading of the marker is a definite event, and the route stays open.
 - Also explains: sharp commitments and smooth fading can coexist. With R17, one commitment anywhere among strictly tied traces settles all of them (RESULTS 21).
 - Replaceable: unknown.
+- **Exchange 33 (RESULTS 150–152):** worked through for a related pair. What "necessarily follows" for the other member is a definite pattern, with a certain prediction for one question and open odds for another. Nothing has become actual at the other member.
 - Status: **On trial (Allen)**, exchange 8.
 - Not included, by Allen's ruling: "Whether the remaining relationships stay intact is a separate question." See R21.
 - Allen's clarification (exchange 9): "By 'whatever necessarily follows,' I mean whatever must be true given the fact that occurred. Whether that makes an earlier event actual retroactively is a separate question. Keep it open." Claude's earlier reading ("strictly tied to it in the pattern") is replaced by this. Retroactive actuality is open (OPEN_QUESTIONS Q14).
@@ -218,6 +219,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: in the erasure experiments, cancellation in each sorted pile is complete, not reduced.
 - Also explains: nothing further yet.
 - Replaceable: unknown.
+- **Exchange 33 (RESULTS 153–154):** conditionally answered. Given that joint odds come from joint totals whichever commitment is counted first (R61), and that a pattern is fixed by its odds for every device, the surviving part keeps its relationships exactly as they were. Rules that scramble them, settle more, or leave the rest untouched each fail a stated test.
 - Status: Working (Claude). **Kept apart as a separate question at Allen's direction** (OPEN_QUESTIONS Q13). Supported in the one case tested; not established in general.
 
 **R22. The alternatives are those the surroundings would respond to differently.** *(Physical)*
@@ -590,7 +592,20 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - From: Claude, exchange 32. Needed because odds multiplying for one set of alternatives is not enough (RESULTS 142).
 - Equivalent, given R59: the pair's contribution for each joint alternative is the product of the members' contributions for theirs.
 - A definition, not a claim that any two patterns are independent.
+- **Allen's proviso, exchange 33:** "provided we distinguish independently prepared patterns from patterns that have simply stopped interacting." Patterns that have stopped interacting may still carry a relationship (RESULTS 146) and are then not independent in this sense. The definition is a test for independence, to be applied; it is not implied by separation.
+- Status: **Accepted (Allen)**, exchange 33, with that proviso.
+
+**R61. Joint odds do not depend on which commitment is counted first.** *(Physical)*
+- Says: when two separate things each commit, the odds of the pair of outcomes are fixed by the total contribution to that joint alternative (R13, R16), and are the same whether one reckons A's commitment first or B's.
+- From: Claude, exchange 33, identified as what the argument for the surviving pattern needs. In keeping with R26 (a fact is independent of future events).
+- Time order is taken for granted in stating it.
 - Status: Working (Claude). Allen has not ruled.
+
+**R62. Nothing done locally to one thing changes the unconditioned observations of anything else.** *(Physical; Allen's requirement)*
+- Says: whatever is done to A, including whether A commits and to which kind of alternative, the odds for anything observed of B alone, or of B with other things, are unchanged, so long as A's outcome is not used to sort them.
+- From: Allen, exchange 33, as a requirement to test. Related to locality (R24), but about odds, not about what determines a commitment.
+- Follows from the kept-as-it-is rule (RESULTS 153). Does not by itself imply that rule.
+- Status: Working. Proposed by Allen as a requirement; not declared on trial.
 
 ### F. Identified but not adopted
 

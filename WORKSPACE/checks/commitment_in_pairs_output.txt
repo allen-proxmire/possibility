@@ -1,0 +1,33 @@
+1. What does B hold about A?   (pattern with 11 reversed)
+   A's route against B's route: odds of the four pairings [0.25 0.25 0.25 0.25]   
+   A's route against B's exit : odds of the four pairings [0.5 0.  0.  0.5]   <- go together exactly
+   A's exit  against B's route: odds of the four pairings [0.5 0.  0.  0.5]   <- go together exactly
+   A's exit  against B's exit : odds of the four pairings [0.25 0.25 0.25 0.25]   
+
+2. One member commits; what is then open and what is certain about the other (surviving part kept as it is)
+   A commits to route 0 (odds 0.50):  B's route odds [0.5 0.5]   B's exit odds [1. 0.]
+   A commits to route 1 (odds 0.50):  B's route odds [0.5 0.5]   B's exit odds [0. 1.]
+   A commits to exit + (odds 0.50):  B's route odds [1. 0.]   B's exit odds [0.5 0.5]
+   A commits to exit - (odds 0.50):  B's route odds [0. 1.]   B's exit odds [0.5 0.5]
+   B commits to route 0 (odds 0.50):  A's route odds [0.5 0.5]   A's exit odds [1. 0.]
+   B commits to route 1 (odds 0.50):  A's route odds [0.5 0.5]   A's exit odds [0. 1.]
+   B commits to exit + (odds 0.50):  A's route odds [1. 0.]   A's exit odds [0.5 0.5]
+   B commits to exit - (odds 0.50):  A's route odds [0. 1.]   A's exit odds [0.5 0.5]
+
+3. Does the order matter?  Joint odds of (A's route, B's exit), counted A first and B first
+   A first: [0.5 0.  0.  0.5]   B first: [0.5 0.  0.  0.5]   from the joint totals: [0.5 0.  0.  0.5]
+
+4. Rival rules for what A's commitment does to the rest.  (dm = description by odds for every device)
+   rule                                 B's unconditioned odds unchanged?        odds of (A route 1, B exit +)
+                                        product pattern   reversed pattern       (joint total is zero)
+   keep the surviving part as it is     True              True                   0.000
+   also settle or scramble B's routes   False             True                   0.250
+   nothing follows for the rest         True              True                   0.250
+   reset the rest to a fixed pattern    True              False                  0.500
+
+5. Three things.
+   Chain (A related to B, B related to C). A commits to a route; surviving part kept as it is:
+      B-C relationship after each outcome: [1. 1.]
+   A independent of a related pair B-C. A commits to a route.
+      keep the surviving part as it is     B and C together, unconditioned, unchanged: True
+      also settle or scramble B's routes   B and C together, unconditioned, unchanged: False

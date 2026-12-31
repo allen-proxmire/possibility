@@ -8,7 +8,9 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R60.** Accept the definition: completely independent means odds multiply for every choice of local devices?
+- **R61.** Take on trial: joint odds do not depend on which commitment is counted first?
+- **R62.** Your requirement (nothing local changes another's unconditioned observations): on trial as a rule, or keep as a consequence?
+- **Result 152.** Is a definite pattern at B, following from A's commitment, a fact about B or not?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -236,6 +238,17 @@ Result 135. Bears on R17. Not examined.
 **Q75. Is every relationship between patterns made by a cross part of an energy?**
 Result 145 shows one way a relationship forms. Are there others that do not involve a commitment? And is binding (result 121) always accompanied by such a relationship?
 
+*Q76, worked in exchange 33 (results 150–156):* a definite pattern at the other, with one question certain and another open; no event there. The rule for the survivors is conditionally derived.
+
+**Q77. Does "whatever necessarily follows" include a change in possibility at a distance?**
+Result 156. After A commits, B's pattern is definite where before it was definite only jointly with A. No odds at B change unless A's outcome is brought in. Is anything at B different? Tied to retroactivity (kept open by Allen in exchange 6) and to locality (R24).
+
+**Q78. Independently prepared, against stopped interacting.**
+Allen's distinction (exchange 33). Two patterns that interacted and separated may carry a relationship. How would one tell, from the two alone, which case holds? By R60's test only: odds for all pairs of local devices.
+
+**Q79. Is the order of two distant commitments a fact?**
+R61 assumes an order and says it does not matter. Space and time are taken for granted here.
+
 **Q76. When one of a related pair commits, what follows for the other?**
 R20 with result 143. Retroactivity is still open.
 
@@ -415,6 +428,9 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "B's routes record A's routes" (result 143 as first worded) | A's route and B's route are unrelated. A's route is recorded in the relation between B's possibilities; B's route goes with A's exit. |
+| "Nothing local changes the other's observations" as enough to fix what a commitment does to the rest | "Nothing follows for the rest" satisfies it and lets a cancelled joint alternative occur. |
+| A commitment that also settles or scrambles the other member's routes | In the product case it destroys B's fringe, so A could signal by committing. |
 | Odds multiplying for one set of alternatives as the mark of independence | A pattern with one joint alternative reversed has multiplying odds for the routes and a full relationship between the members. Independence needs odds to multiply for every choice of local devices. |
 | A pair whose members' quarter turns disagree (rival, exchange 31) | It turns at the difference of the members' rates. Energies and turning add, so it must turn at the sum. |
 | "Cancel only when opposite" as a separate assumption | It follows from grouping (Allen's regrouping argument). The triple-angle rule fails grouping. |
