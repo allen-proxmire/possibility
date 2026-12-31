@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **G16.** A family of alternatives is spatial to the extent that passage is between neighbours, it is shared by all things, and acting on one another depends on nearness in it. A candidate to put on trial, or to test further first?
-- **Result 241.** Must passage and interaction use the same nearness?
+- **Result 246.** One nearness for passage and interaction follows from local conservation. One geometry for all things is assumed. Is the second something to derive, or a premise?
+- **Result 248.** How is a pattern *of* the relationships (a tide, gravity) carried from place to place?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -298,6 +298,14 @@ R20 with result 143. Retroactivity is still open.
 
 *Q100, taken up in exchange 45 (results 235–239).* Passage alone gives distance, not place. Place-likeness needs also that the label is shared and governs acting on one another. Why any label has these properties is not derived.
 
+*Q101, part answered in exchange 46 (results 243–246).* Passage and interaction share one nearness because interaction is carried by passage (R48). That all kinds of thing share one geometry is still assumed.
+
+**Q102. Where does a strict limiting speed come from?**
+Result 242. Neighbour-only passage gives a front, not a limit. The budget rule's c is strict. What makes it strict is not supplied by passage between neighbours.
+
+**Q103. How does a pattern of the relationships travel?**
+Result 248. Things and fields pass *through* the relationships link by link. A tide is a pattern *of* them. The rules do not yet say how it is carried.
+
 **Q101. Why is there one nearness that everything respects?**
 Result 241. Every thing and every interaction appears to respect one three-dimensional nearness. Is space simply the universal case of G16, and why three?
 
@@ -527,6 +535,9 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| A limiting speed from neighbour-only passage (result 236) | The odds far ahead are 10⁻³⁷, 10⁻⁹⁶ and the like: never nil. A front, not a limit. (Allen's correction.) |
+| Interaction as a table separate from passage (exchange 45) | Under local conservation, influence is carried by what passes. The third property of G16 is not independent. |
+| The chessboard: neighbourly passage with interaction along rows and columns | B's energy rises by 0.286 while the odds of A and B being within a step are 7 × 10⁻⁸. Energy arrives without passing. Against R48 and R62. |
 | A place and an internal state as different in kind | Two alternatives with direct passage have the same energy table either way. An internal label with neighbour-only passage, shared by other things, and governing their interaction is a place by every test available. |
 | Passage alone as what makes alternatives places | It gives distance and a limiting speed. A row of internal levels has those too. |
 | "Is there a first relationship?" as a question about order in time | Assumes time. Withdrawn in that form at Allen's direction. |

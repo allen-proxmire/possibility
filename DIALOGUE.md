@@ -1549,3 +1549,38 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - The word "regress" in exchange 43 assumed an order in time; noted.
 
 **Asked of Allen:** G16; whether passage and interaction must use the same nearness.
+
+---
+
+## 46. Passage and interaction
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Keep the three properties as a candidate. Test whether passage and interaction must respect the same nearness.
+>
+> First, correct the limiting-speed claim. The distant probabilities appear extremely small but nonzero.
+>
+> Then consider whether we've artificially separated passage from interaction.
+>
+> Can one pattern physically influence another without possibility passing between them?
+>
+> If not, does the existing rule that possibility passes only through links already constrain which things can interact?
+>
+> Try the chessboard counterexample, where passage is between neighbouring squares but interaction is allowed anywhere along a shared row or column.
+>
+> Don't assume a universal geometry. See whether our earlier rules require one.
+
+**Decisions recorded:** the three properties (G16) kept as a candidate.
+
+**Claude**
+
+- **The limiting speed (result 242).** Corrected. Exact odds far ahead of the front are 10⁻³⁷ at 20 steps and time 1, 10⁻⁹⁶ at 40 steps: never nil. A front with a characteristic speed, not a limit. A strict limit is a further thing.
+- **Artificially separated? (result 243).** Yes. In the picture, acting on one another goes by fields passing through, with energy at places, and by local conservation. No influence without passage, under R48.
+- **Already constrained? (result 244).** Yes. Influence travels only along the links of passage. The third property of G16 follows from the other two. Passage and interaction must share one nearness.
+- **The chessboard (result 245).** With interaction along rows and columns, A's placement shows in B's odds at once (0.0024 at time 0.3, against 5 × 10⁻¹³ for same-square interaction), and B's energy rises by 0.286 when the odds of their being within a step are 7 × 10⁻⁸. Excluded by R48 and by R62 as scoped.
+- **One geometry? (result 246).** Required: one nearness for passage and interaction. Assumed, not shown: one geometry for all kinds of thing.
+- **Breaking (result 248).** A related pair at a distance is not an influence. A still field is in the gap. How a pattern *of* the relationships travels is a gap. Using R48, which speaks of places, to account for places is partly circular.
+
+**Asked of Allen:** whether one geometry is to be derived or is a premise; how a pattern of the relationships is carried.

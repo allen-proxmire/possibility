@@ -763,6 +763,9 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
   3. whether two things act on each other depends on how near they are in it.
 - An internal label given all three is a place by every test available (RESULTS 238). So the distinction is one of structure and degree, not of kind.
 - Open: whether all three must be universal (every thing, every interaction); why the family that satisfies them has three dimensions; and whether passage and interaction must use the same nearness.
+- **Exchange 46, Allen:** kept as a candidate.
+- **Exchange 46 (RESULTS 243–246):** the three properties are not independent. Given local conservation (R48), property 3 follows from 1 and 2: things can act on one another only where possibility can pass between them, directly or by something that itself passes step by step. Exchange 45 separated passage from interaction artificially.
+- **Correction (RESULTS 242):** neighbour-only passage gives a front and a characteristic speed, not a strict limit. Odds far ahead of the front are extremely small and never zero.
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.
