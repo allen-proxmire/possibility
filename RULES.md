@@ -438,10 +438,41 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Volume is reckoned by the arrangement's own clock and light time (R39 with the faller's clock).
 - Needs: the budget rule in a general form, with qualities that may differ from place to place and direction to direction. Our rules so far state only the round, unchanging case.
 - Replaceable: by an account from possibility and commitment of why it should hold (RESULTS 77).
-- Status: **Under investigation at Allen's direction.** Not yet declared on trial.
+- Status: **On trial (Allen)**, exchange 21: "Yes, put the volume rule on trial."
 - It is the established field equation for empty space, in a known plain-language form.
+- Found in exchange 21: its "zero" need not be a separate requirement. It follows from R44 and R45. See below.
+
+**R44. Agreement: in empty space every freely falling arrangement gives the same answer.** *(Physical)*
+- Says, in Allen's words (exchange 21): "Suppose in empty space every freely falling arrangement gives the same initial fractional volume acceleration at a given place, regardless of speed or direction." The answer is not required to be zero.
+- From: Allen, exchange 21. A supposition, made in order to drop the requirement of zero from R43.
+- Why: to take up the third of the six things the picture must supply, why the volume rule holds at every falling speed.
+- Also explains (RESULTS 81, 82):
+  - the common answer **cannot vary from place to place.** It is one number for all of space, and for all time. Derived, not assumed;
+  - with R45 that number is zero, which gives R43 complete;
+  - speed independence of the pull (R42) follows from agreement alone, whatever the number.
+- Direction matters. Agreement among arrangements moving radially, at any speeds, is not enough. It allows a common answer that changes from place to place, as around a charge. One arrangement sent sideways is what rules that out (RESULTS 80).
+- Replaceable: by a reason from the picture. A candidate is G9.
+- Status: **Supposed by Allen for investigation**, exchange 21. Not yet declared on trial.
+- In established physics: empty space looks the same to every freely moving observer, which is the usual argument for a universal constant.
+
+**R45. The distant boundary.** *(Fit)*
+- Says: far from all masses a tiny freely falling arrangement keeps its volume.
+- From: Claude, exchange 21, in answer to Allen's question, "What does the distant boundary settle?"
+- Why: R44 leaves one number open, the same everywhere. Its value anywhere fixes it everywhere. The distant region is where it can be read off.
+- Also explains: with R44, the "zero" of R43, and so the inverse-square law.
+- A caution: this is a statement about how things are far away, not a law. If distant arrangements all began to grow or shrink at one common rate, that rate would hold everywhere, the pull would still ignore speed, and the inverse-square law would be very slightly off (RESULTS 83). Astronomers do report a very small universal rate of this kind. *(From memory.)* So R45 is at best an excellent approximation near the Sun.
+- Status: Working (Claude). Allen has not ruled.
 
 ### F. Identified but not adopted
+
+**G9. Where nothing is present, nothing is singled out.**
+- Says: empty space contains nothing that could mark one falling speed, or one direction, as different from another. So every freely falling arrangement there must be treated alike.
+- From: Claude, exchange 21, in answer to Allen's question whether anything in CO independently motivates the agreement.
+- Where it stands (RESULTS 84):
+  - it is the same kind of principle as R9, "until something commits, neither a route nor a grouping of routes is singled out," which Allen took on trial in exchange 3 and which gave "add first";
+  - it predicts correctly where agreement holds and where it fails in four cases, including the pattern around a charge;
+  - it does **not** explain why the direction toward a distant mass fails to count for volume while it plainly counts for shape. That needs volume to answer only to what is present at the place, which is the question of the count, left for later at Allen's direction.
+- Status: a candidate motivation. **Not adopted.** Whether it is one principle with R9 or only resembles it is open.
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.

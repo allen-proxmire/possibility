@@ -592,3 +592,43 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Where things stand (result 79).** One statement in place of two. It is general relativity in empty space, reached from Allen's question. What his picture contributes is the form of the statement. Its justification from possibility and commitment has not been given.
 
 **Asked of Allen:** whether to put R43 on trial; which of the six things to take up first.
+
+---
+
+## 21. Agreement, and the distant boundary
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes, put the volume rule on trial. But take up #3 first.
+>
+> Send one cloud sideways through the charged example.
+>
+> Then drop the requirement of zero. Suppose in empty space every freely falling arrangement gives the same initial fractional volume acceleration at a given place, regardless of speed or direction.
+>
+> Can that common answer vary from place to place? What does the distant boundary settle?
+>
+> Then ask whether anything in CO independently motivates that agreement.
+>
+> Leave the count for later.
+
+**Recorded**
+
+- The volume rule (R43) is on trial.
+- Allen's supposition of agreement is recorded in his words as R44, for investigation.
+- The count is left for later.
+
+**Claude**
+
+- **The sideways cloud (result 80).** Around a charge, clouds moving inward give −400 at rest, at 0.6 c and at 0.9 c. A cloud moving sideways gives −400, −850, −3810. It disagrees. The agreement around a charge was only among clouds moving along the field, because a field looks unchanged to anything moving along it and changed to anything moving across it.
+- **Can the common answer vary from place to place? No (result 81).** Agreement among radial clouds gives one relation, agreement with sideways clouds a second, and the two are compatible only if the common answer does not depend on place. Checked: with one universal number, every cloud at three radii gives 300; a trial whose inward answer rises with radius fails for sideways clouds at every radius. Nothing was assumed about places being alike. No speed or direction singled out at any place forces no place singled out.
+- **What the distant boundary settles (result 82).** The one number. If distant arrangements keep their volume it is zero everywhere, and the volume rule is recovered whole. Its "zero" was a boundary fact, not part of the law.
+- **A second separation (result 83).** With a universal number present, speed independence holds exactly and the inverse-square law is slightly off. Speed independence rests on agreement alone; the inverse square needs the boundary too.
+- **Does anything in CO motivate the agreement? (result 84).** A candidate: where nothing is present, nothing is singled out. It is the same kind of principle as R9, which gave "add first." Tested on four cases by what is present: nothing; a universal number; a radial electric field; ordinary matter. It predicts correctly in each which clouds agree, including, around a charge, that those moving along the field agree and those moving across do not.
+  - What it does not do: explain why the direction toward a distant mass counts for a cloud's shape and not its volume. That needs the count, left for later.
+  - Its pedigree is partly the budget rule's, and established physics uses the same argument.
+  - Whether it is one principle with R9 or only resembles it is open.
+- **Trying to break it (result 85).** Direction is needed. The charge does not refute it, since space there is not empty. With no distant plain region the number stays open. If the reported universal rate is right, "zero" is very slightly false and agreement is the exact statement. Not new: the number is the cosmological constant. Not broken.
+
+**Asked of Allen:** whether to put agreement and the distant boundary on trial, separately; whether "nothing singled out" here is the principle of exchange 3 or a new one.

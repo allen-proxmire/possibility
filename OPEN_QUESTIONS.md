@@ -8,14 +8,16 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R43.** Put the volume rule on trial? You asked it as a question.
-- **Q49.** Which of the six things the picture must supply (result 77) to take up first. Claude suggests the count: what, in the picture, measures how much room a tiny region has.
+- **R44 and R45.** Put agreement on trial? And the distant boundary, as a separate matter?
+- **G9 and Q52.** Is "where nothing is present, nothing is singled out" the same principle as the one you took on trial in exchange 3, or a new one?
+- **The count** (Q53) is left for later at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
 
 Decided in exchange 8: R15, R19, R17 and R20 are on trial. R20 is in Allen's wording.
 Decided in exchange 9: R22 is on trial in its "capable" form. "Necessarily follows" means "whatever must be true given the fact that occurred." Retroactive actuality stays open.
 Decided in exchange 10: locality (R24) is on trial. Irreversible, independent of the future, and entirely local are kept as three separate propositions. Capability does not exclude previous interactions contributing.
 Decided in exchange 11: the plain count (R25) is kept as a competing candidate. Independence from the future (R26) is a working requirement. Entirely local determination (R24) stays on trial separately. This settles Q18 for now.
+Decided in exchange 21: the volume rule (R43) is on trial. The third item of result 77 (why at every falling speed) is taken up first. The count is left for later.
 Decided in exchange 20: speed independence (R42) is on trial with its precise definition. The equality of slowing and stretching is classified "originally fitted to observation, now conditionally derived," both entries kept.
 Decided in exchange 19: R40 and R41 are on trial, separately. Allen supposed speed independence of the pull (R42) for investigation.
 Decided in exchange 18: "one cause" (R38) is on trial as a postulate. Distance as light time (R39) is on trial, with the clock named. The questions "which fallers see plain space" and "why is the fall speed exactly Newton's" are kept separate.
@@ -165,6 +167,20 @@ Result 77 lists six things the picture would have to supply: a count of "room"; 
 - Allen's picture, exchange 20: gravity in empty space redistributes the relationships through which possibility passes.
 - A possible link, a *maybe*: his conservation of possibility is also a statement that something is not used up.
 
+*Q49 update (exchange 21):* item 3, why at every falling speed, was taken up first at Allen's direction.
+- The requirement of zero was dropped. Agreement regardless of speed and direction (R44) leaves one number, the same everywhere (result 81). The distant boundary settles it (result 82). So items 2 and 3 reduce to: why agreement, and what the boundary is.
+- A candidate motivation for agreement, G9: where nothing is present, nothing is singled out (result 84).
+- Item 1, the count, is **left for later at Allen's direction.**
+
+**Q52. Is "nothing singled out" one principle or two?**
+R9 (on trial since exchange 3): until something commits, neither a route nor a grouping of routes is singled out. It gave "add first." G9 (exchange 21): where nothing is present, no falling speed or direction is singled out. It would give agreement, and through it the law of gravity in empty space. If these are one principle, the same assumption underlies the adding of contributions and the field law. If they only resemble each other, nothing has been gained. Not decided. What would decide it: a single statement, in terms of possibility and commitment, of which both are cases.
+
+**Q53. Why does volume answer only to what is present at the place?** *(the count; deferred)*
+G9 needs it. Near a mass the direction toward the mass affects a falling cloud's shape and not its volume. For "nothing present, nothing singled out" to apply to volume, volume must be the thing that a distant mass can rearrange but not add to or take from. Left for later at Allen's direction.
+
+**Q54. What sets the one number?**
+R44 leaves a single number for all of space and time. R45 says it is zero because distant space is plain. If it is not exactly zero, it is a measured input with no account of its size.
+
 **Q50. What does the content of space do?**
 Around a charge a tiny falling arrangement begins to shrink, by an amount set by the field's energy (result 75). Inside matter likewise. R43 is silent there. The rule for how much, in terms of what is present, would complete the gravitational part and would bring in the strength constant G. Not attempted.
 
@@ -301,6 +317,9 @@ Full entries are under "Retired and superseded" in RULES.md.
 | The turning rule (R30) as what fixes light's route | It gives light zero turning along every route. Silent. |
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
+| "Around a charge all falling clouds agree" | Only those moving along the field. A cloud sent sideways disagrees. Found by Allen's test. |
+| Agreement among radial clouds as enough | It allows a common answer that changes from place to place. Direction is needed. |
+| "Zero" as part of the law | It is a boundary fact: agreement gives one number everywhere, and the distant region says which. |
 | The volume test made at rest only | A rule with no stretching of space passes it. The falling speeds are what fix the stretching. |
 | "The arrangement's volume never changes" | It does, later. Only its beginning is unchanged. |
 | "Free sees plain space, held does not" | A ball at the top of its flight is free and, for that moment, no different from a thing held beside it. What matters is motion relative to one family of fallers. |

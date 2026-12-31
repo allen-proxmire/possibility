@@ -684,6 +684,74 @@ Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are 
 - Still assumed, and stated in terms of natural passage: R43 itself. Still supplied: the strength (the mass and G). Still borrowed: the budget rule and its general form.
 - Status: this is general relativity in empty space, reached from Allen's question. The contribution of his picture is the form of the statement. The justification of it from possibility and commitment has not been given (result 77).
 
+**80. One cloud sent sideways through the charged example.** *(Calculation)*
+- Around a charge, clouds moving radially all gave the same answer (result 75). Allen (exchange 21): "Send one cloud sideways."
+- Initial volume change, units of one millionth:
+
+| around a charge | at rest | 0.6 c | 0.9 c |
+|---|---|---|---|
+| moving inward | −400 | −400 | −400 |
+| moving sideways | −400 | −850 | −3810 |
+
+- **The sideways cloud disagrees.** Around a charge the agreement was only among clouds moving along the line of the field.
+- Why: an electric field looks unchanged to anything moving along it, and changed to anything moving across it. At 0.6 c across the field, the field seen is 1.25 times as strong with a magnetic part of 0.75 added. So clouds moving along the field cannot tell their speeds apart by it. Clouds moving across it can.
+- The same sideways test also sinks the two "equal" forms with the wrong strength law that had agreed radially: −100, −212, −953 and −164, −354, −1609. In empty space with the inverse square: 0 in every case.
+- Rests on: the established description of a charged round mass; result 75.
+
+**81. If every arrangement agrees, the common answer cannot vary from place to place.** *(Deduction + Calculation)*
+- Allen's supposition (R44), with the requirement of zero dropped: at a given place every freely falling arrangement gives the same initial fractional volume acceleration, regardless of speed or direction. His question: "Can that common answer vary from place to place?"
+- **No.**
+  - Worked directly for the round case: agreement among radial clouds fixes one relation between the common answer and the slowing. Agreement with sideways clouds fixes a second. The two are compatible only if the common answer has no dependence on radius.
+  - In general it is a borrowed mathematical identity that any such geometry satisfies. *(From memory.)* The common answer cannot vary in time either.
+- Checked:
+  - a mass in a space with one universal number: every cloud, inward or sideways, at rest, 0.6 c or 0.9 c, at three different radii, gives 300;
+  - a trial built so that inward-moving clouds agree while their common answer rises with radius (360, 600, 1200): the sideways clouds then disagree at every radius (428, 713, 1425 at 0.6 c).
+- So agreement regardless of speed **and direction** leaves exactly one number free, the same everywhere.
+- Notable: nothing was assumed about places being alike. "No speed or direction is singled out at any place" forces "no place is singled out."
+- Rests on: R44; the general form of the budget rule.
+
+**82. What the distant boundary settles.** *(Deduction)*
+- Since the number is the same everywhere, knowing it anywhere fixes it. Far from all masses is where it can be read off.
+- If tiny arrangements far away keep their volume (R45), the number is **zero everywhere.** Then R43 is recovered whole, and its "zero" was never a separate requirement. It is agreement plus the boundary.
+- If instead distant arrangements all begin to change at one common rate, that rate holds everywhere, including near the mass.
+- So the logical order is now: R44 (agreement) → one number → R45 (boundary) → zero → R43 → R42 and R41.
+- Rests on: result 81, R45.
+
+**83. With a universal number present, the two gravitational assumptions separate again.** *(Calculation)*
+- A mass in a space whose common answer is not zero:
+  - pull on a faller at one radius: −0.009000 from rest, −0.009000 arriving at 0.9 c. **Speed independence holds exactly.**
+  - the inverse-square value would be −0.010000. **The inverse-square law is slightly off**, by a term that grows with distance.
+- So speed independence depends only on agreement. The inverse-square law depends also on the boundary.
+- Three situations now separate the two: around a charge (result 74), with a universal number (here), and, the other way, nowhere yet found.
+- For the real universe: astronomers report a very small universal rate. Near the Sun its effect on the pull is far below anything measurable. *(From memory; not computed from a checked value.)*
+
+**84. Does anything in the picture independently motivate the agreement?** *(Deduction)*
+- A candidate (G9): **where nothing is present, nothing is singled out.** Empty space holds nothing that could mark one falling speed or one direction as special.
+- It is the same kind of principle as R9, on trial since exchange 3: "until something commits, neither a route nor a grouping of routes is singled out." There it gave "add first." In both cases a distinction would need something to make it, and nothing has.
+- It was tested on cases with different things present:
+
+| what is present | what it singles out | predicted | found |
+|---|---|---|---|
+| nothing | nothing | all agree | all agree (zero) |
+| a universal number only | nothing | all agree | all agree (300) |
+| a radial electric field | the line of the field | agreement along the field, not across | −400 along; −850, −3810 across |
+| ordinary matter | a state of rest | faster clouds differ | faster clouds are pulled harder (result 72) |
+
+  Four for four. The charged case is the telling one: the principle says in advance *which* clouds should still agree.
+- What it does not do:
+  - **The mass's direction.** Near a mass, the direction toward the mass plainly matters to a falling cloud: it is stretched that way. Yet its volume change agrees for all clouds. So the principle applies to volume and not to shape. That needs volume to answer only to what is present *at the place*, with a distant mass able to rearrange but not to add or remove. This is the count, which Allen has asked to leave for later. The motivation is incomplete without it.
+  - **Its pedigree.** It is motivated at least as much by the budget rule, which has no preferred state of rest, as by possibility and commitment. And established physics uses this very argument: empty space looks the same to every freely moving observer.
+  - **Whether it is R9.** The resemblance is of form. R9 concerns routes within a pattern before a commitment. This concerns states of passage where nothing is. One principle or two is open.
+- Verdict: there is a motivation of the right kind, already in the picture's own style, and it survives a test it could have failed. It is not yet a derivation.
+
+**85. Trying to break the agreement rule.** *(Deduction)*
+- **Is direction really needed?** Yes. With zero required, radial speeds were enough (result 75). With zero dropped, radial agreement alone allows a common answer that changes from place to place. The charge is exactly such a case.
+- **Does the charge refute it?** No. The space around a charge is not empty, and R44 is about empty space. The sideways cloud shows the difference.
+- **No distant plain region.** Then the number stays open. It becomes one measured input for all of space.
+- **Is "zero" then false?** In our universe, very slightly, if the reported universal rate is right. R43 as worded would then be an excellent approximation and R44 the exact statement.
+- **Novelty.** None. Agreement is the statement that empty space looks the same to all freely moving observers; the constancy of the number is a standard consequence; the number is the cosmological constant.
+- Verdict: not broken. It is weaker than R43 in what it assumes and stronger in what it explains, since the zero comes out as a boundary fact.
+
 ---
 
 ## Conjectures

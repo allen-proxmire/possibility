@@ -21,6 +21,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/15-natural-passage-fallers-and-exactness.md](notes/15-natural-passage-fallers-and-exactness.md) | Whose clock; which fallers see plain space; why the fall speed would be exactly Newton's. The last two kept separate. Results 63–67. |
 | [notes/16-speed-independence.md](notes/16-speed-independence.md) | Allen's supposition that the pull does not depend on speed: what it forces, what it leaves open, attempts to break it. Results 68–73. |
 | [notes/17-the-volume-rule.md](notes/17-the-volume-rule.md) | The empty-space qualification corrected; a tiny freely falling arrangement tested at different speeds; how it yields both gravitational assumptions; what the picture must supply; attempts to break it. Results 74–79. |
+| [notes/18-agreement-and-the-distant-boundary.md](notes/18-agreement-and-the-distant-boundary.md) | A cloud sent sideways past a charge; agreement regardless of speed and direction; why the common answer cannot vary from place to place; the distant boundary; a candidate motivation. Results 80–85. |
+| [checks/agreement.py](checks/agreement.py) | Results 80–83. Needs numpy. Output in agreement_output.txt. |
 | [checks/volume_rule.py](checks/volume_rule.py) | Results 74, 75, 78. Needs numpy. Output in volume_rule_output.txt. |
 | [checks/speed_independence.py](checks/speed_independence.py) | Results 68–72. Standard library only. Output in speed_independence_output.txt. |
 | [checks/fallers_and_exactness.py](checks/fallers_and_exactness.py) | Results 63–67. Needs numpy. Output in fallers_and_exactness_output.txt. |
