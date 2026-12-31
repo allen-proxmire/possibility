@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **Result 188.** By the rules on trial an isolated bound thing loses its interference through internal activity and does not thereby become located. Is that the conclusion you want to hold, or a sign that a rule is missing?
-- **R27** (commitment carrier by carrier, by chance): leave open still?
+- **R27b.** The interaction-based chance survives with three costs. Keep it as the open candidate, put it on trial, or look for something else?
+- **Result 196.** Is "the occasion of commitment is fixed by what is physically present at a place, not by the pattern there" a direction you want pursued?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -280,6 +280,14 @@ R20 with result 143. Retroactivity is still open.
 
 *Q85, taken up in exchange 38 (results 185–189).* Slow spreading keeps a heavy thing narrow. Internal relationships that respond differently to two routes remove its fringe. Neither is a commitment by any rule on trial.
 
+*Q86, Allen (exchange 39):* "Yes to internal relationships counting as responders, when something physically distinguishes the alternatives." And: "We still need a rule for commitment."
+
+**Q88. What fixes the occasion of a commitment, if not the pattern?**
+Results 193, 196. Every candidate tied to a feature of the pattern has failed. What survives is tied to the interaction. Is the cross part of an energy the occasion? If so, what sets the chance, and is it related to turning (Allen's "Perhaps turning determines how frequently something can commit," G5)?
+
+**Q89. Are there carriers that cannot be linked to anything distant?**
+Result 195. The signalling argument needs the link to be possible.
+
 **Q86. Can internal parts be what "responds" in a commitment?**
 Result 188. The insides of a thing are external to its location. R22 makes the routes eligible alternatives once the insides respond differently. Whether that response can itself be, or become, a fact is the central gap in its plainest form. R27 would say yes, by chance.
 
@@ -465,6 +473,7 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| A chance of commitment that depends on whether the carrier holds a record (R27a, X16) | A distant partner linked to the carrier chooses whether a record forms; the object's returning interference then shows the partner's choice. Fails for every chance above zero and every dependence on the degree of record. |
 | An energy valley under stretching as sufficient for binding | With a finite-depth attraction, patterns at a true minimum of average energy still have parts that leave (0.4%, 1.2%, 12%). Each part keeps its own energy. |
 | An isolated thing locating itself by internal activity (under the rules on trial) | Identical internal evolution on both routes: no alternatives exist. Differing: a record forms and the fringe goes, but no rule makes a record a fact (X6, X12). |
 | A bound pair whose members stay completely independent, with no outside confinement | Independence ties the centre's spread to the separation's. The centre spreads freely and the separation does not, so the tie holds at one instant at most. |

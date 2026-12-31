@@ -1298,3 +1298,41 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Three things (result 189).** Narrow because slow; interference lost with both routes still present; located as a fact. The second and third cannot be told apart by the centre alone.
 
 **Asked of Allen:** whether result 188 is a conclusion to hold or the sign of a missing rule.
+
+---
+
+## 39. The chance candidate tested
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes to internal relationships counting as responders, when something physically distinguishes the alternatives.
+>
+> Keep the distinction between losing interference and becoming located. We still need a rule for commitment.
+>
+> Test the carrier-by-carrier chance candidate now.
+>
+> Take an object on two routes with one internal marker. Let that marker initially be linked to a distant partner.
+>
+> The distant partner can choose to prepare the marker conditionally in either of two different sets of states, leaving its unsorted local odds identical.
+>
+> Introduce an interaction between the route and the marker that creates a complete route record for one preparation and none for the other. Then undo the interaction and test the returning interference.
+>
+> Can a chance of commitment based on whether the marker holds a record allow signalling?
+>
+> Leave the probability unspecified. Determine exactly which versions survive and which fail.
+>
+> Also distinguish an opportunity to commit supplied by a physical interaction from one supplied by the existence of distinguishable alternatives
+
+**Decisions recorded:** internal relationships count as responders when something physically distinguishes the alternatives. The distinction between losing interference and becoming located is kept. A rule for commitment is still needed.
+
+**Claude**
+
+- **Signalling (result 191).** Yes. With a chance p tied to the record, the object's returning interference is 0.85, 0.15 when the partner reads so that the record is complete and 1, 0 when it reads so that there is none (p = 0.3 for illustration). The partner's distant choice shows.
+- **Which survive (result 192).** Fail for every p above zero: any dependence on whether or how far the marker holds a record. Survive: p = 0, and a chance that is the same whatever record results. Judging the record on the whole pattern fails the order rule; judging it on unsorted odds fails history-independence.
+- **Two opportunities (result 193).** The interaction is local and fixed: an energy with a cross part between route and marker, there whatever the marker's pattern. Distinguishable alternatives depend on the marker's pattern, which can be prepared from far away. A chance may depend on the first and not the second. This is the capable form of R22 against the already-has form.
+- **The survivor's cost (result 194).** It commits the route even when nothing records it; every such interaction must spoil interference a little, so the chance must be extremely small; it needs a rate.
+- **Where this leaves commitment (result 196).** Every retired candidate tied commitment to a feature of the pattern. What survives is tied to what is physically present at a place.
+
+**Asked of Allen:** what to do with R27b; whether to pursue the direction of result 196.

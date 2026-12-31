@@ -1,0 +1,23 @@
+O's exit odds (+, -) after the interaction is undone; chance p = 0.3 for illustration. Not sorted by P's answer.
+   rule                                             P reads at 0 deg       at 22.5 deg         at 45 deg          P can signal
+   no commitment (p = 0)                            [1. 0.]  [1. 0.]  [ 1. -0.]   no
+   chance p if the marker holds a complete record   [0.85 0.15]  [1. 0.]  [ 1. -0.]   YES
+   chance p times the degree of record              [0.85 0.15]  [0.8939 0.1061]  [ 1. -0.]   YES
+   chance p times (degree of record)^2              [0.85 0.15]  [0.925 0.075]  [ 1. -0.]   YES
+   chance p whenever the interaction occurs         [0.85 0.15]  [0.85 0.15]  [0.85 0.15]   no
+   record held by the marker while the interaction is on, for those three readings: [1.0, 0.707, 0.0]
+
+Any dependence g on the degree of record: unsorted fringe = 1 - p*g(record). Largest signal over P's choices, p unspecified (per unit p):
+   g = 1 if complete else 0     1.000
+   g = d                        1.000
+   g = d^2                      1.000
+   g = 1 if any record else 0   1.000
+   g = constant                 0.000
+
+Whole pattern before P reads (O, M, P). Where is the route recorded?
+   M and P together, route L against route R: likeness 0.0 (0 = fully recorded)
+   M alone, route L against route R: same description: True
+   P alone: same description: True
+
+The surviving chance rule: does it disturb the partner?  P's unsorted odds for M-P after commit and undo
+   M-P pair unchanged: True

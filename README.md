@@ -73,6 +73,7 @@ Retired ideas are kept, with the reason each failed. Among them:
 - A commitment settles everything about a pattern.
 - Commitment happens when a trace escapes beyond recall, or when a distinction keeps multiplying.
 - A sharp count of traces as the threshold: it gives negative odds with three alternatives.
+- A chance of commitment that depends on whether a record exists: a distant partner could signal through it.
 - Mass alone as the cause of gravity; energy alone as its measure.
 - Tension as negative binding energy: a spring stores the same energy stretched or compressed, with opposite stresses.
 - "Travel" in gravity meaning motion: a still electric field counts just as light does.

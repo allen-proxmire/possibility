@@ -230,6 +230,8 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: to say what fixes the alternatives when no experimenter is choosing.
 - Also explains: why an experimenter's "choice of reading" is really a choice of which device the marker meets next (RESULTS 17); which alternatives can gather agreeing traces (RESULTS 20).
 - Replaceable: it may already be contained in R3.
+- **Allen, exchange 39:** "Yes to internal relationships counting as responders, when something physically distinguishes the alternatives." So a thing's own insides can be the "surroundings" of its location.
+- **Exchange 39 (RESULTS 194):** the test of the chance candidate favours the *capable* reading. A chance tied to what the responder is capable of (the interaction) survives; a chance tied to whether it has in fact responded differently (a record) permits signalling.
 - Status: **On trial (Allen)**, exchange 9: "Take the surroundings responding differently as a trial assumption."
 - Allen's distinction (exchange 9): "distinguish between something capable of having consequences and something that must already have had consequences." Two forms, kept apart:
   - **R22a, capable.** The surroundings *would* respond differently, whether or not anything has yet. This is the form on trial. It matches R3: every trace "might eventually disappear," and "it will still have happened."
@@ -286,7 +288,10 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Introduces: an unknown rate. **Left open at Allen's direction** (exchange 12, "Leave the number open"; exchange 13, "Leave the carrier-by-carrier candidate open without choosing a rate").
 - Found in exchange 13: for an *isolated* thing this rule sits awkwardly with R22. If the alternatives must be ones the surroundings would respond to, an isolated carrier has none to settle. If instead an isolated carrier can commit to a location by itself, long-lived interference bounds how often (RESULTS 36).
 - Replaceable: unknown. It resembles known "spontaneous collapse" proposals.
-- Status: Working (Claude). Allen has not ruled.
+- **Tested in exchange 39 at Allen's direction (RESULTS 190–195), probability left unspecified.** Split in two:
+  - **R27a, chance tied to a record:** the chance of commitment depends on whether, or how far, the carrier holds a record of the alternatives. **Fails for every chance above zero:** a distant partner linked to the carrier can choose whether a record forms, and so can signal. Retired: X16.
+  - **R27b, chance tied to the interaction:** the chance is supplied by the physical interaction between the alternatives and the carrier, the same whatever the carrier's pattern and whether or not a record results. **Survives** the signalling test. Its cost: commitments occur in interactions that leave no record at all, so every such interaction must degrade interference a little. Observation limits how much. *From memory.*
+- Status: R27a retired (X16). **R27b: surviving candidate, left open; no rate chosen. Allen has not ruled.**
 
 **R28. Commitment between blocks.** *(Physical)*
 - Says: group the alternatives so that two are in the same block if they are joined by a chain of alternatives, each within the threshold of the next. A commitment picks one block. Alternatives inside a block stay open.
@@ -806,4 +811,11 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Not refuted. Retired as *independent* at Allen's direction in exchange 37, within the scope demonstrated.
 - Why: it follows from the weaker rule (R64), the order rule (R61), no-signalling (R62), history-independence (R65) and the supports R66 (RESULTS 171–172).
 - Kept as a conditional result.
+
+**X16. A chance of commitment that depends on whether the carrier holds a record (R27a).**
+- What it said: a carrier that holds a record of which alternative occurred has some chance of committing; one that holds none does not. Graded versions: the chance rises with the degree of record.
+- Tested in exchange 39 at Allen's direction, with the chance left unspecified.
+- What went wrong: the carrier can be linked to a distant partner. By choosing how to read its own member, the partner leaves the carrier in patterns for which the same interaction makes a complete record, a partial one, or none, while the carrier's unsorted odds stay the same. The object's returning interference then depends on the partner's choice: 0.85 against 1.00 for a chance of 0.3, and in proportion for any chance above zero. That is signalling (R62). Every dependence on the degree of record fails; only no dependence at all passes (RESULTS 191–192).
+- Judging the record on the whole present pattern, partner included, fails too: the answer then changes with whether the partner has read yet, against the order rule (R61).
+- Retired in exchange 39. Descendant: R27b.
 
