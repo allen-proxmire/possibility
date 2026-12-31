@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **Result 209.** Three things could set the rate without breaking anything: the thing's mass, the responder's turning, the interaction's own energy at each alternative. Which to pursue?
-- **Result 208.** Settling the location of a thing at its lowest costs energy every time. Shall I investigate where it comes from?
+- **R72.** Take on trial: energy is conserved in every run, not only on average?
+- **G13.** Your question (the interaction supplies the opportunity, available energy decides whether it can be used): result 217 says yes in one arrangement, with two qualifications. Keep as a question, or put on trial?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -286,6 +286,16 @@ R20 with result 143. Retroactivity is still open.
 
 *Q91 update (exchange 41, result 208):* sharper than first put. For the lowest-energy pattern every settlement of location costs energy; there is no averaging. Something must supply it if R48 holds.
 
+*Q91, answered conditionally in exchange 42 (results 213–216):* with conservation in every run, the responder supplies the energy, and only a responder holding energy indefinitely can. In a lowest joint pattern nothing can.
+
+**Q95. Why must the responder's energy be indefinite?**
+Result 215. A responder with a definite store records, in what it has left, which of the object's patterns resulted, and that record undoes the location. Is indefinite energy the mark of a thing that can make facts? Large warm things have it. A single thing in a definite state does not.
+
+**Q96. Does preparing an indefinite store need an earlier commitment?**
+Result 219. If so, commitments presuppose commitments.
+
+*Q93 (exchange 42):* all three candidates kept open at Allen's direction.
+
 **Q93. Whose turning sets the rate of commitment?**
 Result 209. Not the settled pattern's own differences. Candidates left standing: the thing's mass; the responder's turning; the interaction's energy at each alternative. Allen's direction: no rescue rule yet.
 
@@ -492,6 +502,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| The energy of the interaction as what pays for a commitment | In the lowest joint pattern the interaction's energy can be large and nothing is available. Settling location raises the energy every time. |
+| A responder with a definite store of energy settling a location | What it has left records which of the object's patterns resulted. The object is at the announced place half the time: not located. |
 | A pattern's own turning rate setting how often it commits to a place (R71 as first stated) | Two connected places: either a partner can signal, or a thing is found at an empty place, or the faster pattern commits no more often. A place has no turning rate of its own. |
 | "Moving things get fewer chances per second" for commitments to a place | Speed is a difference of turning between patterns, not a property of a place. |
 | "The pattern is excluded from determining the chance" (exchange 39's summary) | Too broad. A chance equal to the odds of a fixed alternative depends on the pattern and gives no signal. Only features that are not odds are excluded. |

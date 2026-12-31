@@ -2017,3 +2017,75 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 - **Could version 3's signal be undetectable?** It is proportional to the chance constant. Any non-zero constant gives a signal.
 - **Is the mass version empty?** It makes the rate the same for every pattern of a thing, which is what version 2 requires. It still distinguishes things: heavier ones commit more readily. That much of result 201 survives.
 - Verdict: the supposition breaks as stated, at a definite point. What survives is narrower.
+
+**212. The energy of an interaction, and the energy available for a commitment.** *(Definition + Calculation)*
+- **The energy of an interaction:** the part of the total energy that depends on both things together. It can be large, and it is negative when the two are bound.
+- **The energy available:** how far the present pattern lies above the lowest pattern the same things could have. It is what could be given up. In the lowest pattern it is nothing, by definition.
+- They are different quantities. Object and a two-level responder in their lowest joint pattern:
+
+| interaction strength | energy of the interaction | energy available | settling location would raise the energy by |
+|---|---|---|---|
+| 0 | 0 | 0 | +0.500 |
+| 0.5 | −0.121 | 0 | +0.485 |
+| 2 | −1.414 | 0 | +0.354 |
+
+- A stronger interaction has more energy in it and no more to give.
+
+**213. In the lowest joint pattern neither can supply the energy.** *(Deduction + Calculation)*
+- Settling location changes the pattern. Every pattern other than the lowest has more energy than the lowest. So settling location from the lowest joint pattern raises the energy, whichever place is found (table above), and the pair has nothing to pay with.
+- If energy is conserved in every run (R72): the pair's energy is definite before and must be the same after, and the lowest pattern is the only one with that energy. So **nothing can change. No commitment to location is possible,** however strong the interaction and however plainly it tells the places apart.
+- The opportunity is there (R27b). It cannot be used.
+
+**214. With stored energy: an interaction that conserves energy exactly.** *(Calculation)*
+- Responder: a ladder of closely spaced levels, holding energy. Object in its lower pattern. An interaction built so that the object can pass between its lower and higher patterns only by handing the difference to the responder or taking it back. Total energy is conserved by every outcome (checked exactly).
+- Outcomes: "found at 1," "found at 2," and "opportunity unused." They exhaust the odds.
+
+| responder | unused | found at 1 | found at 2 | object really at the place found |
+|---|---|---|---|---|
+| at its floor | 1.000 | 0 | 0 | — |
+| definite energy, well above the floor | 0 | 0.5 | 0.5 | **0.500** |
+| energy indefinite by 2 (cost 2) | 0 | 0.5 | 0.5 | 0.803 |
+| indefinite by 8 | 0 | 0.5 | 0.5 | 0.985 |
+| indefinite by 40 | 0 | 0.5 | 0.5 | 0.9994 |
+
+- Energy accounts for the last row: total 298.0000 before and after, both outcomes; the object gains 2.0000 (half the difference of its rates); the responder gives up exactly 2.0000.
+- **Yes:** with stored energy the same interaction produces a commitment to location with energy conserved in every run and with no signalling (the chances are odds of fixed alternatives).
+
+**215. But stored energy alone is not enough. It must also be indefinite.** *(Calculation + Deduction)*
+- Second row of the table: a responder with a definite amount of stored energy, far above its floor. The opportunity is always used, an outcome is announced, and the object is at the announced place only half the time. It has not been located at all.
+- Why: with a definite energy to start with, how much the responder has afterwards records whether the object ended in its lower or its higher pattern. Being at one place *is* a definite relation between those two patterns. A record of which one destroys it (the faint record). The location has passed into a relationship between object and responder.
+- The object is really located only so far as the responder cannot tell, from its own energy, whether it gave the cost or not. That needs its energy to be indefinite by much more than the cost.
+- **Selecting an empty place:** a thing wholly at place 2 is "found at 1" with odds 0.5 (definite energy), 0.197, 0.015, 0.0006 as the indefiniteness grows. In each case this equals (1 − likeness of the responder's pattern to itself shifted by the cost) ÷ 2, computed both ways.
+- So conservation in every run, no signalling, and never selecting an empty place hold together **only in the limit** of a responder whose energy is indefinite far beyond the cost. For any finite responder the third is approximate. With a responder of definite energy it fails completely.
+- Standard physics by this route: a sharp settling of something that does not go with a conserved quantity needs a large reference holding that quantity indefinitely. *From memory.*
+
+**216. Unsuccessful opportunities.** *(Calculation)*
+- A responder partly within the cost of its floor, object in its lower pattern: the opportunity goes unused with odds 0.5837. That is exactly the odds that the responder is within the cost of its floor.
+- After an unused opportunity, the responder is within the cost of its floor with certainty, and the object is still in its lower pattern.
+- So the unused opportunity leaves the part of the pattern that **could not pay.** This is result 197 again (an unsuccessful opportunity re-weights the survivors toward the component less able to commit), with the reason supplied: that component lacked the energy.
+- The chance of use is the odds of a fixed alternative ("energy is available"). By result 198 it permits no signalling.
+
+**217. Allen's question.** *(Assessment; not adopted)*
+- "I'm wondering whether an interaction supplies the opportunity, but the availability of energy determines whether that opportunity can be used."
+- In this arrangement, with conservation in every run, that is what happens:
+  - the interaction supplies the opportunity, the same whatever the patterns;
+  - the opportunity is used with a chance equal to the odds that the energy is available;
+  - in a lowest joint pattern it is never used;
+  - an unused opportunity leaves the part that could not pay.
+- Two qualifications: availability is necessary, not sufficient (result 215); and "used" produces a located thing only as far as the responder's energy is indefinite.
+- It also bears on result 188: an isolated bound thing in its lowest pattern cannot settle its own location, and this gives a reason. It has nothing to pay with.
+- One worked arrangement. Kept as a question.
+
+**218. What is assumed, and what follows.** *(Accounting)*
+- Assumed: conservation in every run (R72); the opportunity from the interaction (R27b); chances as odds (R68); what a commitment leaves (results 154, 171); a responder with a ladder of levels; the particular energy-conserving interaction used.
+- Follows: no commitment in the lowest joint pattern; the responder must hold energy and hold it indefinitely; the chance of use equals the odds of availability; unused opportunities leave what could not pay; the object gains half the difference and the responder loses it.
+- The three candidates of result 209 remain open at Allen's direction. This result favours none of them directly: here the *rate* was not examined, only whether an opportunity can be used.
+
+**219. Trying to break it.** *(Deduction)*
+- **Conservation only on average.** Then result 213 fails: commitments in the lowest pattern would be allowed, with energy appearing from nowhere each time. R72 is doing the work, and it is an assumption.
+- **A different energy-conserving interaction.** Only one was built. Another might use an unavailable-energy component differently. The impossibility in the lowest pattern (result 213) does not depend on the construction; the detailed odds do.
+- **A responder with a definite large energy** was expected to work and does not. The failure is instructive, not a flaw: it is the first place where "holds a great deal of energy" and "can settle a location" come apart.
+- **Does indefinite energy in the responder require an earlier commitment to prepare it?** Not examined. If so there is a regress.
+- **The location, once settled, does not last** (result 208). The object then holds more energy than its lowest and begins passing between the places.
+- **Is "energy available" steerable from a distance?** It is the odds of a fixed alternative, so no.
+- Verdict: not broken. Allen's question is answered yes in this arrangement, with two qualifications, and not adopted.

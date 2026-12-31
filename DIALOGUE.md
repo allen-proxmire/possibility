@@ -1412,3 +1412,38 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Withdrawn:** "moving things get fewer chances," for commitments to a place.
 
 **Asked of Allen:** which of the three compatible candidates to pursue; whether to investigate the energy.
+
+---
+
+## 42. The interaction and the energy
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Pursue the interaction and energy conservation together. Keep all three candidates open.
+>
+> First, distinguish the energy of an interaction from the energy available to accomplish a commitment.
+>
+> Take the object and responder together in their lowest joint energy pattern. Can either supply the energy necessary to settle location?
+>
+> Then give the responder stored energy it can release. Can the same interaction now produce a commitment while respecting conservation, no signalling and no selection of an empty place?
+>
+> Include unsuccessful opportunities.
+>
+> I'm wondering whether an interaction supplies the opportunity, but the availability of energy determines whether that opportunity can be used.
+>
+> Treat that as a question. Don't adopt it yet.
+
+**Decisions recorded:** all three candidates for the rate kept open. Allen's wondering recorded as a question (G13), not adopted.
+
+**Claude**
+
+- **Two energies (result 212).** The energy of an interaction is the part of the total that depends on both things together. The energy available is how far the pattern lies above the lowest. A stronger interaction has more in it (−0.121, −1.414) and no more to give (0, 0).
+- **Lowest joint pattern (result 213).** Neither can supply it. Settling location raises the energy whichever place is found. With conservation in every run, nothing can change: no commitment, however strong the interaction.
+- **Stored energy (result 214).** Yes. With a ladder responder and an exactly conserving interaction, location is settled, total energy is the same before and after (298.0000), the object gains 2.0000 and the responder gives up 2.0000. No signalling.
+- **But (result 215).** A responder with a definite store fails: the object is at the announced place half the time. What the responder has left records which pattern resulted. The store must be indefinite by much more than the cost: 0.803, 0.985, 0.9994. A thing wholly at one place is "found" at the other with odds 0.197, 0.015, 0.0006. All three requirements hold together only in the limit.
+- **Unsuccessful opportunities (result 216).** Unused with odds equal to the odds that the responder is within the cost of its floor (0.5837). Afterwards what is left is the part that could not pay.
+- **Allen's question (result 217).** In this arrangement, yes, with two qualifications. Not adopted.
+
+**Asked of Allen:** R72; whether G13 stays a question.

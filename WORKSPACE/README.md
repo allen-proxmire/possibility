@@ -42,6 +42,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/36-chance-and-signalling.md](notes/36-chance-and-signalling.md) | The carrier-by-carrier chance candidate tested with a linked marker; which versions signal; two kinds of opportunity. Results 190–196. |
 | [notes/37-opportunity-and-turning.md](notes/37-opportunity-and-turning.md) | What an unsuccessful opportunity does; which dependences on the pattern are allowed; the waiting law; the turning supposition. Results 197–204. |
 | [notes/38-two-connected-places.md](notes/38-two-connected-places.md) | Where the turning supposition breaks; the energy cost of settling location; whose turning could count. Results 205–211. |
+| [notes/39-energy-and-commitment.md](notes/39-energy-and-commitment.md) | The energy of an interaction against the energy available; no commitment in a lowest joint pattern; a responder with stored, indefinite energy. Results 212–219. |
+| [checks/energy_and_commitment.py](checks/energy_and_commitment.py) | Results 212–216. Needs numpy. Output in energy_and_commitment_output.txt. |
 | [checks/two_places.py](checks/two_places.py) | Results 206, 208, 209. Needs numpy. Output in two_places_output.txt. |
 | [checks/opportunity_and_turning.py](checks/opportunity_and_turning.py) | Results 197–200. Needs numpy. Output in opportunity_and_turning_output.txt. |
 | [checks/chance_and_signalling.py](checks/chance_and_signalling.py) | Results 190–194. Needs numpy. Output in chance_and_signalling_output.txt. |

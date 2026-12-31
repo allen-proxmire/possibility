@@ -1,0 +1,31 @@
+1. Object and a two-level responder in their lowest joint pattern, with an interaction between them.
+   interaction strength 0.0: energy of the interaction +0.000; energy available above the lowest: 0; settling location raises the energy by +0.500 or +0.500
+   interaction strength 0.5: energy of the interaction -0.121; energy available above the lowest: 0; settling location raises the energy by +0.485 or +0.485
+   interaction strength 2.0: energy of the interaction -1.414; energy available above the lowest: 0; settling location raises the energy by +0.354 or +0.354
+
+2. A responder with stored energy: a ladder, and an interaction that conserves total energy exactly.
+   total energy conserved by each outcome: True
+   the three outcomes exhaust the odds (away from the top of the ladder): True
+
+   Object in its lower pattern S. Responder: energy centred at n0, spread sig (cost of settling = 4 levels / 2).
+   responder                 opportunity unused   'found at 1'  'found at 2'   object really at the place found
+   at its floor                       1.0000         0.0000       0.0000                  nan
+   definite energy, n = 200           0.0000         0.5000       0.5000               0.5000
+   spread 2 about 200                 0.0000         0.5000       0.5000               0.8033
+   spread 8 about 200                 0.0000         0.5000       0.5000               0.9846
+   spread 40 about 300                0.0000         0.5000       0.5000               0.9994
+   spread 2 about 3 (near floor)       0.5837         0.2081       0.2081               0.5782
+
+   Object wholly at place 2. Odds of 'found at 1' (an empty place):
+   definite energy, n = 200     0.50000     (1 - likeness of the responder to itself shifted by the cost)/2 = 0.50000
+   spread 2 about 200           0.19673     (1 - likeness of the responder to itself shifted by the cost)/2 = 0.19673
+   spread 8 about 200           0.01538     (1 - likeness of the responder to itself shifted by the cost)/2 = 0.01538
+   spread 40 about 300          0.00062     (1 - likeness of the responder to itself shifted by the cost)/2 = 0.00062
+
+3. Energy accounts, responder spread 40 about 300, object in S:
+   outcome 1: total 298.0000 (before 298.0000);  object -0.0000 (before -2.0000);  responder 298.0000 (before 300.0000)
+   outcome 2: total 298.0000 (before 298.0000);  object -0.0000 (before -2.0000);  responder 298.0000 (before 300.0000)
+
+4. An unsuccessful opportunity. Responder partly within the cost of its floor (spread 2 about 3), object in S:
+   odds the opportunity goes unused 0.5837 = odds that the responder is within the cost of its floor 0.5837
+   afterwards the responder is within the cost of its floor with odds 1.0000; object still in S: True

@@ -684,6 +684,12 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Lost:** the consequence "moving things get fewer chances per second" (RESULTS 201), for commitments to a place.
 - Status: **A candidate (Allen)**, exchange 41: "Keep turning as a candidate." Broken as first stated; narrowed as above.
 
+**R72. Energy is conserved in every run.** *(Physical; a strengthening of R48 used as a test)*
+- Says: when a commitment occurs, the total energy of everything involved is the same after as before, in that single instance, and not only on average over many.
+- From: Claude, exchange 42, as the reading of conservation under which Allen's question about energy was tested. R48 as on trial says what passes through is locally conserved; it did not say run by run.
+- Consequences (RESULTS 213–216): no commitment to location in a lowest joint pattern; a responder must hold energy it can give up, and that energy must be indefinite by more than the cost.
+- Status: Working (Claude). Allen has not ruled.
+
 ### F. Identified but not adopted
 
 **G9. Where nothing is present, nothing is singled out.**
@@ -717,6 +723,12 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - From: Claude, exchange 29; kept as a candidate at Allen's direction (exchange 30).
 - Says: an electric field passes through the relationships of space and leaves them as they were, so each source acts as if alone. Gravity is a pattern of the relationships, so sources alter one another's action.
 - Not examined.
+
+**G13. An interaction supplies the opportunity; the availability of energy determines whether it can be used.**
+- Allen, exchange 42: "I'm wondering whether an interaction supplies the opportunity, but the availability of energy determines whether that opportunity can be used. Treat that as a question. Don't adopt it yet."
+- A question, not adopted.
+- Found in exchange 42 (RESULTS 215–217): in one worked arrangement with energy conserved in every run, it comes out so. The opportunity goes unused exactly to the extent that the energy is not there, and that extent is the odds of a fixed alternative, so no signal is possible.
+- Also found: availability is necessary and not sufficient. The available energy must also be indefinite by more than the cost.
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.
