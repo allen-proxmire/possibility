@@ -1482,3 +1482,39 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Is failure a commitment? (results 224, 225).** Distinguishable: undo the interaction with no reading taken. Recovery odds 1 if nothing became actual, 0.556 if "answered or not" was settled, 0.333 if everything was. And success and failure stand or fall together: failure is a commitment exactly when success is.
 
 **Asked of Allen:** result 225; whether "a definite relation between energies" replaces "available energy."
+
+---
+
+## 44. Where and when
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Keep available energy and the relationship between energy levels separate. They appear to do different jobs.
+>
+> Accept that failure is a fact when the distinction between success and failure has itself been settled. Leave the more general claim open.
+>
+> Yes, pursue where and when.
+>
+> GPT has calculated that the object and responder can give the same correct relative answer when neither has a definite phase individually, provided their relationship is preserved. The joint pattern can even be stationary.
+>
+> Does settling where require settling when, or does it require only a definite relationship between two patterns?
+>
+> Take seriously the possibility that location itself is a relationship. Can a second responder confirm that location without sharing the first responder's clock?
+>
+> And distinguish establishing a location relative to something from establishing a location in preexisting space.
+
+**Decisions recorded:** available energy (G13) and the relationship between levels (G14) kept as separate candidates. Failure accepted as a fact when the distinction between success and failure has been settled; the more general claim left open.
+
+**Claude**
+
+- **Only the relation matters (result 228).** Advancing object and responder together changes nothing. Advancing one by half a turn reverses every answer.
+- **No definite phase needed (result 229).** Confirmed. With the common phase not definite, or with a single joint pattern of one total energy, the answers are the same, the object alone has no relation between its patterns, and the joint pattern is stationary. Settling where needs a relationship between two patterns and no settled when.
+- **What is settled (result 230).** That object and responder agree or oppose. With a responder at a "definite phase" the location only inherited that responder's own reference.
+- **A second responder (result 231).** In step with the other two: confirms (⅓, ⅔, 0), with no clock anywhere. Unrelated: ⅓, ⅓, ⅓. Half a turn off: contradicts every time.
+- **Relative, and in preexisting space (result 232).** Relative location is shown possible. A location belonging to the object alone, confirmed by any responder whatever, does not exist in this arrangement. The two places themselves were put in.
+- **Two jobs (result 233).** Available energy: whether the opportunity can be used. The relationship: whether the answer means anything.
+- **Breaking (result 234).** "In step" had itself to be established; the regress is restated, not removed.
+
+**Asked of Allen:** G15; the direction of result 232.

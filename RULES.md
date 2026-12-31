@@ -734,6 +734,19 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Found in exchange 42 (RESULTS 215–217): in one worked arrangement with energy conserved in every run, it comes out so. The opportunity goes unused exactly to the extent that the energy is not there, and that extent is the odds of a fixed alternative, so no signal is possible.
 - Also found: availability is necessary and not sufficient. The available energy must also be indefinite by more than the cost.
 - **Exchange 43:** kept as a candidate (Allen). "Indefinite" in the last line is corrected: what is needed is a definite relation between the responder's different energies, not uncertainty about its energy (RESULTS 222).
+- **Exchange 44, Allen:** "Keep available energy and the relationship between energy levels separate. They appear to do different jobs." Kept separate: this entry is about available energy only. The relationship between levels is G14.
+
+**G14. A responder must hold a definite relationship between its different energies.**
+- From: RESULTS 222, exchange 43. Kept as a separate candidate from G13 at Allen's direction (exchange 44).
+- The two jobs, as they appear so far: **available energy** decides whether an opportunity can be used at all (none in a lowest pattern). **The relationship between levels** decides whether the answer means anything (with none, the answers are noise).
+- Exchange 44 (RESULTS 229): the relationship need not belong to the responder alone. It is enough that object and responder are in step with each other. Neither needs a definite phase of its own.
+- A candidate. Not adopted.
+
+**G15. Location is a relationship.**
+- Allen, exchange 44: "Take seriously the possibility that location itself is a relationship." Compare G8, his picture of space as relationships through which possibility passes.
+- Found in exchange 44 (RESULTS 229–232), in the two-place arrangement with energy conserved: every answer about where the object is depends only on the relation between the object's pattern and the responder's. A second responder confirms the answer if and only if it is in step with the first two. No answer depends on the object's pattern alone.
+- Not shown: that the two places themselves, which were put in, arise from relationships. Space is still taken for granted there.
+- A candidate. Not adopted.
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.

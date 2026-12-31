@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **Result 225.** Accept: an unsuccessful opportunity is a commitment to the unsuccessful outcome exactly when a successful one is a commitment?
-- **Result 222.** What a responder must supply is a definite relation between its different energies. Is that the right statement to carry forward in place of "available energy"?
+- **G15.** Location as a relationship: put on trial for "which of given places," or keep as a candidate?
+- **Result 232.** Is "preexisting space is what a very large company of things in step looks like from inside" a direction to pursue?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -292,6 +292,14 @@ R20 with result 143. Retroactivity is still open.
 
 *Q96, sharpened in exchange 43 (result 223).* The responder's related pattern is the same kind of thing as the object's being at a place. One is consumed to settle the other. Where does the first come from?
 
+*Q98, answered in exchange 44 (results 228–229):* no. Settling where needs a definite relationship between two patterns, not a settled when. Neither pattern needs a phase of its own, and the joint pattern can be stationary.
+
+**Q99. Is there a first relationship?**
+Results 223, 234. Each settled relationship draws on an earlier one being in place. Does the chain begin somewhere, or is the web of relationships simply there, as patterned possibility? Allen (exchange 26): "Patterned possibility already has relationships before commitment."
+
+**Q100. Do places arise from relationships?**
+Result 232. Shown: which of two given places a thing is at is relational. Not shown: that there are places at all because of relationships. Space is still taken for granted (R4).
+
 **Q97. When does "answered or not" become a fact?**
 Results 224–225. The interaction divides the pattern into possibilities and settles nothing. Success and failure become facts together or not at all. What settles them is the commitment question.
 
@@ -512,6 +520,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "To say where, one needs something that says when" (exchange 43's reading of result 222) | No clock is needed. Object and responder in step, with no definite phase in either and a stationary joint pattern, give the same answers. |
+| A location belonging to the object alone, under conserved energy | No answer depends on the object's pattern alone. An unrelated responder gets noise; one half a turn off gets the opposite. |
 | "Conservation only on average would allow commitment in the lowest pattern" (result 219) | Nothing can fall below the lowest to compensate. Average conservation suffices. (Allen's correction.) |
 | "An exact location needs a responder with energy indefinite far beyond the cost" (result 215) | Three related levels give an exact location two-thirds of the time, with no answer otherwise. |
 | Uncertain energy in the responder as what settles a location | With the same uncertainty and no relation between the levels, the answers mean nothing and an empty place is selected a third of the time. |
