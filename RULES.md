@@ -750,6 +750,17 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - From: Claude, exchange 51, identified as not on trial. **On trial (Allen)**, exchange 52, "as an addition."
 - Status: **On trial (Allen)**, exchange 52.
 
+**R81. What instruments in a web of threads require beyond threads and mixing.** *(Identified additions; used only for the test of RESULTS 309–313)*
+- A web of threads with mixing at crossings contains passage and nothing else. To measure anything inside it, these were added:
+  - **(a) A body that stays at the observer's place.** Assumed, not built. Free patterns in this web spread and, when moving relative to the web, drift (RESULTS 303).
+  - **(b) A source:** a pattern can be put onto one chosen thread at the observer's place.
+  - **(c) A detector:** something at the observer's place that registers what arrives and removes it. That is an interaction between two patterns at a shared place together with a commitment. The web as defined has neither.
+  - **(d) A mirror:** one crossing at which the mixing is complete. A special crossing, not provided by a uniform mixing.
+  - **(e) Records that last** and can be compared. (Facts; "History accumulates.")
+- The clock needs none of these: it is a pattern in the web.
+- From: Claude, exchange 56, at Allen's direction to identify any additional rules.
+- Status: Working. Identified for one test. Not on trial.
+
 ### F. Identified but not adopted
 
 **G9. Where nothing is present, nothing is singled out.**
@@ -851,6 +862,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - A candidate. Not adopted.
 - **Allen, exchange 55:** to be pursued as a candidate. "A place being where relationships meet is particularly close to my original picture." Kept open by Allen: whether individual threads have persistent identities.
 - **Exchange 55 (RESULTS 303–306):** a web of randomly placed light-like threads with a fixed mixing at each crossing **does** single out a state of rest, and an observer built only from the same threads can detect its motion relative to the web. That is against R80. The detection depends on the threads being a fixed family that keeps its identity; whether a web without persistent threads escapes is the open question.
+- **Exchange 56 (RESULTS 309–313):** tested with instruments actually built in the web. The clock, measured, runs the same in every state of motion. With a mirror, the direct round trip is the same in both directions. But the echo from the web itself, registered at the observer's own place, is four times stronger one way than the other at factor 2. The conflict with R80 stands. Persistent thread identity kept open (Allen).
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.

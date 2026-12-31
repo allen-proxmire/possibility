@@ -1891,3 +1891,38 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Zero interval (result 307).** Between an emission and a receiver at exactly zero interval there is nothing. In a scattered web no two places are exactly so related. On a thread there is a countable succession of places, and the count per unit distance depends on the observer: the thing detected above.
 
 **Asked of Allen:** whether to look for continuing relationships without persistent identities; what to question next.
+
+---
+
+## 56. Instruments inside the web
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Keep separate places, exact conservation and the stronger relativity principle on trial. Question the form of the web first.
+>
+> GPT reviewed the code. The clock rate was calculated from an assumed formula, and the detectors weren't constructed.
+>
+> GPT also found that the directional asymmetry disappears for the two direct round-trip paths, although their overall strength still differs.
+>
+> Before abandoning threads, build an actual measurement procedure from the permitted interactions. Include the clock, reflection, detection and comparison of records.
+>
+> Can anything entirely inside the web establish that it is moving relative to the web?
+>
+> If constructing those instruments requires additional rules, identify them.
+>
+> Keep persistent thread identity open.
+
+**Decisions recorded:** separate places, exact conservation and R80 stay on trial; the form of the web is questioned first. Persistent thread identity kept open.
+
+**Claude**
+
+- **GPT's review accepted.** The clock rate had been taken from a formula and the detectors only described.
+- **Clock, measured (result 309).** A pattern spread over the right-going threads swings to the left family at 0.26, 0.25, 0.25 and back at 0.53, 0.54, 0.52, for factors 1, 1.5, 2. The same within the timing step.
+- **The web's own echo (result 310).** Released right, 0.238 returns to the observer's place within 1.0; released left, 0.057 (factor 2). Ratio 4.2. One place, one clock, no mirrors.
+- **Mirror echo (result 311).** GPT's finding confirmed: 0.076 and 0.070 for the two directions at factor 2, equal within scatter, and weaker than at rest (0.117).
+- **Can anything inside establish it? (result 312).** Yes, conditionally. Most directly by the web's own echo. It rests on a detector, a source and a body that stays put, which were added (R81) and not built from threads. The clock was built.
+- **A possibility (result 313).** If things made of the web drift to its rest, motion relative to the web cannot be sustained.
+
+**Asked of Allen:** whether to try building the detector and body from threads, or to look for a web without persistent thread identities.

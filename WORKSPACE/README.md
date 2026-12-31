@@ -56,6 +56,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/50-all-destinations.md](notes/50-all-destinations.md) | One web, all destinations: odds and relations kept far better than at one destination; an exactly conserving rule; light from a finite emission; source-dependent passage against history-independence. Results 290–295. |
 | [notes/51-arrival-channels-and-threads.md](notes/51-arrival-channels-and-threads.md) | Permitted links too few; the whole-web rule opens routes; arrival channels for one step and through layers; relationships as continuing threads; light's route corrected. Results 296–302. |
 | [notes/52-observer-in-the-web.md](notes/52-observer-in-the-web.md) | A web of light-like threads seen by an observer made of the same threads; what reveals its motion; light at exactly zero interval. Results 303–308. |
+| [notes/53-instruments-inside-the-web.md](notes/53-instruments-inside-the-web.md) | A clock, a detector and a mirror in the web of threads; what each registers; what had to be added. Results 309–314. |
+| [checks/web_instruments.py](checks/web_instruments.py) | Results 309–311. Needs numpy. Output in web_instruments_output.txt. |
 | [checks/thread_web_motion.py](checks/thread_web_motion.py) | Results 303, 304. Needs numpy. Output in thread_web_motion_output.txt. |
 | [checks/arrival_channels.py](checks/arrival_channels.py) | Results 296–300. Needs numpy. Output in arrival_channels_output.txt. |
 | [checks/all_destinations.py](checks/all_destinations.py) | Results 290, 291, 293, 294. Needs numpy. Output in all_destinations_output.txt. |

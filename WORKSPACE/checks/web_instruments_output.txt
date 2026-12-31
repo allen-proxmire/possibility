@@ -1,0 +1,19 @@
+1. A clock made in the web: a pattern spread evenly over the right-going threads, at rest in the observer's reckoning.
+   The share of it going right swings to the left family and back. Measured in the simulation:
+   lam    time of first swing to the left    share going right then    time back    share going right then    assumed formula's half-period
+   1.0                0.260                      0.119            0.530                0.687                        0.263
+   1.5                0.250                      0.124            0.540                0.656                        0.263
+   2.0                0.250                      0.124            0.520                0.645                        0.263
+
+2. Echo from the web itself (no mirror). The observer releases a pattern one way; a detector at its own place (added rule A)
+   registers what has come back within a time 1.0, and within 3.0:
+   lam     released right: back by 1.0, by 3.0        released left: back by 1.0, by 3.0        right / left (by 1.0)
+   1.0                 0.1200   0.1219                     0.1217   0.1236                   0.99
+   1.5                 0.1723   0.1749                     0.0776   0.0789                   2.22
+   2.0                 0.2375   0.2417                     0.0567   0.0577                   4.19
+
+3. Echo from a mirror (added rule B) set 1.0 away by the observer's own light time. Strength of the direct return:
+   lam     mirror to the right    mirror to the left     predicted exp(-2 d sin^2(th) (rho*lam + rho/lam))
+   1.0             0.1168                 0.1157                       0.1675
+   1.5             0.0998                 0.0992                       0.1444
+   2.0             0.0761                 0.0700                       0.1072

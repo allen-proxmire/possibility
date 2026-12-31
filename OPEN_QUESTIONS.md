@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **Result 305.** A fixed family of light-like threads conflicts with R80. Shall I look for a web of continuing relationships without persistent thread identities?
-- **Result 306.** No web tried has both exact conservation and no detectable rest. Which do you want questioned next: separate places, exact conservation, R80, or the form of the web?
+- **Result 312.** The web's rest is detectable from inside, given a detector, a source and a body that stays put, none of which was built from threads. Shall I try to build them, or look for a web without persistent thread identities?
+- **Result 313.** If everything made of the web drifts to the web's rest, is the web's rest the harmless kind of preferred motion?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -333,6 +333,14 @@ Results 298–299. If a relationship is only a pairing of two nearby places, arr
 
 *Q118, Allen (exchange 55):* "A place being where relationships meet is particularly close to my original picture." Kept open by Allen: whether individual threads have persistent identities.
 
+*Q119, exchange 56 (results 309–312).* Tested with instruments built in the web. Clock measured. Mirror round trips equal in both directions. The web's own echo at the observer's place unequal by the square of the factor. Conditional on a detector, a source and a body, added by R81.
+
+**Q122. Can a detector and a lasting body be made from threads and mixing alone?**
+Results 312, 314. The clock can. The detector needs an interaction between patterns and a commitment. The body needs something that holds a pattern at a place.
+
+**Q123. Do things made of the web settle to the web's rest?**
+Result 313. If so, motion relative to the web cannot be sustained, and the web's rest is rest relative to everything else. That departs from the exact budget.
+
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
 
@@ -613,6 +621,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "The observer's instruments in the thread web were constructed" (result 304 as first written) | The clock rate was from a formula and the detectors were only described. (GPT's review.) Now measured and built, with added rules listed in R81. |
+| A left-right difference in mirror round trips as the sign of motion relative to the web | The two direct round trips are equal (0.076 and 0.070 at factor 2). The sign is in the web's own echo (0.238 against 0.057), and in the round trip's strength. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |
