@@ -757,7 +757,8 @@ Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are 
 - **What allows a difference:** the wave has a direction, and the two clouds move differently relative to it.
 - **What would require a difference:** the budget rule. A wave travelling at the limit speed has no state of rest. A cloud moving with it meets it weakly, a cloud moving against it meets it strongly: by the factors (1 − v) ÷ (1 + v) and (1 + v) ÷ (1 − v). At 0.6 c that is ¼ and 4. So **if the wave contributes anything at all to a cloud's volume change, the two clouds must disagree,** by those factors.
 - So for a wave at the limit speed it is all or nothing. The clouds agree only if the wave contributes nothing to volume. A common non-zero answer is impossible.
-- **Whether it contributes** is what the existing rules must supply, and here they fail. They name one cause of gravity: mass (R36), which is rate of turning at rest (R33). Light has none. A gravitational wave has none. So the existing rules say neither wave changes any cloud's volume, and the clouds agree, at zero, in both cases.
+- **Whether it contributes** is what the existing rules must supply. They say what a mass does (R36) and nothing about anything else.
+- *Corrected in exchange 23 (result 91).* This entry first said the rules "name one cause of gravity" and so predict zero for both waves. That overstated them. They are silent about light, not against it.
 - Rests on: R30, R33, R34, R36, R43.
 
 **87. Checked against established physics.** *(Calculation)*
@@ -774,7 +775,7 @@ Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are 
 
 - **Gravitational wave:** the clouds agree about volume, at zero. They disagree sixteen-fold about shape, exactly by the factors of result 86.
 - **Light wave:** the clouds disagree about volume, sixteen-fold at 0.6 c, 361-fold at 0.9 c.
-- So the all-or-nothing reasoning of result 86 is right, and the existing rules are right about the gravitational wave and **wrong about light.** Light does change a cloud's volume though it has no mass and is not caught.
+- So the all-or-nothing reasoning of result 86 is right, and the existing rules, read as naming mass alone, would be right about the gravitational wave and **wrong about light.** (They are in fact silent: result 91.) Light does change a cloud's volume though it has no mass and is not caught.
 - What decides agreement, then: whether the wave contributes to volume at all. The direction decides nothing by itself.
 
 **88. The smallest assumption found, and what each wave is.** *(Deduction)*
@@ -815,3 +816,56 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 - "Commitment is what ends the relationship between routes" (exchange 1) → withdrawn (result 13).
 - "The bundle clause is the missing assumption for linearity" (exchange 4) → needs R19 as well (result 8).
 - "Nothing became actual at the marker" (exchange 4) → narrowed to "nothing that tells the route" (results 13, 16).
+
+**91. Did the earlier rules exclude light as a cause of gravity?** *(Check of the record; a correction)*
+- Allen asked (exchange 23). Checked rule by rule.
+  - R36 says turning is slower nearer a mass. It does not say *only* a mass.
+  - R33 says a thing's mass is its rate of turning at rest. Light has none (R34).
+  - R37 to R43 concern the space round a mass, or empty space.
+- So the rules **had not addressed** light. Nothing in them excludes it. Claude's statement in exchange 22 that they "wrongly make light gravitationally inert" required reading "a mass does this" as "only a mass does this." That reading was Claude's.
+- One earlier case had already shown a cause other than mass: the field of a charge (result 77, volume −400). So the record itself contradicted the narrow reading.
+
+**92. Matter and two beams, from the picture first.** *(Deduction)*
+- Allen's setting: cold matter at rest, and two equal light beams passing in opposite directions. Same energy density. No net momentum. One freely falling cloud.
+- **R46 alone** says both change the cloud's volume. It does not say how much. If the amount is energy and nothing else, the two arrangements act alike.
+- **The budget separates them.** Cold matter spends its whole budget turning. Light spends its whole budget travelling. Nothing else distinguishes the two arrangements, so if the answers differ, this is what they differ by.
+- **The rules already contain a weight of this kind,** on the receiving side. A thing passing a mass is deflected by Newton's amount from the time quality, plus its travel share again from the space quality: weight 1 + v²/c². Slow matter, 1. Light, 2. That is the doubled bending of light (result 54).
+- **If acting matches responding** (G10, not a rule of ours), the same weight applies to what a thing does. Then: cold matter once, each beam twice, and the cloud among the beams begins to shrink **twice as fast.**
+- So the picture's answer is: equal, if energy is all that counts; twice, if mutuality holds. The picture as it stands does not choose.
+
+**93. Checked against established physics.** *(Calculation)*
+- Twice. In units where cold matter at rest gives −1:
+
+| cloud | cold matter | two beams |
+|---|---|---|
+| at rest | −1.00 | −2.00 |
+| 0.6 c along the beams | −2.125 | −4.25 |
+| 0.6 c across the beams | −2.125 | −3.125 |
+| 0.9 c along the beams | −9.53 | −19.05 |
+| 0.9 c across the beams | −9.53 | −10.53 |
+
+- Along the beams the ratio is exactly 2 at every speed. Across them it is 2 ÷ (1 + v²/c²).
+- So energy density and zero net momentum do not settle the answer. The mutuality answer of result 92 is the right one.
+
+**94. It is the budget.** *(Calculation)*
+- A gas of things all at one speed, equal in all directions, same energy density, cloud at rest:
+
+| speed | turning share | travel share | volume |
+|---|---|---|---|
+| 0 | 1.00 | 0.00 | −1.00 |
+| 0.5 c | 0.75 | 0.25 | −1.25 |
+| 0.8 c | 0.36 | 0.64 | −1.64 |
+| 0.95 c | 0.10 | 0.90 | −1.90 |
+| c | 0.00 | 1.00 | −2.00 |
+
+- The weight is 1 + the travel share, exactly. Energy spent turning counts once. Energy spent travelling counts twice.
+- General statement (R47): 2 × the energy the cloud reckons − the turning part. The turning part is the same for every cloud (2,000 random arrangements, three clouds each, error 9 × 10⁻¹⁶). It is the one thing about the content on which all clouds agree.
+- This is standard physics by another route: "energy density plus three times pressure." Pressure here is the travel share.
+
+**95. Trying to break it.** *(Deduction; partly from memory)*
+- **A mirrored box of light would weigh double.** It does not. Far from the box its pull is that of its total energy. The walls are under tension from holding the light, and tension counts negatively by the same rule, cancelling the extra. So "light counts twice" is a statement about a place, not about a closed thing. *From memory; not computed here.*
+- **Energy alone would be simpler.** It gives equal answers here, against the check. And it fails for a second reason: it is inconsistent with the content of space being neither created nor destroyed, unless the turning part is the same everywhere. That is the same borrowed identity as in result 81. *Deduction with borrowed mathematics; not computed here.*
+- **A cloud chasing one beam.** It reckons almost no energy, and the turning part of light is nil, so it is barely affected. Consistent with exchange 22 (×0.053 at 0.9 c).
+- **Direction.** Across the beams and along them give different answers. Content singles out a direction for volume. Consistent with G9 as sharpened: only where nothing is passing through is nothing singled out.
+- **Mutuality (G10)** is not shown by any of this. It gives the right weights. It rests on balance of momentum, which the picture has not stated.
+- Verdict: R47 not broken; it is borrowed. The picture-first route to it needs G10.

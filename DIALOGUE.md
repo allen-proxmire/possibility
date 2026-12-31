@@ -677,3 +677,43 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Effect on G9 (result 90).** "Nothing present" must mean "nothing located." That also closes the earlier gap about a distant mass's direction. Why volume is the thing that answers to located content is the count, on hold.
 
 **Asked of Allen:** whether to take R46 on trial; and Q55.
+
+---
+
+## 23. Matter and two beams
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes, put the distinction between patterns passing through relationships and patterns of relationships on trial.
+>
+> Leave the single-grain criterion open.
+>
+> My supposition is that gravity responds to patterned possibility before commitment. A pattern influencing another pattern doesn't necessarily settle anything.
+>
+> Also, check whether our earlier rules actually excluded light as a gravitational source, or simply hadn't addressed it.
+>
+> Next, compare two arrangements with exactly the same energy density and zero net momentum.
+>
+> Cold matter at rest.
+>
+> Two equal light beams passing in opposite directions.
+>
+> Does our falling cloud experience the same initial volume acceleration in both?
+>
+> Work from CO first. If the answer depends on how much of the budget goes to travel and how much goes to turning, investigate that. Then check against established physics.
+>
+> Keep the count on hold.
+
+**Decisions recorded:** R46 on trial as the through/of distinction. The single-grain criterion left open. Allen's supposition on Q55 recorded in his words. The count on hold. *(R44, R45 and the G9 question from exchange 21 remain unanswered.)*
+
+**Claude**
+
+- **The earlier rules (result 91).** They had not addressed light. R36 says what a mass does and never says only a mass. Claude's "wrongly make light inert" in exchange 22 was Claude's reading. Corrected in the record.
+- **From the picture (result 92).** R46 says both arrangements act, not how much. The budget is the only difference between them: matter all turning, light all travelling. The rules already weight a thing's *response* to a mass by 1 + its travel share (light bent twice). If acting matches responding (G10, not one of our rules), the beams act twice as strongly. The picture alone does not choose between equal and twice.
+- **Established physics (result 93).** Twice. −1 for matter, −2 for the beams. Exactly twice for clouds moving along the beams at any speed.
+- **The budget (result 94).** For things at speed v the weight is 1 + v²/c² exactly. Turning counts once, travel twice. General form R47: twice the energy the cloud reckons, less the turning part, on which all clouds agree.
+- **Trying to break it (result 95).** A box of light does not weigh double: the walls' tension cancels the extra (from memory). Energy alone fails the check and is inconsistent with conserved content. Mutuality gives the right weights and rests on balance of momentum, which the picture has not stated.
+
+**Asked of Allen:** R47 on trial; whether to take mutuality on trial or keep it a candidate.

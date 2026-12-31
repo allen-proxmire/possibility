@@ -10,8 +10,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
 - **R44 and R45.** Put agreement on trial? And the distant boundary, as a separate matter? *(Asked in exchange 21; not yet answered.)*
 - **G9 and Q52.** Is "where nothing is present, nothing is singled out" the same principle as the one you took on trial in exchange 3, or a new one? *(Asked in exchange 21; not yet answered.)*
-- **R46.** Take on trial: located content changes volume, rearrangement only shape?
-- **Q55.** Does gravity answer to possibility that is present, or only to what becomes actual? R46 as worded says the first.
+- **R47.** Take on trial: the amount is twice the energy the cloud reckons, less the turning part?
+- **G10.** Mutuality: adopt on trial, or keep as a candidate? It needs balance of momentum, which we have not stated.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
 
@@ -189,7 +189,16 @@ Raised by result 89. A light wave changes a transparent cloud's volume though no
 These differ in principle, and experiments have been proposed (gravity producing entanglement between two such things). Not done yet.
 This is the first place where the picture's own two primitives meet an undecided question in physics. Allen's conservation of possibility ("becoming actual doesn't consume underlying possibility") and his view of space as relationships through which possibility passes may bear on which answer the picture gives. Not examined. Nothing is claimed.
 
-**Q56. Can a gravitational wave be caught?**
+*Q55, Allen's supposition (exchange 23):* "gravity responds to patterned possibility before commitment. A pattern influencing another pattern doesn't necessarily settle anything." Recorded as his supposition. It is the first of the two answers. It implies that gravity acting between two patterns need not be a commitment. Not yet tested against anything.
+
+**Q57. Why does travel count twice?**
+Result 94: energy spent turning counts once, energy spent travelling twice. On the receiving side the same 1 + travel share comes from two qualities, time and space (R36, R37). Is the source's doubling the same fact seen from the other side (G10), and is there one reason for both? Linked to one cause (R38).
+
+**Q58. Does the picture need a rule about momentum?**
+G10 and the conservation argument of result 95 both lean on it. None is stated.
+
+**Q56. Can a gravitational wave be caught? And how are the two kinds of pattern told apart?**
+Allen left the single-grain criterion open (exchange 23). It remains Claude's candidate test only.
 R46 calls it a rearrangement that no single thing at a point can respond to. Detectors do register it, through the relations between things. If, as is widely supposed, such a wave also comes in countable units, is each unit caught at a place? The answer affects whether "located" and "rearrangement" are exclusive.
 
 **Q54. What sets the one number?**
@@ -331,7 +340,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | The turning rule (R30) as what fixes light's route | It gives light zero turning along every route. Silent. |
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
-| Mass alone as the cause of gravity (R36 as first written) | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| Energy alone as the amount that changes volume | Cold matter and two opposed beams of equal energy would act alike. The beams act twice as strongly. |
 | "A distinguished direction is what makes clouds disagree" | A gravitational wave has a direction and clouds agree about volume. What decides is whether the wave contributes to volume at all. |
 | A common non-zero volume answer for clouds meeting a wave at the limit speed | Impossible. They meet it at different strengths, so any contribution differs. All or nothing. |
 | "Around a charge all falling clouds agree" | Only those moving along the field. A cloud sent sideways disagrees. Found by Allen's test. |

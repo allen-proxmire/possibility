@@ -354,7 +354,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Also explains, not used to choose it: a clock raised 33 cm runs measurably faster (RESULTS 53). And **half** of the bending of light.
 - Measured inputs: the constant of gravitation G and the mass.
 - Replaceable: unknown. Why a mass does this, and why as 1 ÷ r, is not touched.
-- **Found wanting in exchange 22 (RESULTS 86, 87).** As written it names mass as the cause. Mass is rate of turning at rest (R33) and light has none, so this rule would make light gravitationally inert. Established physics says otherwise. R46 widens the cause to whatever is located at a place.
+- **Silent about light (exchanges 22, 23; RESULTS 86 as corrected, 91).** It says what a mass does. It never said that only a mass does it. In exchange 22 Claude read it as excluding light as a cause; Allen asked for that to be checked, and it does not hold. The rule had not addressed light. R46 and R47 address it.
 - Status: **On trial (Allen)**, exchange 17.
 
 **R37. The space quality: there is more distance nearer a mass.** *(Fit)*
@@ -464,17 +464,23 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - A caution: this is a statement about how things are far away, not a law. If distant arrangements all began to grow or shrink at one common rate, that rate would hold everywhere, the pull would still ignore speed, and the inverse-square law would be very slightly off (RESULTS 83). Astronomers do report a very small universal rate of this kind. *(From memory.)* So R45 is at best an excellent approximation near the Sun.
 - Status: Working (Claude). Allen has not ruled.
 
-**R46. Located content changes volume; rearrangement changes only shape.** *(Physical)*
-- Says: apart from the one universal number of R44, a tiny freely falling cloud's initial volume change is due entirely to what is **located** at the place, in the amount the cloud itself reckons. A rearrangement of the relationships of space changes the cloud's shape and not, to begin with, its volume.
-  - **Located** means: a single thing at that point could catch it, if it were of a kind to respond. Matter, light and fields are located. It makes no difference whether anything does catch it.
-  - **Rearrangement** means: something no single thing at a point can respond to. It shows only in the relations between things. The tide of a distant mass and a gravitational wave are rearrangements.
-- In the picture's terms: located content is possibility passing **through** the relationships. Rearrangement is a pattern **of** the relationships.
-- From: Claude, exchange 22, as the smallest assumption found when Allen asked what decides whether two clouds meeting a wave agree.
-- Why: the rules before it name only mass as a cause of gravity (R36), and mass is rate of turning at rest (R33). Light has none. So the earlier rules wrongly make light gravitationally inert (RESULTS 86).
-- Also explains (RESULTS 87–88): two clouds meeting a gravitational wave agree about volume while disagreeing about shape; two clouds meeting a light wave disagree about volume, sixteen-fold at 0.6 c. It also closes the gap left in G9: a distant mass's direction counts for shape and not for volume.
-- States *that* volume answers to located content. It does not say *why*. That is the count, on hold at Allen's direction.
-- Replaces part of R36: the cause is not mass alone but whatever is located, by its energy as the cloud reckons it.
-- Open: it makes gravity answer to possibility that is present but not caught. Whether gravity answers to the whole pattern or only to what becomes actual is not settled in established physics (OPEN_QUESTIONS Q55).
+**R46. Patterns passing through the relationships change volume; patterns of the relationships change only shape.** *(Physical)*
+- Says: apart from the one universal number of R44, a tiny freely falling cloud's initial volume change is due entirely to patterns passing **through** the relationships of space at that place: matter, light, fields. A pattern **of** the relationships themselves (the tide of a distant mass, a gravitational wave) changes the cloud's shape and not, to begin with, its volume.
+- It makes no difference whether anything catches the passing pattern. Allen's supposition (exchange 23): "gravity responds to patterned possibility before commitment. A pattern influencing another pattern doesn't necessarily settle anything."
+- From: Claude, exchange 22, following Allen's suggestion to look at what each wave is. Put on trial by Allen in exchange 23 as this distinction.
+- **How to tell the two kinds apart is left open, at Allen's direction.** Claude's proposed test (could a single thing at that point respond?) is a candidate only. See Q56.
+- Why: the earlier rules said what a mass does and nothing about light.
+- Also explains (RESULTS 87–88): clouds meeting a gravitational wave agree about volume and differ about shape; clouds meeting light differ about volume. Sharpens G9.
+- Does not say *why* volume answers to passing patterns (the count, on hold), nor *how much* (R47).
+- Status: **On trial (Allen)**, exchange 23.
+
+**R47. How much: twice the energy the cloud reckons, less the turning part.** *(Physical, borrowed; checked against established physics)*
+- Says: a cloud's initial volume acceleration is −4πG × (2 × the energy density the cloud reckons − the turning part). The **turning part** is each thing's energy times the share of its budget spent turning, 1 − v²/c², added up. Every cloud reckons the same turning part.
+- For a cloud at rest among things with no net flow: each thing counts by its energy × (1 + its travel share). Cold matter counts once. Light counts twice.
+- From: Claude, exchange 23, when Allen asked whether matter and light of equal energy act alike and whether the split of the budget matters. It is the volume form of Einstein's equation, read in budget terms. Not new.
+- Why: R46 with "energy alone" gives the same answer for cold matter and for light. Established physics gives light twice (RESULTS 93).
+- Fixed input: the once for cold matter is Newton's gravity, already fitted (R36).
+- Replaceable: perhaps by G10 (mutuality), which gives the same weights from the bending of light. And by conservation: energy alone is not consistent with the content of space being conserved (RESULTS 95).
 - Status: Working (Claude). Allen has not ruled.
 
 ### F. Identified but not adopted
@@ -488,6 +494,12 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
   - it does **not** explain why the direction toward a distant mass fails to count for volume while it plainly counts for shape. That needs volume to answer only to what is present at the place, which is the question of the count, left for later at Allen's direction.
 - Status: a candidate motivation. **Not adopted.** Whether it is one principle with R9 or only resembles it is open.
 - Sharpened in exchange 22 (RESULTS 90): "present" has to mean **located** in the sense of R46. A gravitational wave passing through singles out a direction and yet all clouds agree about volume. So the principle reads: where nothing is *located*, nothing is singled out *for volume*.
+
+**G10. Mutuality: a thing acts on the relationships with the weight by which it responds to them.**
+- From: Claude, exchange 23. A candidate, not adopted.
+- Says: something passing a mass is deflected by Newton's amount × (1 + its travel share). That is already in the rules: the time quality gives the 1, the space quality gives the travel share (R36, R37; light gets 2). Mutuality says the passer pulls on the mass with the same weight.
+- Would give R47's weights without borrowing them: cold matter once, light twice.
+- In established physics this is the balance of momentum between the two. The picture has no rule about momentum yet. Taken for granted if used.
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.

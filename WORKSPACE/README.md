@@ -23,6 +23,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/17-the-volume-rule.md](notes/17-the-volume-rule.md) | The empty-space qualification corrected; a tiny freely falling arrangement tested at different speeds; how it yields both gravitational assumptions; what the picture must supply; attempts to break it. Results 74–79. |
 | [notes/18-agreement-and-the-distant-boundary.md](notes/18-agreement-and-the-distant-boundary.md) | A cloud sent sideways past a charge; agreement regardless of speed and direction; why the common answer cannot vary from place to place; the distant boundary; a candidate motivation. Results 80–85. |
 | [notes/19-two-waves.md](notes/19-two-waves.md) | Two clouds meeting a gravitational wave and a light wave, with and against: what the existing rules say, the check, the smallest assumption, what each wave is. Results 86–90. |
+| [notes/20-matter-and-two-beams.md](notes/20-matter-and-two-beams.md) | Cold matter against two opposed beams of the same energy; the budget weight 1 + travel share. Results 91–95. |
+| [checks/matter_and_beams.py](checks/matter_and_beams.py) | Results 93–94. Needs numpy. Output in matter_and_beams_output.txt. |
 | [checks/two_waves.py](checks/two_waves.py) | Results 86–89. Needs numpy. Output in two_waves_output.txt. |
 | [checks/agreement.py](checks/agreement.py) | Results 80–83. Needs numpy. Output in agreement_output.txt. |
 | [checks/volume_rule.py](checks/volume_rule.py) | Results 74, 75, 78. Needs numpy. Output in volume_rule_output.txt. |
