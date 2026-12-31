@@ -1336,3 +1336,5 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Where this leaves commitment (result 196).** Every retired candidate tied commitment to a feature of the pattern. What survives is tied to what is physically present at a place.
 
 **Asked of Allen:** what to do with R27b; whether to pursue the direction of result 196.
+
+*(Allen's message for this exchange arrived a second time, word for word. The work was not repeated. Claude gave the summary again and the questions still waiting.)*
