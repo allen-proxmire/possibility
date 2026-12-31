@@ -130,6 +130,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Also explains: the triangle rule (RESULTS 11), where it applies.
 - Replaceable: unknown. It is shown **sufficient, not necessary**. Directions in a larger space also satisfy R8.
 - **Exchange 30 (RESULTS 130–134).** With arrows in any number of dimensions granted: one angle is *necessary* for a preparation whose fringe against delay is one plain wave. It is not true of every pattern: a pattern holding several rates of turning sweeps more than a plane. What holds for every pattern is that it is a sum of single-rate parts, each turning in its own plane, all in one sense.
+- **Reworded with Allen's agreement, exchange 31:** single-rate parts each turn in a plane. Allen: "Leave the common sense of turning open for now." Ordinary arrow addition for routes is kept provisionally; its derivation is deferred (Q72).
 - Status: Working (Claude). Open (OPEN_QUESTIONS Q2).
 
 ### D. From contributions to odds
@@ -326,6 +327,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: needed to apply R30 to an unstable particle, and to muons kept circling in a ring.
 - Also explains: nothing extra.
 - Alternative not taken: give every component the same push instead of the same route. That changes the answer only by an amount far too small to measure (RESULTS 49).
+- **Exchange 31 (RESULTS 137–139):** applied to a pair of independent patterns, this rule is what excludes arrangements in which the members' quarter turns disagree.
 - Status: **On trial (Allen)**, exchange 16.
 
 **R33. The mass constant of a component is its rate of turning at rest.** *(Physical, borrowed)*
@@ -571,6 +573,15 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - From: Claude, exchange 30. Close to R5 (repeatable odds), but stronger: R5 is about odds, this is about what the device does to contributions.
 - Gives, with positive rates of turning: every such device respects the quarter-turn (RESULTS 133). That is G1, conditionally derived.
 - Fails for devices that change with time (a moving mirror, a shutter).
+- Status: **On trial (Allen)**, exchange 31, with his proviso: "provided shifting the entire experiment in time shifts its response correspondingly."
+
+**R59. A pair's contributions are built from its members' contributions.** *(Physical)*
+- Says, in three parts:
+  - **(a)** an alternative for a pair of independent patterns is a pair of alternatives, and alternatives for one member, with the other held fixed, add (R19 applied to the pair);
+  - **(b)** a device or delay applied to one member leaves the other member's part alone, so the two members' delays can be applied in either order;
+  - **(c)** delaying the whole experiment is delaying each member.
+- From: Claude, exchange 31, identified as needed for Allen's question about pairs. No rule for combining things was assumed beyond these.
+- With R30 and R32 (energies and turning add): the members' quarter turns must act alike on the pair (RESULTS 138).
 - Status: Working (Claude). Allen has not ruled.
 
 ### F. Identified but not adopted

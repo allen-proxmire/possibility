@@ -981,3 +981,42 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Breaking (result 135).** Time-varying devices are not covered. Pairs of things not addressed.
 
 **Asked of Allen:** R58 on trial; whether to reword R12.
+
+---
+
+## 31. Pairs
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes to the device assumption on trial, provided shifting the entire experiment in time shifts its response correspondingly.
+>
+> Yes to single-rate parts turning in planes. Leave the common sense of turning open for now.
+>
+> Keep ordinary arrow addition provisionally and return to its derivation later.
+>
+> First investigate pairs.
+>
+> Take two completely independent patterns of equal definite energy. Their energies add. Each turns a quarter turn in the same interval.
+>
+> What does the joint pattern do in that interval, relative to an undelayed alternative?
+>
+> Does our energy-turning rule require that turning either member a quarter turn has exactly the same effect on the joint pattern?
+>
+> Try unequal energies too. Construct a rival arrangement in which their quarter turns disagree. What existing rule excludes it?
+>
+> Don't assume complex multiplication or the usual quantum rule for combining systems. Identify any additional assumptions required
+
+**Decisions recorded:** R58 on trial with Allen's proviso. R12 reworded as single-rate parts turning in planes; common sense of turning left open. Arrow addition for routes provisional.
+
+**Claude**
+
+- **The joint pattern (result 136).** It has twice the energy, so it turns twice as fast: a half turn. Against an undelayed alternative it is reversed and cancels.
+- **Without a combining rule (result 137).** The pair's space, built from products, has four dimensions and splits into a part where the members' quarter turns agree and a part where they disagree. The first turns at the sum of the rates, the second at the difference.
+- **Required? (result 138).** Yes. Only the agree part turns at the sum. On it, turning either member a quarter turn has the same effect (likeness +1); on the other, opposite (−1).
+- **Rival (result 139).** The differ part, or the whole four dimensions. With equal energies the differ part does not turn; with rates 1 and 3 it turns at 2 where 4 is required. Excluded by R30 with R32. Not excluded by adding, grouping, reversal, smoothness or multiplying odds.
+- **What comes out (result 140).** The usual product of contributions, not assumed. Odds multiply, as a check.
+- **Assumptions (result 141).** R59 in three parts; energies add; positive energies, which is where a common sense of turning enters for the pair.
+
+**Asked of Allen:** R59 on trial; whether to accept the common sense as forced in this limited case.

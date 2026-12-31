@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R58.** Take on trial: a device acts the same whenever it is used?
-- **R12.** Reword "one angle" as: single-rate parts each turn in a plane, all in one sense?
+- **R59.** Take on trial: a pair's contributions are built from its members' (three parts)?
+- **Result 141, item 5.** For independent things with positive energies the common sense of turning is forced. Accept that much, keeping the general question open?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -230,6 +230,14 @@ Result 135. R58 does not cover them.
 **Q71. Does one quarter-turn serve two separate things together?**
 Result 135. Bears on R17. Not examined.
 
+*Q71 update (exchange 31):* for independent things of definite, positive energies: yes, one quarter-turn serves the pair, forced by energies and turning adding (results 138–140). Open for bound things and for a negative energy.
+
+**Q73. What does a bound pair do?**
+Its energy has a cross term (result 121), so "the pair turns at the sum of the rates" needs amending. Does the cross term turn the pair's arrow too? Not examined.
+
+**Q74. Independence, three times.**
+R6 (routes), R57b (sources), R59b (members of a pair). Same form each time, separately assumed. Is there one statement?
+
 **Q72. Why must arrows for routes add in the ordinary way?**
 Granted in exchange 30. For directions in space it was derived using "no direction singled out." For routes the corresponding statement would be that no direction among the arrows is singled out. Not examined.
 
@@ -400,6 +408,7 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| A pair whose members' quarter turns disagree (rival, exchange 31) | It turns at the difference of the members' rates. Energies and turning add, so it must turn at the sum. |
 | "Cancel only when opposite" as a separate assumption | It follows from grouping (Allen's regrouping argument). The triple-angle rule fails grouping. |
 | One angle for every pattern, as first stated | A pattern holding several rates of turning sweeps more than a plane under one delay, with cancellation, reversal and smoothness all kept. |
 | Grouping, order, cancellation and scale as enough for plain adding of charges' contributions | The cube-root-of-cubes rule satisfies all four. Excluded only by momentum conservation with independence. |
