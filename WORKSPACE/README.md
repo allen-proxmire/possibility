@@ -36,6 +36,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/30-commitment-in-pairs.md](notes/30-commitment-in-pairs.md) | What one member records of the other; what a commitment makes fact, leaves open, makes certain; what forces the rule for the survivors. Results 149–156. |
 | [notes/31-partial-commitment.md](notes/31-partial-commitment.md) | A commitment that leaves two alternatives open; three devices; what the bare commitment must preserve. Results 157–162. |
 | [notes/32-order-and-stages.md](notes/32-order-and-stages.md) | Order rule plus stages for one pattern protects a linked pair; the weaker rule and where it fails. Results 163–168. |
+| [notes/33-preparation-at-a-distance.md](notes/33-preparation-at-a-distance.md) | A distant partner prepares the counterexample pattern; the rival then signals; history-independence; settling in stages derivable. Results 169–174. |
+| [checks/steering_and_history.py](checks/steering_and_history.py) | Results 169–170. Needs numpy. Output in steering_and_history_output.txt. |
 | [checks/order_and_stages.py](checks/order_and_stages.py) | Results 164–167. Needs numpy. Output in order_and_stages_output.txt. |
 | [checks/partial_commitment.py](checks/partial_commitment.py) | Results 157, 159, 160. Needs numpy. Output in partial_commitment_output.txt. |
 | [checks/commitment_in_pairs.py](checks/commitment_in_pairs.py) | Results 149–155. Needs numpy. Output in commitment_in_pairs_output.txt. |

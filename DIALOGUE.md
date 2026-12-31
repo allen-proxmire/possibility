@@ -1177,3 +1177,42 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Breaking (result 168).** B's commitment must be complete; the argument uses a hypothetical examination of B; partial records not tried.
 
 **Asked of Allen:** R64; whether a commitment's action preserves adding.
+
+---
+
+## 36. Preparation at a distance, and history
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes to the weaker rule on trial. Keep settling in stages provisionally, but investigate whether we can eliminate it.
+>
+> Don't assume commitment preserves adding yet.
+>
+> Consider your rival that introduces a half-turn only when the answer was uncertain.
+>
+> Can a distant partner, by choosing whether to read its route or recombine its routes, conditionally prepare exactly the same uncertain pattern you used in the A-alone counterexample?
+>
+> Could the rival then allow signalling through A's subsequent observations?
+>
+> Try this with an arbitrary pure pattern. Identify whether the argument requires that identical present patterns behave identically regardless of their preparation history.
+>
+> Is that already implied by our understanding of what a pattern is?
+>
+> If the weaker rule suffices, determine whether settling in stages can be retired as an independent assumption.
+>
+> Hold binding for one more investigation
+
+**Decisions recorded:** R64 on trial. R63 kept provisionally while its elimination is investigated. Preserving adding not assumed. Binding held.
+
+**Claude**
+
+- **Preparation at a distance (result 169).** Yes, exactly. B reading its route leaves A with a certain coarse answer; B recombining leaves A in the counterexample pattern or its mirror. Works for arbitrary patterns (2,000 random, mismatch 10⁻¹⁶).
+- **Signalling (result 170).** Yes. Under the rival, A's unsorted exit odds are 0.7873, 0.0127 if B reads and 0.0127, 0.7873 if B recombines. Only "kept as it is" allows no signal. A rival applying the half-turn only to patterns "prepared alone" escapes.
+- **What the argument requires (result 171).** That identical present patterns behave identically regardless of history. Also availability of the linked pair, and that a definite pattern is not an average of two different ones.
+- **Settling in stages (result 172).** Derivable; can be retired as independent if history-independence is granted.
+- **Implied by what a pattern is? (result 173).** On trial already for devices (R15) and odds (R13). For commitment it is new. It can be read as the meaning of "pattern" or as a physical claim that history acts only through the present pattern. Claude leans to the first and leaves it to Allen.
+- **Breaking (result 174).** The partner is imaginary for a solitary pattern; R65 is what carries the result over. No-signalling does independent work here. Preserving adding comes out as a consequence.
+
+**Asked of Allen:** R65, and whether to retire R63.

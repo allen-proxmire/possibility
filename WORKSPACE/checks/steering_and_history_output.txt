@@ -1,0 +1,21 @@
+The pattern used in the A-alone counterexample: contributions [0.7071 0.5477 0.4472]
+B recombines: A's conditional patterns [(0.5, array([0.7071, 0.5477, 0.4472])), (0.5, array([ 0.7071,  0.5477, -0.4472]))]
+B reads its route: A's conditional patterns [(0.8, array([0.7906, 0.6124, 0.    ])), (0.2, array([0., 0., 1.]))]
+
+A's later exit odds (+, -), not sorted by B's answer:
+   rule                                        B reads route      B recombines     B can signal?
+   kept as it is                              [0.7873 0.0127]  [0.7873 0.0127]   no
+   half-turn if uncertain                     [0.7873 0.0127]  [0.0127 0.7873]   YES
+   half-turn if uncertain and prepared alone  [0.7873 0.0127]  [0.7873 0.0127]   no
+   A alone, same pattern, never linked:
+   kept as it is                              [0.7873 0.0127]
+   half-turn if uncertain                     [0.0127 0.7873]
+   half-turn if uncertain and prepared alone  [0.0127 0.7873]
+
+Arbitrary patterns: 2000 random patterns a and random later devices; rival = turn route 1 by an angle t when uncertain
+   angle 0.000: largest difference B can cause in A's later odds 0.0000
+   angle 0.100: largest difference B can cause in A's later odds 0.0024
+   angle 0.500: largest difference B can cause in A's later odds 0.0643
+   angle 3.142: largest difference B can cause in A's later odds 0.9632
+
+Is the conditionally prepared pattern exactly the solitary one? 2000 random a: largest mismatch 3.2e-16

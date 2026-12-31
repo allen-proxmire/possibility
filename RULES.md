@@ -615,14 +615,30 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - From: Claude, exchange 34, identified as what makes "what remains possible stays open" (R20) definite. Kin to the grouping clause of R9: how alternatives are grouped along the way does not matter.
 - It is about the commitment alone. A real device may do more: add delays, or keep a record.
 - **Exchange 35 (RESULTS 163–165):** needs to be assumed only for a single pattern. For a linked pair it follows, with R61.
-- Status: **On trial (Allen)**, exchange 35, "restricted to ideal commitments once the device's other effects are accounted for."
+- **Exchange 36 (RESULTS 172):** conditionally derived from R64, R61, R62, R65 and R66. It need not be an independent assumption if R65 is granted.
+- Status: **Kept provisionally (Allen)**, exchange 36, while its elimination is investigated. Ready to be retired as independent, pending Allen's ruling on R65.
 
 **R64. Asking a question whose answer is already certain changes nothing.** *(Physical; weaker than R63)*
 - Says: if a pattern makes the answer to a commitment certain, the ideal commitment leaves the pattern, and every later odds, exactly as they were.
 - From: Allen, exchange 35, proposed as a possibly sufficient weaker rule.
 - Suffices, with R61, for a pair in which the partner holds a complete record of the answer (RESULTS 166). Does not suffice for a pattern with no such partner, unless the commitment's action also preserves adding (RESULTS 167).
 - Implied by R63.
-- Status: Working. Proposed by Allen for investigation; not declared on trial.
+- **Exchange 36 (RESULTS 171–172):** with R61, R62 and R65 it fixes what an ideal commitment leaves of any definite pattern, partner or no partner.
+- Status: **On trial (Allen)**, exchange 36.
+
+**R65. Identical present patterns behave identically, whatever their history.** *(Physical; or part of what "pattern" means)*
+- Says: if two preparations give the same odds for every device now, they give the same odds for everything afterwards, including after a commitment. How the pattern came to be does not act.
+- From: Allen, exchange 36, raised as the possible hidden requirement. It is.
+- Already on trial for devices: R15 (devices respond only to the total). This extends it to commitments.
+- Possibly not an assumption at all: if a pattern is *by definition* everything about present possibility that bears on what can happen, R65 is what the word means. Allen to say.
+- If dropped: a rule may treat a pattern differently according to whether it was ever linked to a partner, and then nothing here excludes it (RESULTS 170).
+- Status: Working. Raised by Allen; not declared on trial.
+
+**R66. Two supporting assumptions used with R65.** *(Physical / borrowed)*
+- **(a) Availability:** for any definite pattern of A, a linked pair exists in which a distant partner's choice of commitment prepares that pattern at A conditionally. Linked pairs of the needed form are taken to be possible in principle.
+- **(b) A definite pattern is not an average of two different ones.** If two descriptions average to a definite pattern, each is that pattern. Borrowed.
+- From: Claude, exchange 36, identified as used in RESULTS 171.
+- Status: Working (Claude). Allen has not ruled.
 
 ### F. Identified but not adopted
 
