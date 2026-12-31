@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R83.** Put any of its three parts on trial? In particular (b): duration between two places is the greatest available.
-- **Result 331.** Test whether a scattered web can meet the narrower conservation requirement (one outcome per succession from an origin)?
+- **Result 342.** Which is basic: a route's duration (needing a rule such as greatest), or the sum over all successions (needing weights)?
+- **Result 331.** Conservation over one outcome per succession: held briefly at your direction.
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -364,6 +364,7 @@ Result 325. Direction and the present, perhaps. Bears on START_HERE's suppositio
 Result 326.
 
 **Q130. Why the greatest succession?**
+*Exchange 60 (results 338, 340–342): not from independence of description (least passes too); not from adding over all successions. At present a fit to the budget.*
 R83(b). Does it follow from adding contributions over all successions, as stationary travel time does for light?
 
 **Q131. Can possible events be distinguished from capacity for commitment?**
@@ -371,6 +372,15 @@ G22. Allen keeps capacity as a candidate interpretation until they can be.
 
 **Q132. Does order and number give the right durations where places are unevenly scattered?**
 Result 335. Would touch gravity and the count on hold.
+
+**Q133. Can CO supply the weights with which successions add?**
+Result 341. The borrowed weights give the budget's turning. They contain the rest rate by hand. Adding before squaring (R2) says contributions add; it does not say with what weight.
+
+**Q134. Is there a principle that separates greatest from least?**
+Result 338. Both are independent of description.
+
+**Q135. Do all direct steps count alike?**
+Result 337. If order is all there is, yes. Otherwise something further must distinguish them.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -659,6 +669,10 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "No set of places is a complete set of alternatives" (result 323) | The first steps from one emission are complete and exclusive for that emission. (GPT's finding.) Completeness is relative to an origin. |
 | Mutually unreachable places as the meaning of mutually exclusive outcomes (result 322) | Neither necessary nor sufficient. First-passage outcomes are exclusive at places reachable from one another (6053 such pairs). |
 | "Possible events narrows time-from-becoming to direction and the present" (result 326) | Premature. Assumed that time from becoming means counting commitments. Allen: it needn't. |
+| "The number measure does not worsen for finely specified routes; the order-only measure does" (result 335) | The wrong way round. (GPT's break, verified.) Same succession in 1, 10, 100, 400, 883 segments: by number 1.000, 0.989, 1.001, 1.067, 0; by steps exactly 1. |
+| Square root of number between segment ends, as the measure of a route's duration | Not independent of description. A coarse stand-in only. |
+| "Least is always a single step" (R83) | Least is 4 to 6 steps. It fails because it does not grow with duration. |
+| Greatest as following from adding over all successions, as stationary time does for light | The greatest successions are 1 in 10⁵ to 1 in 10¹⁰ of all. The sum is decided by the middle. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

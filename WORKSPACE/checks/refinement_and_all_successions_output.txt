@@ -1,0 +1,37 @@
+A. One longest succession from O to P, described in k segments (cut at places ON it).
+   places between O and P: 199771;  the succession has 883 direct steps.
+   segments    by number: sum of sqrt(places between segment ends) / sqrt(all)    by steps: sum of steps / all
+          1                                  1.000                                      1.000
+         10                                  0.989                                      1.000
+        100                                  1.001                                      1.000
+        400                                  1.067                                      1.000
+        883                                  0.000                                      1.000
+
+B. A smaller web, so that every direct step can be listed.
+   B1. Number of direct steps from O to P over ALL successions of direct steps: least, mean, greatest.
+       duration   density   places    least    mean    greatest     number of successions
+          1.0     750.0      384      4.5     22.8      35.7               2.77e+10
+          2.0     750.0     1520      4.8     45.3      74.3               1.22e+21
+          1.0    3000.0     1531      5.5     45.0      72.7               6.68e+20
+          2.0     187.5      373      5.0     21.9      34.8               5.16e+09
+   B2. Refine O->P by one place B. Is measure(O,P) = measure(O,B) + measure(B,P)?  (duration 2, density 750, one web)
+       whole:                                least 4   mean 45.19   greatest 73
+       B on a greatest succession:  least 4+4=8   mean 17.55+28.78=46.33   greatest 27+46=73
+       B on a least succession   :  least 1+3=4   mean 1.00+38.85=39.85   greatest 1+62=63
+
+C. Adding contributions over all successions (kept separate from B).
+   C1. Every succession of direct steps contributes a turn of th per step, all with equal weight.
+       Net turning of the sum, as an equivalent number of steps (net angle / th, for small th), against least, mean, greatest:
+       duration 1.0: equivalent steps  22.42   (least 3, mean 22.42, greatest 36);  share of successions within 2 steps of the greatest: 1.1e-05
+       duration 2.0: equivalent steps  45.19   (least 4, mean 45.19, greatest 73);  share of successions within 2 steps of the greatest: 6.7e-11
+   C2. Every succession of places (direct steps or not) contributes a fixed factor per step and per place passed:
+       1/2 per step, -m^2/density per intermediate place (Johnston's weights, from memory).  m = 4, density 600.
+       Sum from O to a place at rest a duration tau later, against (1/2) J0(m tau), which turns at the budget's rate:
+       tau        sum over successions          (1/2) J0(m tau)
+       0.30          0.341 +- 0.007              0.336
+       0.60          0.015 +- 0.006              0.001
+       0.90         -0.193 +- 0.003             -0.196
+       1.20         -0.138 +- 0.009             -0.120
+       1.38         -0.009 +- 0.009              0.000
+       1.60          0.126 +- 0.009              0.122
+       2.00          0.090 +- 0.005              0.086

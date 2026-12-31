@@ -776,7 +776,17 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **(c) The places are scattered evenly**, the same number per region for every observer. Scattered into a flat space and time, taken for granted.
 - (b) contains a choice: greatest, not least or typical. Least is always a single step. Greatest is what the direct route has. It plays the part that stationary travel time plays for light (R36). Whether it follows from adding contributions over all successions is not examined.
 - From: Claude, exchange 59. Not from the budget formula; the budget was used only to check.
-- Status: Working. Identified for one test. Not on trial.
+- **Exchange 60 (Allen):** "Take duration adding along a specified route on trial. Keep greatest as a candidate. Keep even scattering as a test arrangement." So: the adding half of (b) is now R84; "greatest" is candidate G23; (c) is a test arrangement, not a rule. (a) stays as identified.
+- **Correction, exchange 60:** "Least is always a single step" was wrong. The least number of direct steps between two places not directly related is small (4 to 6 in the cases computed) but not one. It does not grow with duration (RESULTS 338).
+- Status: superseded in part by R84 and G23. (a) Working.
+
+**R84. Duration adds along a specified route.** *(On trial, exchange 60)*
+- If a route is given as going from A by way of B to C, its duration is the duration from A to B plus that from B to C.
+- Origin: identified by Claude (R83b, exchange 59); put on trial by Allen.
+- Why introduced: to get a route's duration from its parts.
+- What else it explains: with the requirement that the answer not depend on how finely the route is described, it forces duration of a fully specified route to be a sum over its direct steps (RESULTS 337).
+- Replaceable? Might follow from turning adding along a route (R31–R33 used the like for components sharing a route).
+- Status: **On trial.**
 
 ### F. Identified but not adopted
 
@@ -883,6 +893,12 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Exchange 57: paused at Allen's direction.** "Keep it as a candidate and preserve both its successes and failures." Successes: exact conservation through any number of layers with nothing accumulating; a clock built from the web alone; arrival directions serving as the extra alternatives. Failures: a detectable rest (RESULTS 303, 310–312), conditional on instruments that were added (R81). What survives without the construction is in RESULTS 315–318.
 
 **G21.** *(Moved: on trial as R82, exchange 58.)*
+
+**G23. Between two places with nothing said about the way, duration is the greatest available.** *(Candidate, exchange 60)*
+- From R83(b). Allen: "Keep greatest as a candidate."
+- RESULTS 337–339: independence of description does not single it out; least passes that test too. Least fails only against the budget. Mean passes against the budget roughly and fails the description test by a few per cent.
+- RESULTS 340–342: adding contributions over all successions gives no reason for it. The greatest successions are a vanishing share. With borrowed weights the sum turns at the budget's rate without singling out any succession.
+- Status: **candidate, weakened.**
 
 **G22. Amount is number.** *(Proposed in exchange 57; awaiting Allen; borrowed)*
 - How much space and time lie between two events is how many places possibility could pass through between them.

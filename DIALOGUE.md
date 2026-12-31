@@ -2019,3 +2019,32 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Additions identified (R83):** a route is given by places it passes; duration is the greatest and adds; the scatter is even.
 
 **Asked of Allen:** whether to put R83 on trial; whether to test the narrower conservation requirement.
+
+---
+
+## 60. Describing a route more finely; adding over all successions
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Take duration adding along a specified route on trial. Keep greatest as a candidate. Keep even scattering as a test arrangement.
+>
+> GPT reproduced your duration ratios but broke result 335. On your web with 199,457 intermediate places, describing the same longest succession in 1, 10, 100, 400 and 873 segments gives relative durations by number of 1.000, 0.990, 0.993, 1.049 and zero. By longest succession, counting links, it remains exactly 1 throughout. Please verify and correct.
+>
+> Hold the conservation investigation briefly. Remember that successions can interfere, so one outcome per succession doesn't by itself establish how odds must be assigned.
+>
+> Next question. Can the requirement that turning along a given route must be independent of how finely we describe that route establish anything about how duration must be measured? Does it favour greatest, or do other measures survive equally well?
+>
+> Then investigate whether adding contributions over all successions supplies a reason for greatest. Keep those two investigations separate.
+
+**Decisions recorded:** duration adding along a specified route on trial (R84). Greatest a candidate (G23). Even scattering a test arrangement. Conservation held briefly.
+
+**Claude**
+
+- **GPT's break verified (result 336).** On a fresh web: 1.000, 0.989, 1.001, 1.067, 0 by number; exactly 1 by steps. Result 335's claim withdrawn; it was the wrong way round.
+- **Independence of description (results 337–339).** It establishes that a specified route's duration is a sum over its direct steps, and that number between segment ends is only a coarse stand-in. It does not favour greatest: least passes exactly too (4 = 1 + 3); mean fails (45.19 against 46.33). Least fails only against the budget (4.5 to 4.8 when duration doubles). Greatest is a fit.
+- **All successions, separately (results 340–341).** With every succession alike the sum follows the mean; successions near the greatest are 1 in 10⁵ to 1 in 10¹⁰. No reason for greatest. With borrowed weights the sum reproduces ½J₀(mτ) (0.341, 0.015, −0.193, … against 0.336, 0.001, −0.196, …): the budget's turning with no succession singled out, and no single succession carrying any turning.
+- **The two disagree about what is basic (result 342).**
+
+**Asked of Allen:** which to treat as basic; whether CO can supply the weights.
