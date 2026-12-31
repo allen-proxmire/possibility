@@ -1,0 +1,28 @@
+Equal contributions
+   device or rule                B alone: odds of routes 0,1,2   B's own fringe    pair: exits agree / disagree
+   untouched                    [0.5 0.5 0. ]          0.000           1.000 / 0.000
+   half-turn in one             [0.5 0.5 0. ]          0.000           0.000 / 1.000
+   secret record of the route   [0.5 0.5 0. ]          0.000           0.500 / 0.500
+   sizes evened out             [0.5 0.5 0. ]          0.000           1.000 / 0.000
+   tests                        B unconditioned unchanged     same as settling A's exit directly (staged)
+   untouched                    True                         True
+   half-turn in one             True                         False
+   secret record of the route   True                         False
+   sizes evened out             True                         True
+
+Unequal contributions 0.5, 0.3, 0.2
+   device or rule                B alone: odds of routes 0,1,2   B's own fringe    pair: exits agree / disagree
+   untouched                    [0.625 0.375 0.   ]          0.000           0.984 / 0.016
+   half-turn in one             [0.625 0.375 0.   ]          0.000           0.016 / 0.984
+   secret record of the route   [0.625 0.375 0.   ]          0.000           0.500 / 0.500
+   sizes evened out             [0.5 0.5 0. ]          0.000           1.000 / 0.000
+   tests                        B unconditioned unchanged     same as settling A's exit directly (staged)
+   untouched                    True                         True
+   half-turn in one             True                         False
+   secret record of the route   True                         False
+   sizes evened out             False                        False
+
+A alone, B unrelated (product pattern): A's routes 0,1,2 equal; B anything. Only A's later fringe can tell:
+   untouched            A's exit odds (+, -): [1. 0.]
+   half-turn in one     A's exit odds (+, -): [0. 1.]
+   secret record        A's exit odds (+, -): [0.5 0.5]

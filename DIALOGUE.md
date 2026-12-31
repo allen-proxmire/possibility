@@ -1101,3 +1101,42 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Third things (result 155).** Relationships among the rest survive.
 
 **Asked of Allen:** R61, R62; whether a definite pattern at B is a fact about B.
+
+---
+
+## 34. A commitment that leaves alternatives open
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes to order independence on trial for separated local operations that cannot influence one another. There needn't be a physically meaningful first commitment.
+>
+> My inclination is that B remains patterned possibility with a settled form. A fact has occurred at A. Nothing has necessarily happened at B. A certain prediction isn't an actual event.
+>
+> Before binding, investigate a commitment that leaves several alternatives open.
+>
+> Give the pair three joint alternatives — 00, 11 and 22. Let A's commitment settle only whether it is on route 2 or among routes 0 and 1.
+>
+> If the latter, what protects the relationship between the two surviving alternatives?
+>
+> Compare a device that leaves them untouched, one that introduces a half-turn into one of them, and one that secretly records which route occurred.
+>
+> What can B alone distinguish? What can be distinguished only by examining the pair together?
+>
+> Can we derive what commitment itself must preserve, once we account separately for what the device does?
+>
+> Don't assume the standard measurement update. Try to break it.
+
+**Decisions recorded:** R61 on trial for separated local operations that cannot influence one another. Allen's inclination on B recorded in his words. Binding deferred again.
+
+**Claude**
+
+- **B alone (result 157).** Nothing. Even route odds and no fringe with all three devices. B cannot tell that A committed.
+- **The pair together (result 157).** With both recombined, exits agree always (untouched), never (half-turn), half the time (secret record).
+- **What protects the relationship (result 158).** That nothing responds differently to routes 0 and 1. A difference of delay alters the relationship knowably and reversibly. A difference that leaves a trace moves it out of the pair. B's own record of A's route does not disturb it.
+- **What commitment itself must preserve (result 159).** Relative sizes of the survivors, protected by Allen's requirement. Their relationship, not protected by that requirement, protected by settling in stages (R63). So the bare commitment removes what the fact excludes and nothing else.
+- **Unrelated partner (result 160).** A's own later fringe tells the three devices apart.
+- **Breaking (result 162).** The pair cannot tell a committed hidden record from an uncommitted one. R63 may be too strong; it is R20 made sharp and should be read conditionally.
+
+**Asked of Allen:** R63 on trial; R62's status.

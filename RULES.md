@@ -209,6 +209,8 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Also explains: sharp commitments and smooth fading can coexist. With R17, one commitment anywhere among strictly tied traces settles all of them (RESULTS 21).
 - Replaceable: unknown.
 - **Exchange 33 (RESULTS 150–152):** worked through for a related pair. What "necessarily follows" for the other member is a definite pattern, with a certain prediction for one question and open odds for another. Nothing has become actual at the other member.
+- **Allen, exchange 34,** on the other member of a related pair: "B remains patterned possibility with a settled form. A fact has occurred at A. Nothing has necessarily happened at B. A certain prediction isn't an actual event." (His inclination.)
+- **Exchange 34 (RESULTS 157–162):** for a commitment that leaves several alternatives open, "what remains possible stays open" is made definite: the surviving alternatives keep their relative sizes and their relationship, once the device's own action is accounted for separately.
 - Status: **On trial (Allen)**, exchange 8.
 - Not included, by Allen's ruling: "Whether the remaining relationships stay intact is a separate question." See R21.
 - Allen's clarification (exchange 9): "By 'whatever necessarily follows,' I mean whatever must be true given the fact that occurred. Whether that makes an earlier event actual retroactively is a separate question. Keep it open." Claude's earlier reading ("strictly tied to it in the pattern") is replaced by this. Retroactive actuality is open (OPEN_QUESTIONS Q14).
@@ -599,13 +601,20 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Says: when two separate things each commit, the odds of the pair of outcomes are fixed by the total contribution to that joint alternative (R13, R16), and are the same whether one reckons A's commitment first or B's.
 - From: Claude, exchange 33, identified as what the argument for the surviving pattern needs. In keeping with R26 (a fact is independent of future events).
 - Time order is taken for granted in stating it.
-- Status: Working (Claude). Allen has not ruled.
+- Status: **On trial (Allen)**, exchange 34, "for separated local operations that cannot influence one another. There needn't be a physically meaningful first commitment."
 
 **R62. Nothing done locally to one thing changes the unconditioned observations of anything else.** *(Physical; Allen's requirement)*
 - Says: whatever is done to A, including whether A commits and to which kind of alternative, the odds for anything observed of B alone, or of B with other things, are unchanged, so long as A's outcome is not used to sort them.
 - From: Allen, exchange 33, as a requirement to test. Related to locality (R24), but about odds, not about what determines a commitment.
 - Follows from the kept-as-it-is rule (RESULTS 153). Does not by itself imply that rule.
 - Status: Working. Proposed by Allen as a requirement; not declared on trial.
+
+**R63. Settling in stages changes nothing.** *(Physical)*
+- Says: if a later commitment would by itself have implied an earlier one, then the earlier commitment, taken by itself, does not change the odds of the later one, alone or jointly with anything else.
+- Example: settling "among routes 0 and 1" and then which exit after recombining them, gives the same odds as settling the exit directly.
+- From: Claude, exchange 34, identified as what makes "what remains possible stays open" (R20) definite. Kin to the grouping clause of R9: how alternatives are grouped along the way does not matter.
+- It is about the commitment alone. A real device may do more: add delays, or keep a record.
+- Status: Working (Claude). Allen has not ruled.
 
 ### F. Identified but not adopted
 

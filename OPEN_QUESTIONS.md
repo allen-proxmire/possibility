@@ -8,9 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R61.** Take on trial: joint odds do not depend on which commitment is counted first?
+- **R63.** Take on trial: settling in stages changes nothing?
 - **R62.** Your requirement (nothing local changes another's unconditioned observations): on trial as a rule, or keep as a consequence?
-- **Result 152.** Is a definite pattern at B, following from A's commitment, a fact about B or not?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -243,6 +242,16 @@ Result 145 shows one way a relationship forms. Are there others that do not invo
 **Q77. Does "whatever necessarily follows" include a change in possibility at a distance?**
 Result 156. After A commits, B's pattern is definite where before it was definite only jointly with A. No odds at B change unless A's outcome is brought in. Is anything at B different? Tied to retroactivity (kept open by Allen in exchange 6) and to locality (R24).
 
+*Q77, Allen's inclination (exchange 34):* "B remains patterned possibility with a settled form. A fact has occurred at A. Nothing has necessarily happened at B. A certain prediction isn't an actual event."
+
+*Q79, Allen (exchange 34):* "There needn't be a physically meaningful first commitment." R61 is on trial for separated local operations that cannot influence one another.
+
+**Q80. Can a device's action always be separated from the bare settling?**
+Result 162. Assumed. If not, "what commitment itself preserves" has no clear meaning.
+
+**Q81. A record inside the relationship and a record outside it.**
+Result 158. B's record of A's route does not disturb the relationship between the survivors; an outside record does. What makes something "outside"? Possibly only that it is not examined together with the pair.
+
 **Q78. Independently prepared, against stopped interacting.**
 Allen's distinction (exchange 33). Two patterns that interacted and separated may carry a relationship. How would one tell, from the two alone, which case holds? By R60's test only: odds for all pairs of local devices.
 
@@ -428,6 +437,7 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| No-signalling as protecting the relationship between surviving alternatives | A half-turn in one survivor, or a hidden record, passes it. It protects only their relative sizes. |
 | "B's routes record A's routes" (result 143 as first worded) | A's route and B's route are unrelated. A's route is recorded in the relation between B's possibilities; B's route goes with A's exit. |
 | "Nothing local changes the other's observations" as enough to fix what a commitment does to the rest | "Nothing follows for the rest" satisfies it and lets a cancelled joint alternative occur. |
 | A commitment that also settles or scrambles the other member's routes | In the product case it destroys B's fringe, so A could signal by committing. |

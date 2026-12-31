@@ -34,6 +34,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/28-pairs.md](notes/28-pairs.md) | Two independent patterns: the pair's half turn; agree and differ parts; what excludes the rival; the product that comes out. Results 136–141. |
 | [notes/29-pairs-with-routes.md](notes/29-pairs-with-routes.md) | One joint alternative reversed; recombining one member; what independence excludes; the cross part of a weak interaction; nothing settled. Results 142–148. |
 | [notes/30-commitment-in-pairs.md](notes/30-commitment-in-pairs.md) | What one member records of the other; what a commitment makes fact, leaves open, makes certain; what forces the rule for the survivors. Results 149–156. |
+| [notes/31-partial-commitment.md](notes/31-partial-commitment.md) | A commitment that leaves two alternatives open; three devices; what the bare commitment must preserve. Results 157–162. |
+| [checks/partial_commitment.py](checks/partial_commitment.py) | Results 157, 159, 160. Needs numpy. Output in partial_commitment_output.txt. |
 | [checks/commitment_in_pairs.py](checks/commitment_in_pairs.py) | Results 149–155. Needs numpy. Output in commitment_in_pairs_output.txt. |
 | [checks/pairs_with_routes.py](checks/pairs_with_routes.py) | Results 142–146. Needs numpy. Output in pairs_with_routes_output.txt. |
 | [checks/pairs.py](checks/pairs.py) | Results 137–140. Needs numpy. Output in pairs_output.txt. |
