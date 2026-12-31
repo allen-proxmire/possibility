@@ -8,7 +8,9 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **Result 350.** The borrowed rule supplies adding and duration, not the angle. Derive the weights next, or first ask what in CO makes a source persist and turn?
+- **Result 354.** Put "the present pattern includes what is in passage (how it is changing)" on trial, as what R65 requires under the borrowed rule?
+- **Result 357.** Check whether R80 fixes the weighting between frequencies?
+- **Held at your direction:** deriving the weights; what stops possibility (Q137).
 - **Result 331.** Conservation over one outcome per succession: held briefly at your direction.
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
@@ -383,10 +385,20 @@ Result 338. Both are independent of description. *Exchange 61 (result 345): so i
 Result 337. *Allen, exchange 61: "Don't assume every direct step counts alike. Their interiors are identical, but their relationships with the rest of the web can differ." So order alone can distinguish them, by what else each end is related to. Open.*
 
 **Q136. Where does the second component come from, if contributions over successions are plain numbers?**
+*Exchange 62 (results 352–355): from the response's own rate of change. A persisting source is not needed. R65 requires the present to include it.*
 Results 347–350. From a source that persists and turns. Is a persisting source a pattern in the web, and what makes it turn in one sense?
 
 **Q137. What stops possibility at a place, if leaving the place out does not?**
 Result 350. A responder. Bears on closing off (R76) and on what a barrier is in a web of order.
+
+**Q138. Is "how the pattern is changing" the same thing as "what is in passage"?**
+Result 354. The first presupposes time; the second does not. In the smooth limit they should agree. Not shown.
+
+**Q139. What fixes the weighting between frequencies?**
+Result 357. Not conservation. Perhaps R80.
+
+**Q140. Does the one sense of turning come from the direction of time, and where does that come from?**
+Result 356. Bears on time coming from becoming.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -681,6 +693,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | Greatest as following from adding over all successions, as stationary time does for light | The greatest successions are 1 in 10⁵ to 1 in 10¹⁰ of all. The sum is decided by the middle. |
 | "Independence of description removes averages" (result 338) | Naming a place B kept only 8.58% of the successions: a narrower route, not a finer description. (GPT.) Dividing every succession at the halfway time preserves the mean exactly (21.0871 + 24.0983 = 45.1854). |
 | The borrowed rule for adding over successions, as sufficient for interference | One component only. A lone delayed route's odds swing from 0.0375 to 0.0001; a quarter-turn delay gives 0.0331 where arrows give 0.0749. |
+| "A source that persists and turns is what supplies the second component" (result 350) | Sufficient, not necessary. One sharp emission gives a turning pair of constant length for every frequency once the rate of change is kept. (GPT's construction, verified.) |
+| "A single emission contains both senses of turning equally" (result 350) | The pair of value and rate turns one way for every frequency. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

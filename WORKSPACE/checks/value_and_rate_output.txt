@@ -1,0 +1,53 @@
+A. One sharp emission. For frequency k: value V = response summed over places with cos(kx); R = its rate of change (by differences).
+   Rate of turning expected: w = sqrt(k^2 + m^2).   Pair = (w V, R).
+   k = 0.0, w = 4.0000
+      time      w V        R       (w V)^2 + R^2     angle of the pair / (w t)
+       0.4    0.9996   -0.0292         1.0000       1.6000 vs  1.6000
+       0.8   -0.0584   -0.9983         1.0000       3.2000 vs  3.2000
+       1.2   -0.9962    0.0875         1.0000       4.8000 vs  4.8000
+       1.6    0.1166    0.9932         1.0000       0.1168 vs  0.1168
+       2.0    0.9894   -0.1455         1.0000       1.7168 vs  1.7168
+   k = 3.0, w = 5.0000
+      time      w V        R       (w V)^2 + R^2     angle of the pair / (w t)
+       0.4    0.9093   -0.4161         1.0000       2.0000 vs  2.0000
+       0.8   -0.7568   -0.6536         1.0000       4.0000 vs  4.0000
+       1.2   -0.2794    0.9602         1.0000       6.0000 vs  6.0000
+       1.6    0.9894   -0.1455         1.0000       1.7168 vs  1.7168
+       2.0   -0.5440   -0.8391         1.0000       3.7168 vs  3.7168
+   k = 7.0, w = 8.0623
+      time      w V        R       (w V)^2 + R^2     angle of the pair / (w t)
+       0.4   -0.0832   -0.9965         1.0000       3.2249 vs  3.2249
+       0.8    0.1659    0.9861         1.0000       0.1666 vs  0.1666
+       1.2   -0.2473   -0.9689         1.0000       3.3915 vs  3.3915
+       1.6    0.3271    0.9450         1.0000       0.3332 vs  0.3332
+       2.0   -0.4046   -0.9145         1.0000       3.5581 vs  3.5581
+
+B. Three patterns with the same values at every place now, and nothing feeding them. Each frequency then evolves freely:
+   value -> value cos(wt) + rate sin(wt)/w.   They differ only in their present rates of change.
+   greatest difference between their present values: 0.0e+00 (identical by construction)
+   pattern                 mean place (weighted by value squared) at time 0, 2, 4          value at place +3 at time 4
+   rates as for rightward     -0.000    1.662    3.324                                  -0.1739
+   rates as for leftward      -0.000   -1.662   -3.324                                  -0.0059
+   rates all zero             -0.000   -0.000   -0.000                                  -0.0899
+   (expected drift for the first two: +-0.832 per unit time.)
+
+C. Totals over all places at times 0, 0.1, 0.2, 0.3, 0.4, for two of the patterns of B.
+   pattern: rates as for rightward
+     value squared alone                                           1.7725     1.7725     1.7725     1.7725     1.7725
+     rate squared alone                                           92.3892    92.3892    92.3892    92.3892    92.3892
+     (m value)^2 + rate^2                                        120.7484   120.7484   120.7484   120.7484   120.7484
+     energy: rate^2 + slope^2 + (m value)^2                      184.7783   184.7783   184.7783   184.7783   184.7783
+     per frequency: (w value)^2 + rate^2, each divided by w       25.5722    25.5722    25.5722    25.5722    25.5722
+   pattern: rates all zero
+     value squared alone                                           1.7725     0.9992     0.0348     0.5592     1.6376
+     rate squared alone                                            0.0000    40.5250    90.6838    62.6333     6.6143
+     (m value)^2 + rate^2                                         28.3593    56.5122    91.2407    71.5805    32.8164
+     energy: rate^2 + slope^2 + (m value)^2                       92.3892    92.3892    92.3892    92.3892    92.3892
+     per frequency: (w value)^2 + rate^2, each divided by w       12.7861    12.7861    12.7861    12.7861    12.7861
+
+   One frequency (k = 3, w = 5), value V and rate R evolving freely from V = 1, R = 2. Quadratic combinations a V^2 + 2 b V R + c R^2 at times 0, 0.3, 0.6, 0.9:
+      a =  25.0, b = 0, c = 1:     29.000    29.000    29.000    29.000
+      a =   1.0, b = 0, c = 1:      5.000    23.704     8.084    20.308
+      a =  25.0, b = 1, c = 1:     33.000    24.447    34.014    23.625
+      a =  25.0, b = 0, c = 2:     33.000    52.484    36.212    48.946
+      a =   0.0, b = 1, c = 0:      4.000    -4.553     5.014    -5.375

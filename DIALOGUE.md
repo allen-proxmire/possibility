@@ -2080,3 +2080,38 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **What must be added (result 350).** Squaring; a second component, which a source that persists and turns steadily supplies (pair turns, sum of squares 0.01252 throughout); a common sense of turning; a responder to stop possibility. The first two are held or on trial already.
 
 **Asked of Allen:** whether to derive the weights next or to ask what makes a source persist and turn.
+
+---
+
+## 62. Value and rate of change
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Hold the weights and the question of stopping possibility for now. Keep a sharp emission available.
+>
+> GPT found that a single instantaneous emission using Johnston's smooth response supplies a rotating pair for each frequency when both the response and its rate of change are retained. A persisting source isn't necessary for that construction.
+>
+> Please verify independently.
+>
+> Then ask this:
+>
+> Can two patterns have identical present values everywhere, with their sources gone, and subsequently behave differently? If so, does our history-independence principle require the present pattern to include how it is changing?
+>
+> If it does, investigate whether conservation then determines how those two quantities combine into a turning arrow.
+>
+> Keep separate what follows from CO, what follows from the borrowed rule, and what needs adding.
+
+**Decisions recorded:** weights held; stopping of possibility held; a sharp emission kept available.
+
+**Claude**
+
+- **GPT's construction verified (result 352).** For k = 0, 3, 7 the pair (wV, R) has length 1.0000 and angle wt at every time tried. My "persisting source" was sufficient, not necessary.
+- **Identical values, different futures (result 353).** Yes: three patterns with the same values everywhere drift right, left, and not at all (mean place 3.32, −3.32, 0 at time 4).
+- **History-independence (result 354).** R65 then requires the present to include what distinguishes them: how it is changing, or in a web, what is in passage. CO supplies the requirement; the borrowed rule supplies the fact that values are not enough.
+- **Conservation (result 355).** For each frequency the only conserved combination of squares and products is (wV)² + R². So value and rate are the two components of one arrow turning at w. Values alone: 1.77, 1.00, 0.03, 0.56, 1.64.
+- **Not fixed (result 357).** The weighting between frequencies: both the factor 1 and the factor 1/w are conserved.
+- **Table of what comes from where (result 358).**
+
+**Asked of Allen:** whether to put "the present includes what is in passage" on trial; whether to check that R80 fixes the weighting.

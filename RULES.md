@@ -797,7 +797,16 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
   - **(b)** a source that persists and turns steadily, supplying two contributions a quarter turn apart (R58 with single-rate parts turning in planes, exchange 34). Without it a lone delayed route changes its own odds.
   - **(c)** something that stops possibility: a responder. Leaving places out of the web stops nothing.
 - And by hand: the rest rate m; the even scatter.
+- **Exchange 62 (RESULTS 352–357):** (b) corrected. A persisting source is not necessary. One sharp emission supplies a turning pair for each spatial frequency if the response and its rate of change are both kept (GPT's construction, verified). What is needed instead is that the present pattern include how it is changing, which R65 requires under this rule. Allen: "Keep a sharp emission available." Weights and the stopping of possibility held.
 - Status: **borrowed, under examination.** Not on trial. Allen (exchange 61): "Before deriving Johnston's weights, establish what they actually supply."
+
+**R86. What was needed to make a turning arrow from value and rate of change.** *(Identified additions; RESULTS 355–357)*
+- **(a)** A present: a moment across all places at which values and their rates of change are given. A space and a time taken for granted.
+- **(b)** Splitting a pattern into spatial frequencies, each of which then evolves by itself. Needs places alike everywhere (the even scatter, in the smooth limit).
+- **(c)** That the conserved total is a sum of squares and products of the present quantities (from R2 and R4: adding, and odds as squares).
+- **(d)** To fix how the frequencies are weighted against one another: something beyond conservation. R80 would do it (a total the same for every observer). Believed, from memory; not checked.
+- From: Claude, exchange 62.
+- Status: Working. Identified for one investigation. Not on trial.
 
 ### F. Identified but not adopted
 
