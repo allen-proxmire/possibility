@@ -4,7 +4,7 @@ Chronological record of the exchanges between Allen Proxmire and Claude, so that
 
 Allen's words are quoted exactly where he states an idea, corrects Claude or makes a decision. Claude's replies are summarized. Rule and result numbers refer to [RULES.md](RULES.md) and [RESULTS.md](RESULTS.md).
 
-All exchanges so far took place on 30 December 2026 (US Eastern time).
+Exchanges 0 to 19 took place on 30 December 2026 (US Eastern time). Later dates are marked at the exchange.
 
 ---
 
@@ -540,3 +540,55 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - The equality of slowing and stretching is left marked "fitted to observation," as Allen set it, with a note that R42 derives it.
 
 **Asked of Allen:** whether to put R42 on trial; whether to change the marking of the equality; why the pull would not depend on speed, and why only in empty space.
+
+---
+
+## 20. The volume rule
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes. Put speed independence on trial, with the precise definition involving circumference radius and the faller's own clock.
+>
+> Change the classification. Originally fitted to observation, now conditionally derived. Preserve both entries in the history.
+>
+> Challenge the empty-space qualification. A radial electric field contains energy, yet neutral falling objects still obey speed independence. Interestingly, the inverse-square law then fails. That separates the two assumptions beautifully.
+>
+> Yes to speed independence on trial. Mark the equality as originally fitted, now conditionally derived.
+>
+> Before pursuing those two gravitational assumptions separately, consider something.
+>
+> If space consists of relationships through which possibility passes, could gravity in empty space redistribute those relationships without producing a net initial expansion or compression of a tiny freely falling arrangement?
+>
+> Test that at different falling speeds. What follows? Can it account for both remaining assumptions? What would CO have to supply to justify it?
+>
+> Try to break it.
+
+**Recorded**
+
+- Speed independence (R42) is on trial, with the precise definition: for things falling straight toward a round mass, the radial acceleration at a given circumference radius, by each faller's own clock, is the same whatever the faller's speed.
+- The equality of slowing and stretching carries both classifications: originally fitted to observation (exchanges 16–19); now conditionally derived (from exchange 20), the condition being R42.
+- Allen's question about a tiny freely falling arrangement is recorded as R43, under investigation.
+
+**Claude**
+
+- **The empty-space qualification was wrong (result 74).** Around a charged mass a neutral faller is pulled −0.006000 from rest, at 0.6 c and at 0.9 c: speed-independent. The inverse-square value would be −0.010000. So speed independence holds with a field's energy present, and the inverse-square law fails there, as Allen said. The condition is not emptiness: it holds wherever what fills the space pulls back along the radius as hard as it weighs.
+- **The test at different falling speeds (result 75).** The initial volume change of a tiny ball of mutually resting free fallers was computed at rest, at 0.6 c and at 0.9 c for seven cases.
+  - At rest alone the test settles little: a rule with no stretching of space passes it.
+  - The change is the same at every speed exactly when space gains what turning loses.
+  - It is zero at every speed for one case only: equal, with the inverse-square form.
+  - Around a charge it is not zero, but it is the same at every speed.
+- **Can it account for both remaining assumptions? Yes (result 76).** "The volume change does not depend on radial falling speed" is R42. "And it is zero" then gives R41. The inverse-square law is derived, with the mass as the one free number. The shape still changes: stretch along the radius, squeeze across, summing to zero.
+- **What CO would have to supply (result 77).** A count of how much room a tiny region has, and why it is volume; a reason it is unchanged in empty space; a reason that holds at every falling speed, which is where all the power is; a reason for "initial"; what changes it where space is not empty; the budget rule in general form. None is supplied. A possible link to Allen's conservation of possibility was noted and not examined.
+- **Trying to break it (result 78).**
+  - The rocket: it can be stated there, since it needs no rings, and it passes with plain space. "One cause" failed there and R42 could not be stated.
+  - At rest only: insufficient.
+  - "Initial" is essential: the volume does shrink later.
+  - Where space is not empty it is silent.
+  - It needs no roundness, so it reaches a spinning mass.
+  - The evidence is not independent, and it is not new: it is the established field equation for empty space in Baez and Bunn's plain-language form.
+  Verdict: not broken.
+- **Where things stand (result 79).** One statement in place of two. It is general relativity in empty space, reached from Allen's question. What his picture contributes is the form of the statement. Its justification from possibility and commitment has not been given.
+
+**Asked of Allen:** whether to put R43 on trial; which of the six things to take up first.

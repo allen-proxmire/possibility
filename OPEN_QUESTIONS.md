@@ -8,15 +8,15 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R42.** Put speed independence on trial? You offered it as a supposition.
-- **The marking of the equality.** With R42 it is derived. Leave it marked "fitted to observation," or change it?
-- **Q47.** Why would a mass's influence not depend on the passer's speed, and why only in empty space?
+- **R43.** Put the volume rule on trial? You asked it as a question.
+- **Q49.** Which of the six things the picture must supply (result 77) to take up first. Claude suggests the count: what, in the picture, measures how much room a tiny region has.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
 
 Decided in exchange 8: R15, R19, R17 and R20 are on trial. R20 is in Allen's wording.
 Decided in exchange 9: R22 is on trial in its "capable" form. "Necessarily follows" means "whatever must be true given the fact that occurred." Retroactive actuality stays open.
 Decided in exchange 10: locality (R24) is on trial. Irreversible, independent of the future, and entirely local are kept as three separate propositions. Capability does not exclude previous interactions contributing.
 Decided in exchange 11: the plain count (R25) is kept as a competing candidate. Independence from the future (R26) is a working requirement. Entirely local determination (R24) stays on trial separately. This settles Q18 for now.
+Decided in exchange 20: speed independence (R42) is on trial with its precise definition. The equality of slowing and stretching is classified "originally fitted to observation, now conditionally derived," both entries kept.
 Decided in exchange 19: R40 and R41 are on trial, separately. Allen supposed speed independence of the pull (R42) for investigation.
 Decided in exchange 18: "one cause" (R38) is on trial as a postulate. Distance as light time (R39) is on trial, with the clock named. The questions "which fallers see plain space" and "why is the fall speed exactly Newton's" are kept separate.
 Decided in exchange 17: R34, R36 and R37 are on trial. The equality of slowing and stretching stays marked as fitted to observation.
@@ -158,8 +158,22 @@ R42 does a great deal: the exact equality, plain falling space, half of "one cau
 - It is stated for a round mass that does not spin. Is there a version for a spinning one?
 - It singles out the circumference radius and the faller's own clock. Why those?
 
+*Q47 update (exchange 20):* "only in empty space" was wrong (result 74, Allen's challenge). It also holds around a charge. And R42 now has a parent: it is the speed-independent half of the volume rule R43 (result 76). So the question moves to why R43 should hold (Q49).
+
+**Q49. What would justify the volume rule from possibility and commitment?**
+Result 77 lists six things the picture would have to supply: a count of "room"; a reason it is unchanged in empty space; a reason that holds at every falling speed; a reason for "initial"; what changes it where space is not empty; and the general budget rule. None is supplied.
+- Allen's picture, exchange 20: gravity in empty space redistributes the relationships through which possibility passes.
+- A possible link, a *maybe*: his conservation of possibility is also a statement that something is not used up.
+
+**Q50. What does the content of space do?**
+Around a charge a tiny falling arrangement begins to shrink, by an amount set by the field's energy (result 75). Inside matter likewise. R43 is silent there. The rule for how much, in terms of what is present, would complete the gravitational part and would bring in the strength constant G. Not attempted.
+
+**Q51. The budget rule in general form.**
+R43 is stated for any tiny arrangement anywhere. Our budget rule (R30, with R36 and R37) is written only for a round, unchanging situation. The general form, with qualities differing from place to place and direction to direction, is assumed whenever R43 is used outside that case.
+
 **Q48. A statement of R42 that does not need rings.**
 In a uniform pull R42 cannot be stated (result 72). Is there a form of it that can be, so that the rocket becomes a real test?
+*Answered in exchange 20:* the volume rule R43 needs no rings. It can be stated in the rocket and passes there (result 78).
 
 **Q46. Inward or outward?**
 The mirror-image family, moving outward at the escape speed, also sees plain space. Nothing discussed tells the two apart outside the mass.
@@ -286,6 +300,9 @@ Full entries are under "Retired and superseded" in RULES.md.
 | Gravity from slowed turning alone | Gives falling and the clock effect in full, but exactly half the bending of light. |
 | The turning rule (R30) as what fixes light's route | It gives light zero turning along every route. Silent. |
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
+| "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
+| The volume test made at rest only | A rule with no stretching of space passes it. The falling speeds are what fix the stretching. |
+| "The arrangement's volume never changes" | It does, later. Only its beginning is unchanged. |
 | "Free sees plain space, held does not" | A ball at the top of its flight is free and, for that moment, no different from a thing held beside it. What matters is motion relative to one family of fallers. |
 | The fall law exact in a held-still thing's terms | Gives Mercury 35.82 or 28.65 against 42.98 observed. |
 | One cause (R38) as a *derivation* of the equality | Applied to a uniform pull with no mass it gives stretched space where there is none. Survives only as a postulate with an extra clause. |

@@ -1,0 +1,27 @@
+== Initial volume change of a tiny freely falling ball at r = 10 (units of 1e-6; negative = compression) ==
+ case                                                          at rest    0.6 c     0.9 c
+  no stretching, slowing 1-u      (passes the at-rest test only)     0.000 -1250.000 -9473.688
+  space gains half                                              69.877  -559.017 -4696.482
+  space gains twice                                           -100.000   800.000  6721.051
+  equal, slowing 1-u                                          -100.000  -100.000  -100.003
+  equal, slowing exp(-u)                                      -163.746  -163.746  -163.749
+  equal, slowing sqrt(1-2u)   (inverse square)                   0.000    -0.000    -0.003
+  around a charge (radial electric field, energy present)     -400.000  -400.000  -400.003
+     expected compression from the field's energy: -400.000
+
+== Around the charge: the pull on a neutral faller, own clock and circumference radius ==
+  from rest -0.006000 ; at 0.6c -0.006000 ; at 0.9c -0.006000   (speed-independent)
+  inverse-square value would be -0.010000 ; actual -(M/r^2 - Q^2/r^3) = -0.006000   (not inverse-square)
+
+== What the two halves of the test fix ==
+ inverse-square case: every component of the measure of volume change vanishes: max |R| = 5.3e-06
+ shape still changes: stretch along the radius 0.002000, squeeze across -0.001000 each (sum 0.000000)
+
+== 'Initial' matters: a ball started at rest in that stretch/squeeze pattern ==
+  after time  1.0: volume = 0.99999950 of the start   (1 - k^2 t^4/2 = 0.99999950)
+  after time  5.0: volume = 0.99968958 of the start   (1 - k^2 t^4/2 = 0.99968750)
+  after time 10.0: volume = 0.99513368 of the start   (1 - k^2 t^4/2 = 0.99500000)
+  after time 20.0: volume = 0.92861402 of the start   (1 - k^2 t^4/2 = 0.92000000)
+
+== The rocket (uniform pull, no mass): can the test be applied without rings? ==
+  largest volume-change measure in the rocket, any speed, any direction: 2.0e-10  (zero: the test is passed, and space there is plain)

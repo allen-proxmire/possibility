@@ -419,9 +419,27 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
   - held-still rods are shortened by the same factor that slows held-still clocks, which is part (b) of "one cause."
 - Does not explain: how strong the pull is at each radius. That still needs R41.
 - What gives it content: the radius must be the *circumference* radius and the clock the faller's *own*. A radial label for which the pull is speed-independent can always be invented. The assumption is that this label is the one read from circumference (RESULTS 68).
-- Limits found by trying to break it (RESULTS 72): it holds only in empty space, not inside matter; it applies to a round, non-spinning mass; it cannot be stated for a uniform pull, where there are no rings.
+- Limits found by trying to break it (RESULTS 72): it fails inside ordinary matter; it applies to a round, non-spinning mass; it cannot be stated for a uniform pull, where there are no rings.
+- **Corrected in exchange 20.** Claude had written that it "holds only in empty space." Allen: "A radial electric field contains energy, yet neutral falling objects still obey speed independence. Interestingly, the inverse-square law then fails." Checked and right (RESULTS 74). The condition is not emptiness. It holds wherever what fills the space pulls back along the radius as hard as it weighs. Empty space qualifies trivially. A radial electric field qualifies. Ordinary matter does not.
 - Replaceable: unknown. Why a mass's influence should not depend on the passer's speed is not explained.
-- Status: **Supposed by Allen for investigation**, exchange 19. Not yet declared on trial.
+- Status: **On trial (Allen)**, exchange 20: "Put speed independence on trial, with the precise definition involving circumference radius and the faller's own clock."
+- The precise definition on trial: *for things falling straight toward a round mass, the radial acceleration at a given circumference radius, reckoned by each faller's own clock, is the same whatever the faller's speed.*
+- History: supposed by Allen for investigation in exchange 19; on trial from exchange 20.
+
+**R43. The volume rule for empty space.** *(Physical)*
+- Says: in empty space, take a tiny arrangement of freely falling things that are at rest relative to one another. Whatever its falling speed, it begins with no net expansion or compression. Its shape may begin to change. Its volume does not.
+- From: Allen's question, exchange 20: "If space consists of relationships through which possibility passes, could gravity in empty space redistribute those relationships without producing a net initial expansion or compression of a tiny freely falling arrangement? Test that at different falling speeds." He asked it as a question.
+- Why: to see whether one statement can account for both remaining gravitational assumptions, R42 and R41.
+- Also explains (RESULTS 75, 76): **it accounts for both.**
+  - "The volume change is the same at every radial falling speed" is equivalent to R42.
+  - "And it is zero" then gives R41, the inverse-square law exactly. The inverse square is derived, not assumed.
+  - It can be stated where there are no rings, so it applies to the rocket, and passes there with plain space.
+- Scope: empty space only. Around a charge, where a field's energy is present, the arrangement begins to shrink.
+- Volume is reckoned by the arrangement's own clock and light time (R39 with the faller's clock).
+- Needs: the budget rule in a general form, with qualities that may differ from place to place and direction to direction. Our rules so far state only the round, unchanging case.
+- Replaceable: by an account from possibility and commitment of why it should hold (RESULTS 77).
+- Status: **Under investigation at Allen's direction.** Not yet declared on trial.
+- It is the established field equation for empty space, in a known plain-language form.
 
 ### F. Identified but not adopted
 
@@ -429,7 +447,9 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.
 - Where it stands: nothing in the rules forces it. In established physics it is a feature of general relativity and differs in rival theories.
 - A guess, shaped by the answer and **not adopted**: a mass shifts the shared budget from turning to travel, so that what turning loses, distance gains.
-- Status: **fitted to observation.** Allen, exchange 17: "Keep the equality of slowing and stretching marked as fitted to observation." It stays so marked.
+- **Classification, both entries preserved at Allen's direction (exchange 20):**
+  1. **Originally fitted to observation.** Exchanges 16 to 19. Allen, exchange 17: "Keep the equality of slowing and stretching marked as fitted to observation."
+  2. **Now conditionally derived.** From exchange 20. Allen: "Originally fitted to observation, now conditionally derived. Preserve both entries in the history." The condition is R42, speed independence of the pull (RESULTS 69). If R42 falls, the equality reverts to fitted.
 - Pursued in exchange 17 as R38. The earlier rules allow space to gain twice or half what turning loses (RESULTS 57). R38 would exclude that, but R38 is a postulate and fails as a derivation (RESULTS 60). So the equality is still fitted.
 - **Exchange 19:** Allen's supposition R42, speed independence of the pull, *does* yield the equality, exactly and by a derivation that does not break on the rocket (RESULTS 69, 72). If R42 is adopted, the equality is derived from it. **The marking "fitted to observation" is left as Allen set it until he changes it.**
 
