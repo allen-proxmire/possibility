@@ -1,0 +1,12 @@
+Observer's own reckoning. A pattern is released at one place, equally to the right and to the left.
+  motion relative   earliest possible arrival at 1.5:   predicted exp(-2 d sin^2(th) x density)    mean position    total
+  to the web (lam)       to the right     to the left        right        left                    at time 3        odds
+       1.0            0.1320          0.1325           0.1309       0.1309          -0.003 (+/- 0.004)     1.000000
+       1.5            0.0668          0.2042           0.0670       0.2047          -0.186 (+/- 0.005)     1.000000
+       2.0            0.0335          0.2550           0.0343       0.2559          -0.337 (+/- 0.006)     1.000000
+       0.5            0.2548          0.0339           0.2559       0.0343          +0.336 (+/- 0.006)     1.000000
+
+What the observer's instruments are made of, in its own reckoning (lam = 2):
+   crossings per unit time met by something going right: 80;  going left: 20
+   crossings per unit of space-time: 800  (the same for every lam)
+   rate of a back-and-forth clock, 2 sin(th) sqrt(product of densities): 5.9775  (the same for every lam)

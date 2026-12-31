@@ -849,6 +849,8 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Without the balance (places scattered at random with links to whatever is near), arrivals outnumber departures at four places in ten, and exact local conservation fails there (RESULTS 298).
 - Open: whether a web of threads singles out a state of rest; how it squares with a place having no finite set of nearest neighbours (RESULTS 281); what a thread is.
 - A candidate. Not adopted.
+- **Allen, exchange 55:** to be pursued as a candidate. "A place being where relationships meet is particularly close to my original picture." Kept open by Allen: whether individual threads have persistent identities.
+- **Exchange 55 (RESULTS 303–306):** a web of randomly placed light-like threads with a fixed mixing at each crossing **does** single out a state of rest, and an observer built only from the same threads can detect its motion relative to the web. That is against R80. The detection depends on the threads being a fixed family that keeps its identity; whether a web without persistent threads escapes is the open question.
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.

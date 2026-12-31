@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **G20.** Possibility carried on continuing relationships, with as many leaving each place as arriving: a candidate to pursue?
-- **Result 299.** Does a web of threads single out a state of rest? Shall I test it?
+- **Result 305.** A fixed family of light-like threads conflicts with R80. Shall I look for a web of continuing relationships without persistent thread identities?
+- **Result 306.** No web tried has both exact conservation and no detectable rest. Which do you want questioned next: separate places, exact conservation, R80, or the form of the web?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -329,6 +329,16 @@ Result 279. R75 as worded concerns rates of turning. A distant link with a commo
 **Q118. Are relationships continuing things?**
 Results 298–299. If a relationship is only a pairing of two nearby places, arrivals and departures do not balance and exact conservation fails after one step. If a relationship continues through the places it meets, they balance by construction. What is such a thread, and is it what Allen means by a relationship through which possibility passes?
 
+*Q119, answered in exchange 55 (results 303–304).* Yes, for a fixed family of light-like threads with a fixed mixing. An observer made of the same threads detects it.
+
+*Q118, Allen (exchange 55):* "A place being where relationships meet is particularly close to my original picture." Kept open by Allen: whether individual threads have persistent identities.
+
+**Q120. Can relationships continue through places without being countable threads?**
+Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
+
+**Q121. Is a count along a light line always a sign of a preferred rest?**
+Result 307. At exactly zero interval a scattered web has nothing between two places and no two places exactly so related. A thread has a countable succession. The count per unit distance depends on the observer.
+
 **Q119. Does a web of threads single out a state of rest?**
 Result 299. A change of motion thins one family of threads and thickens the other. Whether that shows is not examined.
 
@@ -603,6 +613,7 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |
 | Arrival channels kept through successive layers of a randomly linked web | At 40% of places fewer links leave than arrive; kept apart for ever, the possibilities grow to 10⁸ in seven layers. |

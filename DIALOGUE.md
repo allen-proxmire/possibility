@@ -1859,3 +1859,35 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Light corrected (result 300).** Places both reachable from the emission and able to reach the receiver: about 2 at every distance from 10 to 10,000. The earlier growth came from places the emission could not reach.
 
 **Asked of Allen:** whether to pursue relationships as continuing threads, and to test them for a preferred rest.
+
+---
+
+## 55. An observer in the web of threads
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes, pursue continuing relationships as a candidate. A place being where relationships meet is particularly close to my original picture.
+>
+> Keep open whether individual threads have persistent identities.
+>
+> GPT tested a web of randomly positioned light-like threads using your mixing rule and found detectable preferred motion through unequal probabilities of earliest arrival in opposite directions, even though the average crossing density remains unchanged.
+>
+> Can an observer constructed entirely from the same relationships detect motion relative to the web?
+>
+> Include the observer's clocks, distances and detection interactions. Don't give the observer an independent external ruler or clock.
+>
+> Also, reconsider the light calculation at exactly zero interval.
+
+**Decisions recorded:** continuing relationships (G20) pursued as a candidate; "A place being where relationships meet is particularly close to my original picture." Whether individual threads have persistent identities kept open.
+
+**Claude**
+
+- **Confirmed (result 303).** For an observer moving relative to the web by a factor 2: earliest arrival 0.034 to the right, 0.255 to the left; mean position drifts by −0.34. At rest in the web: 0.132 and 0.133, no drift. Total odds exactly 1 throughout.
+- **An internal observer (result 304).** Yes. Distances by light along threads are exact. The clock, a pattern going back and forth, runs at a rate fixed by the product of the two densities, the same in every state of motion, so it compensates nothing. Detectors at rest with the observer are equally ready from either side. The comparison is a ratio of two counts and needs no external unit.
+- **What it does to the candidate (result 305).** A fixed family of light-like threads conflicts with R80. The preferred rest came from threads being a fixed family that keep their identity, with a fixed mixing. Dropping persistent identity is the place to look.
+- **So far (result 306).** No web tried has both exact conservation and no detectable rest.
+- **Zero interval (result 307).** Between an emission and a receiver at exactly zero interval there is nothing. In a scattered web no two places are exactly so related. On a thread there is a countable succession of places, and the count per unit distance depends on the observer: the thing detected above.
+
+**Asked of Allen:** whether to look for continuing relationships without persistent identities; what to question next.
