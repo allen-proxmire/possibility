@@ -24,6 +24,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/18-agreement-and-the-distant-boundary.md](notes/18-agreement-and-the-distant-boundary.md) | A cloud sent sideways past a charge; agreement regardless of speed and direction; why the common answer cannot vary from place to place; the distant boundary; a candidate motivation. Results 80–85. |
 | [notes/19-two-waves.md](notes/19-two-waves.md) | Two clouds meeting a gravitational wave and a light wave, with and against: what the existing rules say, the check, the smallest assumption, what each wave is. Results 86–90. |
 | [notes/20-matter-and-two-beams.md](notes/20-matter-and-two-beams.md) | Cold matter against two opposed beams of the same energy; the budget weight 1 + travel share. Results 91–95. |
+| [notes/21-why-travel-counts-twice.md](notes/21-why-travel-counts-twice.md) | The box of light with walls; the lump of varying density; tension. Results 96–100. |
+| [checks/box_and_weighting.py](checks/box_and_weighting.py) | Results 96–97. Needs numpy. Output in box_and_weighting_output.txt. |
 | [checks/matter_and_beams.py](checks/matter_and_beams.py) | Results 93–94. Needs numpy. Output in matter_and_beams_output.txt. |
 | [checks/two_waves.py](checks/two_waves.py) | Results 86–89. Needs numpy. Output in two_waves_output.txt. |
 | [checks/agreement.py](checks/agreement.py) | Results 80–83. Needs numpy. Output in agreement_output.txt. |

@@ -717,3 +717,35 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Trying to break it (result 95).** A box of light does not weigh double: the walls' tension cancels the extra (from memory). Energy alone fails the check and is inconsistent with conserved content. Mutuality gives the right weights and rests on balance of momentum, which the picture has not stated.
 
 **Asked of Allen:** R47 on trial; whether to take mutuality on trial or keep it a candidate.
+
+---
+
+## 24. Why travel counts twice
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes to agreement on trial, with the distant boundary separate. Yes to the amount rule on trial. Keep mutuality as a candidate.
+>
+> Pursue why travel counts twice.
+>
+> Leave the weighting completely open and calculate the box of light, including the walls. Does that actually determine the weighting?
+>
+> Then investigate whether requiring local conservation of energy and momentum, together with consistent geometry for every falling cloud, determines the weighting. Include matter whose density varies from place to place. Don't assume mutuality.
+>
+> One conceptual difficulty interests me. If pressure is the travel share of the budget, what is tension? Can travel be negative?
+>
+> Identify every additional assumption. Then try to break it.
+
+**Decisions recorded:** R44 on trial. R45 on trial separately. R47 on trial. G10 stays a candidate. *(The G9 question from exchange 21 remains unanswered.)*
+
+**Claude**
+
+- **The box (result 96).** No. Walls included, the stresses sum to zero, and the far pull equals the total energy for every weighting tried. Only a cloud inside would tell. My use of the box in exchange 23 as support for "twice" is withdrawn.
+- **Conservation and consistent geometry (results 97, 98).** Yes. For a lump of varying density, only the weighting 1 gives a geometry that radial and sideways clouds both agree with. Uniform density cannot tell. Mutuality not used. The equality of stretching and slowing comes out again; it is one equation seen three ways, not three successes.
+- **Tension (result 99).** Travel is not negative. Binding is. A wall is moving things plus the fields binding them; the binding deficit carries stress as light does, with the opposite sign. "Pressure is the travel share" holds only for free things. What survives is the turning part.
+- **Assumptions (result 100):** R48 local conservation of what passes through; R49 volume answers only to content at the place, in proportion; R50 one geometry for every cloud; weak pulls in the two calculations; Newton's strength.
+- **Breaking:** a further ingredient carrying gravity escapes (measurement limits it); non-conserved content allows energy alone; the energy of gravitational waves is outside the tally, by R46.
+
+**Asked of Allen:** R48 and R49 on trial; whether binding is a third thing beside turning and travel.

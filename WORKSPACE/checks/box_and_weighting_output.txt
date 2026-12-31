@@ -1,0 +1,26 @@
+PART 1. Box of light: light inside radius 1, wall from 1 to 1.2
+  energy of light 12.5663, of wall 15.2471, total 27.8134
+  stresses added up: light +12.5663, wall -12.5663, total -0.00000
+  most negative sideways stress in the wall: -3.700 (light's pressure = 1)
+  w     pull far outside / total energy    cloud inside / light's energy density
+  0        1.00000                            1.000
+  0.5      1.00000                            1.500
+  1        1.00000                            2.000
+  2        1.00000                            3.000
+
+PART 2. A lump of cold matter, density exp(-r^2). Weighting w left open.
+  w     radial cloud: geometry vs content     sideways cloud: geometry vs content   (r = 1, v = 0.6, units 4 pi rho)
+  0       -1.7158   -1.5625   mismatch -0.1533       -1.4858   -1.5625   mismatch +0.0767
+  0.5     -1.9204   -1.8438   mismatch -0.0767       -1.8054   -1.8438   mismatch +0.0383
+  1       -2.1250   -2.1250   mismatch +0.0000       -2.1250   -2.1250   mismatch +0.0000
+  2       -2.5342   -2.6875   mismatch +0.1533       -2.7642   -2.6875   mismatch -0.0767
+  Same test, density the same everywhere (rho = 1):
+  w=0    mismatch radial-sideways +3.14e-08
+  w=0.5  mismatch radial-sideways +1.57e-08
+  w=1    mismatch radial-sideways +0.00e+00
+  w=2    mismatch radial-sideways -3.14e-08
+  Stretching compared with slowing for the lump at r = 1 (psi'/phi'):
+  w=0    0.2500
+  w=0.5  0.6250
+  w=1    1.0000
+  w=2    1.7500

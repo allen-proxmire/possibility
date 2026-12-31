@@ -453,7 +453,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
   - speed independence of the pull (R42) follows from agreement alone, whatever the number.
 - Direction matters. Agreement among arrangements moving radially, at any speeds, is not enough. It allows a common answer that changes from place to place, as around a charge. One arrangement sent sideways is what rules that out (RESULTS 80).
 - Replaceable: by a reason from the picture. A candidate is G9.
-- Status: **Supposed by Allen for investigation**, exchange 21. Not yet declared on trial.
+- Status: **On trial (Allen)**, exchange 24. (Supposed for investigation in exchange 21.)
 - In established physics: empty space looks the same to every freely moving observer, which is the usual argument for a universal constant.
 
 **R45. The distant boundary.** *(Fit)*
@@ -462,7 +462,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: R44 leaves one number open, the same everywhere. Its value anywhere fixes it everywhere. The distant region is where it can be read off.
 - Also explains: with R44, the "zero" of R43, and so the inverse-square law.
 - A caution: this is a statement about how things are far away, not a law. If distant arrangements all began to grow or shrink at one common rate, that rate would hold everywhere, the pull would still ignore speed, and the inverse-square law would be very slightly off (RESULTS 83). Astronomers do report a very small universal rate of this kind. *(From memory.)* So R45 is at best an excellent approximation near the Sun.
-- Status: Working (Claude). Allen has not ruled.
+- Status: **On trial (Allen)**, exchange 24, separately from R44.
 
 **R46. Patterns passing through the relationships change volume; patterns of the relationships change only shape.** *(Physical)*
 - Says: apart from the one universal number of R44, a tiny freely falling cloud's initial volume change is due entirely to patterns passing **through** the relationships of space at that place: matter, light, fields. A pattern **of** the relationships themselves (the tide of a distant mass, a gravitational wave) changes the cloud's shape and not, to begin with, its volume.
@@ -481,7 +481,26 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: R46 with "energy alone" gives the same answer for cold matter and for light. Established physics gives light twice (RESULTS 93).
 - Fixed input: the once for cold matter is Newton's gravity, already fitted (R36).
 - Replaceable: perhaps by G10 (mutuality), which gives the same weights from the bending of light. And by conservation: energy alone is not consistent with the content of space being conserved (RESULTS 95).
+- Status: **On trial (Allen)**, exchange 24. From exchange 24 also conditionally derived: it follows from R48, R49 and R50 (RESULTS 98). Both entries kept.
+
+**R48. What passes through is locally conserved.** *(Physical, borrowed)*
+- Says: the energy and momentum of patterns passing through a place are neither created nor destroyed there, as any freely falling cloud reckons it. What leaves one place arrives next door.
+- Only patterns passing **through** are counted. Patterns **of** the relationships (R46) are not in the tally.
+- From: Allen, exchange 24, as a requirement to test. The picture had no rule about momentum before this.
+- Explains with R49 and R50: the weighting of R47 (RESULTS 98).
+- Whether it follows from Allen's conservation of possibility (R14, C2) is not examined.
+- Status: Working. Allen proposed it as a requirement; not declared on trial.
+
+**R49. Volume answers only to what passes through, at the place, in proportion.** *(Physical)*
+- Says: a cloud's initial volume acceleration depends on the content at that place and nothing else: not on its surroundings, not on any further ingredient, and doubling the content doubles the effect. Two things about the content are then available: the energy the cloud reckons, and the turning part. Their relative weight is left open.
+- From: Claude, exchange 24, identified as assumed. It is R46 made definite.
+- If dropped: a further ingredient carrying part of gravity allows other weightings (RESULTS 100).
 - Status: Working (Claude). Allen has not ruled.
+
+**R50. One geometry serves every falling cloud.** *(Math, borrowed)*
+- Says: the volume changes of all clouds through a place, at all speeds and in all directions, come from one set of relationships among distances and clock rates, and that set fits together from place to place.
+- From: Allen's wording in exchange 24, "consistent geometry for every falling cloud." The fitting-together is a borrowed identity, the one used in RESULTS 81.
+- Status: Working. Borrowed mathematics.
 
 ### F. Identified but not adopted
 
