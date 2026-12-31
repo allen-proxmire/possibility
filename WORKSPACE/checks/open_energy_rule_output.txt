@@ -1,0 +1,31 @@
+rule               stresses         along: 0.6c/rest 0.9c/rest   across: 0.6c/rest  0.9c/rest   scale: energy x
+                   al  ac  ac                                     (target 2.125)   (9.526)      when all doubled
+a=2 m=1 b=-1       -1.0 +1.0 +1.0      1.000    1.000 pass      2.125    9.526 pass      0.500
+a=1 m=1 b=0        -1.0 +0.0 +0.0        nan      nan FAIL        nan      nan FAIL      2.000
+a=3 m=1 b=-2       -1.0 +2.0 +2.0      1.000    1.000 pass      1.844    7.395 FAIL      0.125
+a=1.5 m=1 b=-.5    -1.0 +0.5 +0.5      1.000    1.000 pass      2.687   13.789 FAIL      1.000
+a=2 m=2 b=-2       -2.0 +2.0 +2.0      0.625   -1.842 FAIL      2.125    9.526 pass      0.250
+a=2 m=.5 b=-.5     -0.5 +0.5 +0.5      1.375    3.842 FAIL      2.125    9.526 pass      0.707
+a=2 m=-1 b=0       +1.0 +0.0 +0.0      2.125    9.526 FAIL      1.562    5.263 FAIL      0.500
+a=2 m=3 b=-2       -3.0 +2.0 +2.0     -0.125   -7.526 FAIL      2.688   13.789 FAIL      0.500
+
+Each layer of the gap alike, set by charge per area:  energy = area * gap * f(charge/area)
+Trial f = (charge/area)^n.  All separations doubled, charge fixed:
+   n = 1     energy x 2.0000   
+   n = 1.5   energy x 1.0000   
+   n = 2     energy x 0.5000   <- halves: no scale of its own
+   n = 2.5   energy x 0.2500   
+   n = 3     energy x 0.1250   
+
+Prediction from n = 2 (not using the earlier charged-cloud numbers), at-rest value set to -400:
+   along  0.6c      -400.0
+   along  0.9c      -400.0
+   across 0.6c      -850.0
+   across 0.9c     -3810.5
+   earlier, from the geometry round a charge: along -400.0, -400.0; across -850.0, -3810.5
+
+Break: a rule with a built-in scale, f = s^2 (1 + (s/s0)^2), s0 = 1. All separations doubled:
+   charge per area 0.01  energy x 0.5000
+   charge per area 0.1   energy x 0.4954
+   charge per area 1.0   energy x 0.2656
+   charge per area 3.0   energy x 0.0781

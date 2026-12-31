@@ -481,6 +481,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: R46 with "energy alone" gives the same answer for cold matter and for light. Established physics gives light twice (RESULTS 93).
 - Fixed input: the once for cold matter is Newton's gravity, already fitted (R36).
 - Replaceable: perhaps by G10 (mutuality), which gives the same weights from the bending of light. And by conservation: energy alone is not consistent with the content of space being conserved (RESULTS 95).
+- **Wording ruled by Allen, exchange 27:** "Keep turning and travel for free patterns. For gravity generally, use energy and how that energy responds to changes in relationships. Keep open whether these have a deeper common explanation." So, generally: the amount is the energy the cloud reckons, together with how that energy responds to stretching the relationships (R51). "Turning part" and "travel share" are used for free patterns only.
 - Status: **On trial (Allen)**, exchange 24. From exchange 24 also conditionally derived: it follows from R48, R49 and R50 (RESULTS 98). Both entries kept.
 
 **R48. What passes through is locally conserved.** *(Physical, borrowed)*
@@ -528,7 +529,22 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Says: (a) between two large charged plates the field is set by the charge per area and does not depend on their separation; (b) the energy is the square of the field, per volume; (c) that energy is located in the space between the plates.
 - From: Claude, exchange 26, to apply R51 to Allen's plates. None of it comes from the picture.
 - Used in: RESULTS 106–108. Part (c) is needed only for where a cloud feels the effect.
+- **Exchange 27:** (a) is now covered by R55 and (b) is conditionally derived from R54 and R55 (RESULTS 114). (c), where the energy is located, is still borrowed. The strength is still measured.
 - Status: Working. Borrowed.
+
+**R54. A field between charges has no scale of its own.** *(Physical)*
+- Says: stretch every separation in an arrangement of charges and field by the same proportion, keeping the charge fixed, and the field's energy falls in that same proportion. Double everything, half the energy.
+- Why it might hold in the picture: an energy is a rate of turning (R30, R33) and a distance is a light time (R39). So an energy is one over a time. The field has no rate of turning at rest (like light, R34). If charge is a pure count, the arrangement contains only separations and counts, and the only time available is the light time across it.
+- Assumes: (i) charge is a pure count with no length hidden in it; (ii) the field has no rate of its own; (iii) the field's energy can be separated from the energy of the plates themselves; (iv) three directions of space, taken for granted.
+- From: Claude, exchange 27, on Allen's suggestion to stretch every separation alike with the defining counts fixed.
+- Known to fail in detail: the strength of charge drifts slightly at very short distances, where the electron's own rate sets a scale. *From memory.* So this is a rule for separations large compared with that.
+- Status: Working (Claude). Allen has not ruled.
+
+**R55. Every layer of the gap is alike, and set by the charge per area.** *(Physical; geometry of the arrangement)*
+- Says: between large plates, what lies in one thin layer of the gap is the same as in any other, and depends only on how much charge there is per area of plate. Whatever passes from one plate to the other does not begin or end in the empty gap.
+- From: Claude, exchange 27. Allen allowed the charge, the relationships and the geometry to be retained. This is what was retained.
+- Gives: energy proportional to the gap. Fails near the edges of real plates.
+- Status: Working (Claude). Allen has not ruled.
 
 ### F. Identified but not adopted
 

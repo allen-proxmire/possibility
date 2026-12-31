@@ -27,6 +27,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/21-why-travel-counts-twice.md](notes/21-why-travel-counts-twice.md) | The box of light with walls; the lump of varying density; tension. Results 96–100. |
 | [notes/22-binding-and-tension.md](notes/22-binding-and-tension.md) | The spring; stress as the response of energy to stretching the relationships. Results 101–105. |
 | [notes/23-charged-plates.md](notes/23-charged-plates.md) | A still field between charged plates: stresses from the energy response, the earlier cloud results recovered, what "travel" means. Results 106–110. |
+| [notes/24-capacitor-reversed.md](notes/24-capacitor-reversed.md) | The field's energy rule left open: what each cloud test requires; no scale plus alike layers fix the rule. Results 111–116. |
+| [checks/open_energy_rule.py](checks/open_energy_rule.py) | Results 111–114, 116. Standard library. Output in open_energy_rule_output.txt. |
 | [checks/charged_plates.py](checks/charged_plates.py) | Results 106, 107, 109. Standard library. Output in charged_plates_output.txt. |
 | [checks/spring_and_binding.py](checks/spring_and_binding.py) | Results 101–103. Standard library. Output in spring_and_binding_output.txt. |
 | [checks/box_and_weighting.py](checks/box_and_weighting.py) | Results 96–97. Needs numpy. Output in box_and_weighting_output.txt. |

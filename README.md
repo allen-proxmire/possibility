@@ -30,6 +30,7 @@ The premises alone do not give physics. So far about fifty numbered assumptions 
 - **Near a mass, turning slows and distance stretches.** Each was first fitted to one observation.
 - **In empty space a small falling cloud keeps its volume to begin with,** and all falling clouds agree.
 - **What passes through a place is locally conserved,** and gravity answers only to that.
+- **Stress is how energy answers when relationships are stretched.**
 
 Space and time are still taken for granted as a stage. The full list, with the status of each, is in [RULES.md](RULES.md).
 
@@ -52,6 +53,7 @@ Each item is standard physics reached by this route. None is a new prediction.
 | The pull is the same for a faller at any speed | equivalent to slowing equal to stretching |
 | Inverse-square gravity in empty space | the volume rule |
 | Light gravitates twice as strongly as cold matter of equal energy | conservation plus one geometry for all falling clouds |
+| How the energy of an electric field depends on charge and distance | no scale of its own; every layer of the gap alike (strength still measured) |
 
 Details: [RESULTS.md](RESULTS.md), with worked notes and runnable checks in [WORKSPACE/](WORKSPACE/README.md).
 

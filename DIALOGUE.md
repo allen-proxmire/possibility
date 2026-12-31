@@ -834,3 +834,38 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Breaking (result 109).** With the supply connected the rule gives both signs wrong. Location of the stress is borrowed. Fringes ignored.
 
 **Asked of Allen:** whether to reword gravity's split as turning part / relationship part.
+
+---
+
+## 27. The capacitor reversed
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Keep turning and travel for free patterns. For gravity generally, use energy and how that energy responds to changes in relationships. Keep open whether these have a deeper common explanation.
+>
+> Before pursuing tension in empty space, I'd like to reverse the capacitor investigation.
+>
+> Leave the electromagnetic energy rule completely open. Retain the charge, the relationships and the geometry of the arrangement.
+>
+> What does agreement along the field require? What additional information does the sideways cloud supply? Can different energy rules pass one test and fail the other?
+>
+> Then ask whether anything already in CO can determine how the field's energy depends on charge and separation, without using the known electromagnetic answer or the earlier charged-cloud numbers.
+>
+> In particular, investigate what happens when every separation in an arrangement is stretched by the same proportion, keeping the pattern's defining counts fixed.
+>
+> Try to break it. Keep track of every additional assumption.
+
+**Decisions recorded:** wording for gravity as Allen gave it; turning and travel kept for free patterns; a deeper common explanation kept open. Tension in empty space deferred.
+
+**Claude**
+
+- **Along the field (result 111).** Agreement requires the pull along the field to equal the energy, which means energy proportional to the gap. It says nothing about dependence on charge.
+- **Sideways (result 112).** It adds the dependence on charge per area. Rules pass one test and fail the other in both directions. Together they leave charge² × gap ÷ area.
+- **Stretching everything alike (result 113).** If the field has no scale of its own, energy falls in proportion, and the stresses sum to the energy: it counts as light does.
+- **Two requirements fix the rule (result 114).** Every layer alike (R55) gives energy proportional to the gap. No scale (R54) then forces the square of the charge per area. The electromagnetic answer, up to its strength, without using it. Tested on the earlier cloud numbers, not used: −400, −400, −850, −3810.5. Match.
+- **Assumptions (result 115)** listed in full.
+- **Breaking (result 116).** A rule with a built-in scale fails the stretch test as it should; real electromagnetism has a small such term, so R54 is approximate. The argument does not carry to gravity. R55 is close to the electromagnetic answer and is the weakest link.
+
+**Asked of Allen:** R54 and R55 on trial; whether R55 is too close to what it is meant to explain.

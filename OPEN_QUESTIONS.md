@@ -8,7 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **Result 108.** Reword the split that gravity uses as *turning part / relationship part*, keeping the travel budget for moving things?
+- **R54.** Take on trial: a field between charges has no scale of its own?
+- **R55.** Take on trial: every layer of the gap alike, set by charge per area? Or is that too close to the electromagnetic answer?
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
 
@@ -205,6 +206,16 @@ Result 99: tension is binding outweighing motion. The budget has two entries, tu
 **Q62. What is the travel budget, if a still field counts as all travel?**
 Result 108. Proposed: gravity's split is between energy indifferent to separations (turning part) and energy that depends on them (relationship part). Open: is the budget rule for moving things a special case of this, or a separate fact that happens to coincide?
 
+*Q62, Allen's ruling (exchange 27):* "Keep turning and travel for free patterns. For gravity generally, use energy and how that energy responds to changes in relationships. Keep open whether these have a deeper common explanation." The deeper common explanation is the open part.
+
+*Q63 update (exchange 27):* conditionally answered for the field. The pull along equals the energy because every layer of the gap is alike (R55), so energy is proportional to the gap (result 114). Whether empty space near a mass has an analogous reason is still open.
+
+**Q64. Why is charge a count, and why has the field no rate of its own?**
+R54 assumes both. Light having no rate of turning (R34) and a still field having none look like one fact. Not examined.
+
+**Q65. What sets the strength of electric force?**
+A pure number near 1/137, measured. Result 114 leaves it open. Nothing in the picture bears on it yet.
+
 **Q63. Why does the field's pull along itself equal its energy?**
 That equality is what makes the pull on a falling thing speed-independent round a charge (result 107). Borrowed here. Speed independence in empty space (R42) may have the same form of reason.
 
@@ -363,6 +374,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "No scale" alone fixing the field's energy rule | Two scale-free rules fail both cloud tests. The layers (R55) are also needed. |
+| Agreement along the field as a test of how energy depends on charge | It is blind to that. Only the sideways cloud sees it. |
 | "Travel" in the gravity weighting meaning motion | A still field between charged plates has stresses summing to its whole energy, like light, and a share of −1 along the field. |
 | The energy response with a supply connected | Gives both signs wrong. Nothing may pass in or out. |
 | Tension as negative binding energy (result 99) | A spring stretched and compressed stores the same energy with opposite stresses. The slope of energy with separation decides, not the amount. |
