@@ -1,0 +1,12 @@
+1. Charge fixed. Energy density 0.5
+   stress along the field -1.0000, across +1.0000 and +1.0000  (in units of the energy density)
+   stresses summed +1.0000;  turning part (energy less stresses) +0.0000
+   pull between the plates per area 0.5000; textbook Q^2/(2 A^2) = 0.5000
+2. Falling clouds. Volume = -(2 x energy the cloud reckons - turning part); at rest set to -400
+   cloud                 from the stresses    earlier result (note 18)   by transforming the field
+   along  at 0.6c             -400.0             -400.0                 -400.0
+   along  at 0.9c             -400.0             -400.0                 -400.0
+   across at 0.6c             -850.0             -850.0                 -850.0
+   across at 0.9c            -3810.5            -3810.5                -3810.5
+3. Break: the same plates left connected to a supply (voltage fixed)
+   naive energy response: along +1.0000, across -1.0000, -1.0000  (wrong signs: energy passes in from the supply)

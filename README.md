@@ -72,6 +72,7 @@ Retired ideas are kept, with the reason each failed. Among them:
 - A sharp count of traces as the threshold: it gives negative odds with three alternatives.
 - Mass alone as the cause of gravity; energy alone as its measure.
 - Tension as negative binding energy: a spring stores the same energy stretched or compressed, with opposite stresses.
+- "Travel" in gravity meaning motion: a still electric field counts just as light does.
 
 ## What remains unexplained
 

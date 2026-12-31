@@ -26,6 +26,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/20-matter-and-two-beams.md](notes/20-matter-and-two-beams.md) | Cold matter against two opposed beams of the same energy; the budget weight 1 + travel share. Results 91–95. |
 | [notes/21-why-travel-counts-twice.md](notes/21-why-travel-counts-twice.md) | The box of light with walls; the lump of varying density; tension. Results 96–100. |
 | [notes/22-binding-and-tension.md](notes/22-binding-and-tension.md) | The spring; stress as the response of energy to stretching the relationships. Results 101–105. |
+| [notes/23-charged-plates.md](notes/23-charged-plates.md) | A still field between charged plates: stresses from the energy response, the earlier cloud results recovered, what "travel" means. Results 106–110. |
+| [checks/charged_plates.py](checks/charged_plates.py) | Results 106, 107, 109. Standard library. Output in charged_plates_output.txt. |
 | [checks/spring_and_binding.py](checks/spring_and_binding.py) | Results 101–103. Standard library. Output in spring_and_binding_output.txt. |
 | [checks/box_and_weighting.py](checks/box_and_weighting.py) | Results 96–97. Needs numpy. Output in box_and_weighting_output.txt. |
 | [checks/matter_and_beams.py](checks/matter_and_beams.py) | Results 93–94. Needs numpy. Output in matter_and_beams_output.txt. |

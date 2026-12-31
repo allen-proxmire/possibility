@@ -509,12 +509,26 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Derivable: from R48. If energy is conserved locally, the energy a region loses when stretched is the work its stress does.
 - Explains with nothing adjusted (RESULTS 102–104): the spring's opposite stresses at equal energy; pressure equal to the travel share for free things; light's stress; no stress for cold matter; the universal number's tension.
 - Replaces: "pressure is the travel share" as a general statement (true for free things only), and "tension is negative binding energy" (true only for inverse-distance binding).
-- Status: Working (Claude). Allen has not ruled.
+- **What must remain fixed** (specified at Allen's request, exchange 26):
+  1. the separations in the other two directions;
+  2. the counts that make the pattern the pattern it is: how many things, how many waves, how much charge;
+  3. nothing passes in or out: no heat, no energy from a supply, no content;
+  4. the stretch is slow, so the pattern follows without being disturbed;
+  5. nothing commits during it.
+  Drop item 3 and the rule gives wrong signs (RESULTS 109).
+- It gives the total stress of the stretched region. Where within the region the stress sits is not given by it.
+- Status: **On trial (Allen)**, exchange 26.
 
 **R52. A travelling pattern keeps its count of waves when the relationships stretch.** *(Physical, borrowed)*
 - Says: stretch the separations slowly and a pattern's wavelength stretches with them. Its rate of turning at rest does not change.
 - From: Claude, exchange 25. Needed to get the travel share out of R51. Borrowed (slow change leaves a pattern's form alone). It leans on persistence of a pattern (R14, C3).
-- Status: Working (Claude). Allen has not ruled.
+- Status: **On trial (Allen)**, exchange 26, "as a borrowed assumption under the conditions that justify it": slow stretching, nothing in or out, no commitment.
+
+**R53. A still electric field, as borrowed.** *(Physical, borrowed from electromagnetism; measured input: the strength of electric force)*
+- Says: (a) between two large charged plates the field is set by the charge per area and does not depend on their separation; (b) the energy is the square of the field, per volume; (c) that energy is located in the space between the plates.
+- From: Claude, exchange 26, to apply R51 to Allen's plates. None of it comes from the picture.
+- Used in: RESULTS 106–108. Part (c) is needed only for where a cloud feels the effect.
+- Status: Working. Borrowed.
 
 ### F. Identified but not adopted
 
@@ -527,6 +541,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
   - it does **not** explain why the direction toward a distant mass fails to count for volume while it plainly counts for shape. That needs volume to answer only to what is present at the place, which is the question of the count, left for later at Allen's direction.
 - Status: a candidate motivation. **Not adopted.** Whether it is one principle with R9 or only resembles it is open.
 - Sharpened in exchange 22 (RESULTS 90): "present" has to mean **located** in the sense of R46. A gravitational wave passing through singles out a direction and yet all clouds agree about volume. So the principle reads: where nothing is *located*, nothing is singled out *for volume*.
+- **Allen's ruling, exchange 26:** "Keep the two principles separate. Nothing settled doesn't mean nothing distinguished. Patterned possibility already has relationships before commitment." So G9 is not R9. G9 remains a candidate of its own.
 
 **G10. Mutuality: a thing acts on the relationships with the weight by which it responds to them.**
 - From: Claude, exchange 23. A candidate, not adopted.

@@ -798,3 +798,39 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Breaking (result 105).** A rubber band survives only because of the no-heat condition. Fast stretching and commitments during the stretch are not covered.
 
 **Asked of Allen:** R51 and R52 on trial.
+
+---
+
+## 26. The charged plates
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes to stress as the energy response to stretching relationships, on trial. Specify what must remain fixed.
+>
+> Yes to keeping wave count, as a borrowed assumption under the conditions that justify it.
+>
+> Keep the two principles separate. Nothing settled doesn't mean nothing distinguished. Patterned possibility already has relationships before commitment.
+>
+> I'd like to test the stress rule on something that doesn't appear to be travelling at all.
+>
+> Take two oppositely charged plates, disconnected from their power supply, with a stationary electric field between them.
+>
+> Stretch the arrangement along the field, then across it, keeping charge fixed. What stresses follow from the energy response?
+>
+> Can those stresses account for our earlier results with clouds falling along and across an electric field? What does this tell us about the meaning of the travel budget?
+>
+> Separate what follows from CO from what you need to borrow from electromagnetism. Try to break it
+
+**Decisions recorded:** R51 on trial, with what must remain fixed now specified. R52 on trial as borrowed, under its conditions. G9 and R9 are two principles.
+
+**Claude**
+
+- **Stresses (result 106).** Along the field: a pull equal to the energy density. Across: a push equal to it, both ways. Summed: the whole energy. Turning part nil.
+- **The clouds (result 107).** Yes, exactly: −400 along at every speed, −850 and −3810.5 across, matching the earlier results and a direct transformation of the field. The pull along the field equalling the energy is why the answer along it does not depend on speed.
+- **The travel budget (result 108).** Nothing travels, yet the field counts as light does, and its "share" along the field would be −1. So what gravity weighs twice is energy that depends on the separations, not motion. For free things the two coincide.
+- **Borrowed (result 110):** field fixed by charge per area; energy as its square; energy located between the plates.
+- **Breaking (result 109).** With the supply connected the rule gives both signs wrong. Location of the stress is borrowed. Fringes ignored.
+
+**Asked of Allen:** whether to reword gravity's split as turning part / relationship part.

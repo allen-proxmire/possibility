@@ -8,8 +8,7 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **G9 and Q52.** Is "where nothing is present, nothing is singled out" the same principle as the one you took on trial in exchange 3, or a new one? *(Asked in exchange 21; not yet answered.)*
-- **R51, R52.** Take on trial: stress is how energy answers to stretching the relationships; a travelling pattern keeps its count of waves?
+- **Result 108.** Reword the split that gravity uses as *turning part / relationship part*, keeping the travel budget for moving things?
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
 
@@ -201,6 +200,14 @@ Result 99: tension is binding outweighing motion. The budget has two entries, tu
 
 *Q60, Allen (exchange 25):* "Local conservation of energy and momentum is separate from my supposition that possibility returns. Whether they're related is an open question." Kept separate.
 
+*Q52, settled by Allen (exchange 26):* "Keep the two principles separate. Nothing settled doesn't mean nothing distinguished. Patterned possibility already has relationships before commitment." Two principles.
+
+**Q62. What is the travel budget, if a still field counts as all travel?**
+Result 108. Proposed: gravity's split is between energy indifferent to separations (turning part) and energy that depends on them (relationship part). Open: is the budget rule for moving things a special case of this, or a separate fact that happens to coincide?
+
+**Q63. Why does the field's pull along itself equal its energy?**
+That equality is what makes the pull on a falling thing speed-independent round a charge (result 107). Borrowed here. Speed independence in empty space (R42) may have the same form of reason.
+
 **Q61. What happens to stress when something commits?**
 R51 assumes the pattern persists while the relationships are stretched. Not examined.
 
@@ -356,6 +363,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "Travel" in the gravity weighting meaning motion | A still field between charged plates has stresses summing to its whole energy, like light, and a share of −1 along the field. |
+| The energy response with a supply connected | Gives both signs wrong. Nothing may pass in or out. |
 | Tension as negative binding energy (result 99) | A spring stretched and compressed stores the same energy with opposite stresses. The slope of energy with separation decides, not the amount. |
 | The box of light as evidence that travel counts twice | Walls included, the far pull equals the total energy for every weighting. It tests nothing. |
 | "Pressure is the travel share" for everything | True for free things. In a wall under tension the stress is negative; the negative part is binding, not travel. |
