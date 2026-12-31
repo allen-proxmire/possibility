@@ -1,0 +1,30 @@
+1. One web. Earlier places and later places scattered at random round a ring of length 200.
+   Each later place receives from the earlier places it is near to (after the travel), weight falling off over a width 0.5.
+   places in each layer   total odds after / before          relation between two patterns: size before -> after     change of angle
+        400            1.0571, 1.0592                       0.8440 -> 0.8305                      -0.0537
+        400            1.0894, 1.0919                       0.8713 -> 0.8943                       0.0065
+        400            1.0840, 1.0857                       0.8737 -> 0.8899                       0.0715
+       4000            0.9841, 0.9843                       0.8656 -> 0.8619                      -0.0075
+       4000            1.0778, 1.0781                       0.8751 -> 0.8764                       0.0074
+       4000            0.9935, 0.9937                       0.8659 -> 0.8696                      -0.0118
+      40000            0.9987, 0.9988                       0.8668 -> 0.8638                      -0.0085
+      40000            0.9825, 0.9825                       0.8677 -> 0.8650                      -0.0059
+      40000            0.9883, 0.9883                       0.8657 -> 0.8628                       0.0051
+   For comparison, the scatter at ONE destination is about 0.53, 0.17, 0.05 of the total there.
+
+   Can the rule be made to keep odds exactly in this one web? Rescale it on the web as a whole (N = 400):
+      spread of the original rule's stretching factors: smallest 9.33e-17, largest 5.110
+      rescaled rule: total odds after / before 1.000000000000;  relation kept exactly: True
+      weight between places at (nearly) the same separation: original rule varies by 0.001; rescaled rule by 0.420
+
+2. Light from a finite emission at one event. Places on its route between the source and a receiver a distance r away
+   (density 20 per unit of space-time, near = interval^2 < 0.25):
+      r =     10:    7.61 places  (finite; there are none before the emission)
+      r =    100:   13.63 places  (finite; there are none before the emission)
+      r =   1000:   19.14 places  (finite; there are none before the emission)
+      r =  10000:   25.16 places  (finite; there are none before the emission)
+
+3. Suppose light's passage is weighted by its SOURCE's own time. Two beams, identical now (same frequency, same direction),
+   one from a source at rest, one from a source that was moving (rapidity 1.5) and emitted at a frequency that arrives the same.
+      source rapidity 0.0:  total at a destination +10.541-3.562i  (+/- 0.190)
+      source rapidity 1.5:  total at a destination +13.981-3.347i  (+/- 0.180)

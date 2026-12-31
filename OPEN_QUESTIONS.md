@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **Result 285.** With separate places, adding and conserved odds hold only on average. Is that acceptable, or does it count against separate places?
-- **Result 287.** Is light a thing passing from place to place, or a relationship between a source and what receives it?
+- **Result 291.** Exact conservation with separate places needs each relationship's weight to depend on the rest of the web. Is that acceptable in your picture of space as relationships?
+- **Result 294.** Light's passage ignores its source, or light is not separable from its source. Kept open as you directed; say if you want either tested further.
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -320,6 +320,13 @@ Result 279. R75 as worded concerns rates of turning. A distant link with a commo
 
 *Q112, taken up in exchange 52 (results 283–288).* Yes, unboundedly many relationships, with a finite total for a thing with a rest rate when its own motion sets the weights. Not for light.
 
+*Q114, corrected in exchange 53 (results 290–292).* The question was put on the strength of a single-destination calculation. Across all destinations in one web, relations between patterns are kept to about a per cent or better, and an exactly conserving rule exists. No conflict is established. What remains: exact conservation needs weights that depend on the whole web.
+
+*Q115, exchange 53 (results 293–294).* Light's divergence was an artefact of giving it no origin. Kept open by Allen: a passing pattern, or a relationship between emission and possible reception. History-independence allows source-dependent passage only on the second reading.
+
+**Q117. May the weight a relationship carries depend on the rest of the web?**
+Result 291. With separate places it must, for exact conservation. Does that make the web one thing and not a collection of relationships? Does it single out a state of rest? Not examined.
+
 **Q114. Are adding and conserved odds exact, or only so on average?**
 Result 285. In a web of separate places with motion-dependent weights they hold on average and improve with the number of places per wavelength. R14, R15 and R19 are on trial as exact. One of the two has to give, or the scatter has to be shown harmless.
 
@@ -588,6 +595,9 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "Exact conservation conflicts with separate places" (exchange 52's second tension) | Drawn from what arrives at one destination. Over all destinations in one web the relation between two patterns is kept to about 1%, and a rule rescaled on the whole web conserves exactly. |
+| Light's total growing without limit (result 286) | An artefact of a wave with no origin. From a finite emission the places on the route are finite in number. |
+| Light's passage weighted by its source's motion, with light as a free-standing pattern | Two beams identical now behave differently (10.5 against 14.0). Against history-independence. |
 | Summing over all near places with no weighting, in a web of separate places | The average total settles; the total in any one web does not. Its scatter grows with the count (4.5 to 7.3). |
 | Weighting relationships by time in one universal state of rest | A moving pattern's total differs from a resting one's (by 0.56, five times the sampling error). The rest shows. |
 | Weighting light's relationships by its own properties | It does not turn along its own route. Nothing cancels or is cut off there. The total grows without limit (12, 18, 23, 30). |

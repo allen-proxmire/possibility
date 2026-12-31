@@ -1798,3 +1798,34 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **README** updated, with the four corrections.
 
 **Asked of Allen:** whether "on average" is acceptable for adding and odds; what light is.
+
+---
+
+## 53. All destinations; light with an origin
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Keep exact conservation and separate places on trial.
+>
+> GPT reviewed your actual calculation. It measures contributions arriving at one destination. Have you established whether total odds and relationships are preserved across all destinations in a single web?
+>
+> Test that before concluding there is a conflict.
+>
+> For light, begin with a finite emission from a source. Why are we summing contributions from indefinitely many earlier places when the pattern has a particular origin?
+>
+> Keep open whether light is a passing pattern or a relationship between emission and possible reception.
+>
+> Also, if the source's motion determines subsequent passage, check that against history-independence. Two identical present patterns should behave identically regardless of their preparation.
+
+**Decisions recorded:** exact conservation and separate places stay on trial. Whether light is a passing pattern or a relationship between emission and possible reception is kept open.
+
+**Claude**
+
+- **All destinations (result 290).** GPT's criticism is right: exchange 52 looked at one destination. In one web, across all destinations, total odds are off by a few per cent for the simple rule, by a factor almost identical for both patterns (1.057 and 1.059), and the relation between two patterns is kept to about 1% at 4,000 places and better at 40,000. The single-destination scatter was 0.17 and 0.05 at those sizes. The "second tension" is withdrawn.
+- **Exactly (result 291).** A rule rescaled on the whole web conserves odds and relations exactly. Its weights at equal separation then vary by 42%: each relationship's weight depends on the rest of the web.
+- **Light with an origin (result 293).** The divergence came from a wave with no origin. From a finite emission the places on the route are finite: 7.6, 13.6, 19.1, 25.2 at distances 10 to 10,000.
+- **Source's motion (result 294).** With passage weighted by the source's own time, two beams identical now give 10.5 and 14.0. Against history-independence, if light is a free-standing pattern. Allowed only if light is a relationship that includes its source.
+
+**Asked of Allen:** whether weights depending on the whole web are acceptable.

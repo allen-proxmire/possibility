@@ -53,6 +53,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/47-closing-off-and-rest.md](notes/47-closing-off-and-rest.md) | The shorter proof by closing off; its kinship with what commitment preserves; three constructions of a preferred state of motion from relationships. Results 268–275. |
 | [notes/48-distant-links.md](notes/48-distant-links.md) | A hidden order of becoming against a detectable preferred motion; the loop two distant links make; what it requires; neighbours in a web with no preferred rest. Results 276–282. |
 | [notes/49-many-relationships-and-light.md](notes/49-many-relationships-and-light.md) | The number of relationships against the total through them; weighting by a pattern's own motion; what it costs; why light is not covered. Results 283–289. |
+| [notes/50-all-destinations.md](notes/50-all-destinations.md) | One web, all destinations: odds and relations kept far better than at one destination; an exactly conserving rule; light from a finite emission; source-dependent passage against history-independence. Results 290–295. |
+| [checks/all_destinations.py](checks/all_destinations.py) | Results 290, 291, 293, 294. Needs numpy. Output in all_destinations_output.txt. |
 | [checks/many_relationships.py](checks/many_relationships.py) | Results 283–286. Needs numpy. Output in many_relationships_output.txt. |
 | [checks/distant_links.py](checks/distant_links.py) | Results 277, 281. Needs numpy. Output in distant_links_output.txt. |
 | [checks/closing_off_and_rest.py](checks/closing_off_and_rest.py) | Results 268, 269, 272. Needs numpy. Output in closing_off_and_rest_output.txt. |
