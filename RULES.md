@@ -354,6 +354,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Also explains, not used to choose it: a clock raised 33 cm runs measurably faster (RESULTS 53). And **half** of the bending of light.
 - Measured inputs: the constant of gravitation G and the mass.
 - Replaceable: unknown. Why a mass does this, and why as 1 ÷ r, is not touched.
+- **Found wanting in exchange 22 (RESULTS 86, 87).** As written it names mass as the cause. Mass is rate of turning at rest (R33) and light has none, so this rule would make light gravitationally inert. Established physics says otherwise. R46 widens the cause to whatever is located at a place.
 - Status: **On trial (Allen)**, exchange 17.
 
 **R37. The space quality: there is more distance nearer a mass.** *(Fit)*
@@ -463,6 +464,19 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - A caution: this is a statement about how things are far away, not a law. If distant arrangements all began to grow or shrink at one common rate, that rate would hold everywhere, the pull would still ignore speed, and the inverse-square law would be very slightly off (RESULTS 83). Astronomers do report a very small universal rate of this kind. *(From memory.)* So R45 is at best an excellent approximation near the Sun.
 - Status: Working (Claude). Allen has not ruled.
 
+**R46. Located content changes volume; rearrangement changes only shape.** *(Physical)*
+- Says: apart from the one universal number of R44, a tiny freely falling cloud's initial volume change is due entirely to what is **located** at the place, in the amount the cloud itself reckons. A rearrangement of the relationships of space changes the cloud's shape and not, to begin with, its volume.
+  - **Located** means: a single thing at that point could catch it, if it were of a kind to respond. Matter, light and fields are located. It makes no difference whether anything does catch it.
+  - **Rearrangement** means: something no single thing at a point can respond to. It shows only in the relations between things. The tide of a distant mass and a gravitational wave are rearrangements.
+- In the picture's terms: located content is possibility passing **through** the relationships. Rearrangement is a pattern **of** the relationships.
+- From: Claude, exchange 22, as the smallest assumption found when Allen asked what decides whether two clouds meeting a wave agree.
+- Why: the rules before it name only mass as a cause of gravity (R36), and mass is rate of turning at rest (R33). Light has none. So the earlier rules wrongly make light gravitationally inert (RESULTS 86).
+- Also explains (RESULTS 87–88): two clouds meeting a gravitational wave agree about volume while disagreeing about shape; two clouds meeting a light wave disagree about volume, sixteen-fold at 0.6 c. It also closes the gap left in G9: a distant mass's direction counts for shape and not for volume.
+- States *that* volume answers to located content. It does not say *why*. That is the count, on hold at Allen's direction.
+- Replaces part of R36: the cause is not mass alone but whatever is located, by its energy as the cloud reckons it.
+- Open: it makes gravity answer to possibility that is present but not caught. Whether gravity answers to the whole pattern or only to what becomes actual is not settled in established physics (OPEN_QUESTIONS Q55).
+- Status: Working (Claude). Allen has not ruled.
+
 ### F. Identified but not adopted
 
 **G9. Where nothing is present, nothing is singled out.**
@@ -473,6 +487,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
   - it predicts correctly where agreement holds and where it fails in four cases, including the pattern around a charge;
   - it does **not** explain why the direction toward a distant mass fails to count for volume while it plainly counts for shape. That needs volume to answer only to what is present at the place, which is the question of the count, left for later at Allen's direction.
 - Status: a candidate motivation. **Not adopted.** Whether it is one principle with R9 or only resembles it is open.
+- Sharpened in exchange 22 (RESULTS 90): "present" has to mean **located** in the sense of R46. A gravitational wave passing through singles out a direction and yet all clouds agree about volume. So the principle reads: where nothing is *located*, nothing is singled out *for volume*.
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.

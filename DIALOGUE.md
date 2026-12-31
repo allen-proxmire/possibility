@@ -632,3 +632,48 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Trying to break it (result 85).** Direction is needed. The charge does not refute it, since space there is not empty. With no distant plain region the number stays open. If the reported universal rate is right, "zero" is very slightly false and agreement is the exact statement. Not new: the number is the cosmological constant. Not broken.
 
 **Asked of Allen:** whether to put agreement and the distant boundary on trial, separately; whether "nothing singled out" here is the principle of exchange 3 or a new one.
+
+---
+
+## 22. A gravitational wave and a light wave
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Compare a gravitational wave and a light wave passing through a region. Both distinguish a direction. Neither needs to be caught there.
+>
+> In each case, imagine two freely falling clouds of neutral, transparent test particles, one moving with the wave and one against it.
+>
+> What determines whether they agree about their initial fractional volume acceleration due to gravity alone?
+>
+> First, answer from CO's existing rules, leaving the new agreement rule aside. A distinguished direction allows different responses. What actually requires them?
+>
+> Then check against established physics.
+>
+> If another assumption is necessary, find the smallest one you can and try to break it. Consider whether the difference could lie in what each wave is, in terms of possibility, pattern and relationships.
+>
+> Leave the count on hold.
+
+*(Allen did not rule in this message on the questions left from exchange 21: agreement R44, the distant boundary R45, and whether G9 is the principle of exchange 3. They remain as they were.)*
+
+**Claude**
+
+- **From the existing rules (result 86).**
+  - A direction *allows* different responses.
+  - What would *require* them is the budget rule. A wave at the limit speed has no state of rest. A cloud moving with it meets it weakly and a cloud moving against it meets it strongly, by ¼ and 4 at 0.6 c. So if the wave contributes anything to volume, the clouds must disagree. It is all or nothing: they agree only if the wave contributes nothing.
+  - Whether it contributes: the existing rules name only mass as a cause of gravity, and mass is rate of turning at rest. Neither wave has any. So the existing rules say both pairs of clouds agree, at zero.
+- **Against established physics (result 87).**
+  - Gravitational wave: volume 0 for every cloud. Shape differs sixteen-fold between the two clouds, by exactly those factors.
+  - Light wave: volume −2.0 at rest, −0.5 with, −8.0 against. Sixteen-fold disagreement.
+  - So the all-or-nothing reasoning holds, and the existing rules are right about the gravitational wave and wrong about light.
+- **The smallest assumption found (R46, result 88).** What is *located* at the place changes volume, in the amount the cloud reckons. A *rearrangement* of the relationships changes only shape. The test for "located" does not mention volume: could a single thing at that point respond to it? One absorbing grain can catch light. One freely falling grain feels nothing of a gravitational wave; only the relation between two grains shows it.
+- **What each wave is.** A light wave is possibility passing *through* the relationships of space. A gravitational wave is a pattern *of* those relationships.
+- **Trying to break it (result 89).**
+  - A gravitational wave carries energy. But it acts on volume later, through accumulated distortion (0.9983 of the start after ten units of time), not at the start. Once caught in a detector that energy is located there.
+  - The universal number changes volume though no single grain responds to it. It is the one exception, already identified, and the rule is worded to exclude it.
+  - "Not caught still counts" means gravity answers to possibility that is present. Established for a bright wave. Undecided for one thing in two places. The picture's two primitives bear directly on it (Q55).
+  - Not new: it is the established division between the part of gravity fixed by what is at each place and the free part that travels.
+- **Effect on G9 (result 90).** "Nothing present" must mean "nothing located." That also closes the earlier gap about a distant mass's direction. Why volume is the thing that answers to located content is the count, on hold.
+
+**Asked of Allen:** whether to take R46 on trial; and Q55.

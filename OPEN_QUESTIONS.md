@@ -8,9 +8,11 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R44 and R45.** Put agreement on trial? And the distant boundary, as a separate matter?
-- **G9 and Q52.** Is "where nothing is present, nothing is singled out" the same principle as the one you took on trial in exchange 3, or a new one?
-- **The count** (Q53) is left for later at your direction.
+- **R44 and R45.** Put agreement on trial? And the distant boundary, as a separate matter? *(Asked in exchange 21; not yet answered.)*
+- **G9 and Q52.** Is "where nothing is present, nothing is singled out" the same principle as the one you took on trial in exchange 3, or a new one? *(Asked in exchange 21; not yet answered.)*
+- **R46.** Take on trial: located content changes volume, rearrangement only shape?
+- **Q55.** Does gravity answer to possibility that is present, or only to what becomes actual? R46 as worded says the first.
+- **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
 
 Decided in exchange 8: R15, R19, R17 and R20 are on trial. R20 is in Allen's wording.
@@ -178,6 +180,18 @@ R9 (on trial since exchange 3): until something commits, neither a route nor a g
 **Q53. Why does volume answer only to what is present at the place?** *(the count; deferred)*
 G9 needs it. Near a mass the direction toward the mass affects a falling cloud's shape and not its volume. For "nothing present, nothing singled out" to apply to volume, volume must be the thing that a distant mass can rearrange but not add to or take from. Left for later at Allen's direction.
 
+*Q53 update (exchange 22):* R46 now *states* that volume answers to what is located at the place, with a test for "located" that does not mention volume. It does not say why. The count stays on hold.
+
+**Q55. Does gravity answer to possibility, or only to what becomes actual?**
+Raised by result 89. A light wave changes a transparent cloud's volume though nothing is caught. So gravity answers to possibility that is present. For a bright wave that is established. For one thing whose pattern is in two places, two answers are possible:
+- gravity answers to the **whole pattern**, each place weighted by its odds;
+- gravity answers only to what is **actual**, so that a pattern in two places has no settled gravitational effect until something commits.
+These differ in principle, and experiments have been proposed (gravity producing entanglement between two such things). Not done yet.
+This is the first place where the picture's own two primitives meet an undecided question in physics. Allen's conservation of possibility ("becoming actual doesn't consume underlying possibility") and his view of space as relationships through which possibility passes may bear on which answer the picture gives. Not examined. Nothing is claimed.
+
+**Q56. Can a gravitational wave be caught?**
+R46 calls it a rearrangement that no single thing at a point can respond to. Detectors do register it, through the relations between things. If, as is widely supposed, such a wave also comes in countable units, is each unit caught at a place? The answer affects whether "located" and "rearrangement" are exclusive.
+
 **Q54. What sets the one number?**
 R44 leaves a single number for all of space and time. R45 says it is zero because distant space is plain. If it is not exactly zero, it is a measured input with no account of its size.
 
@@ -317,6 +331,9 @@ Full entries are under "Retired and superseded" in RULES.md.
 | The turning rule (R30) as what fixes light's route | It gives light zero turning along every route. Silent. |
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
+| Mass alone as the cause of gravity (R36 as first written) | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "A distinguished direction is what makes clouds disagree" | A gravitational wave has a direction and clouds agree about volume. What decides is whether the wave contributes to volume at all. |
+| A common non-zero volume answer for clouds meeting a wave at the limit speed | Impossible. They meet it at different strengths, so any contribution differs. All or nothing. |
 | "Around a charge all falling clouds agree" | Only those moving along the field. A cloud sent sideways disagrees. Found by Allen's test. |
 | Agreement among radial clouds as enough | It allows a common answer that changes from place to place. Direction is needed. |
 | "Zero" as part of the law | It is a boundary fact: agreement gives one number everywhere, and the distant region says which. |
