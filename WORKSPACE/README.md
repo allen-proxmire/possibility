@@ -16,6 +16,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/10-persistence.md](notes/10-persistence.md) | An isolated electron between preparation and detection: is anything settled, what persists, existence without location. Results 36–40. |
 | [notes/11-time-and-the-shared-budget.md](notes/11-time-and-the-shared-budget.md) | Change without becoming; three conservations kept apart; what "change" means with no time of its own; the budget rule and its test. Results 41–45. |
 | [notes/12-lifetime-and-speed.md](notes/12-lifetime-and-speed.md) | An unstable particle at different speeds: its longer life from the turning rule alone; what that says about turning and becoming. Results 46–50. |
+| [notes/13-light-bending-and-travel-time.md](notes/13-light-bending-and-travel-time.md) | What fixes light's route; falling from slowed turning; the bending worked backward; the travel-time test; difficulties met. Results 51–56. |
+| [checks/gravity_and_light.py](checks/gravity_and_light.py) | Results 51–55. Needs numpy. Output in gravity_and_light_output.txt. |
 | [checks/lifetime_and_speed.py](checks/lifetime_and_speed.py) | Results 47–49. Needs numpy. Output in lifetime_and_speed_output.txt. |
 | [checks/time_and_budget.py](checks/time_and_budget.py) | Results 41–45. Needs numpy. Output in time_and_budget_output.txt. |
 | [checks/three_alternatives.py](checks/three_alternatives.py) | Results 33–35. Needs numpy. Output in three_alternatives_output.txt. |

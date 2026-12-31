@@ -59,6 +59,13 @@
 - The spectral theorem (every steady total-conserving linear mixing decomposes into components that only turn). Used as R31. *From memory.*
 - That the survival of an unstable state is the overlap of components spread in mass, and the small departures from exact dilation for states of definite momentum (Khalfin; Shirokov; Stefanovich; Urbanowski). *From memory; not checked.*
 
+**Gravity and light**
+- B. Bertotti, L. Iess, P. Tortora, "A test of general relativity using radio links with the Cassini spacecraft," *Nature* 425, 374 (2003). — Bending and delay are proportional to γ + 1, with γ unity in general relativity and zero in the Newtonian model; result γ = 1 + (2.1 ± 2.3) × 10⁻⁵. Used in RESULTS 55.
+- C. W. Chou, D. B. Hume, T. Rosenband, D. J. Wineland, "Optical clocks and relativity," *Science* 329, 1630 (2010). — Time dilation detected for a change in height of less than 1 metre. Used in RESULTS 53.
+- C. M. Will, "The 1919 measurement of the deflection of light," arXiv:1409.7812. — Einstein's 1911 value of 0.875 arcseconds; the 1915 doubling; the doubling comes from spatial curvature; the equality of the two effects is a feature of general relativity and differs in alternative theories. Used in RESULTS 54 and 56.
+- Fermat's principle from adding contributions over neighbouring routes (stationary phase). *From memory.*
+- I. I. Shapiro's radar-echo delay measurements of the 1960s and 70s. *From memory; not used for a number.*
+
 **Size of things that still interfere**
 - Y. Y. Fein et al., "Quantum superposition of molecules beyond 25 kDa," *Nature Physics* 15, 1242 (2019). — Molecules beyond 25,000 Da, up to 2,000 atoms.
 

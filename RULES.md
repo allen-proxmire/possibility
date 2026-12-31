@@ -8,7 +8,7 @@ Start with [START_HERE.md](START_HERE.md). Results that rest on these rules are 
 - **Premise** — one of Allen's starting premises.
 - **Physical** — an assumption about how things behave.
 - **Math** — borrowed mathematics.
-- **Measured** — a measured number supplied by hand. *(R30 uses the speed of light, Planck's constant and each kind's mass. RESULTS 48 uses the muon's lifetime at rest. R27 would need a rate, left open.)*
+- **Measured** — a measured number supplied by hand. *(R30 uses the speed of light, Planck's constant and each kind's mass. RESULTS 48 uses the muon's lifetime at rest. R36 and R37 use the constant of gravitation and the Sun's mass. R27 would need a rate, left open.)*
 - **Fit** — chosen because it reproduces an observation. Earns no credit for that observation.
 
 **Status words**
@@ -317,7 +317,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: to connect "the pattern changes" with the turning rule.
 - Also explains: all change without becoming is unequal turning (RESULTS 46). A thing whose pattern has a single turning rate cannot change at all.
 - Needs: the mixing to be steady. Not shown for mixing that itself varies.
-- Status: Working (Claude). Allen has not ruled.
+- Status: **On trial (Allen)**, exchange 16.
 
 **R32. Components share the route, and turning adds up along it.** *(Physical)*
 - Says: when a thing's pattern has components with different turning constants, R30 applies to each with its own constant along the *same* route between the same two facts. Along a route that bends, the turning is the sum over short straight pieces.
@@ -325,15 +325,55 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: needed to apply R30 to an unstable particle, and to muons kept circling in a ring.
 - Also explains: nothing extra.
 - Alternative not taken: give every component the same push instead of the same route. That changes the answer only by an amount far too small to measure (RESULTS 49).
-- Status: Working (Claude). Allen has not ruled.
+- Status: **On trial (Allen)**, exchange 16.
 
 **R33. The mass constant of a component is its rate of turning at rest.** *(Physical, borrowed)*
 - Says: what R30 calls a kind's mass constant is nothing but how fast its pattern turns when it goes nowhere. A component that turns faster at rest has more mass.
 - From: borrowed (it is the content of E = mc² read through de Broglie). Exchange 15.
 - Why: so that R30 applies to every component of a pattern, not only to named particles.
+- Status: **On trial (Allen)**, exchange 16.
+
+**Three things kept explicit, at Allen's direction (exchange 16).** "Keep the distinction between changing, decaying and becoming actual explicit. Unequal turning alone can also produce a stable oscillating pattern."
+- **Changing.** A pattern's relationships alter because its components turn at different rates. It may come and go for ever.
+- **Decaying.** Change that falls away and does not come back. It needs a *continuous* spread of rates. Two rates only oscillate.
+- **Becoming actual.** A commitment. Neither changing nor decaying is one. A decay becomes a fact only when something commits.
+
+### E3. Gravity and light
+
+**R34. Light carries its source's angle and counts only along routes covered at the local light speed.** *(Physical, borrowed)*
+- Says: light does not turn along its own route (R30 with no mass). What it delivers is the angle its source had when it set out. Only routes covered at the local speed c contribute.
+- From: borrowed (wave optics). Exchange 16.
+- Why: R30 is silent for light. With no mass it gives zero turning along *every* route, so it cannot pick one.
+- Also explains: with adding (RESULTS 7), light takes the route whose travel time does not change from one neighbouring route to the next (RESULTS 52).
 - Status: Working (Claude). Allen has not ruled.
 
+**R36. The time quality: turning is slower nearer a mass.** *(Fit; uses measured inputs)*
+- Says: the rate at which a pattern at rest turns depends on where it is. Nearer a mass M, at distance r, it is slower by the fraction GM ÷ (r c²).
+- From: chosen so that the route of stationary turning reproduces ordinary falling (Newton's gravity). Exchange 16.
+- Why: to bring gravity under the turning rule.
+- Also explains, not used to choose it: a clock raised 33 cm runs measurably faster (RESULTS 53). And **half** of the bending of light.
+- Measured inputs: the constant of gravitation G and the mass.
+- Replaceable: unknown. Why a mass does this, and why as 1 ÷ r, is not touched.
+- Status: Working (Claude). Allen has not ruled.
+
+**R37. The space quality: there is more distance nearer a mass.** *(Fit)*
+- Says: near a mass, the distance to be covered is greater than a far-off measure would say, by the same fraction GM ÷ (r c²).
+- From: chosen because the observed bending of light is twice what R36 alone gives. Exchange 16.
+- Why: slow matter cannot feel this; only something moving at light speed does. So falling could not have fixed it.
+- Also explains, with nothing adjusted: the extra travel time of light passing a mass (RESULTS 55).
+- Replaceable: unknown.
+- Status: Working (Claude). Allen has not ruled.
+- **Unexplained:** that R37 has exactly the same size as R36 (G6).
+
+*(R35 is not used.)*
+
 ### F. Identified but not adopted
+
+**G6. The time quality and the space quality are equal in size.**
+- From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.
+- Where it stands: nothing in the rules forces it. In established physics it is a feature of general relativity and differs in rival theories.
+- A guess, shaped by the answer and **not adopted**: a mass shifts the shared budget from turning to travel, so that what turning loses, distance gains.
+- Status: an unexplained coincidence in our rules (OPEN_QUESTIONS Q36).
 
 **G5. Perhaps turning sets how often something can commit.**
 - From: Allen, exchange 15: "Perhaps turning determines how frequently something can commit, without every turn being a commitment." A *perhaps*.

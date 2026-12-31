@@ -8,14 +8,15 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R31, R32, R33.** Three additions made to apply the turning rule to an unstable particle. Take them on trial?
+- **R34, R36, R37.** Three additions made for gravity and light. Take them on trial?
+- **Q36.** Why are the time quality and the space quality equal? Pursue that next, or something else?
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
-- **Next lead.** Claude suggests working backward from light bending near a mass (Q32).
 
 Decided in exchange 8: R15, R19, R17 and R20 are on trial. R20 is in Allen's wording.
 Decided in exchange 9: R22 is on trial in its "capable" form. "Necessarily follows" means "whatever must be true given the fact that occurred." Retroactive actuality stays open.
 Decided in exchange 10: locality (R24) is on trial. Irreversible, independent of the future, and entirely local are kept as three separate propositions. Capability does not exclude previous interactions contributing.
 Decided in exchange 11: the plain count (R25) is kept as a competing candidate. Independence from the future (R26) is a working requirement. Entirely local determination (R24) stays on trial separately. This settles Q18 for now.
+Decided in exchange 16: R31, R32 and R33 are on trial. Changing, decaying and becoming actual are kept explicit as three things.
 Decided in exchange 15: the turning rule (R30) is on trial. Becoming stays in the shared-budget investigation. Conservation of possibility has Allen's meaning: becoming actual does not consume possibility; possibility returns; history accumulates.
 Decided in exchange 12: the number is left open (Q22, option 3). Independence from the future is not to be read as selecting a threshold or a chance on a present amount; other kinds of rule stay open.
 
@@ -123,6 +124,20 @@ Result 50: the turning rule gives the odds of when. The moment of one muon's dec
 **Q35. Why does a thing have a spread of turning rates?**
 Result 47 takes a spread as given for an unstable thing. Why some patterns have one rate and others a spread, and how wide, is not touched. Related to Q29.
 
+**Q36. Why are the time quality and the space quality equal?**
+The bending of light needs turning slowed near a mass (R36) and distance stretched near a mass (R37) by the same fraction. Nothing in the rules forces that (G6, result 56).
+- A guess, shaped by the answer, **not adopted**: a mass shifts the shared budget from turning to travel. What turning loses, distance gains. If that could be stated as a rule independently of the bending, it would turn two choices into one.
+- A test that could tell: Mercury's orbit, which needs the rules to the next order.
+
+**Q37. What are these two qualities, in terms of possibility?**
+Allen's lead: "Could the relationships that allow possibility to pass from here to there be what we eventually call space?" The bending says those relationships are altered near a mass in two ways: how fast a pattern turns there, and how much "there" there is to cross. What that means in the picture is open.
+
+**Q38. Why does a mass do this?**
+R36 and R37 take the dependence GM ÷ (r c²) as given. Why mass, the rate of turning at rest (R33), should slow the turning of other things nearby, and why as 1 ÷ r, is untouched.
+
+**Q39. Whose time?**
+"Turning is slower near a mass" is a comparison between near and far. On the spot nothing is slower. If time comes from becoming, the comparison is between how many things become actual here and there between the same two facts. Not worked out. Connected to Q27.
+
 **Q32. Where does the budget rule come from?**
 R30 is borrowed whole, with space, time and three measured numbers. START_HERE asks: "Could there be a common reason why light travels as it does, matter has mass and clocks run as they do?" R30 is one rule doing those three jobs, but it is not yet a *reason* from within the picture. Also untried: working backward from light bending near a mass, as START_HERE suggests.
 
@@ -186,7 +201,7 @@ From START_HERE. These are leads. "Keep them open." Each stays a *maybe*.
 - **Time from becoming.** "My hunch is that time comes from becoming, from things actually happening and having consequences."
 - **Conservation.** "I picture possibility as conserved… I don't yet know what conservation could mean here, whether there is an amount to count, or whether that ending follows." *A specific form was tried as R14 and did work in result 9. That does not settle what Allen means.*
 - **Nothing actual along the way.** "Where did I establish that nothing became actual along the way?" *Partly addressed for a marker by result 13. Open for the route itself.*
-- **Working backward.** Take a known observation, such as light bending near a mass, and ask what the picture must be to get it. Not started.
+- **Working backward.** Take a known observation, such as light bending near a mass, and ask what the picture must be to get it. *Done in exchange 16 (results 52–56). Two qualities are needed, equal in size; the travel-time delay then follows. The equality is unexplained (Q36).*
 
 ---
 
@@ -225,3 +240,6 @@ Full entries are under "Retired and superseded" in RULES.md.
 | Persistence as continual commitment to existence | Idle for stable things; for unstable ones it would stop all decay (result 40). |
 | "Your conservation hunch does a second job" | Ran three things together. The job is done by conservation of total probability. Whether that is conservation of possibility is not established. Corrected by Allen. |
 | Turning as becoming | Not equated, at Allen's direction. Turning can cancel; facts cannot. |
+| "An unstable thing is a spread of turning rates" | Too loose. Two rates oscillate for ever. Decay needs a continuous spread. Corrected by Allen. |
+| Gravity from slowed turning alone | Gives falling and the clock effect in full, but exactly half the bending of light. |
+| The turning rule (R30) as what fixes light's route | It gives light zero turning along every route. Silent. |

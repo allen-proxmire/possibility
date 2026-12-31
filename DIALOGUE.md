@@ -395,3 +395,34 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **A possible link (Q33).** "Possibility returns" may be the reason the odds total one again after each commitment, which Claude had called bookkeeping. A maybe.
 
 **Asked of Allen:** whether to take the three additions (R31–R33) on trial; whether to work backward next from light bending near a mass.
+
+---
+
+## 16. Light bending, worked backward; the extra travel time
+
+**Allen:**
+
+> Yes, take the additions on trial. Keep the distinction between changing, decaying and becoming actual explicit. Unequal turning alone can also produce a stable oscillating pattern.
+>
+> Go ahead with light bending. If light has no turning along its route, what determines its route? Work backward from the observed bending and identify what additional qualities possibility or space must possess.
+>
+> Once you've established a rule, hold it fixed and see whether it also accounts for the additional travel time of light passing near a mass.
+>
+> I'm particularly interested in whether clean Claude encounters the same difficulties we did with the relationship between clocks, space and gravity.
+
+**Recorded**
+
+- R31, R32 and R33 are on trial.
+- Changing, decaying and becoming actual are kept as three things. Claude's "an unstable thing is a spread of turning rates" is corrected: two rates oscillate for ever; decay needs a continuous spread; neither is a becoming (result 51).
+
+**Claude**
+
+- **What fixes light's route (result 52).** The turning rule is silent: with no mass it gives zero along every route. What does the work: light carries its source's angle unchanged, routes of different travel time deliver that angle from different moments, and neighbouring routes reinforce only where the travel time does not change from one to the next. Light takes the route of stationary travel time. Added: R34.
+- **Matter first (result 53).** Matter takes the route of stationary turning. If turning is slower nearer a mass by GM ÷ (r c²), things fall as observed. That was chosen to match falling (R36). Not used to choose it: clocks at different heights run at different rates, as observed.
+- **The bending, backward (result 54).** 1.75 seconds of arc needs light slowed by 2GM ÷ (r c²). Slowed turning supplies exactly half, 0.875, Einstein's 1911 value. Space must supply the rest: more distance near a mass, by the same fraction (R37). Qualities needed: slower turning near a mass; more distance near a mass; the two equal.
+- **Held fixed: the travel time (result 55).** Predicted 262 microseconds there and back for the Cassini geometry; 131 with slowed turning only. Measured: agreement with the full value to about 2 parts in 100,000. Limit on the credit: bending and delay both read the same slowing of light.
+- **Difficulties met (result 56).** The turning rule is silent for light. Slowed turning alone gives exactly half. The space quality is invisible to slow matter, so it had to be chosen from the bending itself. Nothing makes the two qualities equal. "Slower near a mass" needs a far-off standard, and it is unclear whose time that is if time comes from becoming. Why a mass does this is untouched. The rules stop at first order.
+- Claude said it cannot tell whether these match the difficulties Allen met before, having not seen that work.
+- Offered a guess for the equality, marked as shaped by the answer and not adopted: a mass shifts the budget from turning to travel.
+
+**Asked of Allen:** whether to take R34, R36, R37 on trial; whether to pursue why the two qualities are equal.

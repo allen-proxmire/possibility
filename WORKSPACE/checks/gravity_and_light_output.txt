@@ -1,0 +1,23 @@
+== Result 51: what unequal turning alone does ==
+ time:                      0.0   5.0  10.0  15.0  20.0  25.0  30.0  35.0  40.0
+ two turning rates:        1.00  0.54  0.01  0.39  0.98  0.67  0.04  0.26  0.92   (oscillates for ever)
+ a continuous spread:      1.00  0.38  0.14  0.05  0.02  0.01  0.00  0.00  0.00   (falls away)
+
+== Result 53: matter takes the route of stationary turning ==
+ thrown up and caught 2 s later: turning is greatest for a = 4.905 ; free fall gives g/2 = 4.903
+ the gain over staying put is 3.57e-16 seconds
+
+== Result 54: light past the Sun, route of stationary travel time ==
+ turning slowed near the mass, distance not stretched:  0.876 arcsec
+ distance stretched near the mass, turning not slowed:  0.876 arcsec
+ both, in equal measure:                                1.751 arcsec
+ observed at the Sun's edge:                            1.75 arcsec
+
+== Result 55: the same rule held fixed. Extra travel time ==
+ Earth to a craft at 8.43 AU, ray passing at 1.6 solar radii: one way 131 microseconds, there and back 262
+ with turning slowed only (the half rule): there and back 131
+
+== The time quality alone, tested by clocks ==
+ a clock raised 0.33 m runs faster by a fraction 3.60e-17
+ a clock raised 22.50 m runs faster by a fraction 2.46e-15
+ size of the effect at the Sun's edge, GM/(R c^2): 2.12e-06
