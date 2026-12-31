@@ -437,6 +437,67 @@ Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are 
   7. **Only the first step.** The rules are fixed to first order in GM ÷ (r c²). The slow turning of Mercury's orbit needs the next order, which nothing here supplies.
 - Claude cannot compare these with difficulties met in earlier work, which it has not seen.
 
+**57. The earlier rules allow space to gain twice, or half, what turning loses.** *(Calculation)*
+- Allen's question (exchange 17): "Could the earlier rules accommodate space gaining twice what turning loses, or half as much?"
+- **Yes.** Nothing in R30–R36 ties the space quality to the time quality. Falling and clock rates depend on the time quality only, so they are the same in every case. Only fast things tell the cases apart:
+
+| space gains | bending at the Sun's edge | Cassini delay, there and back |
+|---|---|---|
+| none of it | 0.876″ | 131 μs |
+| half of it | 1.313″ | 196 μs |
+| all of it | 1.751″ | 262 μs |
+| twice it | 2.627″ | 393 μs |
+
+- Observation picks "all of it," to 2 parts in 100,000. The rules do not.
+- Rests on: R30–R37.
+
+**58. A held-still clock is slowed exactly as a clock moving at the fall speed.** *(Deduction + Calculation)*
+- Says: let a thing fall freely from rest far away, along the route of stationary turning. When it passes a clock held still at some depth, compare two factors: how much the held-still clock is slowed relative to far off, and how much the motion budget would slow a clock moving at the speed with which the faller goes by. They are equal.
+- This holds for any form of the time quality. Checked for three forms: 0.895322 against 0.895322; 0.900898 against 0.900898; 0.905739 against 0.905739.
+- Why: along a route of stationary turning one quantity is conserved, and the equality is that conservation written out.
+- Significance: **this was not put in.** The slowing chosen to give falling (R36) turns out to be exactly the slowing of motion at the speed the falling produces. In that sense the budget of motion and the time quality of gravity already have one cause.
+- Rests on: R30, R32, R36.
+
+**59. What "one cause" would give.** *(Deduction)*
+- If a held-still thing is like a moving thing in every respect (R38), its rods along the direction of fall are shortened by the same factor that slows its clocks. Shortened rods mean more of them fit, so there is more distance, by exactly as much as turning is slowed.
+- The equality would then come from the budget of motion itself, where travel and turning share one total and rods and clocks change by one factor. Twice or half would be excluded.
+- This answers Allen's question in the affirmative **if** R38 is granted: the relation between travel and turning in motion, and between distance and turning in gravity, would be the same relation.
+- Rests on: R38, result 58.
+
+**60. Breaking it.** *(Deduction)*
+- **As a derivation, it breaks.** Take a uniform pull with no mass, as in a rocket under steady thrust. Clocks at different heights run at different rates there, and result 58 holds. The one-cause reasoning would then give shortened rods and stretched space. But in that case space is not stretched. Same premises, wrong conclusion.
+- So the equality does **not** follow from the budget of motion plus falling. It needs a further clause: the frames that see plain space are those falling from rest *far from all masses.* Near a single mass there is such a family. In a uniform pull there is not.
+- That clause is an assumption. It also leans on a far-off plain region, the same dependence as difficulty 5 in result 56.
+- This is known. The idea is the Lenz–Schiff argument, and the uniform field is Rindler's 1968 counterexample to it. There are also consistent rival theories in which freely falling things behave normally and space gains a different amount.
+- **Verdict:** R38 excludes "twice" and "half" only by assuming something equivalent to "space is plain for the fallers." It is a postulate that packages the two qualities as one. It is not an independently forced exclusion. The equality stays marked as fitted to observation.
+
+**61. A test of the one-cause form that was not used to choose it.** *(Calculation + Experiment)*
+- R38 fixes more than the equality. It fixes the exact form of the slowing: the motion-budget factor at the escape speed, √(1 − 2u), where u = GM ÷ (r c²). The first-order rules could not tell this from other forms that agree for falling and for clocks.
+- The slow turning of Mercury's orbit depends on that form. Calculated, in seconds of arc a century:
+
+| turning slowed by | space gains none | half | equal | twice |
+|---|---|---|---|---|
+| motion budget at the fall speed, √(1 − 2u) | 28.65 | 35.82 | **42.98** | 57.31 |
+| the plain fraction, 1 − u | 21.49 | 28.65 | 35.82 | 50.14 |
+| exponentially, exp(−u) | 14.33 | 21.49 | 28.65 | 42.98 |
+
+- Observed excess: 42.98, known to about a tenth of one percent.
+- The one-cause entry is the bold one. The other entry that reaches 42.98 (exponential with twice) is excluded by the bending of light.
+- Credit: the form was fixed by "motion at the escape speed" before Mercury was computed. Mercury was not used to choose it.
+- Limits: it needs part (c), that the fall speed is exactly Newton's. Claude knew that established physics gives 43 and that this form reproduces it, so "not used" means only that the rule's wording was fixed first.
+- So R38 is broken as a derivation (result 60) and yet, taken as a postulate, passes a test it was not chosen from.
+
+**62. What constitutes distance.** *(Deduction)*
+- In the rules so far: **nothing does.** Distance was taken for granted with the laboratory (R4) and then used in the budget rule (R30).
+- The one thing the rules can offer (G7, not adopted): light travels without turning, so it can serve as the standard of pure travel. Then the distance from here to there is the time light takes there and back, counted in turns of a clock kept here, halved. Distance becomes a count of turning, in the same currency as time.
+- What that would do:
+  - The budget rule becomes a statement in one currency: turning along a route = √((time)² − (light-time distance)²).
+  - Rods agree with it, because the sizes of atoms are set by turning rates. *(Borrowed.)*
+  - "More distance near a mass" gets a meaning that needs no far-off ruler: the distance between two rings around the mass is more than their circumferences would imply.
+- What it does not do: it presupposes that "here" and "there" are already different places. It says how far apart, not why there are places, directions or three dimensions.
+- In Allen's terms, offered and not adopted: distance is how much must turn here before possibility that set out comes back from there.
+- Status: this is how the metre is defined in practice. Not new.
+
 ---
 
 ## Conjectures

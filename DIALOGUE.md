@@ -426,3 +426,33 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - Offered a guess for the equality, marked as shaped by the answer and not adopted: a mass shifts the budget from turning to travel.
 
 **Asked of Allen:** whether to take R34, R36, R37 on trial; whether to pursue why the two qualities are equal.
+
+---
+
+## 17. The budget idea pursued and tested to breaking; what distance is
+
+**Allen:**
+
+> Yes, take the three additions on trial. Keep the equality of slowing and stretching marked as fitted to observation.
+>
+> Pursue your budget idea. I'm particularly interested in whether the relationship between travel and turning in motion and the relationship between distance and turning in gravity could have the same underlying cause.
+>
+> Try to break it. Could the earlier rules accommodate space gaining twice what turning loses, or half as much? What independently motivated assumption would exclude those possibilities?
+>
+> Also, what actually constitutes distance in this picture?
+
+**Recorded**
+
+- R34, R36 and R37 are on trial.
+- The equality of slowing and stretching stays marked as fitted to observation (G6).
+
+**Claude**
+
+- **Could the earlier rules accommodate twice, or half? Yes (result 57).** Falling and clocks depend only on the time quality. Bending would be 2.63″ or 1.31″, the delay 393 or 196 microseconds. Only observation picks "equal."
+- **Something that was not put in (result 58).** A clock held still near a mass is slowed by exactly the factor of a clock moving at the speed with which a free faller passes it. This holds for any form of the time quality. So motion's budget and gravity's time quality already share a cause.
+- **The idea made definite (R38, result 59).** A thing held still near a mass is like a thing in motion at the fall speed, relative to the freely falling. Then its rods shorten by the same factor that slows its clocks, so space gains exactly what turning loses. The equality would come from the budget of motion itself.
+- **Broken as a derivation (result 60).** In a uniform pull with no mass, clocks at different heights differ and result 58 holds, but space is not stretched. The reasoning gives the wrong answer there. It needs a further clause: the frames that see plain space are those falling from rest far from all masses. That is an assumption. The idea is the known Lenz–Schiff argument and this is Rindler's known counterexample. So no independently forced exclusion was found. The equality stays fitted.
+- **Yet as a postulate it passes a test (result 61).** R38 fixes the exact form of the slowing, which the first-order rules could not. Mercury's orbit depends on it: predicted 42.98 seconds of arc a century, observed 42.98. Two other forms that agree for falling and clocks give 35.82 and 28.65. Caveats: it needs the fall speed to be exactly Newton's, and Claude knew the established answer.
+- **What constitutes distance (result 62).** In the rules so far, nothing. It was taken for granted. The one definition the rules can supply: light travels without turning, so distance is light's there-and-back time counted in turns of a clock kept here. That puts distance in the same currency as time, and gives "more distance near a mass" a meaning without a far-off ruler: the distance between two rings around a mass exceeds what their circumferences imply. It presupposes that there are places. Candidate G7, not adopted.
+
+**Asked of Allen:** whether to keep R38 as a postulate on trial; whether to take "distance is light time" on trial; what picks out the fallers that see plain space.

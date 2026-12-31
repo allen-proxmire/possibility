@@ -8,14 +8,16 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R34, R36, R37.** Three additions made for gravity and light. Take them on trial?
-- **Q36.** Why are the time quality and the space quality equal? Pursue that next, or something else?
+- **R38.** Keep "one cause" as a postulate on trial, knowing it fails as a derivation? Or set it aside and leave the two qualities separate?
+- **G7.** Take "distance is light time" on trial?
+- **Q43.** What picks out the fallers that see plain space?
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
 
 Decided in exchange 8: R15, R19, R17 and R20 are on trial. R20 is in Allen's wording.
 Decided in exchange 9: R22 is on trial in its "capable" form. "Necessarily follows" means "whatever must be true given the fact that occurred." Retroactive actuality stays open.
 Decided in exchange 10: locality (R24) is on trial. Irreversible, independent of the future, and entirely local are kept as three separate propositions. Capability does not exclude previous interactions contributing.
 Decided in exchange 11: the plain count (R25) is kept as a competing candidate. Independence from the future (R26) is a working requirement. Entirely local determination (R24) stays on trial separately. This settles Q18 for now.
+Decided in exchange 17: R34, R36 and R37 are on trial. The equality of slowing and stretching stays marked as fitted to observation.
 Decided in exchange 16: R31, R32 and R33 are on trial. Changing, decaying and becoming actual are kept explicit as three things.
 Decided in exchange 15: the turning rule (R30) is on trial. Becoming stays in the shared-budget investigation. Conservation of possibility has Allen's meaning: becoming actual does not consume possibility; possibility returns; history accumulates.
 Decided in exchange 12: the number is left open (Q22, option 3). Independence from the future is not to be read as selecting a threshold or a chance on a present amount; other kinds of rule stay open.
@@ -128,6 +130,21 @@ Result 47 takes a spread as given for an unstable thing. Why some patterns have 
 The bending of light needs turning slowed near a mass (R36) and distance stretched near a mass (R37) by the same fraction. Nothing in the rules forces that (G6, result 56).
 - A guess, shaped by the answer, **not adopted**: a mass shifts the shared budget from turning to travel. What turning loses, distance gains. If that could be stated as a rule independently of the bending, it would turn two choices into one.
 - A test that could tell: Mercury's orbit, which needs the rules to the next order.
+
+*Q36 update (exchange 17):* pursued as R38, "one cause." Outcome in three parts.
+- The earlier rules do allow twice or half (result 57).
+- Part of the idea is derived and was not put in: a held-still clock is slowed exactly as a clock moving at the fall speed (result 58).
+- The rest is a postulate. As a derivation it breaks on a uniform pull with no mass (result 60). As a postulate it passes Mercury's orbit, which was not used to choose it (result 61).
+The equality stays fitted to observation, at Allen's direction.
+
+**Q43. What picks out the fallers that see plain space?**
+R38 needs the clause "those that fall from rest far from all masses." Near one mass that family exists. In a uniform pull it does not, and the reasoning fails there. What, in the picture, makes one family of freely falling things the standard? With several masses, or none far away, what then? This is the weak point of R38.
+
+**Q44. Why is the fall speed exactly Newton's?**
+R38(c). Mercury's orbit comes out right only if the escape speed is √(2GM ÷ r) exactly, with r read from circumference. Nothing here says why.
+
+**Q42. Why are there places?**
+G7 would make distance a count of turning while light goes and returns. It presupposes that here and there are different. Allen's lead: "Could the relationships that allow possibility to pass from here to there be what we eventually call space? If so, where did the first relationships come from?" Untouched. Also untouched: direction, and why three dimensions.
 
 **Q37. What are these two qualities, in terms of possibility?**
 Allen's lead: "Could the relationships that allow possibility to pass from here to there be what we eventually call space?" The bending says those relationships are altered near a mass in two ways: how fast a pattern turns there, and how much "there" there is to cross. What that means in the picture is open.
@@ -243,3 +260,5 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "An unstable thing is a spread of turning rates" | Too loose. Two rates oscillate for ever. Decay needs a continuous spread. Corrected by Allen. |
 | Gravity from slowed turning alone | Gives falling and the clock effect in full, but exactly half the bending of light. |
 | The turning rule (R30) as what fixes light's route | It gives light zero turning along every route. Silent. |
+| "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
+| One cause (R38) as a *derivation* of the equality | Applied to a uniform pull with no mass it gives stretched space where there is none. Survives only as a postulate with an extra clause. |

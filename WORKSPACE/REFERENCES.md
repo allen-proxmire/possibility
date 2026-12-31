@@ -63,6 +63,12 @@
 - B. Bertotti, L. Iess, P. Tortora, "A test of general relativity using radio links with the Cassini spacecraft," *Nature* 425, 374 (2003). — Bending and delay are proportional to γ + 1, with γ unity in general relativity and zero in the Newtonian model; result γ = 1 + (2.1 ± 2.3) × 10⁻⁵. Used in RESULTS 55.
 - C. W. Chou, D. B. Hume, T. Rosenband, D. J. Wineland, "Optical clocks and relativity," *Science* 329, 1630 (2010). — Time dilation detected for a change in height of less than 1 metre. Used in RESULTS 53.
 - C. M. Will, "The 1919 measurement of the deflection of light," arXiv:1409.7812. — Einstein's 1911 value of 0.875 arcseconds; the 1915 doubling; the doubling comes from spatial curvature; the equality of the two effects is a feature of general relativity and differs in alternative theories. Used in RESULTS 54 and 56.
+- C. M. Will, "Was Einstein right? A centenary assessment," arXiv:1409.7871. — The modern value of Mercury's unexplained perihelion advance is 42.98 arcseconds per century. Used in RESULTS 61. Earlier reviews by the same author: the excess is known to about 0.1 percent from radar observations.
+- L. I. Schiff, *Phys. Rev. Lett.* 4, 215 (1960). — Claims the red shift and the deflection of light can be inferred from the equivalence principle and special relativity. The argument R38 reproduces.
+- W. Rindler, "Counterexample to the Lenz–Schiff argument," *Am. J. Phys.* 36, 540 (1968). — Uses the static parallel field. The counterexample of RESULTS 60. *(Existence and content confirmed through a later paper by Rindler that cites it; the paper itself not read.)*
+- K. Kassner, note on Fermat's principle and light deflection (2015). — Calls Schiff's derivation fallacious; notes Brans–Dicke theory has a different spatial curvature. Used for RESULTS 60.
+- That the motion-at-escape-speed form reproduces the exact standard solution (the Painlevé–Gullstrand form). *From memory.*
+- The 1983 definition of the metre by the travel time of light. *From memory.* Used in RESULTS 62.
 - Fermat's principle from adding contributions over neighbouring routes (stationary phase). *From memory.*
 - I. I. Shapiro's radar-echo delay measurements of the 1960s and 70s. *From memory; not used for a number.*
 

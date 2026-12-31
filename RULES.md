@@ -345,7 +345,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - From: borrowed (wave optics). Exchange 16.
 - Why: R30 is silent for light. With no mass it gives zero turning along *every* route, so it cannot pick one.
 - Also explains: with adding (RESULTS 7), light takes the route whose travel time does not change from one neighbouring route to the next (RESULTS 52).
-- Status: Working (Claude). Allen has not ruled.
+- Status: **On trial (Allen)**, exchange 17.
 
 **R36. The time quality: turning is slower nearer a mass.** *(Fit; uses measured inputs)*
 - Says: the rate at which a pattern at rest turns depends on where it is. Nearer a mass M, at distance r, it is slower by the fraction GM ÷ (r c²).
@@ -354,7 +354,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Also explains, not used to choose it: a clock raised 33 cm runs measurably faster (RESULTS 53). And **half** of the bending of light.
 - Measured inputs: the constant of gravitation G and the mass.
 - Replaceable: unknown. Why a mass does this, and why as 1 ÷ r, is not touched.
-- Status: Working (Claude). Allen has not ruled.
+- Status: **On trial (Allen)**, exchange 17.
 
 **R37. The space quality: there is more distance nearer a mass.** *(Fit)*
 - Says: near a mass, the distance to be covered is greater than a far-off measure would say, by the same fraction GM ÷ (r c²).
@@ -362,10 +362,22 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: slow matter cannot feel this; only something moving at light speed does. So falling could not have fixed it.
 - Also explains, with nothing adjusted: the extra travel time of light passing a mass (RESULTS 55).
 - Replaceable: unknown.
-- Status: Working (Claude). Allen has not ruled.
+- Status: **On trial (Allen)**, exchange 17.
 - **Unexplained:** that R37 has exactly the same size as R36 (G6).
 
 *(R35 is not used.)*
+
+**R38. One cause: being held still near a mass is a kind of motion.** *(Physical)*
+- Says: a thing held still near a mass behaves in every respect like a thing moving, at the local fall speed, relative to the freely falling. So the budget of motion (R30) supplies both gravity's qualities at once: its clocks are slowed, and its rods along the direction of fall are shortened, by the same factor. Three parts:
+  - **(a) Derived.** A held-still clock is slowed by exactly the factor of a clock moving at the local fall speed. This follows from stationary turning for *any* time quality (RESULTS 58).
+  - **(b) Assumed.** The same holds for rods. And the things that fall freely from rest far from all masses see plain space.
+  - **(c) Assumed.** The fall speed is exactly Newton's escape speed, √(2GM ÷ r).
+- From: Claude, exchange 17, at Allen's direction to pursue the budget idea and to ask "whether the relationship between travel and turning in motion and the relationship between distance and turning in gravity could have the same underlying cause."
+- Why: to turn the two fitted qualities R36 and R37 into one, and to exclude space gaining twice or half what turning loses.
+- Also explains, not used to choose it: the slow turning of Mercury's orbit, 42.98 seconds of arc a century predicted against 42.98 observed (RESULTS 61).
+- **Broken as a derivation (RESULTS 60).** Applied to a uniform pull with no mass, the same reasoning would give stretched space where there is none. It works only with the clause in (b) singling out the fallers that start at rest far from all masses. That clause is an assumption, and it needs a far-off plain region to refer to.
+- Status: Working (Claude). A postulate, not a derivation. Allen has not ruled.
+- It is the Lenz–Schiff argument of established physics, which has this known counterexample.
 
 ### F. Identified but not adopted
 
@@ -373,7 +385,14 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.
 - Where it stands: nothing in the rules forces it. In established physics it is a feature of general relativity and differs in rival theories.
 - A guess, shaped by the answer and **not adopted**: a mass shifts the shared budget from turning to travel, so that what turning loses, distance gains.
-- Status: an unexplained coincidence in our rules (OPEN_QUESTIONS Q36).
+- Status: **fitted to observation.** Allen, exchange 17: "Keep the equality of slowing and stretching marked as fitted to observation." It stays so marked.
+- Pursued in exchange 17 as R38. The earlier rules allow space to gain twice or half what turning loses (RESULTS 57). R38 would exclude that, but R38 is a postulate and fails as a derivation (RESULTS 60). So the equality is still fitted.
+
+**G7. Distance is light time.**
+- Says: the distance from here to there is how long light takes to go there and back, counted in turns of a clock kept here, halved.
+- From: Claude, exchange 17, in answer to Allen's question, "what actually constitutes distance in this picture?"
+- Where it stands: in the rules so far distance is constituted by nothing. It is taken for granted (R4) and then used (R30). This is the one definition the rules can supply, because light is the thing that travels without turning (R34). It makes distance a count of turning, like time.
+- Status: a candidate. **Not adopted.** See RESULTS 62 and OPEN_QUESTIONS Q42.
 
 **G5. Perhaps turning sets how often something can commit.**
 - From: Allen, exchange 15: "Perhaps turning determines how frequently something can commit, without every turn being a commitment." A *perhaps*.

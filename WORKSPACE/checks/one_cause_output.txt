@@ -1,0 +1,19 @@
+== (a) Is a held-still clock slowed exactly as a clock moving at the local fall speed? ==
+  time quality 1 - 2u      : motion slowing at fall speed 0.895322 ; held-still slowing 0.895322
+  time quality (1 - u)^2   : motion slowing at fall speed 0.900898 ; held-still slowing 0.900898
+  time quality exp(-2u)    : motion slowing at fall speed 0.905739 ; held-still slowing 0.905739
+
+== (b) Could space gain twice, or half, what turning loses? Bending and delay ==
+  space gains none of it (turning only): bending 0.876 arcsec ; Cassini delay there and back 131 microseconds
+  space gains half of it:                bending 1.313 arcsec ; Cassini delay there and back 196 microseconds
+  space gains all of it (equal):         bending 1.751 arcsec ; Cassini delay there and back 262 microseconds
+  space gains twice it:                  bending 2.627 arcsec ; Cassini delay there and back 393 microseconds
+  one cause, exact form:                    bending 1.751 arcsec
+  observed: 1.75 arcsec ; delay agrees with 'equal' to 2 parts in 100,000
+
+== (c) A test not used: the slow turning of Mercury's orbit ==
+  turning slowed by ...                         space gains: none    half    equal   twice
+  motion budget at the fall speed: sqrt(1-2u)    28.65   35.82   42.98   57.31   arcsec per century
+  slowed by the plain fraction:   1-u            21.49   28.65   35.82   50.14   arcsec per century
+  slowed exponentially:           exp(-u)        14.33   21.49   28.65   42.98   arcsec per century
+  one cause, exact (A = 1-2u, B = 1/A): 42.98 arcsec per century
