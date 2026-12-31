@@ -1,0 +1,31 @@
+1. Closing off alternatives and reading the survivors' rates of turning (no adjustable energies).
+   compared with a random four-place arrangement:      same rates for every way of closing off
+   each alternative turned by its own angle           True
+   alternatives mixed (same rates with all open)      False
+   the mirror arrangement                             True
+   three-place ring, +1.2 against -1.2:                  True
+   ring +1.2 against ring +0.6 (on the way to the mirror): False
+
+2. Does closing off leave the survivors as they were? Survivors: places 1 and 2 of the ring (+1.2). Place 3 closed off.
+   (a) by a wall: a large energy L on the closed place. Survivors' rates, and how far their evolution is from 'unchanged':
+       unchanged survivors would have rates [-0.96119  1.06119]
+       L =     10: rates [-1.08265  0.99763]
+       L =    100: rates [-0.97463  1.05477]
+       L =   1000: rates [-0.96254  1.06055]
+       L =  10000: rates [-0.96132  1.06112]
+   (b) by repeated ideal commitments to 'among the survivors or not', each keeping the survivors as they are:
+           4 commitments in time 2.0: odds of still being among the survivors 0.5752;  distance from unchanged-survivor evolution 0.6056
+          16 commitments in time 2.0: odds of still being among the survivors 0.8702;  distance from unchanged-survivor evolution 0.1851
+          64 commitments in time 2.0: odds of still being among the survivors 0.9654;  distance from unchanged-survivor evolution 0.0493
+         256 commitments in time 2.0: odds of still being among the survivors 0.9912;  distance from unchanged-survivor evolution 0.0125
+        1024 commitments in time 2.0: odds of still being among the survivors 0.9978;  distance from unchanged-survivor evolution 0.0031
+
+3. A web of relationships with a grain: a row of places one unit apart, pattern with rest rate m = 0.1.
+   Energy E(k) = sqrt(m^2 + 4 sin^2(k/2)); the budget would give sqrt(m^2 + k^2).  k = turns per unit distance (momentum).
+       k      E on the web   E by the budget   E^2 - k^2 (budget: 0.0100)   speed on the web   speed by the budget
+     0.01       0.10050         0.10050              0.01000               0.09950            0.09950
+     0.10       0.14139         0.14142              0.00999               0.70608            0.70711
+     0.50       0.50481         0.50990              0.00483               0.94971            0.98058
+     1.00       0.96405         1.00499             -0.07060               0.87285            0.99504
+     2.00       1.68591         2.00250             -1.15771               0.53935            0.99875
+     3.00       1.99749         3.00167             -5.01002               0.07065            0.99944

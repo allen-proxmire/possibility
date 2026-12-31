@@ -1682,3 +1682,38 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Kept apart (result 266).**
 
 **Asked of Allen:** G19; whether the adjustability condition needs to be a rule.
+
+---
+
+## 50. Closing off, and what motion is relative to
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> GPT has found a shorter proof that eliminates independently adjustable energies. It requires that alternatives can be closed off while leaving the turning contributions and relationships among survivors unchanged.
+>
+> Investigate whether that follows from anything already on trial. In particular, does it have anything in common with our earlier result about what commitment preserves?
+>
+> Take reckoning commitment opportunities in the turning of something involved as a candidate. Keep separate the assumption that the chance per turn cannot depend on absolute motion.
+>
+> Then investigate this:
+>
+> If space consists entirely of relationships and time arises from becoming, what would absolute motion be relative to? Can a preferred state of motion arise from the relationships themselves?
+>
+> Try to construct one before assuming it is impossible.
+>
+> Leave distant links until after this.
+
+**Decisions recorded:** G19a (opportunities reckoned in the turning of something involved) a candidate. G19b (the chance per turn does not depend on absolute motion) kept as a separate assumption. Distant links left until after.
+
+**Claude**
+
+- **The shorter proof (result 268).** Confirmed. For every way of closing off, the survivors' rates expose any mixing of alternatives and leave only a relabelling of angles and the mirror, as before, with no adjustable energies.
+- **Does closing off follow? (result 269).** Yes, conditionally. Repeated ideal commitments to "among the survivors or not," each keeping the survivors as they are, confine the pattern and leave the survivors' evolution unchanged in the limit (distance 0.606, 0.049, 0.003 for 4, 64, 1,024 commitments). A wall of large energy approaches the same.
+- **In common with what commitment preserves (result 270).** The same principle at two levels: excluding alternatives does nothing to what holds among the rest. For the pattern (result 159) and for the arrangement (R76). The first, repeated, gives the second.
+- **Relative to what? (result 271).** Only to the web itself, to the totality of other patterns, or to an order of becoming.
+- **Constructed (results 272–274).** A web with a grain: a preferred rest arises, revealed only near the grain, and the budget fails there (energy² − momentum² goes from 0.0100 to −0.071 at one turn per spacing). The totality of patterns: a preferred rest arises and breaks nothing. An order of becoming: only by dropping R61.
+- **Summary (result 275).** A preferred state of motion can arise from relationships. If the budget is exact, the web has no grain that stays put.
+
+**Asked of Allen:** R76; whether the budget's exactness is held.

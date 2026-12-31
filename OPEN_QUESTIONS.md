@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **G19.** The frequency of commitment reckoned in the own turning of what is involved: take on trial as a requirement?
-- **Result 264.** The condition rests on R8 and R22 and on being able to close off an alternative. Is that enough, or should "every alternative can be separately adjusted" be stated as a rule?
+- **R76.** Closing off alternatives leaves the survivors as they were: accept as a conditional result from what commitment preserves?
+- **Result 275.** If the budget is exact, the web of relationships has no grain that stays put. Is exactness something you hold, or should the budget be on trial only as far as measured?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -309,6 +309,14 @@ Result 253. Links for stepping, for energy, and for turning alone could in princ
 
 *Q106, answered in exchange 49 (results 261–263).* No as first put: a mirror pair has the same rates and opposite passage. With each alternative's energy separately adjustable, a continuous change of motion cannot alter passage odds.
 
+*Q105/Q106, exchange 50.* The shorter proof (result 268) needs only that alternatives can be closed off leaving the survivors unchanged, and that follows from what an ideal commitment preserves (result 269).
+
+**Q109. Does the web of relationships have a grain?**
+Results 272, 275. A web of fixed links gives a preferred state of rest and breaks the budget near the grain. If the budget is exact there is none, or the web is so arranged that none shows. Bears on Q102 (a strict limiting speed) and on whether places arise from relationships (Q100).
+
+**Q110. Is rest relative to the totality of patterns the only preferred motion there is?**
+Result 273. It is harmless and real. Is that all "absolute rest" ever meant?
+
 **Q107. Can the frequency of commitment be tied to anything but turning without revealing absolute motion?**
 Result 265. A rate per turn of something involved is safe. A rate per unit of a time belonging to no pattern is not. Is there any third kind?
 
@@ -556,6 +564,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "A preferred state of motion cannot arise if space is only relationships" (not asserted; tested at Allen's direction) | It can: from a web with a grain (breaking the budget near the grain), and harmlessly from the totality of other patterns. |
+| Independently adjustable energies as needed for the proof of result 263 | Closing off alternatives suffices, and follows from what an ideal commitment preserves. |
 | "What changes no arrangement's rate of turning cannot be observed" (result 259) | Three places in a ring with the sense of going round reversed: identical rates of turning, opposite passage. |
 | A commitment rate fixed per unit of a time belonging to no pattern | A moving thing would commit more often per turn of its own (0.00125 at 0.6, 0.0023 at 0.9, against 0.001). Absolute motion would show even with every reversible process obeying the budget. |
 | "The budget rule already excludes a preferred state of motion" | For free patterns only. A world in which free patterns obey the budget and interactions depend on absolute speed is open until the budget is applied to composites. |

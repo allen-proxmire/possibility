@@ -717,6 +717,13 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Exchange 49 (RESULTS 261–264):** by itself this does not fix every observable: two arrangements can have identical rates of turning and opposite passage. With the further condition that each alternative's energy can be adjusted separately (supplied by R8 and R22), a continuous change of motion cannot alter passage odds. It says nothing about the frequency of commitment (RESULTS 265).
 - Status: **On trial (Allen)**, exchange 49, "with interaction energy included."
 
+**R76. Alternatives can be closed off, leaving the survivors as they were.** *(Physical; conditionally derived)*
+- Says: some of an arrangement's alternatives can be closed off so that the remaining ones keep their own turning contributions and their relationships to one another unchanged. The result is an arrangement in its own right.
+- From: the condition of the shorter proof Allen reported from GPT, exchange 50. It replaces "every alternative's energy can be adjusted separately."
+- Follows from things on trial, in the limit (RESULTS 269): repeated ideal commitments to "among the survivors or not," each of which leaves the survivors as they are (R64 with R61, R62, R65), confine the pattern to the survivors and leave their evolution unchanged. Also approached by a wall: a very large energy on the closed alternatives.
+- Kin to what an ideal commitment preserves (RESULTS 159, 171): there the survivors' pattern is kept; here the survivors' arrangement is kept. The first, repeated, gives the second.
+- Status: Working (Claude), as a conditional result. Allen has not ruled.
+
 ### F. Identified but not adopted
 
 **G9. Where nothing is present, nothing is singled out.**
@@ -805,6 +812,9 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - No existing rule requires it. The budget rules concern turning, which is reversible. R27b leaves the chance open.
 - All three candidates of RESULTS 209 (the thing's mass, the responder's turning, the interaction's energy) satisfy it automatically, each being a rate of turning. So does Allen's G5 and R71 in its narrowed form.
 - A rate fixed in a time belonging to no pattern would reveal absolute motion (RESULTS 265).
+- **Split at Allen's direction, exchange 50:**
+  - **G19a:** opportunities for commitment are reckoned in the turning of something involved. *A candidate (Allen).*
+  - **G19b:** the chance per turn does not depend on absolute motion. *Kept separate (Allen). A further assumption: reckoning per turn does not by itself forbid the chance per turn from depending on motion.*
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.
