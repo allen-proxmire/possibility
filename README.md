@@ -62,6 +62,7 @@ Details: [RESULTS.md](RESULTS.md), with worked notes and runnable checks in [WOR
 - **The budget rule** was introduced for how patterns turn. Unchanged, it gave the electron's wavelength, the longer life of fast particles, the strengths at which moving clouds meet a wave, and why travel and turning weigh differently in gravity.
 - **Adding before squaring** gave interference, the three-route result, the effect of a faint record, and the route light takes.
 - **Slowing equal to stretching** was first fitted to light bending. It later came out of three separate requirements: speed independence of the pull, the volume rule, and conservation. We count that as one equation seen three ways, not three confirmations.
+- **A cross term,** energy belonging to neither of two things alone, appears as binding between charges and as what relates two patterns without settling anything.
 - **Passing through, or being a pattern of the relationships:** this one distinction separates light from a gravitational wave, and a charge's field from a distant mass's tide.
 
 ## What we've ruled out

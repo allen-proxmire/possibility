@@ -1,0 +1,29 @@
+Product of two independent patterns
+   odds of 00 01 10 11: [0.25 0.25 0.25 0.25]   multiply: True
+   A recombined: odds of (A exit, B route)  +0 0.500  +1 0.500  -0 0.000  -1 0.000
+   A's fringe 1.000    relationship measure 0.000
+One joint alternative (11) reversed
+   odds of 00 01 10 11: [0.25 0.25 0.25 0.25]   multiply: True
+   A recombined: odds of (A exit, B route)  +0 0.500  +1 0.000  -0 0.000  -1 0.500
+   A's fringe 0.000    relationship measure 1.000
+
+Can local devices make or unmake it? 2000 random pairs of local devices:
+   reversed pattern: measure stays 1 (worst change 4.4e-16);  product: stays 0 (worst 2.6e-16)
+   A's own odds unchanged by anything done to B: worst change 5.6e-16
+
+Weak interaction: energy e_ij on joint alternative ij; each alternative turns by e_ij * t.
+   interaction energy                      cross part k   A's fringe at t=1   predicted |cos(k t/2)|   measure
+   same for all (1,1,1,1)                     0.00         1.0000             1.0000         0.0000
+   depends on A's route only (0,0,1,1)        0.00         1.0000             1.0000         0.0000
+   depends on B's route only (0,1,0,1)        0.00         1.0000             1.0000         0.0000
+   sum of the two (0,1,2,3)                   0.00         1.0000             1.0000         0.0000
+   cross part only (0,0,0,1)                  1.00         0.8776             0.8776         0.4794
+   general (0.3,1.1,-0.4,2.0)                 1.60         0.6967             0.6967         0.7174
+
+Cross part k = 1, followed in time. Odds of the four joint alternatives never change:
+   t = 0.000   odds [0.25 0.25 0.25 0.25]   A's fringe 1.000   measure 0.000
+   t = 1.571   odds [0.25 0.25 0.25 0.25]   A's fringe 0.707   measure 0.707
+   t = 3.142   odds [0.25 0.25 0.25 0.25]   A's fringe 0.000   measure 1.000
+   t = 4.712   odds [0.25 0.25 0.25 0.25]   A's fringe 0.707   measure 0.707
+   t = 6.283   odds [0.25 0.25 0.25 0.25]   A's fringe 1.000   measure 0.000
+   at t = pi the pattern is the 'one alternative reversed' pattern: True

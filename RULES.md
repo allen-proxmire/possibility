@@ -131,6 +131,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Replaceable: unknown. It is shown **sufficient, not necessary**. Directions in a larger space also satisfy R8.
 - **Exchange 30 (RESULTS 130–134).** With arrows in any number of dimensions granted: one angle is *necessary* for a preparation whose fringe against delay is one plain wave. It is not true of every pattern: a pattern holding several rates of turning sweeps more than a plane. What holds for every pattern is that it is a sum of single-rate parts, each turning in its own plane, all in one sense.
 - **Reworded with Allen's agreement, exchange 31:** single-rate parts each turn in a plane. Allen: "Leave the common sense of turning open for now." Ordinary arrow addition for routes is kept provisionally; its derivation is deferred (Q72).
+- **Exchange 32, Allen:** the common sense of turning is "conditionally derived for independent patterns with definite positive energies" (RESULTS 141). Open otherwise.
 - Status: Working (Claude). Open (OPEN_QUESTIONS Q2).
 
 ### D. From contributions to odds
@@ -582,6 +583,13 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
   - **(c)** delaying the whole experiment is delaying each member.
 - From: Claude, exchange 31, identified as needed for Allen's question about pairs. No rule for combining things was assumed beyond these.
 - With R30 and R32 (energies and turning add): the members' quarter turns must act alike on the pair (RESULTS 138).
+- Status: **On trial (Allen)**, exchange 32, all three parts.
+
+**R60. What "completely independent" means for two patterns.** *(Definition)*
+- Says: two patterns are completely independent if, for every choice of device applied to each separately, the odds for the pair are the product of the odds for each.
+- From: Claude, exchange 32. Needed because odds multiplying for one set of alternatives is not enough (RESULTS 142).
+- Equivalent, given R59: the pair's contribution for each joint alternative is the product of the members' contributions for theirs.
+- A definition, not a claim that any two patterns are independent.
 - Status: Working (Claude). Allen has not ruled.
 
 ### F. Identified but not adopted

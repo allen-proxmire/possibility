@@ -1020,3 +1020,40 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Assumptions (result 141).** R59 in three parts; energies add; positive energies, which is where a common sense of turning enters for the pair.
 
 **Asked of Allen:** R59 on trial; whether to accept the common sense as forced in this limited case.
+
+---
+
+## 32. Pairs with two routes each
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes to assumptions 2–4 on trial. Yes to the common sense of turning being conditionally derived for independent patterns with definite positive energies.
+>
+> Before binding, give each independent pattern two possible routes.
+>
+> Can the joint pattern have the correct total turning rate, multiplying odds and shared quarter-turn, yet contain a relationship that neither member has separately?
+>
+> Try reversing just one of the four joint alternatives. Keep the local devices unchanged. What happens when one member's routes are recombined?
+>
+> What existing rule actually excludes such a relationship for completely independent patterns?
+>
+> Then introduce a weak interaction between them. Which part of the interaction energy can create a relationship that neither member can undo alone?
+>
+> Can that happen without settling which alternatives occurred?
+>
+> Keep track of what is assumed and what follows.
+
+**Decisions recorded:** R59 on trial, all three parts. The common sense of turning conditionally derived for independent patterns with definite positive energies.
+
+**Claude**
+
+- **Yes (result 142).** With one of four equal joint alternatives reversed, the turning rate, the shared quarter-turn and the multiplying odds (¼ each) are all kept, and the pattern holds a relationship neither member has.
+- **Recombining A's routes (result 143).** Product: A always leaves by one exit. Reversed: A leaves by either with even odds, its fringe gone, and its exit goes exactly with B's route. B's routes act as a complete record of A's. Nothing done to B changes A's own odds. No local devices make or unmake it.
+- **What excludes it (result 144).** Not energy, not the quarter-turn, not odds for the routes. Independence, stated for every choice of local devices (R60); in contributions, R59 (b): a member's contribution does not depend on the other's route.
+- **Weak interaction (result 145).** The energy splits into a common part, a part for A's route, a part for B's route, and a cross part. Only the cross part creates a relationship neither can undo alone. It is the kind of term that was binding in exchange 28.
+- **Without settling (result 146).** Yes. The odds of the four alternatives never change; the relationship rises to full at time π and is gone at 2π.
+- **Gravity (result 147).** With Allen's supposition, two masses on two routes each would acquire such a relationship. A connection to the proposed experiments, not a result.
+
+**Asked of Allen:** R60 as a definition.
