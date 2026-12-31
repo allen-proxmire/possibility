@@ -1216,3 +1216,43 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Breaking (result 174).** The partner is imaginary for a solitary pattern; R65 is what carries the result over. No-signalling does independent work here. Preserving adding comes out as a consequence.
 
 **Asked of Allen:** R65, and whether to retire R63.
+
+---
+
+## 37. Binding
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Take history-independence on trial as a physical principle. The past remains a fact, but everything the past can still influence is carried by the present. That includes existing relationships, records and consequences.
+>
+> Retire settling in stages as an independent assumption within the scope demonstrated. Keep it as a conditional result. Also distinguish preserving addition before and after normalization.
+>
+> Nothing else before binding. Let's move on.
+>
+> Can two patterns be bound together without sharing a relationship that belongs to neither individually?
+>
+> Start with two distinguishable patterns, free to move, attracting one another, with no external confinement. The whole arrangement may travel or spread.
+>
+> Establish what binding means before testing it. Can their separation remain confined while the two patterns remain completely independent?
+>
+> Then test the reverse. Can two patterns share a relationship while remaining entirely unbound?
+>
+> I'm particularly interested in what distinguishes a relationship that merely exists from one that holds something together. Can our existing rules supply that distinction?
+>
+> Try to break it. Keep the assumptions explicit.
+
+**Decisions recorded:** R65 on trial as a physical principle, in Allen's words. R63 retired as an independent assumption within the scope demonstrated, kept as a conditional result (X15). Adding distinguished before and after rescaling.
+
+**Claude**
+
+- **What binding means (result 175).** With no outside confinement, the separation stays confined for all time while the whole may travel or spread. Defined apart from "related."
+- **Independence ties centre to separation (result 176).** For independent patterns spreads add, so the centre's spread is fixed within limits by the separation's: exactly a quarter for equal masses.
+- **Bound and independent (result 177).** Only at one instant. The centre spreads, the separation does not, and the relationship grows: 0, 0.106, 0.293, 0.553, 0.758.
+- **Outside confinement (result 178)** allows independence, which is why it was excluded.
+- **Related and unbound (result 179).** Yes. Remove the attraction: the separation grows 1, 2, 5, 17 and the relationship stays 0.5528 exactly.
+- **What distinguishes holding (result 180).** Not the amount of relationship. The energy's answer to stretching: for the bound pair the energy is least at its own size and rises either way; after removal it only falls. So the relationship is in the pattern; the holding is in how energy answers when the relationship is stretched. Existing rules R51 and R48 supply it.
+- **Breaking (result 181).** Heavy bodies spread too slowly to matter; settling the centre more sharply relates the members the other way; ignorance of position is not relationship.
+
+**Asked of Allen:** the definition of binding; the distinction of result 180.

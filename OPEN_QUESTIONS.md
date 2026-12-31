@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R65.** Identical present patterns behave identically whatever their history: is that part of what a pattern is, or a further assumption? On it depends whether R63 is retired.
-- **R63.** Retire as an independent assumption?
+- **R67.** Accept the definition of binding?
+- **Result 180.** Accept the distinction: a relationship is in the pattern; holding is in the energy's answer to stretching?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -272,6 +272,15 @@ R61 assumes an order and says it does not matter. Space and time are taken for g
 **Q76. When one of a related pair commits, what follows for the other?**
 R20 with result 143. Retroactivity is still open.
 
+*Q73, taken up in exchange 37 (results 175–181).* A bound pair left alone becomes related, because its centre spreads and its separation does not. Still open from the original question: how the pair's arrow turns when the energy has a cross part.
+
+*Q75 update (exchange 37):* binding is accompanied by relationship over time, not necessarily at an instant (result 177). Relationship without binding is common (result 179).
+
+*Q84, Allen's statement (exchange 37):* "The past remains a fact, but everything the past can still influence is carried by the present. That includes existing relationships, records and consequences." On trial as a physical principle (R65).
+
+**Q85. What settles where a bound thing is?**
+Result 181. Left alone, a bound pair's centre spreads and its members become related. Heavy things are not found spread. That is the commitment question again, for the centre of a composite.
+
 **Q73. What does a bound pair do?**
 Its energy has a cross term (result 121), so "the pair turns at the sum of the rates" needs amending. Does the cross term turn the pair's arrow too? Not examined.
 
@@ -448,6 +457,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| A bound pair whose members stay completely independent, with no outside confinement | Independence ties the centre's spread to the separation's. The centre spreads freely and the separation does not, so the tie holds at one instant at most. |
+| The amount of relationship as the mark of binding | A bound pair can have none at an instant; a pair flying apart keeps all it had. |
 | A half-turn in one survivor only when the answer was uncertain (rival, exchanges 35–36) | A distant partner can prepare the uncertain pattern or the certain ones by choice; A's unsorted exit odds then reverse with B's choice. Signalling. |
 | "A certain answer changes nothing" with the order rule, as enough for every pattern | A pattern with no partner holding a record: a rule adding a half-turn only when the answer was uncertain obeys both. |
 | A device of B's that cannot see the relationship, as a test of its protection | B recombining routes 1 and 2 passes every rival rule. |

@@ -616,7 +616,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - It is about the commitment alone. A real device may do more: add delays, or keep a record.
 - **Exchange 35 (RESULTS 163–165):** needs to be assumed only for a single pattern. For a linked pair it follows, with R61.
 - **Exchange 36 (RESULTS 172):** conditionally derived from R64, R61, R62, R65 and R66. It need not be an independent assumption if R65 is granted.
-- Status: **Kept provisionally (Allen)**, exchange 36, while its elimination is investigated. Ready to be retired as independent, pending Allen's ruling on R65.
+- Status: **Retired as an independent assumption (Allen)**, exchange 37, "within the scope demonstrated. Keep it as a conditional result." See X15 and RESULTS 172. Scope: ideal commitments on a definite pattern, or on a member of a linked pair, with two alternatives distinguished.
 
 **R64. Asking a question whose answer is already certain changes nothing.** *(Physical; weaker than R63)*
 - Says: if a pattern makes the answer to a commitment certain, the ideal commitment leaves the pattern, and every later odds, exactly as they were.
@@ -624,6 +624,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Suffices, with R61, for a pair in which the partner holds a complete record of the answer (RESULTS 166). Does not suffice for a pattern with no such partner, unless the commitment's action also preserves adding (RESULTS 167).
 - Implied by R63.
 - **Exchange 36 (RESULTS 171–172):** with R61, R62 and R65 it fixes what an ideal commitment leaves of any definite pattern, partner or no partner.
+- **Adding, before and after rescaling (Allen's distinction, exchange 37):** what an ideal commitment leaves, taken as it comes (the consistent part, with its reduced size), preserves adding: the part left of a sum is the sum of the parts left. Rescaled so that the odds again total one, it does not: the rescaling depends on the pattern. RESULTS 174 concerns the first.
 - Status: **On trial (Allen)**, exchange 36.
 
 **R65. Identical present patterns behave identically, whatever their history.** *(Physical; or part of what "pattern" means)*
@@ -632,12 +633,20 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Already on trial for devices: R15 (devices respond only to the total). This extends it to commitments.
 - Possibly not an assumption at all: if a pattern is *by definition* everything about present possibility that bears on what can happen, R65 is what the word means. Allen to say.
 - If dropped: a rule may treat a pattern differently according to whether it was ever linked to a partner, and then nothing here excludes it (RESULTS 170).
-- Status: Working. Raised by Allen; not declared on trial.
+- **Allen's statement, exchange 37:** "The past remains a fact, but everything the past can still influence is carried by the present. That includes existing relationships, records and consequences."
+- Status: **On trial (Allen)**, exchange 37, "as a physical principle."
 
 **R66. Two supporting assumptions used with R65.** *(Physical / borrowed)*
 - **(a) Availability:** for any definite pattern of A, a linked pair exists in which a distant partner's choice of commitment prepares that pattern at A conditionally. Linked pairs of the needed form are taken to be possible in principle.
 - **(b) A definite pattern is not an average of two different ones.** If two descriptions average to a definite pattern, each is that pattern. Borrowed.
 - From: Claude, exchange 36, identified as used in RESULTS 171.
+- Status: Working (Claude). Allen has not ruled.
+
+**R67. What binding means.** *(Definition)*
+- Says: two patterns are bound when, with no outside confinement, their separation stays confined for all time: the odds of finding them further apart than any given distance stay small and do not grow. The whole may travel or spread.
+- Distinct from being related (RESULTS 142): a relationship is in the pattern; binding is about what the separation does over time.
+- What holds it: an energy that depends on the separation and rises when the separation is stretched (R51), together with conservation (R48).
+- From: Claude, exchange 37, at Allen's request to establish the meaning before testing.
 - Status: Working (Claude). Allen has not ruled.
 
 ### F. Identified but not adopted
@@ -789,3 +798,10 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 
 **X9. Nothing became actual at the marker.**
 - Claude's conclusion, exchange 4. Narrowed in exchange 6. Erasure shows only that nothing *that tells the route* became actual there. Something that does not tell the route could have.
+
+**X15. Settling in stages as an independent assumption (R63).**
+- What it said: a commitment that a later one would have implied anyway changes nothing about the later odds.
+- Not refuted. Retired as *independent* at Allen's direction in exchange 37, within the scope demonstrated.
+- Why: it follows from the weaker rule (R64), the order rule (R61), no-signalling (R62), history-independence (R65) and the supports R66 (RESULTS 171–172).
+- Kept as a conditional result.
+

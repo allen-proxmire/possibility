@@ -79,7 +79,7 @@ Retired ideas are kept, with the reason each failed. Among them:
 
 ## What remains unexplained
 
-- **When and why a commitment happens.** No rule survives testing. This is the central gap.
+- **When and why a commitment happens.** No rule survives testing. This is the central gap. What a commitment *leaves* is better understood: the part of the pattern consistent with the fact, relationships intact.
 - **Why space and time exist,** and whether time does come from becoming.
 - **Why gravity answers to volume** at all.
 - **Why the measured constants have their values,** including the one universal number in gravity.
