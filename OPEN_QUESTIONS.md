@@ -8,15 +8,16 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R38.** Keep "one cause" as a postulate on trial, knowing it fails as a derivation? Or set it aside and leave the two qualities separate?
-- **G7.** Take "distance is light time" on trial?
-- **Q43.** What picks out the fallers that see plain space?
+- **R40.** Take on trial: the fallers that see plain space are the family at mutual rest far away?
+- **R41.** Take on trial, separately: the fall law is exact in the faller's own terms?
+- **Q45.** Why would natural passage keep space plain? This is what remains assumed.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
 
 Decided in exchange 8: R15, R19, R17 and R20 are on trial. R20 is in Allen's wording.
 Decided in exchange 9: R22 is on trial in its "capable" form. "Necessarily follows" means "whatever must be true given the fact that occurred." Retroactive actuality stays open.
 Decided in exchange 10: locality (R24) is on trial. Irreversible, independent of the future, and entirely local are kept as three separate propositions. Capability does not exclude previous interactions contributing.
 Decided in exchange 11: the plain count (R25) is kept as a competing candidate. Independence from the future (R26) is a working requirement. Entirely local determination (R24) stays on trial separately. This settles Q18 for now.
+Decided in exchange 18: "one cause" (R38) is on trial as a postulate. Distance as light time (R39) is on trial, with the clock named. The questions "which fallers see plain space" and "why is the fall speed exactly Newton's" are kept separate.
 Decided in exchange 17: R34, R36 and R37 are on trial. The equality of slowing and stretching stays marked as fitted to observation.
 Decided in exchange 16: R31, R32 and R33 are on trial. Changing, decaying and becoming actual are kept explicit as three things.
 Decided in exchange 15: the turning rule (R30) is on trial. Becoming stays in the shared-budget investigation. Conservation of possibility has Allen's meaning: becoming actual does not consume possibility; possibility returns; history accumulates.
@@ -140,8 +141,17 @@ The equality stays fitted to observation, at Allen's direction.
 **Q43. What picks out the fallers that see plain space?**
 R38 needs the clause "those that fall from rest far from all masses." Near one mass that family exists. In a uniform pull it does not, and the reasoning fails there. What, in the picture, makes one family of freely falling things the standard? With several masses, or none far away, what then? This is the weak point of R38.
 
+*Q43 update (exchange 18):* investigated with Allen's picture (G8). Free against held is not the dividing line (result 63). The family can be picked out far away: it is the one at mutual rest there, the only round family that forms plain space far away (result 64, R40). What is still assumed is Q45.
+
+**Q45. Why would natural passage keep space plain?**
+R40 selects the family. It does not say why the space those fallers share stays plain as they fall inward. That is the remaining assumption in "one cause." Allen's picture suggests a form of answer and no more: if space *is* the relationships through which possibility passes, then uninterfered passage may leave those relationships as they were. Not formulated. Known obstacle: for a spinning mass no such family exists (result 65).
+
+**Q46. Inward or outward?**
+The mirror-image family, moving outward at the escape speed, also sees plain space. Nothing discussed tells the two apart outside the mass.
+
 **Q44. Why is the fall speed exactly Newton's?**
-R38(c). Mercury's orbit comes out right only if the escape speed is √(2GM ÷ r) exactly, with r read from circumference. Nothing here says why.
+R38(c). Mercury's orbit comes out right only if the escape speed is √(2GM ÷ r) exactly, with r read from circumference.
+*Update (exchange 18), kept separate from Q43:* this is the same as the inverse-square law being exact in the faller's own time (R41, result 66). Exact in a held thing's terms would give Mercury 35.82 or 28.65. A candidate requirement: the mass's influence spreads evenly over spheres with nothing gained or lost in empty space, reckoned in free fall's own terms. Still open: why the reckoning that is exact should be free fall's, and why the influence spreads that way at all (Q38).
 
 **Q42. Why are there places?**
 G7 would make distance a count of turning while light goes and returns. It presupposes that here and there are different. Allen's lead: "Could the relationships that allow possibility to pass from here to there be what we eventually call space? If so, where did the first relationships come from?" Untouched. Also untouched: direction, and why three dimensions.
@@ -214,7 +224,7 @@ From START_HERE. These are leads. "Keep them open." Each stays a *maybe*.
 
 - **Persistence.** "If a particle becomes actual at a commitment, what accounts for its persistence? Does it keep committing? What, exactly, would be settled each time?" *Taken up in exchange 13 (results 36–40). For an isolated electron: no repeated commitment is needed, and under R22 none is available. Not to location (interference). Existence is settled once, at preparation, without location. What persists is the pattern and its conserved total. Open parts: Q27, Q28, Q29.*
 - **A shared budget.** "Could there be a common reason why light travels as it does, matter has mass and clocks run as they do? I've pictured travel and becoming as sharing a budget." *Taken up in exchange 14 (results 44–45, R30). A budget between travel and turning is established physics and passes a test it was not chosen from. Whether becoming shares it is open (Q31), since Allen does not equate turning with becoming.*
-- **Space from relationships.** "Could the relationships that allow possibility to pass from here to there be what we eventually call space? If so, where did the first relationships come from?"
+- **Space from relationships.** "Could the relationships that allow possibility to pass from here to there be what we eventually call space? If so, where did the first relationships come from?" *Extended by Allen in exchange 18 (G8): free fall as natural passage through those relationships, being held still as interference. Investigated in results 63–66. It organizes the selection of fallers and the exactness of the fall law; it derives neither. Where the first relationships come from is untouched (Q42).*
 - **Time from becoming.** "My hunch is that time comes from becoming, from things actually happening and having consequences."
 - **Conservation.** "I picture possibility as conserved… I don't yet know what conservation could mean here, whether there is an amount to count, or whether that ending follows." *A specific form was tried as R14 and did work in result 9. That does not settle what Allen means.*
 - **Nothing actual along the way.** "Where did I establish that nothing became actual along the way?" *Partly addressed for a marker by result 13. Open for the route itself.*
@@ -261,4 +271,6 @@ Full entries are under "Retired and superseded" in RULES.md.
 | Gravity from slowed turning alone | Gives falling and the clock effect in full, but exactly half the bending of light. |
 | The turning rule (R30) as what fixes light's route | It gives light zero turning along every route. Silent. |
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
+| "Free sees plain space, held does not" | A ball at the top of its flight is free and, for that moment, no different from a thing held beside it. What matters is motion relative to one family of fallers. |
+| The fall law exact in a held-still thing's terms | Gives Mercury 35.82 or 28.65 against 42.98 observed. |
 | One cause (R38) as a *derivation* of the equality | Applied to a uniform pull with no mass it gives stretched space where there is none. Survives only as a postulate with an extra clause. |

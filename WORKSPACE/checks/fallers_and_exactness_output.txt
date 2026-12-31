@@ -1,0 +1,23 @@
+== Question A. Which round families of free fallers see plain space? ==
+ radial distance between two rings, per unit of (difference in circumference)/2pi:
+ family                                  at r=10     r=1000    r=1e6
+  at rest far away (E = 1)               1.00000   1.00000   1.00000
+  moving inward at 0.3c far away         0.95394   0.95394   0.95394
+  moving inward at 0.6c far away         0.80000   0.80000   0.80000
+  dropped from rest at r = 50            1.02062   (never reaches far away)
+  held still (not falling)               1.11803   1.00100   1.00000
+
+== Free against held is not the dividing line: a ball at the top of its flight ==
+ at r = 10 a held clock runs at 0.89443 of the far rate ; a ball momentarily at rest there (free) runs at 0.89443
+ the faller from rest far away passes at speed 0.44721 c ; relative to it both are 'moving' alike
+
+== Question B. In whose terms is the inverse-square law exact? ==
+  exact in the terms of: faller          -> slowing at u=0.1: 0.894428   closed form sqrt(1-2u) = 0.894427
+  exact in the terms of: held,stretched  -> slowing at u=0.1: 0.900001   closed form 1-u        = 0.900000
+  exact in the terms of: held,plain      -> slowing at u=0.1: 0.904838   closed form exp(-u)    = 0.904837
+  Mercury (space gaining equally): sqrt(1-2u) -> 42.98 ; 1-u -> 35.82 ; exp(-u) -> 28.65 ; observed 42.98
+
+== Whose clock? Distance between two rings at the Sun's edge whose circumferences differ by 2 pi km ==
+  by light time on a clock held still there : 1 km + 2.12 mm
+  by light time on a clock falling past     : 1 km + 0.00 mm
+  by a far-off clock timing the same hop    : light seems to take longer by a fraction 4.25e-06

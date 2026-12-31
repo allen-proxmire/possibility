@@ -376,8 +376,37 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: to turn the two fitted qualities R36 and R37 into one, and to exclude space gaining twice or half what turning loses.
 - Also explains, not used to choose it: the slow turning of Mercury's orbit, 42.98 seconds of arc a century predicted against 42.98 observed (RESULTS 61).
 - **Broken as a derivation (RESULTS 60).** Applied to a uniform pull with no mass, the same reasoning would give stretched space where there is none. It works only with the clause in (b) singling out the fallers that start at rest far from all masses. That clause is an assumption, and it needs a far-off plain region to refer to.
-- Status: Working (Claude). A postulate, not a derivation. Allen has not ruled.
+- Status: **On trial (Allen), as a postulate**, exchange 18: "Yes, keep one cause on trial." It is not a derivation.
 - It is the Lenz–Schiff argument of established physics, which has this known counterexample.
+- Parts (b) and (c) are examined separately, at Allen's direction, as R40 and R41.
+
+**R39. Distance is light time, by a stated clock.** *(Physical)*
+- Says: the distance of a short hop from here to there is the time light takes to go there and back, counted in turns of a clock at the near end, halved. Longer distances are sums of short hops. **The clock must be named.** Different clocks give different distances:
+  - **A clock held still** at the near end. Light moves at c by it. Near a mass the distances so built are stretched.
+  - **A clock in free fall** passing the near end, of the family that started at rest far away. Light moves at c by it. By R38 the distances so built are plain.
+  - **A far-off clock** timing the hop from a distance. This is not a local distance. It is what shows light as "slowed" and gives the travel-time delay.
+- From: Claude, exchange 17 (as G7). Allen, exchange 18: "Take distance as light time on trial, being explicit about whose clock is used."
+- Why: in the rules, distance was constituted by nothing.
+- Also explains: gives "more distance near a mass" a meaning on the spot. At the Sun's edge, two rings whose circumferences differ by 2π km are 1 km plus 2.1 mm apart by a held-still clock, and 1 km apart by a falling one (RESULTS 67).
+- Replaceable: unknown. It presupposes places.
+- Status: **On trial (Allen)**, exchange 18.
+
+**R40. Which fallers see plain space.** *(Physical)*
+- Says: the freely falling things that see plain space are the family that is at mutual rest far from the mass, where plain space is not in question, followed inward along their free fall.
+- From: Claude, exchange 18. It restates part (b) of R38 so that the selection is made far away and not near the mass.
+- Why: Allen asked whether his picture of free fall as natural passage supplies a reason to select these fallers.
+- Also explains: nothing new. What it adds is a criterion that does not mention the answer near the mass (RESULTS 64).
+- Still assumed: that free fall *keeps* the space plain all the way in. Not derived. In established physics it holds for a round mass that does not spin, and no such family exists for one that does (RESULTS 65).
+- Status: Working (Claude). Allen has not ruled.
+
+**R41. The fall law is exact in the faller's own terms.** *(Physical)*
+- Says: for a thing in free fall, the inverse-square law holds exactly when reckoned in its own time and with distance from the centre read from circumference.
+- From: Claude, exchange 18. It restates part (c) of R38.
+- Why: Allen asked what could independently require the fall speed to be exactly Newton's, and to keep that question apart from R40.
+- Also explains: it is equivalent to the escape speed being exactly √(2GM ÷ r), and so to the form of slowing that gives Mercury's 42.98 (RESULTS 66).
+- Motivation offered: the mass's influence spreads evenly over spheres with nothing gained or lost in empty space, and the reckoning that is exact is that of free fall, not that of things held still.
+- Tested against the alternative: if the law were exact in a *held-still* thing's terms, Mercury would give 35.82 or 28.65.
+- Status: Working (Claude). Allen has not ruled.
 
 ### F. Identified but not adopted
 
@@ -392,7 +421,15 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Says: the distance from here to there is how long light takes to go there and back, counted in turns of a clock kept here, halved.
 - From: Claude, exchange 17, in answer to Allen's question, "what actually constitutes distance in this picture?"
 - Where it stands: in the rules so far distance is constituted by nothing. It is taken for granted (R4) and then used (R30). This is the one definition the rules can supply, because light is the thing that travels without turning (R34). It makes distance a count of turning, like time.
-- Status: a candidate. **Not adopted.** See RESULTS 62 and OPEN_QUESTIONS Q42.
+- Status: **moved.** Allen took it on trial in exchange 18, with the clock to be named. It is now R39.
+
+**G8. Space as the relationships through which possibility passes; free fall as natural passage.**
+- From: Allen, exchange 18: "My picture of space is that it may consist of the relationships through which possibility can pass. Perhaps free fall is the natural passage of a pattern through those relationships, and being held still is interference with that passage." A *may* and a *perhaps*.
+- Where it stands (RESULTS 63–66):
+  - The line between free and held is **not** by itself what selects the fallers that see plain space. A ball at the top of its flight is free, and for that moment it is no different from a thing held beside it.
+  - With one addition, that the family be at mutual rest far away, it does select them (R40).
+  - Separately, it fits the answer to the exactness question: the fall law is exact in free fall's own terms, not in a held thing's (R41).
+- Status: **Allen's picture, kept as a maybe.** It organizes two results. It derives neither.
 
 **G5. Perhaps turning sets how often something can commit.**
 - From: Allen, exchange 15: "Perhaps turning determines how frequently something can commit, without every turn being a commitment." A *perhaps*.

@@ -456,3 +456,46 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **What constitutes distance (result 62).** In the rules so far, nothing. It was taken for granted. The one definition the rules can supply: light travels without turning, so distance is light's there-and-back time counted in turns of a clock kept here. That puts distance in the same currency as time, and gives "more distance near a mass" a meaning without a far-off ruler: the distance between two rings around a mass exceeds what their circumferences imply. It presupposes that there are places. Candidate G7, not adopted.
 
 **Asked of Allen:** whether to keep R38 as a postulate on trial; whether to take "distance is light time" on trial; what picks out the fallers that see plain space.
+
+*(Allen's next message repeated exchange 17's by mistake. Claude pointed that out and summarized. Allen: "my bad.")*
+
+---
+
+## 18. Natural passage; which fallers; why exactly Newton's
+
+**Allen:**
+
+> Yes, keep one cause on trial. Take distance as light time on trial, being explicit about whose clock is used.
+>
+> My picture of space is that it may consist of the relationships through which possibility can pass. Perhaps free fall is the natural passage of a pattern through those relationships, and being held still is interference with that passage.
+>
+> Investigate whether that supplies any reason to select the particular fallers who see plain space. Also, what could independently require their fall speed to be exactly Newtonian? Keep those two questions separate.
+
+**Recorded**
+
+- "One cause" (R38) is on trial, as a postulate.
+- Distance as light time is on trial (R39), with the clock named.
+- Allen's picture of space and of free fall is recorded as his, with its *may* and *perhaps* (G8).
+- The two questions are kept separate: results 63–65 and result 66.
+
+**Claude**
+
+*Whose clock (result 67).* Three clocks give three descriptions. A clock held still: light at c, space stretched. A clock in free fall from rest far away: light at c, space plain. A far-off clock: light appears slowed. At the Sun's edge two rings whose circumferences differ by 2π km are 1 km plus 2.1 mm apart by the first, 1 km by the second.
+
+*Question one: which fallers.*
+
+- **Free against held is not the dividing line (result 63).** A ball at the top of its flight is free and, for that moment, is no different from a thing held beside it. Free things at one place differ among themselves. So the picture as stated does not select.
+- **But the family can be picked out far away (result 64).** Among round families of free fallers, only the one at mutual rest far away sees plain space, and the others are not plain even far away, because things converging from all sides are not at rest with one another. So: take the family that forms plain space far away. This does not use the answer near the mass. (R40.)
+- **What the picture supplies and does not (result 65).** It says where to look: among natural passers. It does not say why natural passage keeps the space plain all the way in; that is still assumed. It gives no standard where there is no far plain region. And for a spinning mass no such family exists at all.
+- A pointer from our own work: result 58, which was derived, is an identity about exactly this family.
+
+*Question two: why exactly Newton's (result 66).*
+
+- "Exactly Newton's escape speed" is the same as "the inverse-square law is exact in the faller's own time." (R41.)
+- Exact in a held thing's terms gives a different form of slowing, and Mercury 35.82 or 28.65 against 42.98 observed.
+- A candidate requirement: the mass's influence spreads evenly over spheres with nothing gained or lost in empty space, and the reckoning in which that is exact is free fall's own.
+- This is a separate assumption from the first. Either can be held without the other.
+
+*Common thread, noted and not relied on.* Both answers give priority to natural passage: plain space belongs to a family of free fallers, and the exact law belongs to free fall's own reckoning. That matches Allen's picture. It organizes the two results and derives neither. Claude knew the established answers in both cases.
+
+**Asked of Allen:** whether to take R40 and R41 on trial, separately; and that the remaining assumption is why natural passage would keep space plain.

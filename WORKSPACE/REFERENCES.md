@@ -67,7 +67,10 @@
 - L. I. Schiff, *Phys. Rev. Lett.* 4, 215 (1960). — Claims the red shift and the deflection of light can be inferred from the equivalence principle and special relativity. The argument R38 reproduces.
 - W. Rindler, "Counterexample to the Lenz–Schiff argument," *Am. J. Phys.* 36, 540 (1968). — Uses the static parallel field. The counterexample of RESULTS 60. *(Existence and content confirmed through a later paper by Rindler that cites it; the paper itself not read.)*
 - K. Kassner, note on Fermat's principle and light deflection (2015). — Calls Schiff's derivation fallacious; notes Brans–Dicke theory has a different spatial curvature. Used for RESULTS 60.
-- That the motion-at-escape-speed form reproduces the exact standard solution (the Painlevé–Gullstrand form). *From memory.*
+- K. Martel, E. Poisson, "Regular coordinate systems for Schwarzschild and other spherical spacetimes," arXiv:gr-qc/0001069. — A one-parameter family of descriptions tied to radial free fallers, with parameter p = 1 − v∞²; the slice of constant time has radial factor p; p = 1 (at rest far away) gives the Painlevé–Gullstrand form with flat slices. *(Formulae confirmed through V. Faraoni and G. Vachon, arXiv:2006.10827.)* Used in RESULTS 64.
+- A. Garat, R. H. Price, "Nonexistence of conformally flat slices of the Kerr spacetime," arXiv:gr-qc/0002013; J. A. Valiente Kroon, arXiv:gr-qc/0402033. — A spinning mass admits no conformally flat slices, hence no plain ones. Used in RESULTS 65.
+- That a thing in radial free fall near a round, non-spinning mass obeys the inverse-square law exactly in its own time and areal radius. *From memory.* Used in RESULTS 66; checked numerically there.
+- That the motion-at-escape-speed form reproduces the exact standard solution (the Painlevé–Gullstrand form). *From memory;* consistent with Martel–Poisson above.
 - The 1983 definition of the metre by the travel time of light. *From memory.* Used in RESULTS 62.
 - Fermat's principle from adding contributions over neighbouring routes (stationary phase). *From memory.*
 - I. I. Shapiro's radar-echo delay measurements of the 1960s and 70s. *From memory; not used for a number.*
