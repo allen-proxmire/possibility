@@ -538,13 +538,18 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Assumes: (i) charge is a pure count with no length hidden in it; (ii) the field has no rate of its own; (iii) the field's energy can be separated from the energy of the plates themselves; (iv) three directions of space, taken for granted.
 - From: Claude, exchange 27, on Allen's suggestion to stretch every separation alike with the defining counts fixed.
 - Known to fail in detail: the strength of charge drifts slightly at very short distances, where the electron's own rate sets a scale. *From memory.* So this is a rule for separations large compared with that.
-- Status: Working (Claude). Allen has not ruled.
+- Status: **On trial (Allen)**, exchange 28, "within the stated limits": separations large compared with where the electron's own rate sets a scale.
 
 **R55. Every layer of the gap is alike, and set by the charge per area.** *(Physical; geometry of the arrangement)*
 - Says: between large plates, what lies in one thin layer of the gap is the same as in any other, and depends only on how much charge there is per area of plate. Whatever passes from one plate to the other does not begin or end in the empty gap.
 - From: Claude, exchange 27. Allen allowed the charge, the relationships and the geometry to be retained. This is what was retained.
 - Gives: energy proportional to the gap. Fails near the edges of real plates.
-- Status: Working (Claude). Allen has not ruled.
+- **Split at Allen's direction, exchange 28.** Allen: "I think 'every layer alike' contains a physical assumption beyond geometry."
+  - **R55a, side by side:** identical arrangements joined side by side, same charge per area and same gap, have energies that add.
+  - **R55b, through the gap:** each additional thickness of gap contributes the same energy as the one before.
+  - R55b is the same statement as agreement along the field at every gap (RESULTS 117). R55a is the one that carries the dependence on charge (RESULTS 118).
+  - Neither follows from geometry. Both follow from G11 if that is granted (RESULTS 120).
+- Status: Working (Claude), as two separate assumptions. Not on trial. Allen judges it more than geometry.
 
 ### F. Identified but not adopted
 
@@ -564,6 +569,16 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Says: something passing a mass is deflected by Newton's amount × (1 + its travel share). That is already in the rules: the time quality gives the 1, the space quality gives the travel share (R36, R37; light gets 2). Mutuality says the passer pulls on the mass with the same weight.
 - Would give R47's weights without borrowing them: cold matter once, light twice.
 - In established physics this is the balance of momentum between the two. The picture has no rule about momentum yet. Taken for granted if used.
+
+**G11. Contributions add at a place; energy belongs to places.**
+- From: Claude, exchange 28. A candidate, not adopted. Offered as what lies under R55a and R55b.
+- Says, in three parts:
+  1. each bit of charge makes a contribution to the pattern at every place, thinning with distance as no-scale requires (inverse square, RESULTS 114);
+  2. at one place, contributions from different bits of charge **add**, with direction;
+  3. the energy at a place depends only on the summed contribution there, and energies of different **places** add.
+- Then, between large sheets, the summed contribution does not depend on how wide the sheets are or how high the place is (RESULTS 120), which gives both R55a and R55b.
+- Part 2 has the form of the first adding rule (RESULTS 7, R19): contributions add before anything is done with the total. It is not the same rule. That one is about routes of one pattern to one outcome. This is about contributions of many charges to one place. Whether they are one fact is open.
+- Part 3 for energy parallels odds: odds of different outcomes add; contributions to one outcome add first.
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.

@@ -53,7 +53,7 @@ Each item is standard physics reached by this route. None is a new prediction.
 | The pull is the same for a faller at any speed | equivalent to slowing equal to stretching |
 | Inverse-square gravity in empty space | the volume rule |
 | Light gravitates twice as strongly as cold matter of equal energy | conservation plus one geometry for all falling clouds |
-| How the energy of an electric field depends on charge and distance | no scale of its own; every layer of the gap alike (strength still measured) |
+| How the energy of an electric field depends on charge and distance | no scale of its own; energies of side-by-side arrangements add (strength still measured) |
 
 Details: [RESULTS.md](RESULTS.md), with worked notes and runnable checks in [WORKSPACE/](WORKSPACE/README.md).
 

@@ -1042,6 +1042,7 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 | charge² × gap³ ÷ area² | fail | fail |
 
 - **Yes: different rules pass one test and fail the other, in both directions.** The tests are independent. Together they leave one rule: charge² × gap ÷ area.
+- *Corrected in exchange 28 (result 118).* The last sentence holds only among rules of the tried form. The charge is fixed in every stretch, so no cloud test can see how energy depends on charge. Result 111's "the sideways cloud adds the dependence on charge" was true only with R55 assumed.
 
 **113. Stretching everything alike.** *(Deduction)*
 - If the field has no scale of its own (R54), stretching every separation by the same proportion, charge fixed, lowers the energy in that proportion.
@@ -1074,3 +1075,66 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 - **Space.** Three directions were used in the counting. Taken for granted.
 - **Edges.** Ignored.
 - Verdict: not broken. The energy rule is conditionally derived, up to its strength. R55 is the weakest link.
+
+**117. The two additions are different in kind.** *(Deduction)*
+- Allen split "every layer alike" (exchange 28) into: **S**, identical arrangements joined side by side have energies that add; **G**, each additional thickness of gap adds the same energy.
+- **G is the along-the-field test again.** Agreement of clouds along the field at every gap says energy is proportional to the gap. That is G. So no rule can pass the along test at every gap and fail G.
+- **S is new information.** Nothing in the three tests touches it.
+
+**118. Rules that pass all three tests and fail an addition.** *(Calculation)*
+
+| rule | along (want 1) | sideways (2.125) | all doubled (0.5) | joined side by side (S wants 2) | next thickness (G wants 1) |
+|---|---|---|---|---|---|
+| charge² × gap ÷ area | 1.000 | 2.125 | 0.500 | 2.000 | 1.000 |
+| charge³ × gap ÷ area | 1.000 | 2.125 | 0.500 | **4.000** | 1.000 |
+| charge⁴ × gap ÷ area | 1.000 | 2.125 | 0.500 | **8.000** | 1.000 |
+| charge² × gap ÷ area × a factor depending on the shape | 1.000 | 2.125 | 0.500 | **2.009** | **1.364** |
+
+- **Any** dependence on charge passes both cloud ratios and the scaling test. The tests stretch separations with the charge fixed, so they are blind to it. Only S fixes the square of the charge.
+- The last rule passes all three tests at the one shape tested and fails both additions. Real plates behave this way a little, because of their edges. So S and G are statements about plates large compared with the gap.
+- Correction to results 112 and 114: the square came from S, not from the sideways cloud. With S and the scaling test, the square follows. Without S it does not.
+
+**119. Do the earlier principles require either addition?** *(Deduction)*
+- **Energies of different places add, if energy has a place.** Local conservation (R48) needs energy to be somewhere and to flow from place to place. Then the energy of a region is the sum over its parts. This much follows from a rule on trial.
+- **That is not yet S or G.** Both also need the pattern at each place to be unchanged when more identical arrangement is added beside it or the gap is widened. Allen's question: "Why should a local relationship care how much identical arrangement exists elsewhere?"
+- Locality as we have it (R24, R49) says what happens at a place depends on what is at that place. It does not say that what is at that place is independent of distant charge. The pattern between the plates is *made by* the charge, all of it.
+- So whether the local pattern cares is a fact about how contributions from distant charge accumulate. That is not in the earlier principles.
+- Answer: **not required by the earlier principles.** They supply "energies of places add." They do not supply "the local pattern is the same."
+
+**120. When the local pattern does not care.** *(Calculation)*
+- Let each bit of charge contribute to the pattern at a place, thinning as 1 ÷ distanceᵖ, and let contributions add. A flat sheet; a place above its centre.
+
+| p | wider sheet changes it? | height changes it? |
+|---|---|---|
+| 1 | yes (2.89 → 4.34) | yes |
+| 2 | no (6.22 → 6.28) | no (6.28 → 6.27) |
+| 3 | no | yes (31.4 → 15.7) |
+
+- Only the inverse square gives a local pattern indifferent both to how much sheet lies elsewhere (S) and to height (G). With p = 1 the local pattern does care how much arrangement exists elsewhere. With p = 3 it does not care about elsewhere but layers differ.
+- Inverse square is what no-scale gives for two charges in three directions of space (result 114).
+- So S and G follow from: no scale (R54, on trial) + contributions add at a place + energy depends on the summed contribution there (G11, candidate). The local relationship does not care about elsewhere because distant charge is spread over more directions exactly as fast as its contribution thins.
+- Three directions of space are used. Taken for granted.
+
+**121. Adding energies and adding contributions.** *(Deduction + Calculation)*
+- Two arrangements **side by side**: energy 1 + 1 = 2. Energies of different places add.
+- Two arrangements **overlaid** in the same place, same sense: contributions add first, (1 + 1)² = 4. Not 2. Opposite sense: (1 − 1)² = 0.
+- This is the form of the first result of the investigation: for one outcome, contributions add and then the total is squared; for different outcomes, odds add (results 7, 12).
+
+| | quantum part | here |
+|---|---|---|
+| what adds first | contributions of routes to one outcome | contributions of charges to one place |
+| what is then squared | the total, giving odds | the total, giving energy |
+| what adds without cross terms | odds of different outcomes | energies of different places |
+| the cross term | interference | energy of interaction: binding |
+
+- So the binding of exchange 25 would be a cross term: the part of the energy that belongs to neither charge alone.
+- **Differences, kept explicit.** Odds are what a commitment draws from; energy is not. The route contributions carry an angle (R12); these carry a direction in space. The square for odds came from conserving total odds under mixing (result 12). The square for energy came from no-scale with S (result 118). Two different arguments reached a square. Whether there is one reason is open, and nothing here shows it.
+- Overlaying is not allowed by S: S is about different places only. A rule could satisfy S and still not be a square without the scaling test.
+
+**122. Trying to break it.** *(Deduction)*
+- **Circularity.** G11 part 1 uses inverse square from no-scale; result 114 got the pair energy from no-scale directly. But "a contribution at a place" and "energy from the summed contribution" are new notions, close to the electromagnetic field. G11 is electromagnetism's structure restated, not derived. Marked candidate.
+- **Do contributions have to add?** If they combined some other way the sheet argument fails. Adding is assumed, as it was for routes before grouping justified it (result 7). No such justification is offered here.
+- **Edges.** Result 118's fourth rule shows what edges do. Everything here is for large plates.
+- **Does S hold for gravity's own energy?** Not examined.
+- **G equals the along test:** then counting both as support is double credit. Counted once.
+- Verdict: the split stands. S is a real additional assumption; G is not additional. Neither is forced by the earlier principles.

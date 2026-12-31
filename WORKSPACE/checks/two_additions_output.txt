@@ -1,0 +1,19 @@
+rule                                along   sideways  all doubled  joined side by side  next thickness
+                                 (want 1) (want 2.125) (want 0.5)     (S wants 2)        (G wants 1)
+charge^2 gap / area                 1.000     2.125      0.500            2.000            1.000
+charge^3 gap / area                 1.000     2.125      0.500            4.000            1.000
+charge^4 gap / area                 1.000     2.125      0.500            8.000            1.000
+charge^2 gap/area x shape factor    1.000     2.125      0.500            2.009            1.364
+
+Does the pattern at a place care how much arrangement lies elsewhere?
+Each bit of charge contributes as 1/distance^p; contributions add. Sheet of radius R, point at height h above its centre.
+  p    R=10,h=0.1   R=100,h=0.1   R=100,h=0.2    wider sheet matters?   height matters?
+  1       2.8935        4.3403        7.8095              yes                  yes
+  2       6.2204        6.2769        6.2706               no                   no
+  3      31.4128       31.4160       15.7079               no                  yes
+
+Adding energies versus adding contributions (energy = square of the summed contribution, per volume)
+  one arrangement:                          1.0
+  two side by side (different places):      2.0   energies add
+  two overlaid (same place, same sense):    4.0   contributions add first; cross term 2.0
+  two overlaid (same place, opposite):      0.0   cross term -2.0

@@ -869,3 +869,40 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Breaking (result 116).** A rule with a built-in scale fails the stretch test as it should; real electromagnetism has a small such term, so R54 is approximate. The argument does not carry to gravity. R55 is close to the electromagnetic answer and is the weakest link.
 
 **Asked of Allen:** R54 and R55 on trial; whether R55 is too close to what it is meant to explain.
+
+---
+
+## 28. Two additions
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes to no intrinsic scale on trial, within the stated limits.
+>
+> I think "every layer alike" contains a physical assumption beyond geometry. Split it into two questions.
+>
+> If we join identical arrangements side by side, maintaining the same charge per area and separation, must their energies simply add?
+>
+> If we increase the gap, must each additional thickness contribute the same amount of energy as the preceding one?
+>
+> Try to find an energy rule that passes both cloud ratios and the uniform scaling test but fails one of these requirements.
+>
+> Then ask whether CO's earlier principles independently require either form of addition. Why should a local relationship care how much identical arrangement exists elsewhere?
+>
+> Also investigate whether this has anything in common with our original reasoning about adding routes. Be careful to distinguish adding energies from adding pattern contributions.
+>
+> Hold off on tension in empty space for now
+
+**Decisions recorded:** R54 on trial within its limits. R55 split into R55a and R55b; Allen judges it more than geometry; not on trial. Tension in empty space held.
+
+**Claude**
+
+- **The two differ in kind (result 117).** Gap addition is the along-the-field test restated. Side-by-side addition is new.
+- **Rules found (result 118).** Charge³ × gap ÷ area and charge⁴ × gap ÷ area pass both cloud ratios and the scaling test and fail side-by-side addition (4 and 8 where 2 is wanted). A shape-dependent rule passes all three at one shape and fails both additions. Correction: the square of the charge came from side-by-side addition, not from the sideways cloud.
+- **Earlier principles (result 119).** They give "energies of different places add" (from local conservation). They do not give "the local pattern is unchanged by more arrangement elsewhere." So neither addition is required by them.
+- **When the local pattern does not care (result 120).** Only for inverse-square thinning, with contributions adding. That is what no-scale gives in three directions.
+- **Routes (result 121).** Same form: contributions add first and the total is squared; things belonging to different outcomes, or different places, add without cross terms. Binding would be a cross term. Different subjects and different arguments for the square; not shown to be one fact.
+- **Breaking (result 122).** G11 is electromagnetism's structure restated. Adding of contributions is assumed, not justified.
+
+**Asked of Allen:** whether to take R55a on trial as it stands or pursue G11 beneath it.

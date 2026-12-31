@@ -28,6 +28,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/22-binding-and-tension.md](notes/22-binding-and-tension.md) | The spring; stress as the response of energy to stretching the relationships. Results 101–105. |
 | [notes/23-charged-plates.md](notes/23-charged-plates.md) | A still field between charged plates: stresses from the energy response, the earlier cloud results recovered, what "travel" means. Results 106–110. |
 | [notes/24-capacitor-reversed.md](notes/24-capacitor-reversed.md) | The field's energy rule left open: what each cloud test requires; no scale plus alike layers fix the rule. Results 111–116. |
+| [notes/25-two-additions.md](notes/25-two-additions.md) | Side-by-side and through-the-gap addition; what the earlier principles do and do not require; adding energies against adding contributions. Results 117–122. |
+| [checks/two_additions.py](checks/two_additions.py) | Results 118, 120, 121. Standard library. Output in two_additions_output.txt. |
 | [checks/open_energy_rule.py](checks/open_energy_rule.py) | Results 111–114, 116. Standard library. Output in open_energy_rule_output.txt. |
 | [checks/charged_plates.py](checks/charged_plates.py) | Results 106, 107, 109. Standard library. Output in charged_plates_output.txt. |
 | [checks/spring_and_binding.py](checks/spring_and_binding.py) | Results 101–103. Standard library. Output in spring_and_binding_output.txt. |

@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R54.** Take on trial: a field between charges has no scale of its own?
-- **R55.** Take on trial: every layer of the gap alike, set by charge per area? Or is that too close to the electromagnetic answer?
+- **R55a.** Side-by-side addition: take on trial as a physical assumption, or wait for something beneath it?
+- **G11.** Contributions add at a place, energy belongs to places: worth pursuing as the thing beneath?
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
 
@@ -213,6 +213,12 @@ Result 108. Proposed: gravity's split is between energy indifferent to separatio
 **Q64. Why is charge a count, and why has the field no rate of its own?**
 R54 assumes both. Light having no rate of turning (R34) and a still field having none look like one fact. Not examined.
 
+**Q66. Is adding contributions at a place the same fact as adding routes?**
+Result 121. Same form: add first, then square; cross terms as interference or as binding. Different subjects: routes of one pattern to one outcome, against many charges at one place. Different arguments led to each square. Allen asked that adding energies be kept distinct from adding pattern contributions; it is. Whether one principle lies under both is open.
+
+**Q67. Why does a local pattern not care how much arrangement lies elsewhere?**
+Allen's question, exchange 28. Result 120: it does not care only for inverse-square thinning in three directions. So the answer runs through no-scale and through the number of directions of space, which we take for granted.
+
 **Q65. What sets the strength of electric force?**
 A pure number near 1/137, measured. Result 114 leaves it open. Nothing in the picture bears on it yet.
 
@@ -374,6 +380,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "Every layer alike" as geometry (R55 as first stated) | It holds two physical assumptions. Rules with charge³ or charge⁴ pass every stretch test and fail side-by-side addition. |
+| The sideways cloud as the source of the square of the charge | Stretch tests keep the charge fixed and cannot see how energy depends on it. The square came from side-by-side addition. |
 | "No scale" alone fixing the field's energy rule | Two scale-free rules fail both cloud tests. The layers (R55) are also needed. |
 | Agreement along the field as a test of how energy depends on charge | It is blind to that. Only the sideways cloud sees it. |
 | "Travel" in the gravity weighting meaning motion | A still field between charged plates has stresses summing to its whole energy, like light, and a share of −1 along the field. |
