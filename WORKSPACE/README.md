@@ -48,6 +48,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/42-places-and-internal-states.md](notes/42-places-and-internal-states.md) | Whether the relationships of passage distinguish a place from an internal state; what a second thing adds; the distinction broken as one of kind. Results 235–241. |
 | [notes/43-passage-and-interaction.md](notes/43-passage-and-interaction.md) | The limiting-speed correction; influence needs passage; the chessboard excluded; one nearness required, one geometry assumed. Results 242–248. |
 | [notes/44-turning-only-interaction.md](notes/44-turning-only-interaction.md) | A turning-only interaction between distant patterns; no existing rule prohibits it; two candidates; what is left of one geometry. Results 249–254. |
+| [notes/45-budget-for-composites.md](notes/45-budget-for-composites.md) | Whether an interaction can reveal absolute motion when composites obey the budget; not assuming the composite's rest energy. Results 255–260. |
+| [checks/budget_for_composites.py](checks/budget_for_composites.py) | Results 256, 259. Needs numpy. Output in budget_for_composites_output.txt. |
 | [checks/turning_only_interaction.py](checks/turning_only_interaction.py) | Result 249. Needs numpy. Output in turning_only_interaction_output.txt. |
 | [checks/chessboard.py](checks/chessboard.py) | Results 242, 245. Needs numpy. Output in chessboard_output.txt. |
 | [checks/places_from_relationships.py](checks/places_from_relationships.py) | Results 236–238. Needs numpy. Output in places_from_relationships_output.txt. |

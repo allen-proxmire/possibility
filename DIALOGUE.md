@@ -1616,3 +1616,36 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **What remains (result 253).** Whether there is one system of links. The chessboard, with both kinds of link counted, breaks nothing and has two geometries; its exclusion in exchange 46 is qualified. One universal geometry is required by no rule on trial.
 
 **Asked of Allen:** G17 or G18; whether dependence passing counts as possibility passing.
+
+---
+
+## 48. The budget for composites
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Take direct influence constituting a link on trial. Changing the relationship between possibilities counts as influencing possibility, even when no energy or odds are transferred.
+>
+> Keep universal geometry open.
+>
+> Yes, investigate whether the budget already excludes preferred motion. GPT constructed a counterexample where free patterns obey the budget but interaction strengths depend on absolute motion.
+>
+> But an interacting pair is itself one pattern. Apply the budget to the whole arrangement, including its interaction energy.
+>
+> Can an interaction reveal absolute motion while every pattern, including every composite pattern, obeys the same budget?
+>
+> Be particularly careful about whether you're assuming the answer when specifying the composite's rest energy.
+
+**Decisions recorded:** R74 (a direct influence is a link) on trial, with Allen's statement. Universal geometry kept open.
+
+**Claude**
+
+- **Already excluded? (result 255).** No. The budget as it stood concerned free things. A counterexample of the reported kind is open. (Claude built one with the stated properties; GPT's was not seen.)
+- **The pair as one pattern (result 256).** With binding that depends on absolute speed, the pair's rate of turning against a free pattern beside it is 2.300, 2.291, 2.264, 2.219 at speeds 0, 0.3, 0.6, 0.9. Its energy² − momentum² is not constant. The pair does not obey the budget. That variation is exactly how absolute motion would show.
+- **The answer (result 257).** No, not through any rate of turning: binding energies, level spacings, clock rates, masses of composites are all rates of turning at rest of some arrangement.
+- **Assuming the answer? (result 258).** Avoided: "at rest" means at rest relative to a free pattern beside it; that pattern is the clock; the pair's rate is whatever is found. The budget for composites is an added requirement (R75), not a consequence of the budget for free things.
+- **A dependence that changes no energy (result 259).** In the example, where it changed no arrangement's energies it was unobservable; where observable, it changed them. Argued in general, not proved.
+- **Limits (result 260).** R75 excludes absolute motion being revealed, not its being written into a description.
+
+**Asked of Allen:** R75 on trial; whether to try to prove the general statement.

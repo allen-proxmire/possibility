@@ -701,6 +701,21 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Scope, by Allen's ruling: "limited to the arrangement we've examined. Keep open what makes a relationship spatial."
 - Status: **On trial (Allen)**, exchange 45, within that scope.
 
+**R74. A direct influence is a link.** *(Physical; a definition with content)*
+- Says: if one pattern directly alters the relationship between another's possibilities, the two are linked, and near in that respect. Allen, exchange 48: "Changing the relationship between possibilities counts as influencing possibility, even when no energy or odds are transferred."
+- From: Allen's suggestion in exchange 47 (candidate G18).
+- Gives: "separated" (R61, R62) a meaning that is not circular: joined by no chain of links.
+- Leaves open: whether all kinds of link form one system. Universal geometry is kept open by Allen.
+- Status: **On trial (Allen)**, exchange 48.
+
+**R75. The budget applies to every pattern, composite ones included, with their interaction energy.** *(Physical)*
+- Says: an interacting pair, or any arrangement, taken whole, is one pattern. Its turning along its route is its rate of turning at rest times √(time² − distance²/c²), and its rate at rest, interaction energy included, is the same whatever its state of motion.
+- From: Allen, exchange 48: "an interacting pair is itself one pattern. Apply the budget to the whole arrangement, including its interaction energy."
+- An extension. R30, R32 and R33 gave a thing a rate of turning at rest and let components' turning add. They did not say that interaction energy follows the same budget.
+- "At rest" is fixed without reference to absolute motion: at rest relative to a free pattern travelling alongside.
+- Gives: no interaction can reveal absolute motion through any rate of turning of any arrangement (RESULTS 256–257).
+- Status: Working. Applied at Allen's direction; not declared on trial.
+
 ### F. Identified but not adopted
 
 **G9. Where nothing is present, nothing is singled out.**
@@ -781,6 +796,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Effect: one nearness for influence holds by definition, and "separated" (R61, R62) gets a meaning that is not circular: joined by no chain of links.
 - What it leaves as a real question: whether every kind of influence and passage uses the **same** links. If turning-only links ran where nothing can pass, there would be two systems of links, and two geometries. One universal geometry is to be derived if possible (Allen).
 - A candidate. Not adopted.
+- **Exchange 48:** on trial as R74.
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.

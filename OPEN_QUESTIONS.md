@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **G17 or G18.** A turning-only interaction between distant patterns is prohibited by no existing rule. Either assume all turning belongs to a place or adjoining relationship (G17), or count a direct influence as a link by definition (G18). Which, or neither yet?
-- **Result 252.** Does dependence passing, with no odds or energy moving, count as possibility passing in your sense?
+- **R75.** Take on trial: the budget applies to every pattern, composites included, with their interaction energy?
+- **Result 259.** Is "what cannot change any arrangement's rate of turning cannot be observed" something to try to prove?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -305,6 +305,11 @@ R20 with result 143. Retroactivity is still open.
 **Q104. Why should every kind of link run between the same pairs?**
 Result 253. Links for stepping, for energy, and for turning alone could in principle form different systems, giving different geometries. What ties them together?
 
+*Q105, answered in exchange 48 (results 255–257).* It was not. The budget for free patterns does not give it. The budget applied to every pattern, composites and their interaction energy included (R75), gives: no interaction can reveal absolute motion through any rate of turning.
+
+**Q106. Is everything observable a matter of some arrangement's rates of turning?**
+Result 259. If so, R75 excludes every revealable dependence on absolute motion. Argued from: odds come from sizes and angles; angles from turning; sizes changed only by interactions, which are energies. Not proved.
+
 **Q105. Is "no state of motion is singled out" a rule of ours?**
 Result 250. The budget rule has that form. It is not on the list. With R26 it would prohibit influence at once across a distance.
 
@@ -543,6 +548,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "The budget rule already excludes a preferred state of motion" | For free patterns only. A world in which free patterns obey the budget and interactions depend on absolute speed is open until the budget is applied to composites. |
+| An interaction whose strength depends on absolute speed, with every pattern obeying the budget | The bound pair then turns at a rate that varies with its motion (2.300 to 2.219). It does not obey the budget. |
 | "No influence without passage, by local conservation" (results 243–244) | An interaction changing only relative turning lets one pattern decide another's interference while both own energies stay exactly unchanged. Nothing is exchanged; R48 is not touched. |
 | "One nearness for passage and interaction is required by R48" (result 246) | Withdrawn with the above. One universal geometry is not required by any rule on trial. |
 | A limiting speed from neighbour-only passage (result 236) | The odds far ahead are 10⁻³⁷, 10⁻⁹⁶ and the like: never nil. A front, not a limit. (Allen's correction.) |
