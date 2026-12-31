@@ -1,0 +1,32 @@
+1. Two alternatives, one thing. Energy matrix for 'two connected places' and for 'two internal states driven into each other':
+   both are [[0, -D/2], [-D/2, 0]]. Identical. With two alternatives and one thing there is nothing to tell them apart.
+
+2. Many alternatives, one thing, started wholly on alternative 0. Odds of being on alternative k after time t.
+   passage to neighbours only (a chain):
+     t      k=1      k=5      k=10     k=20
+      1   0.4980   0.0001   0.0000   0.0000
+      3   0.0262   0.2417   0.0001   0.0000
+      6   0.0008   0.0594   0.2458   0.0000
+     12   0.0001   0.0010   0.0090   0.1570
+   passage from every alternative to every other:
+      1   0.0000   0.0000   0.0000   0.0000
+      3   0.0001   0.0001   0.0001   0.0001
+      6   0.0003   0.0003   0.0003   0.0003
+     12   0.0010   0.0010   0.0010   0.0010
+   chain: time for the odds at k = 5, 10, 20 first to pass 0.01: [1.85 4.25 9.15]  -> about k/2: a distance and a limiting speed
+
+3. Two things, each with two labels a and b (two values each). Passage in a and in b, same rates. Which label is 'where'?
+   interaction between the two things                      dependence of their a's   of their b's   relationship
+   none                                                         0.0000         0.0000      -0.0000
+   only when their a's are equal                                0.3223         0.0000       0.2358
+   only when their b's are equal                                0.0000         0.3656       0.2256
+   when a's equal, and also when b's equal                      0.3223         0.3656       0.3927
+   depends on A's b alone (not on B)                            0.0000         0.0000       0.0000
+
+4. Two things on one chain of 13 alternatives, acting on each other only when on the same alternative.
+   started apart by d; relationship after time 1.5 and after time 4:
+   d = 0:  0.3445   0.4534
+   d = 2:  0.1031   0.2499
+   d = 4:  0.0550   0.3193
+   d = 6:  0.0078   0.2438
+   d = 8:  0.0004   0.1473

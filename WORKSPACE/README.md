@@ -45,6 +45,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/39-energy-and-commitment.md](notes/39-energy-and-commitment.md) | The energy of an interaction against the energy available; no commitment in a lowest joint pattern; a responder with stored, indefinite energy. Results 212–219. |
 | [notes/40-three-level-responder.md](notes/40-three-level-responder.md) | A three-level responder giving an exact location; uncertainty of energy against relation between energies; whether an unsuccessful opportunity is a commitment. Results 220–227. |
 | [notes/41-where-and-when.md](notes/41-where-and-when.md) | Settling where needs a relationship, not a when; a second responder; relative location against location in preexisting space. Results 228–234. |
+| [notes/42-places-and-internal-states.md](notes/42-places-and-internal-states.md) | Whether the relationships of passage distinguish a place from an internal state; what a second thing adds; the distinction broken as one of kind. Results 235–241. |
+| [checks/places_from_relationships.py](checks/places_from_relationships.py) | Results 236–238. Needs numpy. Output in places_from_relationships_output.txt. |
 | [checks/where_and_when.py](checks/where_and_when.py) | Results 228–231. Needs numpy. Output in where_and_when_output.txt. |
 | [checks/three_level_responder.py](checks/three_level_responder.py) | Results 221–224. Needs numpy. Output in three_level_responder_output.txt. |
 | [checks/energy_and_commitment.py](checks/energy_and_commitment.py) | Results 212–216. Needs numpy. Output in energy_and_commitment_output.txt. |

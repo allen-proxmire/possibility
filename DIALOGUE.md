@@ -1518,3 +1518,34 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Breaking (result 234).** "In step" had itself to be established; the regress is restated, not removed.
 
 **Asked of Allen:** G15; the direction of result 232.
+
+---
+
+## 45. Places and internal states
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Take location as a relationship on trial, limited to the arrangement we've examined. Keep open what makes a relationship spatial.
+>
+> Yes, pursue whether places themselves can arise from relationships. Start by removing the assumption that the two alternatives are places. They might equally be internal states.
+>
+> Can the relationships governing which patterns can pass possibility directly to which others distinguish a place from an internal state?
+>
+> Try to break the distinction by giving internal states selective interactions too.
+>
+> Regarding the first relationship, patterned possibility already has relationships by definition. I'm leaving open how absolute possibility gives rise to patterned possibility. Don't assume a chronological first relationship when time itself is supposed to arise from becoming.
+
+**Decisions recorded:** R73 (location is a relationship) on trial, limited to the arrangement examined. What makes a relationship spatial kept open. No chronological first relationship to be assumed; how absolute possibility gives rise to patterned possibility left open by Allen.
+
+**Claude**
+
+- **Two alternatives (result 235).** A place and an internal state cannot be told apart: the same energy table. Nothing so far used their being places.
+- **Passage (result 236).** Neighbour-only passage gives a nearer and a farther and a limiting speed: arrival at 5, 10, 20 steps at times 1.85, 4.25, 9.15. Passage from every alternative to every other gives none. But a row of internal levels passes the same test.
+- **A second thing (result 237).** Of two labels on an equal footing for one thing, the one on which the two things' acting on each other depends is the one in which they become related (0.322 against 0). That label is "where they meet."
+- **Breaking it (result 238).** Give the other label selective interaction too and it behaves identically. The distinction does not survive as one of kind. It survives as one of structure: neighbourly passage, shared by all things, governing their acting on one another.
+- **Taken for granted (result 240):** the labels, sameness of label across things, time, three dimensions.
+- The word "regress" in exchange 43 assumed an order in time; noted.
+
+**Asked of Allen:** G16; whether passage and interaction must use the same nearness.

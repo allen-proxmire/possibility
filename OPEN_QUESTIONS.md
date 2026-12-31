@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **G15.** Location as a relationship: put on trial for "which of given places," or keep as a candidate?
-- **Result 232.** Is "preexisting space is what a very large company of things in step looks like from inside" a direction to pursue?
+- **G16.** A family of alternatives is spatial to the extent that passage is between neighbours, it is shared by all things, and acting on one another depends on nearness in it. A candidate to put on trial, or to test further first?
+- **Result 241.** Must passage and interaction use the same nearness?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -294,6 +294,13 @@ R20 with result 143. Retroactivity is still open.
 
 *Q98, answered in exchange 44 (results 228–229):* no. Settling where needs a definite relationship between two patterns, not a settled when. Neither pattern needs a phase of its own, and the joint pattern can be stationary.
 
+*Q99, Allen (exchange 45):* "Regarding the first relationship, patterned possibility already has relationships by definition. I'm leaving open how absolute possibility gives rise to patterned possibility. Don't assume a chronological first relationship when time itself is supposed to arise from becoming." The question as Claude put it assumed an order in time and is withdrawn in that form. Left open, by Allen: how absolute possibility gives rise to patterned possibility.
+
+*Q100, taken up in exchange 45 (results 235–239).* Passage alone gives distance, not place. Place-likeness needs also that the label is shared and governs acting on one another. Why any label has these properties is not derived.
+
+**Q101. Why is there one nearness that everything respects?**
+Result 241. Every thing and every interaction appears to respect one three-dimensional nearness. Is space simply the universal case of G16, and why three?
+
 **Q99. Is there a first relationship?**
 Results 223, 234. Each settled relationship draws on an earlier one being in place. Does the chain begin somewhere, or is the web of relationships simply there, as patterned possibility? Allen (exchange 26): "Patterned possibility already has relationships before commitment."
 
@@ -520,6 +527,9 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| A place and an internal state as different in kind | Two alternatives with direct passage have the same energy table either way. An internal label with neighbour-only passage, shared by other things, and governing their interaction is a place by every test available. |
+| Passage alone as what makes alternatives places | It gives distance and a limiting speed. A row of internal levels has those too. |
+| "Is there a first relationship?" as a question about order in time | Assumes time. Withdrawn in that form at Allen's direction. |
 | "To say where, one needs something that says when" (exchange 43's reading of result 222) | No clock is needed. Object and responder in step, with no definite phase in either and a stationary joint pattern, give the same answers. |
 | A location belonging to the object alone, under conserved energy | No answer depends on the object's pattern alone. An unrelated responder gets noise; one half a turn off gets the opposite. |
 | "Conservation only on average would allow commitment in the lowest pattern" (result 219) | Nothing can fall below the lowest to compensate. Average conservation suffices. (Allen's correction.) |

@@ -694,6 +694,12 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Correction (Allen, exchange 43; RESULTS 220):** the lowest-pattern result does not need (a). Conservation of the average alone suffices there, "since nothing can fall below the minimum to compensate."
 - Status: **On trial (Allen)**, exchange 43, with the two forms distinguished. Form (a) is the one the constructions meet.
 
+**R73. Location is a relationship.** *(Physical; limited scope)*
+- Says: for an object with two alternatives of the kind examined, with energy conserved sector by sector, "which alternative the object is at" is settled only as a relation between the object's pattern and another pattern in step with it. Nothing about the object alone is settled, and only what shares the relationship can confirm it (RESULTS 228–232).
+- From: Allen, exchange 44 ("Take seriously the possibility that location itself is a relationship"); candidate G15.
+- Scope, by Allen's ruling: "limited to the arrangement we've examined. Keep open what makes a relationship spatial."
+- Status: **On trial (Allen)**, exchange 45, within that scope.
+
 ### F. Identified but not adopted
 
 **G9. Where nothing is present, nothing is singled out.**
@@ -747,6 +753,16 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Found in exchange 44 (RESULTS 229–232), in the two-place arrangement with energy conserved: every answer about where the object is depends only on the relation between the object's pattern and the responder's. A second responder confirms the answer if and only if it is in step with the first two. No answer depends on the object's pattern alone.
 - Not shown: that the two places themselves, which were put in, arise from relationships. Space is still taken for granted there.
 - A candidate. Not adopted.
+- **Exchange 45:** on trial as R73, within the arrangement examined.
+
+**G16. What makes a relationship spatial.**
+- From: Claude, exchange 45, at Allen's direction to keep this open. A candidate answer, not adopted.
+- Says: nothing intrinsic to an alternative makes it a place. A family of alternatives behaves as places to the extent that:
+  1. possibility passes directly only between neighbours, so that there is a nearer and a farther and a limiting speed;
+  2. the same family serves every thing, not one thing privately;
+  3. whether two things act on each other depends on how near they are in it.
+- An internal label given all three is a place by every test available (RESULTS 238). So the distinction is one of structure and degree, not of kind.
+- Open: whether all three must be universal (every thing, every interaction); why the family that satisfies them has three dimensions; and whether passage and interaction must use the same nearness.
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.
