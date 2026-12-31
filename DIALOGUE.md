@@ -1753,3 +1753,48 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Breaking (result 282).** The contradiction needs at least one fact in the loop.
 
 **Asked of Allen:** which way out; what to give up in result 281.
+
+---
+
+## 52. Many relationships, and light
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Keep the exact budget and separate places on trial. Question finite neighbours first.
+>
+> Accept provisionally that controllable influence cannot exceed the causal limit. Keep the distinction between influence and an existing relationship.
+>
+> Take the stronger relativity principle on trial as an addition.
+>
+> Now distinguish the number of possible relationships from the total possibility passing through them.
+>
+> Can infinitely many relationships be available while a pattern's own properties determine a finite total contribution through them, without selecting a universal state of rest?
+>
+> GPT found a convergent example using the incoming pattern's motion. Test whether such a rule can preserve linearity, conserved odds and the relationships between two different incoming patterns.
+>
+> Then try light, which has no rest frame.
+>
+> Additionally, update the readme with anytime relevant. and, correct a few claims in the README:
+>
+> Fast-particle lifetimes required additional assumptions beyond the budget.
+>
+> Light follows stationary travel time, which isn't necessarily the quickest route.
+>
+> The record-dependent commitment result needs its qualifications.
+>
+> The latest conditional results concerning adjustable alternatives and closure deserve inclusion.
+
+**Decisions recorded:** exact budget (R75) and separate places (R78) on trial; finite neighbours questioned first. R79 accepted provisionally: controllable influence cannot exceed the causal limit, an existing relationship being distinct. R80, the stronger relativity principle, on trial as an addition. README to be updated and corrected in four places.
+
+**Claude**
+
+- **Number against total (result 283).** With no weighting, the count of relationships grows without limit and the average total settles by cancellation. In any one web the total does not settle.
+- **Own motion (result 284).** Weighting each relationship by the pattern's own time across it gives a finite total, the same for a pattern at rest and one at rapidity 1.5 (6.24 − 7.10i and 6.30 − 7.04i, ± 0.09). Weighting by one universal rest gives different totals. GPT's example confirmed.
+- **Adding, odds, relations (result 285).** Adding requires each part of a mixed pattern to be weighted by its own motion, so the rule is not about places alone. Conserved odds and the relation between two patterns hold on average, and in one web only approximately (scatter ÷ total 0.41, 0.13, 0.04 as places become more numerous).
+- **Light (result 286).** Fails. Along its own route light does not turn, so nothing cancels or is cut off, and the total grows without limit.
+- **What could make light finite (result 287).** Its source's motion; or the places on its route being its possible receivers. Either makes light a relationship between things with rest rates.
+- **README** updated, with the four corrections.
+
+**Asked of Allen:** whether "on average" is acceptable for adding and odds; what light is.

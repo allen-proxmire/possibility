@@ -1,0 +1,35 @@
+1. No weighting beyond 'near'. Pattern at rest. Sum over all near earlier places out to distance X:
+        X     places counted (mean)    sum (mean)        scatter from one web to another
+       10               20.7           +5.864-7.708i                  4.549
+      100               32.1           +6.103-7.313i                  5.619
+     1000               43.3           +6.741-7.610i                  6.409
+    10000               55.3           +5.647-7.444i                  7.284
+   The mean settles (far contributions cancel by the pattern's own turning). The scatter keeps growing with the count.
+
+2. Weight each relationship by the pattern's OWN time across it: w = exp(-own time / 10).
+   pattern moving with rapidity 0.0:  sum +6.243-7.097i  (+/- 0.086);  scatter between webs 3.838
+   pattern moving with rapidity 1.5:  sum +6.304-7.042i  (+/- 0.086);  scatter between webs 3.867
+   Same within error: no state of rest is singled out. The total is finite.
+
+3. Weight instead by time in ONE universal state of rest (rapidity 0), whatever the pattern's motion:
+   pattern moving with rapidity 0.0:  sum +6.132-7.044i  (+/- 0.085)
+   pattern moving with rapidity 1.5:  sum +6.156-6.486i  (+/- 0.087)
+   Different: the universal rest shows.
+
+4. Two patterns at once (rapidity 0 and 1.5), added. Is the sum of the whole the whole of the sums?
+   each weighted by its own motion          +12.538-14.178i  (+/- 0.140)
+   both weighted by their joint motion      +12.584-13.996i  (+/- 0.140)
+   Relationship between the two patterns: each by its own motion, the two totals are equal (item 2), so their relation is kept on average.
+   In one particular web the two totals differ by about 4.608 (against a total of size 9.251).
+   That scatter falls as the places become more numerous. Scatter / total, pattern at rest, by density of places:
+      density     20:  0.411
+      density    200:  0.129
+      density   2000:  0.040
+
+5. Light. No rest, no own time. Moving right with frequency 1: angle = (dt - dx). Weight by that angle (the only thing it has):
+        X     sum (mean)        scatter      places along its own route still counting fully (angle < 0.1)
+       10     +12.002-3.855i      4.136               7.60
+      100     +18.259-3.740i      4.648              14.13
+     1000     +23.130-3.599i      4.870              19.20
+    10000     +29.132-3.846i      5.883              24.17
+   The total grows without limit: along the light's own route nothing cancels and nothing is cut off.

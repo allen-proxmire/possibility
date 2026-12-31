@@ -16,23 +16,33 @@ The working method is in [START_HERE.md](START_HERE.md).
 2. Possibility becomes actual through **commitment**. A commitment is a fact: a consequence that can itself have consequences.
 3. **Becoming** is possibility becoming actual.
 
-Allen's further suppositions, held as suppositions: time comes from becoming; becoming actual does not use up possibility ("Possibility returns. History accumulates."); space may consist of the relationships through which possibility passes.
+Allen's further suppositions, held as suppositions:
+
+- Time comes from becoming.
+- Becoming actual does not use up possibility: "Possibility returns. History accumulates."
+- Space may consist of the relationships through which possibility passes.
+- Gravity responds to patterned possibility before commitment.
+- Patterned possibility already has relationships. How absolute possibility gives rise to patterned possibility is left open.
 
 ## What we've had to add
 
-The premises alone do not give physics. So far about fifty numbered assumptions have been stated, each marked as a premise, a physical assumption, borrowed mathematics, a measured input, or a choice fitted to observation. The main ones:
+The premises alone do not give physics. About eighty numbered assumptions have been stated so far. Each is marked as a premise, a physical assumption, borrowed mathematics, a measured input, or a choice fitted to observation, and each has a status: on trial, working, a candidate, or retired. The main ones:
 
 - **Contributions have opposites,** so that two routes can cancel. Fitted to the two-slit experiment.
 - **Nothing is singled out before commitment,** including how routes are grouped.
 - **Devices respond only to the total,** and whole routes add.
 - **A commitment settles what became actual and whatever necessarily follows.** What remains possible stays open.
-- **A shared budget:** a pattern's turning and its travel draw on one budget. Measured inputs: the speed of light, Planck's constant, each mass.
+- **A shared budget:** a pattern's turning and its travel draw on one budget. Now on trial as exact, and for composite patterns with their interaction energy included. Measured inputs: the speed of light, Planck's constant, each mass.
 - **Near a mass, turning slows and distance stretches.** Each was first fitted to one observation.
 - **In empty space a small falling cloud keeps its volume to begin with,** and all falling clouds agree.
-- **What passes through a place is locally conserved,** and gravity answers only to that.
+- **What passes through a place is locally conserved.**
 - **Stress is how energy answers when relationships are stretched.**
+- **No signalling:** nothing done locally to one thing changes what is observed of a separated thing. Used as a consistency requirement.
+- **History-independence:** the past remains a fact, but everything it can still influence is carried by the present.
+- **A direct influence is a link:** changing the relationship between another pattern's possibilities counts as influencing it, even when no energy or odds move.
+- **No experiment distinguishes states of uniform motion.** An addition, stronger than the budget.
 
-Space and time are still taken for granted as a stage. The full list, with the status of each, is in [RULES.md](RULES.md).
+Space and time are still largely taken for granted. The full list, with the status of each, is in [RULES.md](RULES.md).
 
 ## What familiar physics we've recovered
 
@@ -45,8 +55,8 @@ Each item is standard physics reached by this route. None is a new prediction.
 | No extra three-route interference | follows; agrees with experiment |
 | A faint record fades the fringes; erasing it restores them | follows from the above |
 | Matter wavelength (electrons: 1.67 Å predicted, 1.65 Å measured) | the budget rule |
-| Fast unstable particles live longer (64.44 μs predicted, 64.42 measured) | the budget rule, nothing added |
-| Light takes the quickest route | adding, applied to light |
+| Fast unstable particles live longer (64.44 μs predicted, 64.42 measured) | the budget rule **plus three further assumptions:** steady mixing is components turning; components sharing a route add their turning; a component's mass is its rate of turning at rest. Decay is then treated as a spread of turning rates. |
+| Light follows the route whose travel time is stationary | adding, applied to light. Stationary means unchanged between neighbouring routes. It is often the quickest route and need not be. |
 | Clocks run slower lower down | slowing of turning (fitted to falling) |
 | Light bends by 1.75″ at the Sun | slowing plus stretching (stretching fitted here) |
 | Radar delay past the Sun; Mercury's orbit (42.98″ a century) | the same two, held fixed |
@@ -54,15 +64,30 @@ Each item is standard physics reached by this route. None is a new prediction.
 | Inverse-square gravity in empty space | the volume rule |
 | Light gravitates twice as strongly as cold matter of equal energy | conservation plus one geometry for all falling clouds |
 | How the energy of an electric field depends on charge and distance | no scale of its own; energies of side-by-side arrangements add (strength still measured) |
+| Multiplying contributions for independent things | energies and turning add for a pair; not assumed |
+| What a commitment leaves behind (the usual "update" rule) | a certain answer changes nothing; no signalling; order of separated commitments immaterial; history-independence |
+| No absolute motion revealed by any reversible process | the budget applied to every pattern, with alternatives that can be closed off (see below) |
+| No controllable influence beyond the limiting speed | a fact does not depend on its own future; no experiment distinguishes states of motion |
 
 Details: [RESULTS.md](RESULTS.md), with worked notes and runnable checks in [WORKSPACE/](WORKSPACE/README.md).
 
+## Recent conditional results
+
+These hold only under the stated conditions and are recorded as such.
+
+- **Closing off.** Alternatives can be closed off leaving the survivors' turning contributions and relationships unchanged. This follows from what an ideal commitment preserves, repeated often, and assumes that sufficiently frequent ideal commitments are available.
+- **Motion and passage.** If every arrangement obtained by closing off alternatives obeys the budget in every state of motion, a continuous change of motion cannot alter which alternatives pass to which. An earlier version needed each alternative's energy to be separately adjustable; closing off replaced that. A mirror-image arrangement has the same rates of turning and opposite passage, and is not reachable continuously.
+- **Commitment and energy.** With energy conserved, nothing can commit to a location from a lowest joint pattern. A responder can settle a location only with energy to give and with a definite relationship between its own energy levels. Those are two separate requirements.
+- **Location as a relationship.** In the arrangement examined, "where" is settled only as a relation between two patterns in step. Neither needs a definite phase, and a second responder confirms only if it shares the relationship.
+- **Places and internal states** differ in structure, not in kind. A label behaves as "place" to the extent that passage is between neighbours, the label is shared, and influence depends on nearness in it.
+
 ## Where one rule explained separate things
 
-- **The budget rule** was introduced for how patterns turn. Unchanged, it gave the electron's wavelength, the longer life of fast particles, the strengths at which moving clouds meet a wave, and why travel and turning weigh differently in gravity.
+- **The budget rule** was introduced for how patterns turn. With the further assumptions noted above it gave the electron's wavelength, the longer life of fast particles, the strengths at which moving clouds meet a wave, and why travel and turning weigh differently in gravity. Applied to composites it excludes revealing absolute motion.
 - **Adding before squaring** gave interference, the three-route result, the effect of a faint record, and the route light takes.
 - **Slowing equal to stretching** was first fitted to light bending. It later came out of three separate requirements: speed independence of the pull, the volume rule, and conservation. We count that as one equation seen three ways, not three confirmations.
 - **A cross term,** energy belonging to neither of two things alone, appears as binding between charges and as what relates two patterns without settling anything.
+- **"Excluding alternatives leaves the rest untouched"** holds for what a commitment leaves of a pattern and for what closing off leaves of an arrangement. The first, repeated, gives the second.
 - **Passing through, or being a pattern of the relationships:** this one distinction separates light from a gravitational wave, and a charge's field from a distant mass's tide.
 
 ## What we've ruled out
@@ -73,17 +98,21 @@ Retired ideas are kept, with the reason each failed. Among them:
 - A commitment settles everything about a pattern.
 - Commitment happens when a trace escapes beyond recall, or when a distinction keeps multiplying.
 - A sharp count of traces as the threshold: it gives negative odds with three alternatives.
-- A chance of commitment that depends on whether a record exists: a distant partner could signal through it.
+- **A chance of commitment that depends on whether, or how far, a record exists.** A distant partner linked to the record-holder could then signal. Qualifications: this assumes such a partner can exist in principle, no signalling, that the order of separated commitments is immaterial, and history-independence. It does not exclude the pattern from the chance altogether: a chance equal to the odds of a fixed alternative survives, and so does a chance supplied by the interaction itself.
+- A pattern's own turning rate setting how often it commits to a place: a place has no turning rate of its own.
 - Mass alone as the cause of gravity; energy alone as its measure.
 - Tension as negative binding energy: a spring stores the same energy stretched or compressed, with opposite stresses.
 - "Travel" in gravity meaning motion: a still electric field counts just as light does.
+- A limiting speed from passage between neighbours: it gives a front with a tail, not a limit.
+- "No influence without passage, by local conservation": an interaction can alter another pattern's turning with no energy moving.
 
 ## What remains unexplained
 
-- **When and why a commitment happens.** No rule survives testing. This is the central gap. What a commitment *leaves* is better understood: the part of the pattern consistent with the fact, relationships intact.
-- **Why space and time exist,** and whether time does come from becoming.
-- **Why gravity answers to volume** at all.
-- **Why the measured constants have their values,** including the one universal number in gravity.
+- **When and why a commitment happens.** No rule is adopted. This is the central gap. Better understood: what a commitment *leaves* (the part of the pattern consistent with the fact, relationships intact); that an interaction supplies the opportunity; that an unused opportunity changes the pattern; that the chance may depend on the pattern only as odds do.
+- **Why space and time exist,** whether time does come from becoming, and whether places arise from relationships.
+- **Tensions from taking the budget as exact with separate places:** a place then has no finite set of nearest neighbours; adding and conserved odds hold only on average in the examples tried; and light, which has no rest, is not covered.
+- **Why gravity answers to volume** at all, and how a pattern of the relationships travels.
+- **Why the measured constants have their values,** including the one universal number in gravity and the strength of electric force.
 - **Whether gravity answers to possibility before commitment.** Allen supposes it does. Physics has not settled it.
 - Several assumptions are borrowed from established physics and not yet derived from the premises.
 

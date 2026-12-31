@@ -731,6 +731,25 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Sits uneasily with the commitment question: how often commitments can occur is exactly what is unsettled (R27b, G19a). If there is a greatest frequency, closing off is approximate.
 - Status: Working. Recorded as an assumption.
 
+**R78. Places are separate.** *(Physical)*
+- Says: the web of relationships joins distinct places, of which there are finitely many in any bounded region of space and time.
+- From: Allen, exchange 52: "Keep the exact budget and separate places on trial. Question finite neighbours first." Stated here because it had been assumed in G16 without a number.
+- With the exact budget (R75): no regular array; a place has no finite set of nearest neighbours (RESULTS 281, 283).
+- Status: **On trial (Allen)**, exchange 52.
+
+**R79. Controllable influence cannot exceed the causal limit.** *(Physical; conditional result accepted provisionally)*
+- Says: nothing that can be used to alter another pattern's possibilities at will reaches beyond what could be reached at the limiting speed.
+- An **existing relationship** between distant things is not an influence and is not restricted by this (RESULTS 143, 179). Allen, exchange 52: "Keep the distinction between influence and an existing relationship."
+- From: RESULTS 277–280. Rests on R26, R80, and two links in suitable relative motion being possible.
+- Status: **Accepted provisionally (Allen)**, exchange 52.
+
+**R80. No experiment whatever distinguishes states of motion.** *(Physical; an addition)*
+- Says: every experiment, not only every rate of turning, gives the same result in every state of uniform motion, when nothing outside the experiment is involved.
+- Stronger than the exact budget (R75), which concerns rates of turning. Needed to exclude distant links that share one common "at once" (RESULTS 279).
+- Motion relative to other things, including the totality of patterns, remains detectable (RESULTS 273). That is not what this forbids.
+- From: Claude, exchange 51, identified as not on trial. **On trial (Allen)**, exchange 52, "as an addition."
+- Status: **On trial (Allen)**, exchange 52.
+
 ### F. Identified but not adopted
 
 **G9. Where nothing is present, nothing is singled out.**
@@ -798,6 +817,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Exchange 46 (RESULTS 243–246):** the three properties are not independent. Given local conservation (R48), property 3 follows from 1 and 2: things can act on one another only where possibility can pass between them, directly or by something that itself passes step by step. Exchange 45 separated passage from interaction artificially.
 - **Correction (RESULTS 242):** neighbour-only passage gives a front and a characteristic speed, not a strict limit. Odds far ahead of the front are extremely small and never zero.
 - **Exchange 47 (RESULTS 249–253):** the claim that property 3 follows from R48 is withdrawn. A turning-only interaction between distant patterns moves no energy and is not touched by R48. Property 3 follows only if every contribution to turning belongs to a place or an adjoining relationship (G17), which is new, or if a direct influence is counted as a link by definition (G18), in which case the property is true by the meaning of "near."
+- **Exchange 52 (RESULTS 283–288):** property 1 as "finitely many neighbours" is given up first, at Allen's direction. Infinitely many relationships can be available with a finite total, if a pattern's own motion sets the weight each carries. For light this fails; light needs something else.
 
 **G17. Every contribution to turning belongs to a place or to an adjoining relationship.**
 - From: Allen's question, exchange 47: "have we already established that every contribution to turning must belong to a place or an adjoining relationship? Or would that be a new assumption?" It would be new.
