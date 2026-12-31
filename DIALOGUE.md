@@ -364,3 +364,34 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **A definite rule, held fixed and tested (R30).** Turning along a route = (mass × c² ÷ ħ) × √(time² − distance² ÷ c²). Chosen from slow-running moving clocks and from mass turning at rest. Test not used to choose it: matter's wavelength. Predicted 1.67 ångström for an electron given 54 volts; Davisson and Germer measured 1.65. Honest weight: de Broglie's own argument, borrowed from relativity, with three measured numbers. The first measured inputs in the investigation.
 
 **Asked of Allen:** what he means by possibility being conserved; whether becoming itself shares the budget; whether to take R30 on trial.
+
+---
+
+## 15. Conservation of possibility defined; lifetime against speed
+
+**Allen:**
+
+> By conservation I mean that becoming actual doesn't consume underlying possibility. Possibility returns. History accumulates. Whether there is a measurable quantity of possibility is open.
+>
+> Yes, take the turning rule on trial. Keep becoming in the shared-budget investigation. Perhaps turning determines how frequently something can commit, without every turn being a commitment.
+>
+> I'd like to investigate whether the same rule that governs turning can govern the timing of actual events. Try an unstable particle travelling at different speeds. Can we account for its changing lifetime without independently specifying that its decay follows proper time?
+
+**Recorded**
+
+- Conservation of possibility, in Allen's words, as above. Recorded under R14 as C2. Not yet a rule.
+- The turning rule R30 is on trial.
+- "Perhaps turning determines how frequently something can commit, without every turn being a commitment." Kept as a *perhaps* (G5).
+
+**Claude**
+
+- **Yes: the changing lifetime follows from the turning rule, with nothing said about decay and speed.**
+- **Step 1 (result 46).** Any steady mixing of a pattern is the same as its components each turning at its own rate (borrowed mathematics, R31). If they all turn at one rate nothing observable changes. So all change without becoming is unequal turning.
+- **Step 2 (result 47).** A stable thing has one turning rate. An unstable thing has a spread. Its components drift out of step and the odds of finding it as it was fall away. The lifetime at rest is 1 ÷ spread. That lifetime is a measured input.
+- **Step 3 (result 48).** Apply R30 to each component along the same route. Every component is slowed by the same factor, so the drift is slowed by that factor, and the lifetime grows by 1 ÷ √(1 − v²/c²). Calculated at five speeds; identical each time.
+- **Test, not used to choose the rule.** Muons circling at 0.9994 of light speed: predicted 64.44 microseconds, measured 64.419 ± 0.058 (Bailey et al. 1977).
+- **Limits (result 49).** Not circular provided the clocks used to choose R30 were ones that count turning, not decays. Components were given the same route, which was a choice; the alternative differs by an unmeasurably small amount. The ring needed "turning adds up along a bending route." The lifetime at rest and the moment of any one decay are not explained. Standard physics by our route.
+- **On Allen's perhaps (result 50).** Supported in a specific form: unequal turning sets the odds of when a change can become actual. Not every turn is a commitment; equal turning never leads to one. So the timing of actual events inherits the budget wherever a pattern changes by itself. Extreme case: no mass, no turning along its own route, so nothing about it can become actual in flight. Neutrinos changing type in flight is taken to show they have mass, as this requires.
+- **A possible link (Q33).** "Possibility returns" may be the reason the odds total one again after each commitment, which Claude had called bookkeeping. A maybe.
+
+**Asked of Allen:** whether to take the three additions (R31–R33) on trial; whether to work backward next from light bending near a mass.

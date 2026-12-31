@@ -353,6 +353,42 @@ Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are 
 - Credit and its limits: the wavelength was not put in. But this is de Broglie's own argument of 1924, the rule is borrowed whole from relativity, and it uses three measured numbers. A familiar result by a known route. One rule, three jobs (clocks, mass, matter waves).
 - Limits: says nothing about becoming. Takes space and time for granted.
 
+**46. All change without becoming is unequal turning.** *(Deduction, using borrowed mathematics)*
+- Says: by R31, any steady mixing of a pattern is the same as its components each turning at its own rate. If all components turn at one rate, the whole pattern turns together and nothing observable changes (result 42). So whenever a pattern changes with nothing becoming actual, the cause is that its components turn at different rates.
+- Rests on: R31; results 7–9, 42.
+- Consequence: a thing that can change by itself must have more than one turning rate. A thing with a single rate cannot change at all.
+
+**47. An unstable thing is a pattern with a spread of turning rates.** *(Deduction + Calculation)*
+- Says: a stable thing has one turning rate, and its survival stays at 100% however long one waits (checked). An unstable thing's pattern has a spread. Its components drift out of step, and the odds of finding it as it was fall away. With the natural bell-like spread the fall is the familiar steady decay, with lifetime = 1 ÷ spread (checked: 50.2 against 50.0).
+- Rests on: result 46, the square rule (result 9).
+- Not derived: *why* a given thing has a spread, or how wide. The lifetime at rest is a measured input.
+
+**48. Lifetime against speed, from the turning rule alone.** *(Calculation + Experiment)*
+- The question (Allen, exchange 15): "Can we account for its changing lifetime without independently specifying that its decay follows proper time?"
+- **Yes.** Nothing was specified about decay and speed. What was used:
+  - decay is components drifting out of step (result 47);
+  - each component turns according to R30, with its own constant (R33), along the same route (R32).
+  Then every component's turning is slowed by the same factor √(1 − v²/c²), so they drift out of step more slowly by that factor, and the lifetime is longer by 1 ÷ √(1 − v²/c²).
+- Calculation: lifetime relative to rest at 0.3, 0.6, 0.9, 0.99 and 0.9994 of light speed comes out 1.048, 1.250, 2.294, 7.089, 28.87. Identical to 1 ÷ √(1 − v²/c²) in each case.
+- Experiment, not used to choose R30: muons circling in a storage ring at 0.9994 of light speed. Predicted 2.197 × 29.33 = 64.44 microseconds. Measured 64.419 ± 0.058 for positive muons. The dilation factor agrees to about two parts in a thousand (Bailey et al. 1977).
+- Credit: R30 was fixed from clocks and mass and had already passed the matter-wavelength test. This is a second case it was not chosen from, and it concerns the timing of an actual event.
+- Rests on: R30, R31, R32, R33; result 47. Measured input: the muon's lifetime at rest.
+
+**49. Limits of result 48.** *(Deduction + Calculation)*
+- **Is it circular?** R30 was chosen from "moving clocks run slow." If decaying particles were counted among those clocks, the test would be circular. The clock evidence meant is clocks that count turning directly, such as atomic clocks. Decay is a different kind of thing: an actual event. Stated so the dependence is visible.
+- **Same route or same push?** If the components are given the same momentum instead of the same route, the lifetime differs slightly from the exact factor. With the spread exaggerated to 2% of the mass the difference is about 0.3%. For the muon the spread is 3 × 10⁻¹⁸ of the mass, so the difference is far beyond measurement. The choice does not matter in practice. It was a choice.
+- **The ring.** The muons circled. Applying R30 needed "turning adds up along the route" (R32). The measured lifetime in the ring matches, which supports that addition.
+- **Not explained:** the lifetime at rest; why muons are unstable; the moment of any single decay, which is a matter of chance.
+- **Status:** this is how established physics accounts for it too. A familiar result by our route.
+
+**50. The timing of what can become actual follows the budget.** *(Deduction)*
+- Says: becoming is not turning (G4). But the *odds of when* a change can become actual are set by components drifting out of step (results 46, 47), and that drift obeys the budget rule. So the timing of actual events inherits the budget, not only in clocks but wherever a pattern changes by itself.
+- On Allen's "perhaps" (G5): supported in this form. Unequal turning sets how soon a commitment to "it has changed" becomes likely. Not every turn is a commitment. Turning that is equal across a pattern never leads to one.
+- The extreme case: something with no mass does not turn along its own route. Nothing about it can change in flight, so nothing about it can become actual in flight. In Allen's terms: all travel, no becoming.
+- A known consequence of the same kind: neutrinos change type in flight, and that is taken as showing they have mass (Nobel Prize 2015). Under results 46 and R30 it has to be so.
+- What remains outside the budget: the commitment itself. The rule gives the odds of when. That one alternative then becomes actual, and exactly when, is not given.
+- Rests on: R30–R33; results 46–48.
+
 ---
 
 ## Conjectures

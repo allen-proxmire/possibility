@@ -1,0 +1,11 @@
+at rest: survival falls to 1/e at t = 50.159  (1/spread = 50.000)
+uniform turning only (zero spread): survival after any time = 1.000
+ speed   lifetime/rest (same route)   1/sqrt(1-v^2)   lifetime/rest (same momentum)
+  0.0000         1.0000                  1.0000             1.0000
+  0.3000         1.0483                  1.0483             1.0504
+  0.6000         1.2500                  1.2500             1.2524
+  0.9000         2.2942                  2.2942             2.3012
+  0.9900         7.0888                  7.0888             7.1087
+  0.9994        28.8718                 28.8718            28.9441
+muon: spread/mass = 2.8e-18 ; stored at gamma 29.33: 2.197 us x 29.33 = 64.44 us
+mass zero: turning along own route = 0 for every component -> survival stays 1.000

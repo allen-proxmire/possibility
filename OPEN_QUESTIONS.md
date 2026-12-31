@@ -8,14 +8,15 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R30.** Take the budget rule for turning on trial?
-- **Q30.** What do you mean by possibility being conserved? Three candidate meanings are listed; none is adopted.
-- **Q31.** Does becoming itself share the budget, or only turning?
+- **R31, R32, R33.** Three additions made to apply the turning rule to an unstable particle. Take them on trial?
+- **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
+- **Next lead.** Claude suggests working backward from light bending near a mass (Q32).
 
 Decided in exchange 8: R15, R19, R17 and R20 are on trial. R20 is in Allen's wording.
 Decided in exchange 9: R22 is on trial in its "capable" form. "Necessarily follows" means "whatever must be true given the fact that occurred." Retroactive actuality stays open.
 Decided in exchange 10: locality (R24) is on trial. Irreversible, independent of the future, and entirely local are kept as three separate propositions. Capability does not exclude previous interactions contributing.
 Decided in exchange 11: the plain count (R25) is kept as a competing candidate. Independence from the future (R26) is a working requirement. Entirely local determination (R24) stays on trial separately. This settles Q18 for now.
+Decided in exchange 15: the turning rule (R30) is on trial. Becoming stays in the shared-budget investigation. Conservation of possibility has Allen's meaning: becoming actual does not consume possibility; possibility returns; history accumulates.
 Decided in exchange 12: the number is left open (Q22, option 3). Independence from the future is not to be read as selecting a threshold or a chance on a present amount; other kinds of rule stay open.
 
 ---
@@ -108,6 +109,19 @@ Allen's picture: "travel and becoming as sharing a budget." Known physics gives 
 - Is there any sense in which the *number of commitments* along a route is limited by its travel, apart from clocks?
 - Light does not turn along its own route. Can anything become actual *for* light in flight? If not, that would be the budget's extreme case stated in Allen's terms.
 - What paces commitment where there is no clock?
+
+*Q30 update (exchange 15):* Allen: "By conservation I mean that becoming actual doesn't consume underlying possibility. Possibility returns. History accumulates. Whether there is a measurable quantity of possibility is open." This is none of Claude's three candidates exactly. It is closest to the third. It answers the sharper question: possibility is **not** used up when something becomes actual.
+
+*Q31 update (exchange 15):* the odds of when something can become actual do share the budget, through unequal turning (result 50). Allen's "perhaps" (G5) is supported in that form. The commitment itself remains outside the rule.
+
+**Q33. Is "possibility returns" the reason the odds total one again?**
+After a commitment, the odds of what comes next again total one. Claude called that "trivial, because the odds are counted afresh" (result 41). Allen's picture offers a reason: becoming actual does not consume possibility, so the full measure is there again afterwards. Is that the same thing? If so, conservation of total probability *across* a commitment would be a consequence of Allen's conservation of possibility, and no longer a matter of bookkeeping. A *maybe*. Not examined.
+
+**Q34. What fixes the moment of a single actual event?**
+Result 50: the turning rule gives the odds of when. The moment of one muon's decay is not given. Is it pure chance, or does something further settle it? Connected to Q1 and to R27.
+
+**Q35. Why does a thing have a spread of turning rates?**
+Result 47 takes a spread as given for an unstable thing. Why some patterns have one rate and others a spread, and how wide, is not touched. Related to Q29.
 
 **Q32. Where does the budget rule come from?**
 R30 is borrowed whole, with space, time and three measured numbers. START_HERE asks: "Could there be a common reason why light travels as it does, matter has mass and clocks run as they do?" R30 is one rule doing those three jobs, but it is not yet a *reason* from within the picture. Also untried: working backward from light bending near a mass, as START_HERE suggests.

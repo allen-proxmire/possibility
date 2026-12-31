@@ -8,7 +8,7 @@ Start with [START_HERE.md](START_HERE.md). Results that rest on these rules are 
 - **Premise** — one of Allen's starting premises.
 - **Physical** — an assumption about how things behave.
 - **Math** — borrowed mathematics.
-- **Measured** — a measured number supplied by hand. *(R30 uses the speed of light, Planck's constant and each kind's mass. R27 would need a rate, left open.)*
+- **Measured** — a measured number supplied by hand. *(R30 uses the speed of light, Planck's constant and each kind's mass. RESULTS 48 uses the muon's lifetime at rest. R27 would need a rate, left open.)*
 - **Fit** — chosen because it reproduces an observation. Earns no credit for that observation.
 
 **Status words**
@@ -149,7 +149,9 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Replaceable: possibly, once "conserved possibility" has a meaning.
 - **Allen's distinction (exchange 14):** "distinguish conservation of total probability from conservation of possibility and persistence of a particular pattern. We haven't established that they're the same thing." Kept apart:
   - **C1. Conservation of total probability.** This rule, R14, and only this.
-  - **C2. Conservation of possibility.** Allen's hunch, in his words: "I picture possibility as conserved." **Not defined and not adopted.** R14 was motivated by it. It has not been shown to be it.
+  - **C2. Conservation of possibility.** Allen's hunch, in his words: "I picture possibility as conserved." R14 was motivated by it. It has not been shown to be it.
+    - **Allen's meaning (exchange 15):** "By conservation I mean that becoming actual doesn't consume underlying possibility. Possibility returns. History accumulates. Whether there is a measurable quantity of possibility is open."
+    - So C2 is a statement about commitment: facts add up and possibility is not depleted by them. It is not a statement about a total staying fixed during mixing. **Recorded as Allen's premise-level picture. Not yet turned into a rule.**
   - **C3. Persistence of a particular pattern.** That the pattern at detection is the one prepared. Rests on other rules (RESULTS 41).
 - Correction: in exchange 13 Claude wrote that "your conservation hunch does a second job." The second job belongs to C1. Whether C1 is C2 is open (OPEN_QUESTIONS Q30).
 - Status: Working (Claude). Allen's remark stays a *maybe*.
@@ -305,10 +307,38 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Also explains, with nothing adjusted: the wavelength of matter. For an electron given 54 volts it gives 1.67 ångström against 1.65 measured (RESULTS 45). That case was not used to choose the rule.
 - Measured inputs: the speed of light c, Planck's constant ħ, and each kind's mass. **These are the first measured numbers used in the investigation.**
 - Replaceable: it must be, if space and time are to be accounted for. It takes both for granted (R4).
+- Status: **On trial (Allen)**, exchange 15: "Yes, take the turning rule on trial."
+- **It is a rule about turning, not about becoming.** Allen does not equate the two (G4). But it turns out to govern the *odds of when* something can become actual (RESULTS 48, 50).
+- A second test passed in exchange 15, not used to choose it: how an unstable particle's lifetime changes with speed (RESULTS 48).
+
+**R31. Steady mixing is the same as components each turning at its own rate.** *(Math, borrowed)*
+- Says: any gradual linear mixing that conserves totals and goes on in the same way from moment to moment can be rewritten exactly as a set of components, each of which only turns, at its own steady rate. Mixing between alternatives and unequal turning of components are two descriptions of one thing.
+- From: borrowed mathematics (the spectral theorem). Exchange 15. *From memory.*
+- Why: to connect "the pattern changes" with the turning rule.
+- Also explains: all change without becoming is unequal turning (RESULTS 46). A thing whose pattern has a single turning rate cannot change at all.
+- Needs: the mixing to be steady. Not shown for mixing that itself varies.
 - Status: Working (Claude). Allen has not ruled.
-- **It is a rule about turning, not about becoming.** Allen does not equate the two (G4). Whether becoming shares the budget is a separate question (OPEN_QUESTIONS Q31).
+
+**R32. Components share the route, and turning adds up along it.** *(Physical)*
+- Says: when a thing's pattern has components with different turning constants, R30 applies to each with its own constant along the *same* route between the same two facts. Along a route that bends, the turning is the sum over short straight pieces.
+- From: Claude, exchange 15.
+- Why: needed to apply R30 to an unstable particle, and to muons kept circling in a ring.
+- Also explains: nothing extra.
+- Alternative not taken: give every component the same push instead of the same route. That changes the answer only by an amount far too small to measure (RESULTS 49).
+- Status: Working (Claude). Allen has not ruled.
+
+**R33. The mass constant of a component is its rate of turning at rest.** *(Physical, borrowed)*
+- Says: what R30 calls a kind's mass constant is nothing but how fast its pattern turns when it goes nowhere. A component that turns faster at rest has more mass.
+- From: borrowed (it is the content of E = mc² read through de Broglie). Exchange 15.
+- Why: so that R30 applies to every component of a pattern, not only to named particles.
+- Status: Working (Claude). Allen has not ruled.
 
 ### F. Identified but not adopted
+
+**G5. Perhaps turning sets how often something can commit.**
+- From: Allen, exchange 15: "Perhaps turning determines how frequently something can commit, without every turn being a commitment." A *perhaps*.
+- Where it stands: supported in a specific form (RESULTS 50). It is *unequal* turning among a pattern's components, not turning as such, that sets the odds of when a change can become actual. A pattern that only turns as a whole offers nothing to commit to. Not every turn is a commitment; most turning leads to none.
+- Status: **Allen's maybe, kept as a maybe.**
 
 **G4. Turning is not equated with becoming.**
 - From: Allen, exchange 14: "I don't yet equate turning with becoming. Becoming is possibility becoming actual."

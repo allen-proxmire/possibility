@@ -52,6 +52,13 @@
 - D. N. Page, W. K. Wootters, "Evolution without evolution," *Phys. Rev. D* 27, 2885 (1983). *(Citation from memory; the proposal's content is confirmed through Moreva et al.)*
 - L. de Broglie, 1924 thesis: matter waves from requiring a moving thing's internal periodicity to stay in step with a wave. The argument reproduced in RESULTS 45. *(From memory.)*
 
+**Lifetime and speed**
+- J. Bailey et al., "Measurements of relativistic time dilatation for positive and negative muons in a circular orbit," *Nature* 268, 301 (1977). — Muons at γ = 29.33 in the CERN storage ring: τ⁺ = 64.419(58) μs, τ⁻ = 64.368(29) μs; the dilation factor agrees with experiment with a fractional error of 2 × 10⁻³ at 95% confidence. Used in RESULTS 48.
+- F. J. M. Farley, "Muons, gravity and time," arXiv:1508.02339. — Notes that the lifetime of muons turning in the ring equals that of muons travelling in a straight line.
+- Nobel Prize in Physics 2015 (Kajita, McDonald): "for the discovery of neutrino oscillations, which shows that neutrinos have mass." Used in RESULTS 50.
+- The spectral theorem (every steady total-conserving linear mixing decomposes into components that only turn). Used as R31. *From memory.*
+- That the survival of an unstable state is the overlap of components spread in mass, and the small departures from exact dilation for states of definite momentum (Khalfin; Shirokov; Stefanovich; Urbanowski). *From memory; not checked.*
+
 **Size of things that still interfere**
 - Y. Y. Fein et al., "Quantum superposition of molecules beyond 25 kDa," *Nature Physics* 15, 1242 (2019). — Molecules beyond 25,000 Da, up to 2,000 atoms.
 

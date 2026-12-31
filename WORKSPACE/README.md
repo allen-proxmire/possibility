@@ -15,6 +15,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/09-three-alternatives.md](notes/09-three-alternatives.md) | The count rule with three or more alternatives, tested without a threshold value; why the sharp pairwise form fails; what survives. Results 32–35. |
 | [notes/10-persistence.md](notes/10-persistence.md) | An isolated electron between preparation and detection: is anything settled, what persists, existence without location. Results 36–40. |
 | [notes/11-time-and-the-shared-budget.md](notes/11-time-and-the-shared-budget.md) | Change without becoming; three conservations kept apart; what "change" means with no time of its own; the budget rule and its test. Results 41–45. |
+| [notes/12-lifetime-and-speed.md](notes/12-lifetime-and-speed.md) | An unstable particle at different speeds: its longer life from the turning rule alone; what that says about turning and becoming. Results 46–50. |
+| [checks/lifetime_and_speed.py](checks/lifetime_and_speed.py) | Results 47–49. Needs numpy. Output in lifetime_and_speed_output.txt. |
 | [checks/time_and_budget.py](checks/time_and_budget.py) | Results 41–45. Needs numpy. Output in time_and_budget_output.txt. |
 | [checks/three_alternatives.py](checks/three_alternatives.py) | Results 33–35. Needs numpy. Output in three_alternatives_output.txt. |
 | [checks/self_multiplying.py](checks/self_multiplying.py) | Result 30: the star and chain calculations. Needs numpy. Output in self_multiplying_output.txt. |
