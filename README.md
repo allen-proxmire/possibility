@@ -118,6 +118,10 @@ Retired ideas are kept, with the reason each failed. Among them:
 
 The full list is in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md). The conversation that produced all of this, in order, is in [DIALOGUE.md](DIALOGUE.md).
 
+## A review
+
+A plain review of the whole programme, including the strongest reasons to doubt it, is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes/60-review-of-the-programme.md).
+
 ## Where to look
 
 | File | What it holds |

@@ -2115,3 +2115,47 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Table of what comes from where (result 358).**
 
 **Asked of Allen:** whether to put "the present includes what is in passage" on trial; whether to check that R80 fixes the weighting.
+
+---
+
+## 63. Review of the programme
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> I'd like a review of the research program so far. No new investigations yet.
+>
+> My objective is a coherent understanding of reality underneath established physics that connects otherwise disconnected physical puzzles.
+>
+> Assume possibility and commitment as my starting premises. I'm interested in consilience and explanatory economy. I'm comfortable introducing additional assumptions and subsequently investigating whether they share an underlying explanation.
+>
+> Please review the complete investigation and answer:
+>
+> Which independently introduced assumptions have subsequently explained something else without adjustment?
+>
+> Which assumptions appear to be different expressions of the same underlying principle?
+>
+> Which results genuinely constrain what CO can become?
+>
+> Which results primarily recover information already contained in borrowed assumptions?
+>
+> Where has my original philosophical picture contributed something substantive to the direction or outcome of an investigation?
+>
+> Which connections between different domains are most promising?
+>
+> What are the strongest reasons to doubt the program?
+>
+> What would you prioritize if the next stage were consolidation rather than expansion?
+>
+> Finally, give me your independent assessment of whether this is developing into a coherent underlying explanation of physics.
+>
+> Don't require that the philosophy be uniquely necessary, that fundamental constants be derived, or that familiar physics be overturned. Do require intellectual honesty about circularity, flexibility and explanatory content.
+>
+> Separately, identify anything that deserves a standalone research paper, regardless of whether the whole program succeeds.
+
+**Claude**
+
+The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes/60-review-of-the-programme.md). No new investigation was made. Assessment in brief: a coherent framework for asking, with durable constraints; not yet an explanation. Strongest doubt: no commitment rule. While reviewing, wrong rule numbers in recent citations were found and corrected (result 359).
+
+**Asked of Allen:** whether to begin consolidation, and with which item.

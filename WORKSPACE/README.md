@@ -70,6 +70,7 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [checks/borrowed_rule_and_interference.py](checks/borrowed_rule_and_interference.py) | Results 344, 346, 348–350. Re-runs part of refinement_and_all_successions.py. Needs numpy. Output in borrowed_rule_and_interference_output.txt. |
 | [notes/59-value-and-rate.md](notes/59-value-and-rate.md) | A sharp emission gives a turning pair once the rate of change is kept; identical present values with different futures; what history-independence and conservation then require. Results 352–358. |
 | [checks/value_and_rate.py](checks/value_and_rate.py) | Results 352, 353, 355, 357. Needs numpy. Output in value_and_rate_output.txt. |
+| [notes/60-review-of-the-programme.md](notes/60-review-of-the-programme.md) | Review of the whole programme at Allen's request (exchange 63): what explained more than its job, what constrains CO, what was borrowed, reasons to doubt, priorities, possible papers. |
 | [checks/thread_web_motion.py](checks/thread_web_motion.py) | Results 303, 304. Needs numpy. Output in thread_web_motion_output.txt. |
 | [checks/arrival_channels.py](checks/arrival_channels.py) | Results 296–300. Needs numpy. Output in arrival_channels_output.txt. |
 | [checks/all_destinations.py](checks/all_destinations.py) | Results 290, 291, 293, 294. Needs numpy. Output in all_destinations_output.txt. |

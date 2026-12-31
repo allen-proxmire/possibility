@@ -774,7 +774,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **(a) A route is given by places it passes.** Two routes between the same emission and reunion differ in at least one place that one passes and the other does not. Between the places given, nothing more is said.
 - **(b) Duration adds along a succession, and between two places it is the greatest available.** Stated without a formula: the duration between two places is that function of the number of places between them which adds up along the longest succession joining them.
 - **(c) The places are scattered evenly**, the same number per region for every observer. Scattered into a flat space and time, taken for granted.
-- (b) contains a choice: greatest, not least or typical. Least is always a single step. Greatest is what the direct route has. It plays the part that stationary travel time plays for light (R36). Whether it follows from adding contributions over all successions is not examined.
+- (b) contains a choice: greatest, not least or typical. Least is always a single step. Greatest is what the direct route has. It plays the part that stationary travel time plays for light (R34, RESULTS 52). Whether it follows from adding contributions over all successions is not examined.
 - From: Claude, exchange 59. Not from the budget formula; the budget was used only to check.
 - **Exchange 60 (Allen):** "Take duration adding along a specified route on trial. Keep greatest as a candidate. Keep even scattering as a test arrangement." So: the adding half of (b) is now R84; "greatest" is candidate G23; (c) is a test arrangement, not a rule. (a) stays as identified.
 - **Correction, exchange 60:** "Least is always a single step" was wrong. The least number of direct steps between two places not directly related is small (4 to 6 in the cases computed) but not one. It does not grow with duration (RESULTS 338).
@@ -793,7 +793,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - The rule (Johnston, from memory; one space dimension): from an emission to a place, add over every succession of places a factor ½ per step and −m²/density per place passed.
 - What it supplies: RESULTS 346–347. What it lacks: RESULTS 348–350.
 - To reproduce the earliest interference results it needs, from rules we already hold or have on trial:
-  - **(a)** the square rule for odds (R4). The borrowed rule gives a sum, no odds.
+  - **(a)** the square rule for odds (R13, R16). The borrowed rule gives a sum, no odds.
   - **(b)** a source that persists and turns steadily, supplying two contributions a quarter turn apart (R58 with single-rate parts turning in planes, exchange 34). Without it a lone delayed route changes its own odds.
   - **(c)** something that stops possibility: a responder. Leaving places out of the web stops nothing.
 - And by hand: the rest rate m; the even scatter.
@@ -803,7 +803,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 **R86. What was needed to make a turning arrow from value and rate of change.** *(Identified additions; RESULTS 355–357)*
 - **(a)** A present: a moment across all places at which values and their rates of change are given. A space and a time taken for granted.
 - **(b)** Splitting a pattern into spatial frequencies, each of which then evolves by itself. Needs places alike everywhere (the even scatter, in the smooth limit).
-- **(c)** That the conserved total is a sum of squares and products of the present quantities (from R2 and R4: adding, and odds as squares).
+- **(c)** That the conserved total is a sum of squares and products of the present quantities (from R19 and the square rule: adding, and odds as squares).
 - **(d)** To fix how the frequencies are weighted against one another: something beyond conservation. R80 would do it (a total the same for every observer). Believed, from memory; not checked.
 - From: Claude, exchange 62.
 - Status: Working. Identified for one investigation. Not on trial.

@@ -11,6 +11,7 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Result 354.** Put "the present pattern includes what is in passage (how it is changing)" on trial, as what R65 requires under the borrowed rule?
 - **Result 357.** Check whether R80 fixes the weighting between frequencies?
 - **Held at your direction:** deriving the weights; what stops possibility (Q137).
+- **Review (note 60).** Begin consolidation? Which first: reducing the rules, the commitment specification, or the audit of exchanges 1–25?
 - **Result 331.** Conservation over one outcome per succession: held briefly at your direction.
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.

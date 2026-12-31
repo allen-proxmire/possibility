@@ -3097,7 +3097,7 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 - What is left of result 318: the pull is between **normalised odds** and **an empty web with no direction of its own**, and it is eased if the pattern supplies the direction. It is not between finite and infinite.
 
 **322. Intermediate places are not mutually exclusive outcomes.** *(Deduction from rules held since exchanges 1–9)*
-- Contributions by different routes are added before squaring (R2, R5). An intermediate place is something a route goes by way of. It is an outcome only if something there settles it (R9: commitment settles what became actual; R27b: an interaction supplies the opportunity).
+- Contributions by different routes are added before squaring (R19, with the square rule of exchanges 2–4). An intermediate place is something a route goes by way of. It is an outcome only if something there settles it (R20: commitment settles what became actual; R27b: an interaction supplies the opportunity).
 - **Exclusive** means: if one is found, the others are not. A place and a later place reachable from it are not exclusive. The pattern can be at one and then the other.
 - So odds must total one only over a set that is (a) mutually exclusive: none reachable from another; and (b) complete: every way of going on passes through exactly one.
 - *Check.* A chain of 41 places with nothing committing. Total of odds over all places at one time: 1.000000. Over every (place, time) pair at 4, 16, 64 times: 4, 16, 64. At the single middle place over 64 times: 14.4. Totals over places along the way mean nothing.
@@ -3131,7 +3131,7 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 | fits Allen's "patterned possibility already has relationships before commitment" | yes | not obviously: the relationships would have no amounts until facts occur |
 
 **326. What we already hold that bears on the choice.** *(Deduction from existing rules and results; one observation)*
-- **The budget acts on uncommitted patterns.** In interference, each route's turning depends on the budget's quantity along that route (R30, the matter wavelength), and nothing commits along either route, or there would be no interference (R9, the faint record). So the amount entering the budget is not a count of that pattern's own commitments. This follows from rules on trial.
+- **The budget acts on uncommitted patterns.** In interference, each route's turning depends on the budget's quantity along that route (R30, the matter wavelength), and nothing commits along either route, or there would be no interference (R17, the faint record). So the amount entering the budget is not a count of that pattern's own commitments. This follows from rules on trial.
 - That leaves, for the second reading, a count of **other** things' commitments in the region. Then a pattern's turning between two events would depend on how much else has become actual nearby. *Observation, from memory:* clocks and interference are not found to depend on how eventful their surroundings are, apart from gravity. For the second reading to survive, facts would have to occur at one fixed density everywhere, empty space included. That is a new and large assumption about what commits where nothing is.
 - **Circularity in the second reading:** commitment opportunities reckoned in turning (G19a, a candidate) with turning reckoned in commitments.
 - **A cost of the first reading:** it does not obtain time from becoming. It obtains the amounts from possibility and leaves becoming to explain direction and the present. Allen's supposition would be narrowed, not confirmed.
@@ -3144,11 +3144,11 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 - It is close to a restatement. Recorded as a maybe, not as a result.
 
 **328. Assumptions, and attempts to break.** *(Accounting + Deduction)*
-- Used: R2, R5, R9, R27b, R30, R61, R62, R82. The checks take a space and time for granted.
+- Used: R19, R17, R20, R27b, R30, R61, R62, R82. The checks take a space and time for granted.
 - **Is "exclusive" circular, defined by reachability which is defined by passage?** It rests on R82 only. No odds are used.
 - **Could a pattern be at two mutually unreachable places?** A commitment at one excludes finding it at the other (odds of joint finding are nil for one pattern). Holds for a single pattern; for many, the alternatives are joint.
 - **Does result 323 depend on the particular exclusive set chosen?** One kind was tried. Others (thicker sets) would catch more routes; a set thick enough to catch all is no longer exclusive. Known difficulty in the causal-set literature (from memory).
-- **Does result 326 assume interference survives with facts nearby?** Yes: that facts elsewhere which do not distinguish the routes leave it intact (R9, R24).
+- **Does result 326 assume interference survives with facts nearby?** Yes: that facts elsewhere which do not distinguish the routes leave it intact (R17, R22).
 
 ---
 
@@ -3337,7 +3337,7 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 | 0.250219 | −0.128841 | 0.121378 | 0.121378 |
 
 - Exact. And the classes can have opposite signs, so they can cancel.
-- Supplied, then: contributions by different ways add (R2), opposites exist (R1), and with the square rule added, no part of the odds involves three ways at once (R6), since the odds are the square of a plain sum.
+- Supplied, then: contributions by different ways add (R19), opposites exist (R7), and with the square rule added, no part of the odds involves three ways at once (the three-route rule), since the odds are the square of a plain sum.
 - Also supplied (result 341): dependence on the two ends only through the budget's duration, and turning at the rest rate, given the even scatter.
 
 **347. What a contribution is, under the borrowed rule.** *(Deduction)*
@@ -3345,7 +3345,7 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 - This is the situation of exchange 30: arrows of one dimension. The earliest results needed two (one angle).
 
 **348. A lone route, delayed.** *(Calculation; the first failure)*
-- Earliest result: a delay turns a contribution and, alone, leaves its odds unchanged (R7, the delay device). Under the borrowed rule, lengthen one route's duration and square its contribution:
+- Earliest result: a delay turns a contribution and, alone, leaves its odds unchanged (R8, the delay device). Under the borrowed rule, lengthen one route's duration and square its contribution:
 
 | delay (quarter turns) | contribution | its square | square + square a quarter turn later |
 |---|---|---|---|
@@ -3365,7 +3365,7 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 - So the relationship between two contributions comes out right when they are in step or opposite, and wrong in between.
 
 **350. What must be added, and whether we already hold it.** *(Deduction + Calculation)*
-1. **Squaring** (R4). Held.
+1. **Squaring** (the square rule, R13 and R16). Held.
 2. **The second component.** *Check (the same sum in its smooth form, no web):* a source at rest turning steadily, receiver at a distance. Take the source's two parts a quarter turn apart.
 
 | receiver's time (quarter turns of the source) | first part | second part | sum of squares |
@@ -3474,7 +3474,7 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 | the present must determine what follows | R65 | | |
 | values alone do not | | result 353 | |
 | value and rate together do | | result 352 | a present; "rate" (time) |
-| they form one arrow per frequency | adding and squares (R2, R4); conservation (on trial) | free evolution of each frequency | splitting into frequencies |
+| they form one arrow per frequency | adding and squares (R19, the square rule); conservation (on trial) | free evolution of each frequency | splitting into frequencies |
 | one sense of turning | | from rate of change | a direction of time |
 | weighting between frequencies | perhaps R80 | | not fixed by conservation |
 | the rest rate | | | by hand |
@@ -3484,3 +3484,6 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 - **Is "conserved quadratic" assumed?** Yes (R86 c). A conserved total not built from squares and products is not excluded by anything here.
 - **Does a sharp emission remain available?** Yes (Allen). It supplies the pair.
 - The weights are not derived, and the stopping of possibility is not taken up, as directed.
+
+**359. Correction of rule citations in results 322–358.** *(Correction, exchange 63)*
+- In several recent results and in R83, R85, R86 I cited early rules by wrong numbers (R2, R4, R5, R6, R9, R36 where R19, the square rule, R20, R17, R8, R34 were meant). Found while reviewing the programme. The citations are corrected in place. No conclusion depended on the numbers.
