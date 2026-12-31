@@ -47,6 +47,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/41-where-and-when.md](notes/41-where-and-when.md) | Settling where needs a relationship, not a when; a second responder; relative location against location in preexisting space. Results 228–234. |
 | [notes/42-places-and-internal-states.md](notes/42-places-and-internal-states.md) | Whether the relationships of passage distinguish a place from an internal state; what a second thing adds; the distinction broken as one of kind. Results 235–241. |
 | [notes/43-passage-and-interaction.md](notes/43-passage-and-interaction.md) | The limiting-speed correction; influence needs passage; the chessboard excluded; one nearness required, one geometry assumed. Results 242–248. |
+| [notes/44-turning-only-interaction.md](notes/44-turning-only-interaction.md) | A turning-only interaction between distant patterns; no existing rule prohibits it; two candidates; what is left of one geometry. Results 249–254. |
+| [checks/turning_only_interaction.py](checks/turning_only_interaction.py) | Result 249. Needs numpy. Output in turning_only_interaction_output.txt. |
 | [checks/chessboard.py](checks/chessboard.py) | Results 242, 245. Needs numpy. Output in chessboard_output.txt. |
 | [checks/places_from_relationships.py](checks/places_from_relationships.py) | Results 236–238. Needs numpy. Output in places_from_relationships_output.txt. |
 | [checks/where_and_when.py](checks/where_and_when.py) | Results 228–231. Needs numpy. Output in where_and_when_output.txt. |

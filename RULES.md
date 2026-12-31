@@ -503,6 +503,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - From: Allen, exchange 24, as a requirement to test. The picture had no rule about momentum before this.
 - Explains with R49 and R50: the weighting of R47 (RESULTS 98).
 - Whether it follows from Allen's conservation of possibility (R14, C2) is not examined.
+- **Limit of its reach (exchange 47, RESULTS 249–250):** it forbids energy or momentum arriving somewhere without passing. It does not forbid one pattern influencing another's turning when no energy or momentum moves at all. It also presupposes that energy is somewhere; an energy belonging to a distant pair jointly, and to no place, is outside its tally.
 - Status: **On trial (Allen)**, exchange 25, separately from R49. Allen: it "is separate from my supposition that possibility returns. Whether they're related is an open question."
 
 **R49. Volume answers only to what passes through, at the place, in proportion.** *(Physical)*
@@ -766,6 +767,20 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Exchange 46, Allen:** kept as a candidate.
 - **Exchange 46 (RESULTS 243–246):** the three properties are not independent. Given local conservation (R48), property 3 follows from 1 and 2: things can act on one another only where possibility can pass between them, directly or by something that itself passes step by step. Exchange 45 separated passage from interaction artificially.
 - **Correction (RESULTS 242):** neighbour-only passage gives a front and a characteristic speed, not a strict limit. Odds far ahead of the front are extremely small and never zero.
+- **Exchange 47 (RESULTS 249–253):** the claim that property 3 follows from R48 is withdrawn. A turning-only interaction between distant patterns moves no energy and is not touched by R48. Property 3 follows only if every contribution to turning belongs to a place or an adjoining relationship (G17), which is new, or if a direct influence is counted as a link by definition (G18), in which case the property is true by the meaning of "near."
+
+**G17. Every contribution to turning belongs to a place or to an adjoining relationship.**
+- From: Allen's question, exchange 47: "have we already established that every contribution to turning must belong to a place or an adjoining relationship? Or would that be a new assumption?" It would be new.
+- What we have: particular contributions that happen to be of that kind. A thing's turning along its own route (R30). Slower turning nearer a mass (R36). A field's energy at places (R53 c, borrowed; G11 part 3, candidate). Nothing says these are all there can be.
+- With it: a turning-only interaction between distant patterns is excluded, and interaction respects the nearness of passage.
+- A candidate. Not adopted.
+
+**G18. A direct influence is a link, by definition.**
+- From: Allen, exchange 47: "Consider also whether directly influencing another pattern constitutes a link by definition, given my picture of space."
+- Says: if one pattern's turning depends directly on another's alternative, the two are linked, and near. "Distant patterns that influence each other directly" is then a contradiction in terms.
+- Effect: one nearness for influence holds by definition, and "separated" (R61, R62) gets a meaning that is not circular: joined by no chain of links.
+- What it leaves as a real question: whether every kind of influence and passage uses the **same** links. If turning-only links ran where nothing can pass, there would be two systems of links, and two geometries. One universal geometry is to be derived if possible (Allen).
+- A candidate. Not adopted.
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.

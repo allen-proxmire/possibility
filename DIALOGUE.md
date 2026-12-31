@@ -1584,3 +1584,35 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Breaking (result 248).** A related pair at a distance is not an influence. A still field is in the gap. How a pattern *of* the relationships travels is a gap. Using R48, which speaks of places, to account for places is partly circular.
 
 **Asked of Allen:** whether one geometry is to be derived or is a premise; how a pattern of the relationships is carried.
+
+---
+
+## 47. A turning-only interaction
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Before proceeding to gravity, try to break your conclusion about local conservation.
+>
+> Take two distant patterns. Give them an interaction that changes only their relative turning, with no transfer of energy. GPT has calculated that one can then influence the other's interference while both local energies remain unchanged.
+>
+> Which existing rule prohibits that interaction?
+>
+> In particular, have we already established that every contribution to turning must belong to a place or an adjoining relationship? Or would that be a new assumption?
+>
+> Consider also whether directly influencing another pattern constitutes a link by definition, given my picture of space.
+>
+> Keep one universal geometry as something to derive if possible. Leave gravitational propagation for later
+
+**Decisions recorded:** one universal geometry to be derived if possible. Gravitational propagation left for later.
+
+**Claude**
+
+- **Confirmed (result 249).** With a turning-only interaction, how A is prepared decides what B's interference shows: 0.0002 against 0.9998 by time 2. Both own energies stay exactly unchanged. Nothing is transferred.
+- **Which rule prohibits it (result 250).** None outright. Not R48: no energy or momentum moves, and Claude's premise that to influence is to exchange something conserved was false. Not R62 or R61 without circularity. Conditionally R26, if no state of motion is singled out, which is not a stated rule. The conclusion of exchange 46 is withdrawn.
+- **Every contribution to turning local? (result 251).** Not established. It would be a new assumption (G17). The gap is in result 145, which let any energy depend on a joint alternative without confining it to things that are near.
+- **A link by definition? (result 252).** In Allen's picture, yes, naturally: a direct influence is a relationship through which dependence passes. Then such patterns are near, and "separated" gets a non-circular meaning. What passes is dependence, not odds or energy.
+- **What remains (result 253).** Whether there is one system of links. The chessboard, with both kinds of link counted, breaks nothing and has two geometries; its exclusion in exchange 46 is qualified. One universal geometry is required by no rule on trial.
+
+**Asked of Allen:** G17 or G18; whether dependence passing counts as possibility passing.

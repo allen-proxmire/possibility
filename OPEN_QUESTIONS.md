@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **Result 246.** One nearness for passage and interaction follows from local conservation. One geometry for all things is assumed. Is the second something to derive, or a premise?
-- **Result 248.** How is a pattern *of* the relationships (a tide, gravity) carried from place to place?
+- **G17 or G18.** A turning-only interaction between distant patterns is prohibited by no existing rule. Either assume all turning belongs to a place or adjoining relationship (G17), or count a direct influence as a link by definition (G18). Which, or neither yet?
+- **Result 252.** Does dependence passing, with no odds or energy moving, count as possibility passing in your sense?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -300,6 +300,14 @@ R20 with result 143. Retroactivity is still open.
 
 *Q101, part answered in exchange 46 (results 243–246).* Passage and interaction share one nearness because interaction is carried by passage (R48). That all kinds of thing share one geometry is still assumed.
 
+*Q101, corrected in exchange 47 (results 250, 253).* The part-answer of exchange 46 is withdrawn: local conservation does not force one nearness. One universal geometry is to be derived if possible (Allen). Gravitational propagation (Q103) left for later at Allen's direction.
+
+**Q104. Why should every kind of link run between the same pairs?**
+Result 253. Links for stepping, for energy, and for turning alone could in principle form different systems, giving different geometries. What ties them together?
+
+**Q105. Is "no state of motion is singled out" a rule of ours?**
+Result 250. The budget rule has that form. It is not on the list. With R26 it would prohibit influence at once across a distance.
+
 **Q102. Where does a strict limiting speed come from?**
 Result 242. Neighbour-only passage gives a front, not a limit. The budget rule's c is strict. What makes it strict is not supplied by passage between neighbours.
 
@@ -535,6 +543,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "No influence without passage, by local conservation" (results 243–244) | An interaction changing only relative turning lets one pattern decide another's interference while both own energies stay exactly unchanged. Nothing is exchanged; R48 is not touched. |
+| "One nearness for passage and interaction is required by R48" (result 246) | Withdrawn with the above. One universal geometry is not required by any rule on trial. |
 | A limiting speed from neighbour-only passage (result 236) | The odds far ahead are 10⁻³⁷, 10⁻⁹⁶ and the like: never nil. A front, not a limit. (Allen's correction.) |
 | Interaction as a table separate from passage (exchange 45) | Under local conservation, influence is carried by what passes. The third property of G16 is not independent. |
 | The chessboard: neighbourly passage with interaction along rows and columns | B's energy rises by 0.286 while the odds of A and B being within a step are 7 × 10⁻⁸. Energy arrives without passing. Against R48 and R62. |

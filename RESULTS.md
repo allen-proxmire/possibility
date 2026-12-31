@@ -2305,6 +2305,7 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
   - light delivers its source's angle only along routes actually covered (R34).
 - For one pattern to influence another, something has to be exchanged: energy, momentum, or a relationship made by an energy's cross part (result 145). If what leaves a place arrives next door, the exchange goes link by link.
 - **So: can one pattern influence another without possibility passing between them? Not under R48.** Either the two meet, or something that passes carries the influence.
+- *Broken in exchange 47 (results 249–250).* R48 concerns energy and momentum. An interaction that changes only relative turning moves neither and still lets one pattern alter another's interference. R48 does not prohibit it.
 
 **244. Does the passage rule already constrain which things can interact?** *(Deduction)*
 - Yes. With R48, "next door" means where possibility can pass directly. So influence can only travel along the links of passage. Two things can act on each other only if their possibilities can reach one another, or a third pattern's can reach both.
@@ -2323,6 +2324,7 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 
 - **Along rows and columns:** where A is placed shows in B's own odds at once, ten orders of magnitude sooner than anything could pass between them. And B's own energy has risen by 0.286 at a time when the odds of the two being within a step of each other are 7 in a hundred million. Energy has appeared at B without passing through anywhere.
 - **Only on the same square:** A's choice shows in B only through what passes, by amounts that track the tails of result 242.
+- *Qualified in exchange 47 (result 253):* the exclusion below reads "next door" as "where a thing can step." If a direct influence is itself counted as a link, the row-and-column interaction makes rook-neighbours next door, and R48 is not broken. What remains is that the board has two systems of links.
 - The chessboard is a consistent set of numbers. It is not consistent with our rules:
   - **R48:** energy leaves A's neighbourhood and arrives at B's without arriving next door first;
   - **R62 as scoped:** something done locally to A changes B's unsorted odds, when by passage they are separated;
@@ -2345,3 +2347,53 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 - **Gravity.** R46 calls a tide a pattern *of* the relationships, not something passing through them. Does a mass influence a distant thing without possibility passing? The rules so far do not say how a pattern of the relationships is carried from place to place. A gravitational wave travels (exchange 22), which suggests step by step. Not examined. A gap.
 - **"Next door" presupposes places.** R48 is stated with places. If places are what G16 is trying to account for, using R48 to derive G16's third property is partly circular: it shows the three properties hang together, not where they come from.
 - Verdict: the chessboard is excluded by rules already on trial. One nearness is required; one universal geometry is assumed.
+
+**249. A turning-only interaction between distant patterns.** *(Calculation; confirms the result Allen reported from GPT)*
+- Two patterns, each with two steady alternatives. An interaction that adds turning according to whether their alternatives agree, and does nothing else.
+
+| A prepared on | B's odds at a chosen exit, time 0 | time 1 | time 2 | A's own energy | B's own energy |
+|---|---|---|---|---|---|
+| alternative 0 | 0.500 | 0.141 | 0.0002 | 0.35 throughout | 0 throughout |
+| alternative 1 | 0.500 | 0.859 | 0.9998 | −0.35 throughout | 0 throughout |
+| both, alike | 0.500 | 0.500 | 0.500 | 0 throughout | 0 throughout |
+
+- **Confirmed.** How A is prepared decides what B's interference shows, completely by time 2. Both own energies are unchanged, exactly: each is kept separately by the interaction, and so is the interaction's energy. Nothing is transferred.
+- With A on both alternatives, B's fringe is lost: a relationship has formed (result 145).
+- For contrast, an interaction that lets energy pass: both own energies change.
+
+**250. Which existing rule prohibits it? None outright.** *(Deduction; a correction to results 243–244)*
+- **Not R48.** No energy or momentum arrives anywhere. Local conservation is satisfied trivially. Claude's argument in exchange 46 ran "to influence is to exchange something conserved." That premise is false: turning can be altered with nothing exchanged.
+- **Not R62 or R61, without circularity.** They are on trial for "separated local operations that cannot influence one another." Whether these two patterns can influence one another is the very question. If R62 is read without that scope it forbids all interaction, including contact.
+- **Not R24.** Locality there concerns what determines a commitment.
+- **Conditionally, R26.** If no state of motion is singled out (the form of the budget rule suggests it; it is not a stated rule), an influence that acts at once across a distance could be arranged so that a fact depends on a later event, against R26. That would prohibit it. The premise about states of motion would have to be put on the list.
+- So the conclusion of results 243–244 does not stand on existing rules. Claude's "one nearness is required by R48" is withdrawn.
+
+**251. Must every contribution to turning belong to a place or an adjoining relationship?** *(Accounting)*
+- Not established. What the rules contain:
+  - turning along a thing's own route (R30): belongs to where the thing goes;
+  - slower turning nearer a mass (R36): belongs to the place;
+  - a field's energy at places: borrowed (R53 c) or a candidate (G11);
+  - the cross part of an interaction energy (result 145): introduced with no restriction on how far apart the two things are.
+- The last is the gap. Result 145 let any energy depend on a joint alternative. Nothing confined it to things that are near.
+- So "every contribution to turning belongs to a place or to an adjoining relationship" **would be a new assumption** (G17). It is what the turning-only interaction violates, and nothing else is.
+
+**252. Is a direct influence a link by definition?** *(Deduction)*
+- In Allen's picture space consists of the relationships through which possibility passes. If A's alternative directly alters B's turning, there is a relationship between A and B through which something passes: a dependence, and with it the power to signal.
+- Taking that as what a link **is** (G18): A and B are then near. The case "distant patterns, directly influencing" does not arise. No rule is needed to prohibit it.
+- Gains: "separated" means joined by no chain of links, which is not circular. One nearness for influence holds by the meaning of the word.
+- What is lost: the prohibition had content only if distance was fixed some other way. With G18, distance is whatever the links say.
+- What a turning-only link passes: no odds move between A and B and no energy moves. What passes is dependence. Whether that counts as "possibility passing" in Allen's sense is for Allen.
+
+**253. What then remains to be explained.** *(Deduction)*
+- With G18 the real question is no longer whether influence respects nearness, but whether there is **one system of links.**
+- The chessboard again: stepping uses links between neighbouring squares; the row-and-column interaction uses links between any two squares in line. If both are links, nothing is violated, and the board has two geometries: six steps apart for stepping, adjacent for influence. Result 245's "excluded by R48" depended on reading "next door" as "where a thing can step," and is qualified.
+- Likewise a turning-only link between patterns far apart for passage would be a short cut in one system of links and not in the other.
+- So: **one universal geometry is not required by any rule on trial, and is not delivered by either candidate.** G17 would deliver it by fiat (all turning is local to one system of places). G18 leaves it open.
+- What would derive it: a reason why every kind of link, for stepping, for energy, for turning alone, must run between the same pairs. Not found. Allen's direction: derive if possible.
+
+**254. Trying to break it.** *(Deduction)*
+- **Is the turning-only interaction physically realised between distant things?** In established physics, not directly: interactions are carried by fields that travel. But that is the thing to be accounted for, not a rule of ours.
+- **Does it need a common time?** Yes: "A's alternative now alters B's turning now." Time is taken for granted, and "now" at a distance is a further assumption. This is where R26 might bite (result 250).
+- **Is the interaction's energy somewhere?** It belongs to the pair and to no place. R48 as stated says nothing about such energy. If all energy must be at places (G11 part 3), the interaction is excluded, which is G17 again.
+- **Could result 249 be signalling in the sense already forbidden?** It is signalling through an interaction, not through a commitment. Results 154–171 forbade the second for things with no interaction between them. They do not reach this.
+- Verdict: Claude's conclusion of exchange 46 is broken. No existing rule prohibits the interaction. Two candidates would handle it, differently.
