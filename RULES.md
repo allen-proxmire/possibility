@@ -863,6 +863,24 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Allen, exchange 55:** to be pursued as a candidate. "A place being where relationships meet is particularly close to my original picture." Kept open by Allen: whether individual threads have persistent identities.
 - **Exchange 55 (RESULTS 303–306):** a web of randomly placed light-like threads with a fixed mixing at each crossing **does** single out a state of rest, and an observer built only from the same threads can detect its motion relative to the web. That is against R80. The detection depends on the threads being a fixed family that keeps its identity; whether a web without persistent threads escapes is the open question.
 - **Exchange 56 (RESULTS 309–313):** tested with instruments actually built in the web. The clock, measured, runs the same in every state of motion. With a mirror, the direct round trip is the same in both directions. But the echo from the web itself, registered at the observer's own place, is four times stronger one way than the other at factor 2. The conflict with R80 stands. Persistent thread identity kept open (Allen).
+- **Exchange 57: paused at Allen's direction.** "Keep it as a candidate and preserve both its successes and failures." Successes: exact conservation through any number of layers with nothing accumulating; a clock built from the web alone; arrival directions serving as the extra alternatives. Failures: a detectable rest (RESULTS 303, 310–312), conditional on instruments that were added (R81). What survives without the construction is in RESULTS 315–318.
+
+**G21. Possible passage has an order.** *(Proposed in exchange 57; awaiting Allen)*
+- If possibility can pass from A to B and from B to C, it can pass from A to C. And never back to where it began.
+- The second half is already held: no fact depends on its own future (R79, RESULTS 276–279). The first half is the addition.
+- Says nothing about how possibility passes, with what weight, or through how many neighbours. So it commits to no web.
+- What it would explain beyond its job: which places can influence which (the light lines) without a geometry put in.
+- Replaceable? It might follow from what a link is (R74): a succession of direct influences is an influence.
+- Status: **candidate.**
+
+**G22. Amount is number.** *(Proposed in exchange 57; awaiting Allen; borrowed)*
+- How much space and time lie between two events is how many places possibility could pass through between them.
+- Borrowed: this is the starting point of the causal-set approach to gravity (Bombelli, Lee, Meyer and Sorkin, from memory), where order and number are held to give geometry.
+- Why this one: number of places in a region is the only count found so far that every observer agrees on (RESULT 316).
+- What it would explain beyond its job: it bears directly on the count that is on hold (why gravity answers to volume). Not pursued; the count stays on hold.
+- What it costs: places counted this way have no finite set of neighbours and unequal numbers of ways in and out, so exact conservation is unprovided (RESULTS 290–297).
+- Status: **candidate.** With G21 it is the smallest addition I can identify that lets space be studied without a web.
+
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.

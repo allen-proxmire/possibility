@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **Result 312.** The web's rest is detectable from inside, given a detector, a source and a body that stays put, none of which was built from threads. Shall I try to build them, or look for a web without persistent thread identities?
-- **Result 313.** If everything made of the web drifts to the web's rest, is the web's rest the harmless kind of preferred motion?
+- **G21, G22 (result 319).** Take order on trial? Take "amount is number" on trial with it, or order alone?
+- **Result 318.** Which way out of the pull between exact conservation and no detectable rest should be looked at, if any?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -340,6 +340,17 @@ Results 312, 314. The clock can. The detector needs an interaction between patte
 
 **Q123. Do things made of the web settle to the web's rest?**
 Result 313. If so, motion relative to the web cannot be sustained, and the web's rest is rest relative to everything else. That departs from the exact budget.
+
+**Paused in exchange 57 at Allen's direction:** the detailed thread web (G20 kept as a candidate); building a complete observer (Q122); everything settling to the web's rest (Q123). Not abandoned.
+
+**Q124. Is there a family of continuing lines in three space dimensions that looks the same to every observer and is finite in any region?**
+Result 317. Certain not in one dimension. Believed not in three; unchecked.
+
+**Q125. Can order and number be obtained from CO, not added?**
+Result 319. Order might follow from what a link is. Number is borrowed.
+
+**Q126. Does "amount is number" bear on why gravity answers to volume?**
+Raised by G22. Not pursued: the count is on hold.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?

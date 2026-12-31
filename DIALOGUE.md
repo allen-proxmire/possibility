@@ -1926,3 +1926,34 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **A possibility (result 313).** If things made of the web drift to its rest, motion relative to the web cannot be sustained.
 
 **Asked of Allen:** whether to try building the detector and body from threads, or to look for a web without persistent thread identities.
+
+---
+
+## 57. Stepping back from the thread web
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Let's pause the detailed construction of the thread web. Keep it as a candidate and preserve both its successes and failures.
+>
+> Don't build a complete observer yet. Don't pursue everything settling into the web's rest.
+>
+> Instead, step back and distinguish what we've learned about CO from what we've learned about this particular mathematical model.
+>
+> Which conclusions about relationships, places, conservation, internal alternatives and relativity survive if we discard the thread construction entirely?
+>
+> Then identify the smallest additional physical assumption that would allow us to investigate the emergence of space further, without committing to another particular web.
+
+**Decisions recorded:** thread web paused, kept as candidate G20 with successes and failures; no complete observer yet; settling to the web's rest not pursued.
+
+**Claude**
+
+- **Model only (result 315):** the threads, the mixing, one dimension, every number from results 300–311, the reading of a thread as light.
+- **Survives (result 316):** place against internal state by structure; location as relationship; influence without transfer; exact conservation needs as many ways out as in at each place; scattered places lack that; ways of arriving can serve as internal alternatives (one step shown without threads); R80 is an addition; with R80 no finite set of neighbours.
+- **The general lesson (result 317):** what was detected was a count per length along a light line. Only a count of places per region is agreed by all observers. So continuing relationships restate the finite-neighbours difficulty; they don't escape it. Checked for one dimension, believed for three.
+- **The pull (result 318):** conservation asks for finitely many continuing carriers; no detectable rest asks that nothing finite be counted per length.
+- **Smallest addition (result 319):** order of possible passage (G21); and, if amounts are wanted, amount is number (G22). Borrowed from the causal-set programme.
+- **First test (result 320):** places between two events and the longest succession between them depend only on the budget's quantity. Agreement, not derivation: the places were scattered into a space and time taken for granted.
+
+**Asked of Allen:** whether to take order on trial, alone or with number.

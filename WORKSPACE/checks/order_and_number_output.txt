@@ -1,0 +1,13 @@
+P reached from O at steady speed v after time T (by the scatterer's reckoning).
+    v      T    budget sqrt(T^2-X^2)    places between N    longest succession L    L / budget    N / budget^2
+   0.00  1.000          1.000                  200.5                 24.7           24.68          200.5
+   0.60  1.250          1.000                  201.7                 24.8           24.83          201.7
+   0.90  2.294          1.000                  199.9                 24.5           24.48          199.9
+   0.99  7.089          1.000                  199.2                 24.4           24.42          199.2
+   0.00  2.000          2.000                  805.9                 52.0           25.98          201.5
+   0.80  3.333          2.000                  795.0                 51.7           25.86          198.8
+
+A bent route: O to P by way of a turning point, against the direct succession (budget 2.0 direct).
+   out and back at speed 0.00: longest succession by way of the turn   49.4   direct   52.2   ratio 0.945   budget ratio 1.000
+   out and back at speed 0.60: longest succession by way of the turn   39.0   direct   50.8   ratio 0.768   budget ratio 0.800
+   out and back at speed 0.90: longest succession by way of the turn   19.1   direct   51.2   ratio 0.373   budget ratio 0.436
