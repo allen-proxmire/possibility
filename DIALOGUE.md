@@ -1256,3 +1256,45 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Breaking (result 181).** Heavy bodies spread too slowly to matter; settling the centre more sharply relates the members the other way; ignorance of position is not relationship.
 
 **Asked of Allen:** the definition of binding; the distinction of result 180.
+
+---
+
+## 38. The valley, and where a bound thing is
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes to the definition of binding, provided we mean that the separation itself remains confined over time.
+>
+> Yes to distinguishing relationship from holding.
+>
+> First, check whether the energy valley is sufficient for binding. Try a finite-depth attraction. Can a pattern whose average energy is at a minimum under stretching still contain possibilities that escape?
+>
+> Also distinguish deliberately stretching a pattern from its free spreading.
+>
+> Then yes, take up what settles where a bound thing is.
+>
+> Can an isolated bound arrangement make its own location definite through its internal activity alone?
+>
+> Consider the whole arrangement travelling along two possible routes. First let every internal relationship evolve identically on both routes. Then allow some internal relationship to respond differently.
+>
+> Can either situation produce commitment without anything external responding?
+>
+> Distinguish spreading very slowly, losing observable interference and actually becoming located somewhere.
+>
+> Try to break it.
+
+**Decisions recorded:** R67 accepted with Allen's proviso. Relationship distinguished from holding.
+
+**Claude**
+
+- **The valley (result 182).** Not sufficient. Three patterns at a true minimum of average energy, below the energy of being apart, each lose a part: 0.4%, 1.2%, 12%. Each part keeps its own energy; parts above the escape energy leave. Sufficient: every part held. Result 180 is corrected to a necessary mark.
+- **Stretching and spreading (result 183).** Stretching is done to a pattern and has an energy cost. Spreading is what it does itself, at no cost. Claude set them side by side in exchange 37 without saying so.
+- **Slow spreading (result 185).** One gram placed to a micron takes 600 billion years to double its spread. A 10⁻¹⁵ kg grain placed to a nanometre takes 19 seconds.
+- **Identical internal evolution (result 186).** A product. Fringe whole. No alternatives exist for a commitment.
+- **Differing internal evolution (result 187).** The insides record the route. One relationship: the fringe goes to nothing and returns. A hundred: it goes and does not return in any reasonable time. Odds of the routes stay even.
+- **Commitment? (result 188).** By the rules on trial, no in both cases. In the second, everything short of it. Not shown impossible: R27 is open.
+- **Three things (result 189).** Narrow because slow; interference lost with both routes still present; located as a fact. The second and third cannot be told apart by the centre alone.
+
+**Asked of Allen:** whether result 188 is a conclusion to hold or the sign of a missing rule.

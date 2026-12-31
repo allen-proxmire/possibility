@@ -647,7 +647,9 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Distinct from being related (RESULTS 142): a relationship is in the pattern; binding is about what the separation does over time.
 - What holds it: an energy that depends on the separation and rises when the separation is stretched (R51), together with conservation (R48).
 - From: Claude, exchange 37, at Allen's request to establish the meaning before testing.
-- Status: Working (Claude). Allen has not ruled.
+- **Sharpened in exchange 38 (RESULTS 182–184).** An energy valley under stretching is not sufficient. A pattern is bound, in this sense, only as far as each of its parts (each rate of turning in the separation) has too little energy to be apart. A pattern may be mostly held and partly escaping.
+- **Relationship and holding distinguished (Allen, exchange 38):** accepted. The relationship is in the pattern; the holding is in the energy's answer to stretching.
+- Status: **Accepted (Allen)**, exchange 38, "provided we mean that the separation itself remains confined over time."
 
 ### F. Identified but not adopted
 

@@ -1,0 +1,25 @@
+1. Finite-depth attraction (depth V0, width 1). Trial patterns stretched by a factor k.
+   depth 2.0, even pattern: bound states of the attraction 2; valley at k = 0.85 (a true minimum), average energy there -1.1791
+      part of the pattern that is held 0.9957;  odds of separation beyond 12 after time 25: 0.0042
+   depth 0.6, even pattern: bound states of the attraction 1; valley at k = 1.45 (a true minimum), average energy there -0.2219
+      part of the pattern that is held 0.9862;  odds of separation beyond 12 after time 25: 0.0119
+   depth 2.0, odd  pattern: bound states of the attraction 2; valley at k = 1.35 (a true minimum), average energy there -0.0112
+      part of the pattern that is held 0.8846;  odds of separation beyond 12 after time 25: 0.1188
+
+2a. How slowly a free centre spreads: time for its spread to double, 2 M s^2 / hbar
+   electron, placed to 1 nm            1.728e-14 s
+   large molecule (1e-24 kg), 1 nm     1.897e-08 s
+   dust grain (1e-15 kg), 1 nm         1.897e+01 s
+   dust grain (1e-15 kg), 1 micron     1.897e+07 s
+   one gram, 1 micron                  1.897e+19 s  (6.01e+11 years)
+
+2b. The whole thing on two routes. Fringe of the centre when the routes are recombined.
+   (i) every internal relationship evolves identically on both routes: fringe 1.000 at all times (the pattern stays a product)
+   (ii) one internal relationship turns at a different rate on the two routes (difference d = 1):
+        time    0.000   1.000   2.000   3.142   4.000   6.283
+        fringe  1.000   0.878   0.540   0.000   0.416   1.000   odds of each route: 0.5, 0.5 throughout
+   (iii)   3 internal relationships, differing rates: fringe at t=1 0.486, t=3 1.81e-02; largest return between t=20 and t=2000: 9.97e-01
+   (iii)  10 internal relationships, differing rates: fringe at t=1 0.224, t=3 6.15e-08; largest return between t=20 and t=2000: 5.24e-01
+   (iii)  30 internal relationships, differing rates: fringe at t=1 0.006, t=3 3.88e-19; largest return between t=20 and t=2000: 3.02e-04
+   (iii) 100 internal relationships, differing rates: fringe at t=1 0.000, t=3 1.02e-59; largest return between t=20 and t=2000: 1.90e-18
+   In every case the odds of the two routes stay 0.5, 0.5 and the whole pattern still holds both.

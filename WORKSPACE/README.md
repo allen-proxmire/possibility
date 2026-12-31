@@ -38,6 +38,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/32-order-and-stages.md](notes/32-order-and-stages.md) | Order rule plus stages for one pattern protects a linked pair; the weaker rule and where it fails. Results 163–168. |
 | [notes/33-preparation-at-a-distance.md](notes/33-preparation-at-a-distance.md) | A distant partner prepares the counterexample pattern; the rival then signals; history-independence; settling in stages derivable. Results 169–174. |
 | [notes/34-binding.md](notes/34-binding.md) | What binding means; bound pairs become related; related pairs need not be bound; what distinguishes holding. Results 175–181. |
+| [notes/35-valley-and-location.md](notes/35-valley-and-location.md) | An energy valley is not enough for binding; stretching against spreading; whether a bound thing can locate itself. Results 182–189. |
+| [checks/valley_and_location.py](checks/valley_and_location.py) | Results 182, 185, 187. Needs numpy. Output in valley_and_location_output.txt. |
 | [checks/binding.py](checks/binding.py) | Results 176–180. Needs numpy. Output in binding_output.txt. |
 | [checks/steering_and_history.py](checks/steering_and_history.py) | Results 169–170. Needs numpy. Output in steering_and_history_output.txt. |
 | [checks/order_and_stages.py](checks/order_and_stages.py) | Results 164–167. Needs numpy. Output in order_and_stages_output.txt. |

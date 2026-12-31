@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R67.** Accept the definition of binding?
-- **Result 180.** Accept the distinction: a relationship is in the pattern; holding is in the energy's answer to stretching?
+- **Result 188.** By the rules on trial an isolated bound thing loses its interference through internal activity and does not thereby become located. Is that the conclusion you want to hold, or a sign that a rule is missing?
+- **R27** (commitment carrier by carrier, by chance): leave open still?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -278,6 +278,14 @@ R20 with result 143. Retroactivity is still open.
 
 *Q84, Allen's statement (exchange 37):* "The past remains a fact, but everything the past can still influence is carried by the present. That includes existing relationships, records and consequences." On trial as a physical principle (R65).
 
+*Q85, taken up in exchange 38 (results 185–189).* Slow spreading keeps a heavy thing narrow. Internal relationships that respond differently to two routes remove its fringe. Neither is a commitment by any rule on trial.
+
+**Q86. Can internal parts be what "responds" in a commitment?**
+Result 188. The insides of a thing are external to its location. R22 makes the routes eligible alternatives once the insides respond differently. Whether that response can itself be, or become, a fact is the central gap in its plainest form. R27 would say yes, by chance.
+
+**Q87. Is an untestable difference between "interference lost" and "located" a real difference?**
+Result 189. The picture says yes (R65: the present still holds both routes). For large things no practicable examination distinguishes them.
+
 **Q85. What settles where a bound thing is?**
 Result 181. Left alone, a bound pair's centre spreads and its members become related. Heavy things are not found spread. That is the commitment question again, for the centre of a composite.
 
@@ -457,6 +465,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| An energy valley under stretching as sufficient for binding | With a finite-depth attraction, patterns at a true minimum of average energy still have parts that leave (0.4%, 1.2%, 12%). Each part keeps its own energy. |
+| An isolated thing locating itself by internal activity (under the rules on trial) | Identical internal evolution on both routes: no alternatives exist. Differing: a record forms and the fringe goes, but no rule makes a record a fact (X6, X12). |
 | A bound pair whose members stay completely independent, with no outside confinement | Independence ties the centre's spread to the separation's. The centre spreads freely and the separation does not, so the tie holds at one instant at most. |
 | The amount of relationship as the mark of binding | A bound pair can have none at an instant; a pair flying apart keeps all it had. |
 | A half-turn in one survivor only when the answer was uncertain (rival, exchanges 35–36) | A distant partner can prepare the uncertain pattern or the certain ones by choice; A's unsorted exit odds then reverse with B's choice. Signalling. |
