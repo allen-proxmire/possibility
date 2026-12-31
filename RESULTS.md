@@ -2057,6 +2057,7 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 - The object is really located only so far as the responder cannot tell, from its own energy, whether it gave the cost or not. That needs its energy to be indefinite by much more than the cost.
 - **Selecting an empty place:** a thing wholly at place 2 is "found at 1" with odds 0.5 (definite energy), 0.197, 0.015, 0.0006 as the indefiniteness grows. In each case this equals (1 − likeness of the responder's pattern to itself shifted by the cost) ÷ 2, computed both ways.
 - So conservation in every run, no signalling, and never selecting an empty place hold together **only in the limit** of a responder whose energy is indefinite far beyond the cost. For any finite responder the third is approximate. With a responder of definite energy it fails completely.
+- *Corrected in exchange 43 (results 221, 222).* "Only in the limit" holds if the responder must always give an answer. If it may sometimes give none, three levels suffice for an exact location. And "indefinite" was the wrong word: the responder's levels must stand in a definite relation to one another. Uncertainty about its energy, without that relation, gives nothing.
 - Standard physics by this route: a sharp settling of something that does not go with a conserved quantity needs a large reference holding that quantity indefinitely. *From memory.*
 
 **216. Unsuccessful opportunities.** *(Calculation)*
@@ -2083,9 +2084,82 @@ None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 
 **219. Trying to break it.** *(Deduction)*
 - **Conservation only on average.** Then result 213 fails: commitments in the lowest pattern would be allowed, with energy appearing from nowhere each time. R72 is doing the work, and it is an assumption.
+- *Wrong; corrected by Allen in exchange 43 (result 220).* Conservation on average is enough for result 213. Every outcome from the lowest pattern has at least the lowest energy, so none can fall below to offset another's rise.
 - **A different energy-conserving interaction.** Only one was built. Another might use an unavailable-energy component differently. The impossibility in the lowest pattern (result 213) does not depend on the construction; the detailed odds do.
 - **A responder with a definite large energy** was expected to work and does not. The failure is instructive, not a flaw: it is the first place where "holds a great deal of energy" and "can settle a location" come apart.
 - **Does indefinite energy in the responder require an earlier commitment to prepare it?** Not examined. If so there is a regress.
 - **The location, once settled, does not last** (result 208). The object then holds more energy than its lowest and begins passing between the places.
 - **Is "energy available" steerable from a distance?** It is the odds of a fixed alternative, so no.
 - Verdict: not broken. Allen's question is answered yes in this arrangement, with two qualifications, and not adopted.
+
+**220. The lowest-pattern result needs only conservation on average.** *(Deduction; Allen's correction)*
+- Allen (exchange 43): "Conservation on average should suffice, since nothing can fall below the minimum to compensate."
+- Right. From the lowest joint pattern every possible outcome has at least the lowest energy. If the average over outcomes must stay at the lowest, each outcome must be at the lowest, and the lowest pattern is the only one there. So nothing changes.
+- Result 219 said the opposite and is corrected. Result 213 stands on the weaker assumption.
+
+**221. The three-level responder.** *(Calculation)*
+- Allen reported a construction by GPT: a three-level responder that gives an exact location two-thirds of the time, never selects an empty place, and gives no answer otherwise. Claude did not see it and rebuilt one from those properties.
+- Responder levels 0, 1, 2, spaced by the object's rate difference, **all three related and alike.** Outcomes: found at 1, found at 2, no answer.
+- Checked: the outcomes exhaust the odds; each keeps every total-energy sector to itself (R72 a, exactly).
+
+| object | no answer | found at 1 | found at 2 | then really at the place found |
+|---|---|---|---|---|
+| lower pattern | ⅓ | ⅓ | ⅓ | 1.0000 |
+| wholly at place 1 | ⅓ | ⅔ | **0** | 1.0000 |
+| wholly at place 2 | ⅓ | **0** | ⅔ | 1.0000 |
+
+- **The calculation is correct.** Exact location, never an empty place, no answer a third of the time, no signalling (fixed alternatives), sector-by-sector conservation.
+- It corrects result 215: exactness does not need a large responder if "no answer" is allowed.
+- **Conditional averages are not preserved** (R72 b). Object in its lower pattern, average energy before +0.5: after a success +1.0, after no answer −0.5. The successes are the runs that had the energy. Sector by sector nothing is created; outcome by outcome the averages differ.
+
+**222. Where it can be broken: uncertainty of energy is not relation between energies.** *(Calculation)*
+- **Same uncertainty, no relation.** Responder at level 0, 1 or 2 with odds ⅓ each. Everything fails. An object wholly at place 2 is "found at 1" a third of the time. After any answer the object is no better placed than before (0.5 for the lower pattern). The answers mean nothing.
+- **Relation weakened by a factor c:**
+
+| c | empty place selected | at the place announced |
+|---|---|---|
+| 1 | 0 | 1.00 |
+| 0.9 | 0.033 | 0.95 |
+| 0.5 | 0.167 | 0.75 |
+| 0 | 0.333 | 0.50 |
+
+- **Related but out of step** with the object, by an angle per level: empty place selected 0, 0.015, 0.333, 0.667 for angles 0, 0.3, a quarter turn, a half turn. At a half turn the answers are exactly reversed.
+- **Used a second time.** After a success the responder is at level 1 exactly: its relation is spent. On a second use it answers "1" or "2" at random, and an object wholly at place 2 is "found at 1" half the time.
+- So the construction's properties belong to **that preparation of the responder,** not to the interaction. "Never selects an empty place" holds while the responder's levels are related, in step with the object, and unused.
+- What the responder supplies is therefore not uncertain energy but a **definite relation between its different energies.** A pattern holding several rates in a definite relation is one that changes (R31): a clock. And "in step with the object" is a matter of timing, since the object's lower and higher patterns drift in relation at their rate difference. To say where a thing is, one needs something that says when.
+- Claude's wording in exchange 42 ("indefinite," "an uncounted heap of coins") suggested ignorance of the amount. That was wrong. The ladder responder there was also a related one. The remark that "large warm things have it" is withdrawn: warmth is uncertainty without relation.
+
+**223. What remains unbroken, and what is owed.** *(Deduction)*
+- Not broken: the arithmetic, the conservation, the absence of signalling. Preparing the responder in one of three related patterns, or in one of its three levels, leaves the same unsorted description, and the odds of each answer are the same (⅓) either way. Only the *meaning* of the answers differs.
+- Owed: where the responder's related pattern came from. It is itself a pattern of the same kind as "the object at a place": a definite relation between different energies. Settling one such relation consumes another. That is the regress of Q96 in exact form.
+
+**224. Is an unsuccessful opportunity a commitment?** *(Deduction + Calculation)*
+- Two readings. **(i) A commitment to "no answer":** something became actual, namely that this opportunity failed. **(ii) Nothing became actual:** the pattern simply holds, among its possibilities, one in which the responder ended at level 0 or 2.
+- **They can be distinguished physically.** Leave the reading untaken, undo the interaction, and ask for the starting pattern back:
+
+| what became actual | odds of recovering the start |
+|---|---|
+| nothing | 1.0000 |
+| "answered or not," with the place left open | 0.5556 |
+| everything | 0.3333 (lower pattern), 0.5556 (object at a place) |
+
+- So interference between success and failure can be restored if and only if nothing became actual. The test is definite.
+
+**225. Success and failure stand or fall together.** *(Deduction)*
+- If a success, when it occurs, is a fact, then a failure cannot be restored to interfere with it: there is nothing for it to interfere with in the runs where success did not occur. The alternative that was settled is "answered or not," and it has two sides.
+- If a failure leaves nothing actual and can be restored, then at that stage a success was not actual either.
+- So one cannot hold that successes are commitments while failures are nothing. **An unsuccessful opportunity is a commitment to the unsuccessful outcome exactly when a successful one is a commitment.**
+- This agrees with result 197: for the partner to be undisturbed, the pattern after an unused opportunity must be the re-weighted one. A pattern that has changed because something did not happen has registered that it did not happen.
+- And it separates two things that exchange 42 ran together: the **interaction acting** (which divides the pattern into "answer" and "no answer" possibilities and settles nothing), and a **commitment among them.** "The opportunity was used" should mean the second.
+
+**226. From existing rules, and what is added.** *(Accounting)*
+- From existing rules: conserved odds (R14); no signalling (R62); a fact is not undone (R26); the faint record and its undoing (results 21, 146); unequal turning is change (R31).
+- Added: R72 in form (a); that an interaction can in principle be undone with no reading taken.
+- Not settled: when "answered or not" becomes a fact. That is the commitment question, unchanged.
+
+**227. Trying to break the conclusions.** *(Deduction)*
+- **The construction was rebuilt, not seen.** If GPT's differs in detail, results 221–222 are about Claude's rebuilding. The properties Allen reported are reproduced exactly.
+- **Is two-thirds the best?** Not examined. A four-level version built the same way gave at most one half, so more levels is not simply better.
+- **Undoing the interaction** needs the responder and object brought back together untouched. For three levels that is conceivable. For a large responder it is not practicable. The distinction of result 224 is then real and untestable, as in result 189.
+- **"A clock."** The link between a related responder and timing is an interpretation of result 222, not a calculation.
+- Verdict: the three-level calculation survives. Claude's claims in exchange 42 about "only in the limit" and "indefinite energy" do not.

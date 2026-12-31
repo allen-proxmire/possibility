@@ -43,6 +43,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/37-opportunity-and-turning.md](notes/37-opportunity-and-turning.md) | What an unsuccessful opportunity does; which dependences on the pattern are allowed; the waiting law; the turning supposition. Results 197–204. |
 | [notes/38-two-connected-places.md](notes/38-two-connected-places.md) | Where the turning supposition breaks; the energy cost of settling location; whose turning could count. Results 205–211. |
 | [notes/39-energy-and-commitment.md](notes/39-energy-and-commitment.md) | The energy of an interaction against the energy available; no commitment in a lowest joint pattern; a responder with stored, indefinite energy. Results 212–219. |
+| [notes/40-three-level-responder.md](notes/40-three-level-responder.md) | A three-level responder giving an exact location; uncertainty of energy against relation between energies; whether an unsuccessful opportunity is a commitment. Results 220–227. |
+| [checks/three_level_responder.py](checks/three_level_responder.py) | Results 221–224. Needs numpy. Output in three_level_responder_output.txt. |
 | [checks/energy_and_commitment.py](checks/energy_and_commitment.py) | Results 212–216. Needs numpy. Output in energy_and_commitment_output.txt. |
 | [checks/two_places.py](checks/two_places.py) | Results 206, 208, 209. Needs numpy. Output in two_places_output.txt. |
 | [checks/opportunity_and_turning.py](checks/opportunity_and_turning.py) | Results 197–200. Needs numpy. Output in opportunity_and_turning_output.txt. |

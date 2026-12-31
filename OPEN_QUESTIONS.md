@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R72.** Take on trial: energy is conserved in every run, not only on average?
-- **G13.** Your question (the interaction supplies the opportunity, available energy decides whether it can be used): result 217 says yes in one arrangement, with two qualifications. Keep as a question, or put on trial?
+- **Result 225.** Accept: an unsuccessful opportunity is a commitment to the unsuccessful outcome exactly when a successful one is a commitment?
+- **Result 222.** What a responder must supply is a definite relation between its different energies. Is that the right statement to carry forward in place of "available energy"?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -288,6 +288,16 @@ R20 with result 143. Retroactivity is still open.
 
 *Q91, answered conditionally in exchange 42 (results 213–216):* with conservation in every run, the responder supplies the energy, and only a responder holding energy indefinitely can. In a lowest joint pattern nothing can.
 
+*Q95, corrected in exchange 43 (result 222).* Not indefinite. Related. The responder's different energies must stand in a definite relation, in step with the object. Uncertainty without relation gives nothing. So the question becomes: why does settling a location require a pattern that changes, a clock?
+
+*Q96, sharpened in exchange 43 (result 223).* The responder's related pattern is the same kind of thing as the object's being at a place. One is consumed to settle the other. Where does the first come from?
+
+**Q97. When does "answered or not" become a fact?**
+Results 224–225. The interaction divides the pattern into possibilities and settles nothing. Success and failure become facts together or not at all. What settles them is the commitment question.
+
+**Q98. Is knowing where bound up with knowing when?**
+Result 222. A responder out of step by half a turn reverses every answer. Being in step is timing. Allen's hunch that time comes from becoming may bear on this. Not examined.
+
 **Q95. Why must the responder's energy be indefinite?**
 Result 215. A responder with a definite store records, in what it has left, which of the object's patterns resulted, and that record undoes the location. Is indefinite energy the mark of a thing that can make facts? Large warm things have it. A single thing in a definite state does not.
 
@@ -502,6 +512,9 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "Conservation only on average would allow commitment in the lowest pattern" (result 219) | Nothing can fall below the lowest to compensate. Average conservation suffices. (Allen's correction.) |
+| "An exact location needs a responder with energy indefinite far beyond the cost" (result 215) | Three related levels give an exact location two-thirds of the time, with no answer otherwise. |
+| Uncertain energy in the responder as what settles a location | With the same uncertainty and no relation between the levels, the answers mean nothing and an empty place is selected a third of the time. |
 | The energy of the interaction as what pays for a commitment | In the lowest joint pattern the interaction's energy can be large and nothing is available. Settling location raises the energy every time. |
 | A responder with a definite store of energy settling a location | What it has left records which of the object's patterns resulted. The object is at the announced place half the time: not located. |
 | A pattern's own turning rate setting how often it commits to a place (R71 as first stated) | Two connected places: either a partner can signal, or a thing is found at an empty place, or the faster pattern commits no more often. A place has no turning rate of its own. |

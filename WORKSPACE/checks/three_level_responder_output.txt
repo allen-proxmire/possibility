@@ -1,0 +1,54 @@
+outcomes exhaust the odds: True
+each outcome keeps every total-energy sector to itself: True
+
+A. Responder with its three levels related (all alike).
+  object S (lower pattern):
+   no answer   odds 0.3333   afterwards at place 1: 0.5000  at place 2: 0.5000   average energy -0.500 (before +0.500)
+   found at 1  odds 0.3333   afterwards at place 1: 1.0000  at place 2: 0.0000   average energy +1.000 (before +0.500)
+   found at 2  odds 0.3333   afterwards at place 1: 0.0000  at place 2: 1.0000   average energy +1.000 (before +0.500)
+  object wholly at place 1:
+   no answer   odds 0.3333   afterwards at place 1: 0.5000  at place 2: 0.5000   average energy +1.000 (before +1.000)
+   found at 1  odds 0.6667   afterwards at place 1: 1.0000  at place 2: 0.0000   average energy +1.000 (before +1.000)
+   found at 2  odds 0.0000   afterwards at place 1: nan  at place 2: nan   average energy +nan (before +1.000)
+  object wholly at place 2:
+   no answer   odds 0.3333   afterwards at place 1: 0.5000  at place 2: 0.5000   average energy +1.000 (before +1.000)
+   found at 1  odds 0.0000   afterwards at place 1: nan  at place 2: nan   average energy +nan (before +1.000)
+   found at 2  odds 0.6667   afterwards at place 1: 0.0000  at place 2: 1.0000   average energy +1.000 (before +1.000)
+
+B. Same uncertainty of energy, no relation between the levels (level 0, 1 or 2, odds 1/3 each).
+  object S (lower pattern):
+   no answer   odds 0.3333   afterwards at place 1: 0.5000  at place 2: 0.5000   average energy -0.500 (before +0.500)
+   found at 1  odds 0.3333   afterwards at place 1: 0.5000  at place 2: 0.5000   average energy +1.000 (before +0.500)
+   found at 2  odds 0.3333   afterwards at place 1: 0.5000  at place 2: 0.5000   average energy +1.000 (before +0.500)
+  object wholly at place 1:
+   no answer   odds 0.3333   afterwards at place 1: 0.5000  at place 2: 0.5000   average energy +1.000 (before +1.000)
+   found at 1  odds 0.3333   afterwards at place 1: 0.7500  at place 2: 0.2500   average energy +1.000 (before +1.000)
+   found at 2  odds 0.3333   afterwards at place 1: 0.7500  at place 2: 0.2500   average energy +1.000 (before +1.000)
+  object wholly at place 2:
+   no answer   odds 0.3333   afterwards at place 1: 0.5000  at place 2: 0.5000   average energy +1.000 (before +1.000)
+   found at 1  odds 0.3333   afterwards at place 1: 0.2500  at place 2: 0.7500   average energy +1.000 (before +1.000)
+   found at 2  odds 0.3333   afterwards at place 1: 0.2500  at place 2: 0.7500   average energy +1.000 (before +1.000)
+
+C. Relation between the levels weakened by a factor c. Object wholly at place 2: odds of 'found at 1' (an empty place),
+   and, object in S, how surely it is at the place announced:
+   c = 1.0:  empty place 0.0000   at the place announced 1.0000
+   c = 0.9:  empty place 0.0333   at the place announced 0.9500
+   c = 0.5:  empty place 0.1667   at the place announced 0.7500
+   c = 0.0:  empty place 0.3333   at the place announced 0.5000
+
+D. The levels related, but out of step with the object by an angle t per level. Object wholly at place 2: odds of 'found at 1':
+   t = 0.000:  0.0000
+   t = 0.300:  0.0149
+   t = 1.571:  0.3333
+   t = 3.142:  0.6667
+
+E. Used a second time. After a success the responder is at level 1 exactly.
+  object wholly at place 2, responder at level 1:
+   no answer   odds 0.0000   afterwards at place 1: nan  at place 2: nan   average energy +nan (before +1.000)
+   found at 1  odds 0.5000   afterwards at place 1: 0.0000  at place 2: 1.0000   average energy +1.000 (before +1.000)
+   found at 2  odds 0.5000   afterwards at place 1: 0.0000  at place 2: 1.0000   average energy +1.000 (before +1.000)
+
+F. Is failure a fact? The interaction is undone with no reading taken; odds of getting the starting pattern back.
+   object S (lower pattern)  outcome odds [0.3333 0.3333 0.3333]:  nothing became actual 1.0000;  'answered or not' settled, place open 0.5556;  everything settled 0.3333
+   object wholly at place 1  outcome odds [0.3333 0.6667 0.    ]:  nothing became actual 1.0000;  'answered or not' settled, place open 0.5556;  everything settled 0.5556
+   object wholly at place 2  outcome odds [0.3333 0.     0.6667]:  nothing became actual 1.0000;  'answered or not' settled, place open 0.5556;  everything settled 0.5556

@@ -1447,3 +1447,38 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Allen's question (result 217).** In this arrangement, yes, with two qualifications. Not adopted.
 
 **Asked of Allen:** R72; whether G13 stays a question.
+
+---
+
+## 43. The three-level responder, and unsuccessful opportunities
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Take energy conservation on trial, but distinguish preserving each total-energy sector from preserving the average energy of every conditional outcome.
+>
+> Also, reconsider your lowest-pattern result. Conservation on average should suffice, since nothing can fall below the minimum to compensate.
+>
+> Keep energy availability as a candidate.
+>
+> GPT has constructed a three-level responder that gives an exact location two-thirds of the time, never selects an empty place, and gives no answer otherwise.
+>
+> Try to break that calculation. Pay particular attention to the distinction between energy uncertainty and coherence between energies.
+>
+> Then investigate this question:
+>
+> Is an unsuccessful opportunity itself a commitment to an unsuccessful outcome, or has nothing become actual? Can the two possibilities be distinguished physically?
+>
+> Leave the unsuccessful reading unobserved and try to restore interference between success and failure
+
+**Decisions recorded:** R72 on trial with its two forms distinguished. G13 kept as a candidate. Allen's correction on the lowest pattern accepted.
+
+**Claude**
+
+- **Lowest pattern (result 220).** Allen is right; conservation on average suffices. Claude's statement to the contrary is corrected.
+- **The three-level responder (result 221).** Rebuilt from the properties Allen reported, since Claude has not seen GPT's construction. The calculation holds: exact location two-thirds of the time, never an empty place, no answer otherwise, sectors preserved exactly, no signalling. Conditional averages are not preserved: +1.0 after success and −0.5 after no answer, from +0.5.
+- **Where it breaks (result 222).** With the same uncertainty of energy and no relation between the levels, everything fails: an empty place is selected a third of the time. Out of step by half a turn, every answer is reversed. Used twice, it answers at random. Its properties belong to the responder's preparation, not the interaction. What is needed is a definite relation between the responder's energies, not uncertainty. Claude's "indefinite" and "uncounted heap" were wrong, and "large warm things have it" is withdrawn.
+- **Is failure a commitment? (results 224, 225).** Distinguishable: undo the interaction with no reading taken. Recovery odds 1 if nothing became actual, 0.556 if "answered or not" was settled, 0.333 if everything was. And success and failure stand or fall together: failure is a commitment exactly when success is.
+
+**Asked of Allen:** result 225; whether "a definite relation between energies" replaces "available energy."

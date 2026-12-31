@@ -688,7 +688,11 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Says: when a commitment occurs, the total energy of everything involved is the same after as before, in that single instance, and not only on average over many.
 - From: Claude, exchange 42, as the reading of conservation under which Allen's question about energy was tested. R48 as on trial says what passes through is locally conserved; it did not say run by run.
 - Consequences (RESULTS 213–216): no commitment to location in a lowest joint pattern; a responder must hold energy it can give up, and that energy must be indefinite by more than the cost.
-- Status: Working (Claude). Allen has not ruled.
+- **Two forms, distinguished at Allen's direction (exchange 43):**
+  - **(a) Each total-energy sector is preserved.** The part of the pattern with a given total energy keeps that total energy through every outcome. This is what "in every run" should mean.
+  - **(b) The average energy of every conditional outcome is preserved.** Given each outcome separately, the average energy is what it was before. This is a different and stronger-looking demand. It is **not** implied by (a), and it fails in constructions that satisfy (a) exactly (RESULTS 221): the successful outcomes carry more than the average and the unsuccessful one less.
+- **Correction (Allen, exchange 43; RESULTS 220):** the lowest-pattern result does not need (a). Conservation of the average alone suffices there, "since nothing can fall below the minimum to compensate."
+- Status: **On trial (Allen)**, exchange 43, with the two forms distinguished. Form (a) is the one the constructions meet.
 
 ### F. Identified but not adopted
 
@@ -729,6 +733,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - A question, not adopted.
 - Found in exchange 42 (RESULTS 215–217): in one worked arrangement with energy conserved in every run, it comes out so. The opportunity goes unused exactly to the extent that the energy is not there, and that extent is the odds of a fixed alternative, so no signal is possible.
 - Also found: availability is necessary and not sufficient. The available energy must also be indefinite by more than the cost.
+- **Exchange 43:** kept as a candidate (Allen). "Indefinite" in the last line is corrected: what is needed is a definite relation between the responder's different energies, not uncertainty about its energy (RESULTS 222).
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.
