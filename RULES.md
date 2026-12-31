@@ -397,7 +397,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: Allen asked whether his picture of free fall as natural passage supplies a reason to select these fallers.
 - Also explains: nothing new. What it adds is a criterion that does not mention the answer near the mass (RESULTS 64).
 - Still assumed: that free fall *keeps* the space plain all the way in. Not derived. In established physics it holds for a round mass that does not spin, and no such family exists for one that does (RESULTS 65).
-- Status: Working (Claude). Allen has not ruled.
+- Status: **On trial (Allen)**, exchange 19.
 
 **R41. The fall law is exact in the faller's own terms.** *(Physical)*
 - Says: for a thing in free fall, the inverse-square law holds exactly when reckoned in its own time and with distance from the centre read from circumference.
@@ -406,7 +406,22 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Also explains: it is equivalent to the escape speed being exactly √(2GM ÷ r), and so to the form of slowing that gives Mercury's 42.98 (RESULTS 66).
 - Motivation offered: the mass's influence spreads evenly over spheres with nothing gained or lost in empty space, and the reckoning that is exact is that of free fall, not that of things held still.
 - Tested against the alternative: if the law were exact in a *held-still* thing's terms, Mercury would give 35.82 or 28.65.
-- Status: Working (Claude). Allen has not ruled.
+- Simplified by R42 (exchange 19): if the pull is the same for every radial faller, the law need only be stated once, for any faller.
+- Status: **On trial (Allen)**, exchange 19.
+
+**R42. Speed independence of the pull.** *(Physical)*
+- Says, in Allen's words (exchange 19): "Suppose the mass's influence on natural passage is independent of how fast a pattern was already travelling. Require the radial acceleration, using circumference radius and each faller's own clock, to be the same at the same radius for both fallers."
+- From: Allen, exchange 19. Offered as a supposition to investigate.
+- Why: to see whether it makes the assumption of plain falling space unnecessary, before requiring the inverse-square law.
+- Also explains, **with nothing else assumed about the size of the pull** (RESULTS 69–71):
+  - space gains *exactly* what turning loses, at every depth. Twice and half are excluded;
+  - the fallers from rest far away see plain space. This is derived, so the "stays plain" assumption in R38(b) and R40 is no longer needed;
+  - held-still rods are shortened by the same factor that slows held-still clocks, which is part (b) of "one cause."
+- Does not explain: how strong the pull is at each radius. That still needs R41.
+- What gives it content: the radius must be the *circumference* radius and the clock the faller's *own*. A radial label for which the pull is speed-independent can always be invented. The assumption is that this label is the one read from circumference (RESULTS 68).
+- Limits found by trying to break it (RESULTS 72): it holds only in empty space, not inside matter; it applies to a round, non-spinning mass; it cannot be stated for a uniform pull, where there are no rings.
+- Replaceable: unknown. Why a mass's influence should not depend on the passer's speed is not explained.
+- Status: **Supposed by Allen for investigation**, exchange 19. Not yet declared on trial.
 
 ### F. Identified but not adopted
 
@@ -416,6 +431,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - A guess, shaped by the answer and **not adopted**: a mass shifts the shared budget from turning to travel, so that what turning loses, distance gains.
 - Status: **fitted to observation.** Allen, exchange 17: "Keep the equality of slowing and stretching marked as fitted to observation." It stays so marked.
 - Pursued in exchange 17 as R38. The earlier rules allow space to gain twice or half what turning loses (RESULTS 57). R38 would exclude that, but R38 is a postulate and fails as a derivation (RESULTS 60). So the equality is still fitted.
+- **Exchange 19:** Allen's supposition R42, speed independence of the pull, *does* yield the equality, exactly and by a derivation that does not break on the rocket (RESULTS 69, 72). If R42 is adopted, the equality is derived from it. **The marking "fitted to observation" is left as Allen set it until he changes it.**
 
 **G7. Distance is light time.**
 - Says: the distance from here to there is how long light takes to go there and back, counted in turns of a clock kept here, halved.

@@ -499,3 +499,44 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 *Common thread, noted and not relied on.* Both answers give priority to natural passage: plain space belongs to a family of free fallers, and the exact law belongs to free fall's own reckoning. That matches Allen's picture. It organizes the two results and derives neither. Claude knew the established answers in both cases.
 
 **Asked of Allen:** whether to take R40 and R41 on trial, separately; and that the remaining assumption is why natural passage would keep space plain.
+
+---
+
+## 19. Speed independence
+
+**Allen:**
+
+> Yes, take both on trial. But before trying to explain why space stays plain, consider two radial free fallers with different initial speeds.
+>
+> Suppose the mass's influence on natural passage is independent of how fast a pattern was already travelling. Require the radial acceleration, using circumference radius and each faller's own clock, to be the same at the same radius for both fallers.
+>
+> Does that make the assumption of plain falling space unnecessary? Can you derive anything from speed independence alone, before requiring the inverse-square law?
+>
+> Try to break it.
+
+**Recorded**
+
+- R40 and R41 are on trial, separately.
+- Speed independence of the pull is recorded in Allen's words as R42, a supposition for investigation.
+
+**Claude**
+
+- **Does it make the assumption of plain falling space unnecessary? Yes (result 70).**
+- **What follows from speed independence alone (results 69–71):**
+  1. Space gains *exactly* what turning loses, at every depth. The pull on a faller has one part common to all and one part that grows with the faller's speed; the second vanishes exactly when stretching is the reciprocal of slowing. Twice and half make the pull depend on speed. Checked: with "equal" the pull is −0.010000 from rest, at 0.6 c and at 0.9 c; with "half" it runs −0.0126, −0.0165, −0.0424; with "twice," −0.0060, −0.0004, +0.0366.
+  2. The fallers from rest far away then see plain space, whatever the form of the slowing. Derived, no longer assumed.
+  3. Held-still rods shorten by the factor that slows held-still clocks. The rod half of "one cause," derived.
+  Not obtained: how strong the pull is. That needs the inverse-square law (R41), kept separate.
+- **What gives the supposition content (result 68).** A radial label for which the pull is speed-independent can always be invented. Allen's supposition is that the label is the circumference radius, with each faller's own clock.
+- **Trying to break it (result 72).**
+  - The rocket: no rings, so it cannot be stated there. Outside its scope. Not a counterexample, not support.
+  - A far-off clock, or held-still rods, in place of what Allen specified: the pull then depends on speed even in the correct case. His wording is essential.
+  - Inside matter it fails: a faster faller is pulled harder. So it is a statement about empty space around a mass.
+  - A spinning mass is out of scope.
+  - The evidence for it is the same bending of light it explains, since light is the fastest faller.
+  - Known in established physics (Jacobson 2007).
+  Verdict: not broken within its scope, which is narrower than "gravity."
+- **Where the gravity rules stand (result 73).** Two assumptions, speed independence and the inverse-square law exact in a faller's own terms, replace four. The bending of light becomes a prediction and not a fit.
+- The equality of slowing and stretching is left marked "fitted to observation," as Allen set it, with a note that R42 derives it.
+
+**Asked of Allen:** whether to put R42 on trial; whether to change the marking of the equality; why the pull would not depend on speed, and why only in empty space.

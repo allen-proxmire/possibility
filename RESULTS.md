@@ -557,6 +557,59 @@ Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are 
 - Three clocks, three descriptions of one situation: stretched space, plain space, slowed light.
 - Rests on: R38, R39.
 
+**68. What speed independence asserts.** *(Deduction)*
+- Allen's supposition (R42): two things falling straight in, with different speeds, feel the same radial acceleration at the same radius, when radius is read from circumference and each uses its own clock.
+- A point found on examining it: for *any* amounts of slowing and stretching, one can invent a radial label for which the pull is the same at every speed. So "there is a label for which the pull is speed-independent" asserts nothing.
+- What R42 asserts is that this label **is the circumference radius.** The rings supply a measure of "how far out" that owes nothing to radial rods or to anyone's clock, and the supposition ties the fall to that measure.
+- Rests on: R30, R32, R36, R37 in their general form (some slowing, some stretching, each depending only on radius).
+
+**69. Speed independence forces space to gain exactly what turning loses.** *(Deduction + Calculation)*
+- Write the slowing as a factor and the stretching as a factor, each an unknown function of radius. Work out the radial acceleration of a free faller in its own time. It has two parts: one the same for all fallers, and one proportional to the square of the faller's conserved energy, which is larger for faster fallers. The second part vanishes exactly when (slowing factor)² × (stretching factor)² = 1 at every radius.
+- So speed independence holds **if and only if** stretching is the exact reciprocal of slowing. Not only to first order.
+- Checked at one radius, pull in units where Newton's value is −0.010000:
+
+| space gains | from rest far away | arriving at 0.6 c | arriving at 0.9 c |
+|---|---|---|---|
+| half | −0.012578 | −0.016508 | −0.042368 |
+| equal | −0.010000 | −0.010000 | −0.010000 |
+| twice | −0.006000 | −0.000375 | +0.036632 |
+
+- Answers the question of exchange 17 ("What independently motivated assumption would exclude those possibilities?"): **this one would.** Twice and half both make the pull depend on speed.
+- Rests on: R42, and the general form in result 68.
+- Not used: the inverse-square law; plain falling space; "one cause."
+
+**70. Plain falling space, and "one cause," then follow.** *(Deduction + Calculation)*
+- Given result 69, build the space shared by the fallers from rest far away. It is plain, whatever the form of the slowing. Checked for four forms, including an arbitrary one: ring ratio 1.000000 near and far in each.
+- So the assumption that natural passage keeps space plain (R38(b), R40) is **unnecessary.** It is a consequence of R42.
+- Likewise part (b) of "one cause": held-still rods along the radius are shortened by the same factor that slows held-still clocks. Derived.
+- Answers Allen (exchange 19): "Does that make the assumption of plain falling space unnecessary?" **Yes.**
+- Rests on: result 69; R40 for *which* family.
+
+**71. What speed independence alone does not give.** *(Deduction)*
+- It does not give the strength of the pull. With "equal" in place, the pull is the same at all speeds for every form of slowing tried, but its size differs: −0.010000, −0.009000, −0.008187, −0.009750 for four forms.
+- So "derive anything from speed independence alone, before requiring the inverse-square law?": **yes**, the exact equality, plain falling space, and the rod half of one cause. **Not** the amount.
+- The amount needs R41. With R42 in place R41 is simpler: the pull is one function of radius for all fallers, and R41 says that function is the inverse square. Together they give the form that yields Mercury's 42.98.
+- The two assumptions remain separate, as Allen asked.
+
+**72. Trying to break it.** *(Calculation + Deduction)*
+- **The rocket, which broke "one cause" as a derivation.** In a uniform pull with no mass there are no rings whose circumference changes with height, so R42 cannot be stated. Reckoned with a held thing's own rods, the pull there does depend on speed (−0.083 at rest, −0.439 at 0.9 c). Reckoned with a suitably chosen label it does not (−0.100 at any speed). Nothing in the rocket says which label is right. So the rocket is **outside R42's scope.** It is not a counterexample, and it is not support either.
+- **Whose clock, which radius.** With a far-off clock in place of the faller's own, the pull depends on speed even in the correct case (−0.0032 from rest, +0.0124 at 0.9 c). With held-still rods in place of circumference, likewise. The supposition holds only as Allen worded it.
+- **Inside matter.** There it fails. In established physics the product of the two factors changes with depth wherever matter is present, and a faster faller is pulled harder: by about 3 parts in a million more at a thousandth of light speed, 3% more at a tenth. So R42 is a statement about **empty space around a mass**, not about gravity everywhere.
+- **A spinning mass.** Not round. Out of scope.
+- **Is it independent of what it explains?** Only partly. Light is the fastest faller there is, so the bending of light is itself a test of whether the pull depends on speed. R42 turns the bending from something fitted (R37) into something predicted, but the observation that supports R42 is the same one.
+- **Is it new?** No. That the two factors are reciprocal exactly when a certain speed-related condition holds is known; the usual statement is that the circumference radius then advances uniformly along radial light rays (Jacobson 2007).
+- Verdict: **not broken** within its scope. Its scope is narrower than "gravity."
+
+**73. Where the gravity rules now stand.** *(Deduction)*
+- Before exchange 19: a time quality fitted to falling (R36); a space quality fitted to the bending of light (R37); their equality fitted; "one cause" a postulate that fails as a derivation; plain falling space assumed.
+- With R42 and R41:
+  - R42 (speed independence) gives the equality exactly, plain falling space, and the rod half of one cause;
+  - R41 (inverse square, exact in a faller's own terms) gives the amount;
+  - the bending of light, the travel-time delay and Mercury's orbit then all follow.
+- Two assumptions in place of four, each stated in terms of natural passage. The bending is predicted, not fitted.
+- What it costs: R42 and R41 are assumptions; R42 holds only in empty space; both were proposed knowing the answers.
+- In established physics both are consequences of the field equations for empty space. A familiar result by our route.
+
 ---
 
 ## Conjectures

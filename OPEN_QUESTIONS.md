@@ -8,15 +8,16 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R40.** Take on trial: the fallers that see plain space are the family at mutual rest far away?
-- **R41.** Take on trial, separately: the fall law is exact in the faller's own terms?
-- **Q45.** Why would natural passage keep space plain? This is what remains assumed.
+- **R42.** Put speed independence on trial? You offered it as a supposition.
+- **The marking of the equality.** With R42 it is derived. Leave it marked "fitted to observation," or change it?
+- **Q47.** Why would a mass's influence not depend on the passer's speed, and why only in empty space?
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
 
 Decided in exchange 8: R15, R19, R17 and R20 are on trial. R20 is in Allen's wording.
 Decided in exchange 9: R22 is on trial in its "capable" form. "Necessarily follows" means "whatever must be true given the fact that occurred." Retroactive actuality stays open.
 Decided in exchange 10: locality (R24) is on trial. Irreversible, independent of the future, and entirely local are kept as three separate propositions. Capability does not exclude previous interactions contributing.
 Decided in exchange 11: the plain count (R25) is kept as a competing candidate. Independence from the future (R26) is a working requirement. Entirely local determination (R24) stays on trial separately. This settles Q18 for now.
+Decided in exchange 19: R40 and R41 are on trial, separately. Allen supposed speed independence of the pull (R42) for investigation.
 Decided in exchange 18: "one cause" (R38) is on trial as a postulate. Distance as light time (R39) is on trial, with the clock named. The questions "which fallers see plain space" and "why is the fall speed exactly Newton's" are kept separate.
 Decided in exchange 17: R34, R36 and R37 are on trial. The equality of slowing and stretching stays marked as fitted to observation.
 Decided in exchange 16: R31, R32 and R33 are on trial. Changing, decaying and becoming actual are kept explicit as three things.
@@ -132,6 +133,8 @@ The bending of light needs turning slowed near a mass (R36) and distance stretch
 - A guess, shaped by the answer, **not adopted**: a mass shifts the shared budget from turning to travel. What turning loses, distance gains. If that could be stated as a rule independently of the bending, it would turn two choices into one.
 - A test that could tell: Mercury's orbit, which needs the rules to the next order.
 
+*Q36 update (exchange 19):* Allen's supposition R42 (speed independence of the pull) yields the equality exactly, by a derivation that survives the rocket (results 69, 72). The equality is then derived from R42. It remains marked "fitted" until Allen changes the marking.
+
 *Q36 update (exchange 17):* pursued as R38, "one cause." Outcome in three parts.
 - The earlier rules do allow twice or half (result 57).
 - Part of the idea is derived and was not put in: a held-still clock is slowed exactly as a clock moving at the fall speed (result 58).
@@ -145,6 +148,18 @@ R38 needs the clause "those that fall from rest far from all masses." Near one m
 
 **Q45. Why would natural passage keep space plain?**
 R40 selects the family. It does not say why the space those fallers share stays plain as they fall inward. That is the remaining assumption in "one cause." Allen's picture suggests a form of answer and no more: if space *is* the relationships through which possibility passes, then uninterfered passage may leave those relationships as they were. Not formulated. Known obstacle: for a spinning mass no such family exists (result 65).
+
+*Q45 update (exchange 19):* answered, conditionally. Under Allen's supposition R42 the plainness of the falling space is derived (result 70). It no longer has to be assumed. What is left to explain is R42 itself (Q47).
+
+**Q47. Why would the pull not depend on speed?**
+R42 does a great deal: the exact equality, plain falling space, half of "one cause." Why should it hold?
+- Allen's wording: "the mass's influence on natural passage is independent of how fast a pattern was already travelling." What in the picture makes that so?
+- It holds only in empty space. Inside matter a faster faller is pulled harder (result 72). So it cannot be a general property of how mass acts. What is special about empty space?
+- It is stated for a round mass that does not spin. Is there a version for a spinning one?
+- It singles out the circumference radius and the faller's own clock. Why those?
+
+**Q48. A statement of R42 that does not need rings.**
+In a uniform pull R42 cannot be stated (result 72). Is there a form of it that can be, so that the rocket becomes a real test?
 
 **Q46. Inward or outward?**
 The mirror-image family, moving outward at the escape speed, also sees plain space. Nothing discussed tells the two apart outside the mass.

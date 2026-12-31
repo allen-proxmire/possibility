@@ -1,0 +1,28 @@
+== Radial pull at r = 10, by each faller's own clock and the circumference radius ==
+ space gains      from rest far away   arriving at 0.6c    arriving at 0.9c
+  half           -0.012578          -0.016508          -0.042368      (checked by following the fall: -0.012578 -0.016508 -0.042368)
+  equal          -0.010000          -0.010000          -0.010000      (checked by following the fall: -0.010000 -0.010000 -0.010000)
+  twice          -0.006000          -0.000375           0.036632      (checked by following the fall: -0.006000 -0.000375 0.036632)
+ Newton at r = 10: -0.010000
+
+== With 'equal', for other forms of the slowing (no inverse-square law assumed) ==
+ slowing              pull, from rest   pull, arriving 0.9c   falling space: ring ratio near / far
+  sqrt(1-2u)          -0.010000        -0.010000          1.000000 / 1.000000
+  1-u                 -0.009000        -0.009000          1.000000 / 1.000000
+  exp(-u)             -0.008187        -0.008187          1.000000 / 1.000000
+  an arbitrary one    -0.009750        -0.009750          1.000000 / 1.000000
+
+== Breaking it 1: the rocket (uniform pull g = 0.1, no mass) ==
+ using a held thing's own rods for height: pull on a thing at rest -0.083333 ; on one passing at 0.9c -0.438596
+ using the label rho (rho = x + g x^2/2):  pull on a thing at rest -0.100000 ; on one passing at 0.9c -0.100000
+ (in the rocket there are no rings, so nothing says which label is the right one)
+
+== Breaking it 2: whose clock and which radius (around the mass, 'equal', sqrt(1-2u)) ==
+ own clock, circumference radius: from rest -0.010000 ; at 0.9c -0.010000
+ far-off clock instead:           from rest -0.003200 ; at 0.9c 0.012352
+
+== Breaking it 3: inside matter (weak field, uniform density) ==
+ there (A B) changes with depth, so the pull depends on speed. Extra pull on a faster faller,
+   arriving speed 0.001 c: pull is larger by a fraction of about 3.00e-06
+   arriving speed 0.100 c: pull is larger by a fraction of about 3.03e-02
+   arriving speed 0.600 c: pull is larger by a fraction of about 1.69e+00

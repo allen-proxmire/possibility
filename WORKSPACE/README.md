@@ -19,6 +19,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/13-light-bending-and-travel-time.md](notes/13-light-bending-and-travel-time.md) | What fixes light's route; falling from slowed turning; the bending worked backward; the travel-time test; difficulties met. Results 51–56. |
 | [notes/14-one-cause-and-distance.md](notes/14-one-cause-and-distance.md) | Whether the rules allow other amounts of stretching; the "one cause" idea, broken as a derivation, tested on Mercury as a postulate; what distance is. Results 57–62. |
 | [notes/15-natural-passage-fallers-and-exactness.md](notes/15-natural-passage-fallers-and-exactness.md) | Whose clock; which fallers see plain space; why the fall speed would be exactly Newton's. The last two kept separate. Results 63–67. |
+| [notes/16-speed-independence.md](notes/16-speed-independence.md) | Allen's supposition that the pull does not depend on speed: what it forces, what it leaves open, attempts to break it. Results 68–73. |
+| [checks/speed_independence.py](checks/speed_independence.py) | Results 68–72. Standard library only. Output in speed_independence_output.txt. |
 | [checks/fallers_and_exactness.py](checks/fallers_and_exactness.py) | Results 63–67. Needs numpy. Output in fallers_and_exactness_output.txt. |
 | [checks/one_cause.py](checks/one_cause.py) | Results 57, 58, 61. Needs numpy. About a minute. Output in one_cause_output.txt. |
 | [checks/gravity_and_light.py](checks/gravity_and_light.py) | Results 51–55. Needs numpy. Output in gravity_and_light_output.txt. |
