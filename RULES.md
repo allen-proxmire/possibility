@@ -129,6 +129,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: a sign cannot do it (RESULTS 3).
 - Also explains: the triangle rule (RESULTS 11), where it applies.
 - Replaceable: unknown. It is shown **sufficient, not necessary**. Directions in a larger space also satisfy R8.
+- **Exchange 30 (RESULTS 130–134).** With arrows in any number of dimensions granted: one angle is *necessary* for a preparation whose fringe against delay is one plain wave. It is not true of every pattern: a pattern holding several rates of turning sweeps more than a plane. What holds for every pattern is that it is a sum of single-rate parts, each turning in its own plane, all in one sense.
 - Status: Working (Claude). Open (OPEN_QUESTIONS Q2).
 
 ### D. From contributions to odds
@@ -563,6 +564,13 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - From: Claude, exchange 29, when Allen asked for an independent physical meaning and for what excludes a nonlinear rule.
 - With local conservation of momentum (R48), independence is what makes contributions add plainly (RESULTS 125). Without it they need not.
 - Same form as R6 (routes are independent). Assumed separately here. Known to fail slightly for electric fields at extreme strength, and to fail for gravity. *From memory.*
+- Status: **On trial (Allen)**, exchange 30, as two separate assumptions: **R57a** the definition of a contribution; **R57b** independence of sources.
+
+**R58. A device acts the same whenever it is used.** *(Physical)*
+- Says: passing a pattern through a device and then delaying it gives the same as delaying it and then passing it through.
+- From: Claude, exchange 30. Close to R5 (repeatable odds), but stronger: R5 is about odds, this is about what the device does to contributions.
+- Gives, with positive rates of turning: every such device respects the quarter-turn (RESULTS 133). That is G1, conditionally derived.
+- Fails for devices that change with time (a moving mirror, a shutter).
 - Status: Working (Claude). Allen has not ruled.
 
 ### F. Identified but not adopted
@@ -593,6 +601,11 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Then, between large sheets, the summed contribution does not depend on how wide the sheets are or how high the place is (RESULTS 120), which gives both R55a and R55b.
 - Part 2 has the form of the first adding rule (RESULTS 7, R19): contributions add before anything is done with the total. It is not the same rule. That one is about routes of one pattern to one outcome. This is about contributions of many charges to one place. Whether they are one fact is open.
 - Part 3 for energy parallels odds: odds of different outcomes add; contributions to one outcome add first.
+
+**G12. Sources are independent when their patterns pass through relationships that stay unchanged.**
+- From: Claude, exchange 29; kept as a candidate at Allen's direction (exchange 30).
+- Says: an electric field passes through the relationships of space and leaves them as they were, so each source acts as if alone. Gravity is a pattern of the relationships, so sources alter one another's action.
+- Not examined.
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.
@@ -637,6 +650,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Says: a device treats all directions alike and does not, for example, mirror-flip the angle.
 - Why it matters: R15 with R19 gives linearity over ordinary numbers only. This would be needed for linearity over complex numbers.
 - Status: not adopted. Belongs with OPEN_QUESTIONS Q2 and Q3.
+- **Exchange 30:** conditionally derived for devices that act the same whenever used (R58), given positive rates of turning (RESULTS 133). Not derived for devices that change with time.
 
 **G2. A commitment is fixed by the physical conditions present when and where it occurs.**
 - From: Allen's question in exchange 9: "Can a trace escaping beyond recall be determined by the physical conditions present when and where the commitment occurs?" He asked it as a question. Claude used it as a test.

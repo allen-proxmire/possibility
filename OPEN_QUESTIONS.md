@@ -8,7 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R57.** Take on trial: the definition of a contribution, and independence of sources?
+- **R58.** Take on trial: a device acts the same whenever it is used?
+- **R12.** Reword "one angle" as: single-rate parts each turn in a plane, all in one sense?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -221,6 +222,17 @@ Result 121. Same form: add first, then square; cross terms as interference or as
 **Q68. Why are sources independent for electric fields and not for gravity?**
 Result 128. A suggestion only: a field passing *through* the relationships leaves them as they were, so each source acts as if alone; gravity is a pattern *of* the relationships, so sources alter one another's action. Not examined.
 
+*Q69, answered in exchange 30 (results 130–133):* in part. One delay can sweep more than a plane. One angle is necessary for a single-energy preparation. For all patterns it becomes one quarter-turn J, given positive rates.
+
+**Q70. Do devices that change with time respect the quarter-turn, and why?**
+Result 135. R58 does not cover them.
+
+**Q71. Does one quarter-turn serve two separate things together?**
+Result 135. Bears on R17. Not examined.
+
+**Q72. Why must arrows for routes add in the ordinary way?**
+Granted in exchange 30. For directions in space it was derived using "no direction singled out." For routes the corresponding statement would be that no direction among the arrows is singled out. Not examined.
+
 **Q69. Can the arrows argument be turned on routes?**
 Result 126 derives arrow addition for directions in space. For routes, one angle was shown sufficient, not necessary (result 5). Would the same five assumptions, restated for routes, make it necessary?
 
@@ -388,6 +400,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "Cancel only when opposite" as a separate assumption | It follows from grouping (Allen's regrouping argument). The triple-angle rule fails grouping. |
+| One angle for every pattern, as first stated | A pattern holding several rates of turning sweeps more than a plane under one delay, with cancellation, reversal and smoothness all kept. |
 | Grouping, order, cancellation and scale as enough for plain adding of charges' contributions | The cube-root-of-cubes rule satisfies all four. Excluded only by momentum conservation with independence. |
 | The shape-factor rule as passing the along test while failing thickness addition | It passes at one gap only. Passing at every gap is thickness addition. |
 | "Every layer alike" as geometry (R55 as first stated) | It holds two physical assumptions. Rules with charge³ or charge⁴ pass every stretch test and fail side-by-side addition. |

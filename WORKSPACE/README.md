@@ -30,6 +30,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/24-capacitor-reversed.md](notes/24-capacitor-reversed.md) | The field's energy rule left open: what each cloud test requires; no scale plus alike layers fix the rule. Results 111–116. |
 | [notes/25-two-additions.md](notes/25-two-additions.md) | Side-by-side and through-the-gap addition; what the earlier principles do and do not require; adding energies against adding contributions. Results 117–122. |
 | [notes/26-grouping-for-charges.md](notes/26-grouping-for-charges.md) | What a contribution is; a nonlinear rule and what excludes it; vector addition derived; comparison with adding routes. Results 123–128. |
+| [notes/27-arrows-for-routes.md](notes/27-arrows-for-routes.md) | Cancellation only for opposites from regrouping; one delay sweeping more than a plane; what forces one angle; what the budget rule supplies. Results 129–135. |
+| [checks/arrows_for_routes.py](checks/arrows_for_routes.py) | Results 129–133. Needs numpy. Output in arrows_for_routes_output.txt. |
 | [checks/grouping_for_charges.py](checks/grouping_for_charges.py) | Results 123–126. Standard library. Output in grouping_for_charges_output.txt. |
 | [checks/two_additions.py](checks/two_additions.py) | Results 118, 120, 121. Standard library. Output in two_additions_output.txt. |
 | [checks/open_energy_rule.py](checks/open_energy_rule.py) | Results 111–114, 116. Standard library. Output in open_energy_rule_output.txt. |

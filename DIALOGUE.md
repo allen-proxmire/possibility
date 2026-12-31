@@ -944,3 +944,40 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Breaking (result 128).** Gravity's contributions do not add plainly, so this cannot be a general principle. Extreme electric fields fail slightly.
 
 **Asked of Allen:** R57 on trial; whether R56 should go on trial.
+
+---
+
+## 30. Arrows for routes
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes to the contribution definition and source independence on trial, separately. Keep the explanation involving patterns passing through unchanged relationships as a candidate.
+>
+> First, check whether assumption 5 already follows. If A and B cancel, add the opposite of A to the arrangement and regroup.
+>
+> Then take up the arrows argument on routes.
+>
+> Grant ordinary arrow addition, but allow as many dimensions as necessary. Can one adjustable delay move a pattern through more than a plane while preserving everything we've established about cancellation, reversal and smooth changes?
+>
+> What is the least additional assumption or observation that would force one angle?
+>
+> Distinguish establishing one angle for a particular preparation from establishing it for every possible pattern.
+>
+> Finally, check whether anything we've learned since the original route investigation, especially about energy, turning and relationships, supplies that missing requirement.
+>
+> Try to break it.
+
+**Decisions recorded:** R57a (definition) and R57b (independence) on trial, separately. G12 kept as a candidate.
+
+**Claude**
+
+- **Assumption 5 (result 129).** It follows, by Allen's argument: if A and B cancel, then −A grouped with (A + B) is −A, and (−A + A) grouped with B is B, so B = −A. The triple-angle rule fails grouping. Claude had called it the assumption to distrust; it was the redundant one.
+- **More than a plane (result 130).** Yes. Rates 1 and 3 together sweep four dimensions and keep reversal, return, size and smoothness. Reversal allows only odd multiples of the slowest rate.
+- **Least addition (result 131).** The fringe against delay is one plain wave. Rates 1 and 3 show a threefold ripple.
+- **One preparation, every pattern (result 132).** A plain fringe gives one angle for that preparation only. For every pattern, one plane is false. What can hold: each single-rate part turns in a plane, all in one sense, giving one quarter-turn J.
+- **Learned since (result 133).** The budget rule: one energy, one rate, hence one angle for a single-component pattern. Unequal turning was already the more-than-a-plane case. Positive rates fix J. Devices that act the same whenever used respect J, which gives G1 conditionally. Stress and relationships supplied nothing.
+- **Breaking (result 135).** Time-varying devices are not covered. Pairs of things not addressed.
+
+**Asked of Allen:** R58 on trial; whether to reword R12.

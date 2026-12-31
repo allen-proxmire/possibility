@@ -1,0 +1,18 @@
+1. The triple-angle rule and regrouping
+   A at +30 deg, B at -30 deg:  A+B = [0. 0.] (they cancel)
+   (-A)+(A+B) = -A = [-0.866 -0.5  ]    ((-A)+A)+B = B = [ 0.866 -0.5  ]   -> grouping fails
+
+2. Does one delay keep an arrow in a plane?
+   rates (1,)       dims swept 2   reverses at half period: yes  returns: yes  size kept: yes   fringe harmonics 1:2.00
+   rates (1, 1)     dims swept 2   reverses at half period: yes  returns: yes  size kept: yes   fringe harmonics 1:2.00
+   rates (1, 3)     dims swept 4   reverses at half period: yes  returns: yes  size kept: yes   fringe harmonics 1:0.13, 3:1.87
+   rates (1, 3, 5)  dims swept 6   reverses at half period: yes  returns: yes  size kept: yes   fringe harmonics 1:1.80, 3:0.16, 5:0.04
+   rates (1, 2)     dims swept 4   reverses at half period: NO   returns: yes  size kept: yes   fringe harmonics 1:1.56, 2:0.44
+
+3. Equal rates: each arrow in its own plane, different arrows in different planes
+   arrow a sweeps 2 dims; arrow b sweeps 2 ; together 4
+
+4. The quarter-turn J taken from the delay itself, rates all positive.  J = G / |G|
+   rates (1, 1)     J.J = -1: 7.4e-16   a device the same whenever used respects J: 6.1e-15   an arbitrary device: 5.34
+   rates (1, 3)     J.J = -1: 1.1e-15   a device the same whenever used respects J: 2.5e-15   an arbitrary device: 5.96
+   rates (2, 5, 9)  J.J = -1: 3.1e-15   a device the same whenever used respects J: 5.9e-15   an arbitrary device: 7.51
