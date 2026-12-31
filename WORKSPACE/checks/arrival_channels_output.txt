@@ -1,0 +1,35 @@
+1. The 400-place web of exchange 53, rebuilt.
+   links permitted within 1.0: earlier places that can each be given a destination of their own: 328 of 400; with no destination at all: 8
+      example: 4 earlier places sharing only 3 permitted destinations
+      the whole-web rule puts 29.8% of its weight on pairs that are NOT permitted links
+   links permitted within 1.5: earlier places that can each be given a destination of their own: 351 of 400; with no destination at all: 0
+      example: 5 earlier places sharing only 4 permitted destinations
+      the whole-web rule puts 22.8% of its weight on pairs that are NOT permitted links
+   links permitted within 2.5: earlier places that can each be given a destination of their own: 370 of 400; with no destination at all: 0
+      example: 8 earlier places sharing only 7 permitted destinations
+      the whole-web rule puts 16.5% of its weight on pairs that are NOT permitted links
+
+2. Arrival channels kept: each earlier place splits its possibility among its own links; a later place keeps them apart.
+   total odds after / before: 1.000000000000;  relation kept: True
+   possibilities before: 400 places;  after: 2413 links  (earlier places with no link: 0)
+
+3. Successive layers of 400 places, links within 1.5 after the travel. Each place: links arriving, links leaving.
+   arriving: mean 5.89; leaving: mean 6.04;  places with fewer leaving than arriving: 40.0%;  arrivals that cannot be passed on separately: 551 of 2357
+   if instead every arrival is kept apart for ever, the number of possibilities is the number of routes:
+      after layer 1: 2.376e+03
+      after layer 2: 1.392e+04
+      after layer 3: 8.256e+04
+      after layer 4: 4.982e+05
+      after layer 5: 3.046e+06
+      after layer 6: 1.736e+07
+      after layer 7: 1.068e+08
+
+4. A web of threads: 30 threads leaning one way and 30 the other on a ring; a place is where two cross: two arrive, two leave.
+   after 2000 crossings: total odds 1.000000000000, 1.000000000000; relation kept: True;  possibilities: 60 throughout
+
+5. Light from an emission to a receiver a distance r away, the receiver within interval^2 = 0.2 of the emission.
+   Intermediate places must be reachable from the emission AND able to reach the receiver (density 20):
+      r =     10:  both conditions  2.06  (expected density x interval^2 / 2 = 2.00);   near the receiver's side only, as before:  7.90
+      r =    100:  both conditions  1.98  (expected density x interval^2 / 2 = 2.00);   near the receiver's side only, as before: 13.58
+      r =   1000:  both conditions  1.99  (expected density x interval^2 / 2 = 2.00);   near the receiver's side only, as before: 19.21
+      r =  10000:  both conditions  1.88  (expected density x interval^2 / 2 = 2.00);   near the receiver's side only, as before: 24.45

@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **Result 291.** Exact conservation with separate places needs each relationship's weight to depend on the rest of the web. Is that acceptable in your picture of space as relationships?
-- **Result 294.** Light's passage ignores its source, or light is not separable from its source. Kept open as you directed; say if you want either tested further.
+- **G20.** Possibility carried on continuing relationships, with as many leaving each place as arriving: a candidate to pursue?
+- **Result 299.** Does a web of threads single out a state of rest? Shall I test it?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -324,6 +324,14 @@ Result 279. R75 as worded concerns rates of turning. A distant link with a commo
 
 *Q115, exchange 53 (results 293–294).* Light's divergence was an artefact of giving it no origin. Kept open by Allen: a passing pattern, or a relationship between emission and possible reception. History-independence allows source-dependent passage only on the second reading.
 
+*Q117, withdrawn in that form (exchange 54, result 296).* The whole-web rule did not re-weight relationships. It used pairs with no relationship. The question that replaces it is Q118.
+
+**Q118. Are relationships continuing things?**
+Results 298–299. If a relationship is only a pairing of two nearby places, arrivals and departures do not balance and exact conservation fails after one step. If a relationship continues through the places it meets, they balance by construction. What is such a thread, and is it what Allen means by a relationship through which possibility passes?
+
+**Q119. Does a web of threads single out a state of rest?**
+Result 299. A change of motion thins one family of threads and thickens the other. Whether that shows is not examined.
+
 **Q117. May the weight a relationship carries depend on the rest of the web?**
 Result 291. With separate places it must, for exact conservation. Does that make the web one thing and not a collection of relationships? Does it single out a state of rest? Not examined.
 
@@ -595,6 +603,10 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
+| Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |
+| Arrival channels kept through successive layers of a randomly linked web | At 40% of places fewer links leave than arrive; kept apart for ever, the possibilities grow to 10⁸ in seven layers. |
+| Light's route places growing with distance (result 293) | Those counts included places the emission could not reach. With both conditions: about 2 at every distance. |
 | "Exact conservation conflicts with separate places" (exchange 52's second tension) | Drawn from what arrives at one destination. Over all destinations in one web the relation between two patterns is kept to about 1%, and a rule rescaled on the whole web conserves exactly. |
 | Light's total growing without limit (result 286) | An artefact of a wave with no origin. From a finite emission the places on the route are finite in number. |
 | Light's passage weighted by its source's motion, with light as a free-standing pattern | Two beams identical now behave differently (10.5 against 14.0). Against history-independence. |

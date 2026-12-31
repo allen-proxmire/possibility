@@ -843,6 +843,13 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
   - **G19a:** opportunities for commitment are reckoned in the turning of something involved. *A candidate (Allen).*
   - **G19b:** the chance per turn does not depend on absolute motion. *Kept separate (Allen). A further assumption: reckoning per turn does not by itself forbid the chance per turn from depending on motion.*
 
+**G20. Possibility is carried on the relationships, and each place has as many leaving as arriving.**
+- From: Allen's question, exchange 54, whether "the different ways of arriving at a place supply the additional possibilities required by exact conservation," and his direction: "Don't assume internal alternatives are fundamental. Investigate whether the relationships themselves supply them."
+- Says: the alternatives are not places but relationships. A place is where relationships meet. What arrives along each is kept distinct and mixed there, and passes on along the relationships that leave. If the relationships are continuing threads, so that every place has as many leaving as arriving, conservation is exact at every place with nothing accumulating (RESULTS 299).
+- Without the balance (places scattered at random with links to whatever is near), arrivals outnumber departures at four places in ten, and exact local conservation fails there (RESULTS 298).
+- Open: whether a web of threads singles out a state of rest; how it squares with a place having no finite set of nearest neighbours (RESULTS 281); what a thread is.
+- A candidate. Not adopted.
+
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.
 - Where it stands: nothing in the rules forces it. In established physics it is a feature of general relativity and differs in rival theories.

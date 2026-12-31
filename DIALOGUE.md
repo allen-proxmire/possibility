@@ -1829,3 +1829,33 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Source's motion (result 294).** With passage weighted by the source's own time, two beams identical now give 10.5 and 14.0. Against history-independence, if light is a free-standing pattern. Allowed only if light is a relationship that includes its source.
 
 **Asked of Allen:** whether weights depending on the whole web are acceptable.
+
+---
+
+## 54. Arrival channels, threads, and light corrected
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> GPT reconstructed your exact 400-place web. It found 88 earlier places sharing only 64 permitted destinations. Your whole-web correction conserves odds but opens additional routes.
+>
+> Before accepting whole-web dependence, investigate another possibility.
+>
+> Can the different ways of arriving at a place supply the additional possibilities required by exact conservation?
+>
+> GPT demonstrated exact conservation for one step by retaining arrival channels and mixing them locally. Test whether this can continue through successive layers without accumulating additional possibilities indefinitely.
+>
+> Don't assume internal alternatives are fundamental. Investigate whether the relationships themselves supply them.
+>
+> Separately, correct the light calculation by requiring every intermediate place to be reachable from the emission and capable of reaching the receiver.
+
+**Claude**
+
+- **The 400-place web (result 296).** Rebuilt from the same seed. Only 328, 351 or 370 of the 400 earlier places can be given a destination of their own, for links within 1.0, 1.5 or 2.5. (Not GPT's 88 and 64, whose cut-off is not known here; the same finding.) The whole-web rule puts 30%, 23% or 17% of its weight on unlinked pairs. Result 291 is withdrawn.
+- **Arrival channels, one step (result 297).** Confirmed: total odds 1.000000000000, relation kept, permitted links only, rule local to each place. The possibilities become the links: 2,413 from 400 places.
+- **Successive layers (result 298).** In a randomly linked web, at 40% of places fewer links leave than arrive; 551 of 2,357 arrivals cannot be passed on separately. Keeping every arrival apart for ever needs one possibility per route: 10⁸ after seven layers.
+- **Relationships supplying the alternatives (result 299).** If relationships are continuing threads, each place has as many leaving as arriving. 2,000 crossings of 60 threads: odds exactly conserved, relation kept, 60 possibilities throughout. No internal alternatives added. Whether such a web singles out a state of rest is not examined.
+- **Light corrected (result 300).** Places both reachable from the emission and able to reach the receiver: about 2 at every distance from 10 to 10,000. The earlier growth came from places the emission could not reach.
+
+**Asked of Allen:** whether to pursue relationships as continuing threads, and to test them for a preferred rest.
