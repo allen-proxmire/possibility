@@ -749,3 +749,52 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Breaking:** a further ingredient carrying gravity escapes (measurement limits it); non-conserved content allows energy alone; the energy of gravitational waves is outside the tally, by R46.
 
 **Asked of Allen:** R48 and R49 on trial; whether binding is a third thing beside turning and travel.
+
+---
+
+## 25. A README, and binding and tension
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes to assumptions 1 and 2 on trial, recorded separately. Mutuality stays a candidate.
+>
+> Local conservation of energy and momentum is separate from my supposition that possibility returns. Whether they're related is an open question.
+>
+> My inclination is that binding is a quality of the relationships between patterns. I wouldn't introduce a third budget category yet.
+>
+> First, make a brief, plain-language README.md for the repo.
+>
+> Write it for someone encountering CO for the first time. Include:
+> What we're trying to discover.
+> The starting premises.
+> What we've had to add.
+> What familiar physics we've recovered so far, from interference through gravity.
+> Where the same rule has explained seemingly separate phenomena.
+> What we've ruled out and what remains unexplained.
+>
+> Keep it accessible, roughly one or two pages. Emphasize what works, with honest accounting of the assumptions. Link to the detailed investigations. Leave START_HERE.md intact.
+>
+> Then investigate binding and tension.
+>
+> Consider an ideal spring stretched and compressed by the same amount. Both arrangements store the same additional energy, yet their stresses have opposite signs.
+>
+> What about the relationships between patterns determines that difference? Is binding energy itself sufficient to explain tension?
+>
+> Can the distinction follow from something CO already holds about patterns and relationships?
+>
+> Try to break your explanation before adopting it. Save and push everything.
+
+**Decisions recorded:** R48 and R49 on trial, separately. G10 stays a candidate. R48 kept separate from "possibility returns." No third budget category.
+
+**Claude**
+
+- **README.md** written.
+- **The spring (result 101).** Binding energy is not sufficient. Same stored energy, opposite stress. What decides is whether the energy rises or falls if the separation is increased further. My account in exchange 24 (tension is the binding deficit) holds only for inverse-distance binding and is narrowed.
+- **One statement (R51, result 102).** Stress is how energy answers to stretching the relationships. For free things it gives the travel share exactly. It also gives light, cold matter and the universal number's tension.
+- **Inside a bound thing (result 103).** Compressed: more motion, motion wins, push. Stretched: less motion, binding wins, pull. Same energy, differently divided.
+- **From what the picture holds (result 104).** Space as relationships, the budget rule, local conservation. One addition, borrowed: a travelling pattern keeps its count of waves when stretched (R52).
+- **Breaking (result 105).** A rubber band survives only because of the no-heat condition. Fast stretching and commitments during the stretch are not covered.
+
+**Asked of Allen:** R51 and R52 on trial.

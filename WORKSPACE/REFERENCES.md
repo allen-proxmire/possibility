@@ -76,6 +76,7 @@
 - The virial theorem: for a closed thing at rest the stresses sum to zero; binding energy carries stress. *From memory;* the first part checked numerically in box_and_weighting.py.
 - The weak-field relation between a static geometry and each cloud's volume change. *From memory.*
 - That tension in ordinary matter is bounded by energy density. *From memory.*
+- Stress as the rate of change of energy with slow stretching; a slowly stretched wave keeping its count of wavelengths; rubber warming when stretched without heat exchange; the link between the turning part and indifference to scale. *From memory.*
 - S. Bose et al., "Spin entanglement witness for quantum gravity," *Phys. Rev. Lett.* 119, 240401 (2017); C. Marletto, V. Vedral, "Gravitationally induced entanglement between two massive particles is sufficient evidence of quantum effects in gravity," *Phys. Rev. Lett.* 119, 240402 (2017). — Proposals to probe gravity with two masses each in a superposition of two locations, looking for entanglement produced by gravity alone. Proposed, not performed. Used in RESULTS 89 and OPEN_QUESTIONS Q55.
 - The form of a plane wave travelling at the limit speed, for both kinds of wave, and that its effect on a cloud's volume scales with the square of the Doppler factor. *From memory;* checked numerically in two_waves.py.
 - That gravitational waves carry energy (orbital decay of binary pulsars; direct detection). *From memory.*

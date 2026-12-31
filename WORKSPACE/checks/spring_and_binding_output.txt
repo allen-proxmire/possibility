@@ -1,0 +1,24 @@
+1. Ideal spring, natural length 1, stiffness 1
+   stretched  stored energy 0.0050   stress x length -0.1100
+   compressed stored energy 0.0050   stress x length +0.0900
+2. Free thing in a region of size L, keeping its count of waves (momentum ~ 1/L)
+   speed    -L dE/dL / E    travel share v^2
+   0.0000        -0.0000         0.0000
+   0.4472         0.2000         0.2000
+   0.8944         0.8000         0.8000
+   0.9988         0.9975         0.9975
+   1.0000         1.0000         1.0000
+3. Energy that goes as a power of the separation: E = c L^n
+   light in a box, n=-1                                       stress sum / energy = +1.000
+   inverse-distance binding, n=-1, E<0                        stress sum / energy = +1.000
+   cold matter, n=0                                           stress sum / energy = -0.000
+   slow confined thing, n=-2                                  stress sum / energy = +2.000
+   the same per volume when stretched, n=+3 (all three ways)  stress sum / energy = -3.000
+4. A bound thing: motion from confinement 1/(2a^2), inverse-distance binding -1/a
+   relaxed    size 1.0000  energy -0.50000  motion 0.5000  binding -1.0000  stress x size +0.0000  2*motion+binding +0.0000
+   compressed size 0.9000  energy -0.49383  motion 0.6173  binding -1.1111  stress x size +0.1235  2*motion+binding +0.1235
+   stretched  size 1.1250  energy -0.49383  motion 0.3951  binding -0.8889  stress x size -0.0988  2*motion+binding -0.0988
+5. Same, but binding that is not inverse-distance: a spring, energy a^2/2
+   relaxed    energy 1.00000  motion 0.5000  binding energy +0.5000  stress x size -0.0000  2*motion+binding +1.5000  2*motion-2*binding +0.0000
+   compressed energy 1.10125  motion 0.7812  binding energy +0.3200  stress x size +0.9225  2*motion+binding +1.8825  2*motion-2*binding +0.9225
+   stretched  energy 1.10125  motion 0.3200  binding energy +0.7812  stress x size -0.9225  2*motion+binding +1.4213  2*motion-2*binding -0.9225

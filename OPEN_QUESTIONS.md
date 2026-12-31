@@ -9,8 +9,7 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
 - **G9 and Q52.** Is "where nothing is present, nothing is singled out" the same principle as the one you took on trial in exchange 3, or a new one? *(Asked in exchange 21; not yet answered.)*
-- **R48, R49.** Take on trial: local conservation of what passes through; volume answers only to content at the place?
-- **Q59.** Is binding a third thing beside turning and travel?
+- **R51, R52.** Take on trial: stress is how energy answers to stretching the relationships; a travelling pattern keeps its count of waves?
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
 
@@ -198,6 +197,13 @@ Result 94: energy spent turning counts once, energy spent travelling twice. On t
 **Q59. What is binding, in the picture?**
 Result 99: tension is binding outweighing motion. The budget has two entries, turning and travel. Binding is neither: it is a deficit shared between patterns. Does the budget need a third entry, or does the budget apply only to whole things? And is the universal number (tension equal to energy, everywhere) binding of some kind?
 
+*Q59, Allen (exchange 25):* "My inclination is that binding is a quality of the relationships between patterns. I wouldn't introduce a third budget category yet." Results 101–104 agree: stress is a response of energy to stretching the relationships, not a budget share. Still open: what a relationship between two patterns *is*, such that it holds energy that depends on separation.
+
+*Q60, Allen (exchange 25):* "Local conservation of energy and momentum is separate from my supposition that possibility returns. Whether they're related is an open question." Kept separate.
+
+**Q61. What happens to stress when something commits?**
+R51 assumes the pattern persists while the relationships are stretched. Not examined.
+
 **Q60. Does R48 follow from Allen's conservation of possibility?**
 "Becoming actual doesn't consume underlying possibility. Possibility returns." Not examined.
 
@@ -350,6 +356,7 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| Tension as negative binding energy (result 99) | A spring stretched and compressed stores the same energy with opposite stresses. The slope of energy with separation decides, not the amount. |
 | The box of light as evidence that travel counts twice | Walls included, the far pull equals the total energy for every weighting. It tests nothing. |
 | "Pressure is the travel share" for everything | True for free things. In a wall under tension the stress is negative; the negative part is binding, not travel. |
 | Energy alone as the amount that changes volume | Cold matter and two opposed beams of equal energy would act alike. The beams act twice as strongly. |

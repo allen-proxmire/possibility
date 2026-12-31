@@ -489,18 +489,32 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - From: Allen, exchange 24, as a requirement to test. The picture had no rule about momentum before this.
 - Explains with R49 and R50: the weighting of R47 (RESULTS 98).
 - Whether it follows from Allen's conservation of possibility (R14, C2) is not examined.
-- Status: Working. Allen proposed it as a requirement; not declared on trial.
+- Status: **On trial (Allen)**, exchange 25, separately from R49. Allen: it "is separate from my supposition that possibility returns. Whether they're related is an open question."
 
 **R49. Volume answers only to what passes through, at the place, in proportion.** *(Physical)*
 - Says: a cloud's initial volume acceleration depends on the content at that place and nothing else: not on its surroundings, not on any further ingredient, and doubling the content doubles the effect. Two things about the content are then available: the energy the cloud reckons, and the turning part. Their relative weight is left open.
 - From: Claude, exchange 24, identified as assumed. It is R46 made definite.
 - If dropped: a further ingredient carrying part of gravity allows other weightings (RESULTS 100).
-- Status: Working (Claude). Allen has not ruled.
+- Status: **On trial (Allen)**, exchange 25, separately from R48.
 
 **R50. One geometry serves every falling cloud.** *(Math, borrowed)*
 - Says: the volume changes of all clouds through a place, at all speeds and in all directions, come from one set of relationships among distances and clock rates, and that set fits together from place to place.
 - From: Allen's wording in exchange 24, "consistent geometry for every falling cloud." The fitting-together is a borrowed identity, the one used in RESULTS 81.
 - Status: Working. Borrowed mathematics.
+
+**R51. Stress is how energy answers to stretching the relationships.** *(Physical; follows from R48 for slow changes)*
+- Says: the stress along a direction is minus the change of energy for a small fractional stretch of the separations in that direction, the pattern otherwise left alone (stretched slowly, no heat in or out, nothing committing).
+- Push (pressure): stretching lowers the energy. Pull (tension): stretching raises it. The amount of energy stored does not decide the sign. The slope does.
+- From: Claude, exchange 25, on Allen's spring. It fits Allen's inclination that "binding is a quality of the relationships between patterns." No third budget category is introduced.
+- Derivable: from R48. If energy is conserved locally, the energy a region loses when stretched is the work its stress does.
+- Explains with nothing adjusted (RESULTS 102–104): the spring's opposite stresses at equal energy; pressure equal to the travel share for free things; light's stress; no stress for cold matter; the universal number's tension.
+- Replaces: "pressure is the travel share" as a general statement (true for free things only), and "tension is negative binding energy" (true only for inverse-distance binding).
+- Status: Working (Claude). Allen has not ruled.
+
+**R52. A travelling pattern keeps its count of waves when the relationships stretch.** *(Physical, borrowed)*
+- Says: stretch the separations slowly and a pattern's wavelength stretches with them. Its rate of turning at rest does not change.
+- From: Claude, exchange 25. Needed to get the travel share out of R51. Borrowed (slow change leaves a pattern's form alone). It leans on persistence of a pattern (R14, C3).
+- Status: Working (Claude). Allen has not ruled.
 
 ### F. Identified but not adopted
 
