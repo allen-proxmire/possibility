@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R75.** Take on trial: the budget applies to every pattern, composites included, with their interaction energy?
-- **Result 259.** Is "what cannot change any arrangement's rate of turning cannot be observed" something to try to prove?
+- **G19.** The frequency of commitment reckoned in the own turning of what is involved: take on trial as a requirement?
+- **Result 264.** The condition rests on R8 and R22 and on being able to close off an alternative. Is that enough, or should "every alternative can be separately adjusted" be stated as a rule?
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -307,6 +307,14 @@ Result 253. Links for stepping, for energy, and for turning alone could in princ
 
 *Q105, answered in exchange 48 (results 255–257).* It was not. The budget for free patterns does not give it. The budget applied to every pattern, composites and their interaction energy included (R75), gives: no interaction can reveal absolute motion through any rate of turning.
 
+*Q106, answered in exchange 49 (results 261–263).* No as first put: a mirror pair has the same rates and opposite passage. With each alternative's energy separately adjustable, a continuous change of motion cannot alter passage odds.
+
+**Q107. Can the frequency of commitment be tied to anything but turning without revealing absolute motion?**
+Result 265. A rate per turn of something involved is safe. A rate per unit of a time belonging to no pattern is not. Is there any third kind?
+
+**Q108. What distinguishes an arrangement from its mirror?**
+Results 261–263. Same rates of turning, same adjusted energies, opposite passage. Continuous change cannot turn one into the other. What fixes which one the world has?
+
 **Q106. Is everything observable a matter of some arrangement's rates of turning?**
 Result 259. If so, R75 excludes every revealable dependence on absolute motion. Argued from: odds come from sizes and angles; angles from turning; sizes changed only by interactions, which are energies. Not proved.
 
@@ -548,6 +556,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "What changes no arrangement's rate of turning cannot be observed" (result 259) | Three places in a ring with the sense of going round reversed: identical rates of turning, opposite passage. |
+| A commitment rate fixed per unit of a time belonging to no pattern | A moving thing would commit more often per turn of its own (0.00125 at 0.6, 0.0023 at 0.9, against 0.001). Absolute motion would show even with every reversible process obeying the budget. |
 | "The budget rule already excludes a preferred state of motion" | For free patterns only. A world in which free patterns obey the budget and interactions depend on absolute speed is open until the budget is applied to composites. |
 | An interaction whose strength depends on absolute speed, with every pattern obeying the budget | The bound pair then turns at a rate that varies with its motion (2.300 to 2.219). It does not obey the budget. |
 | "No influence without passage, by local conservation" (results 243–244) | An interaction changing only relative turning lets one pattern decide another's interference while both own energies stay exactly unchanged. Nothing is exchanged; R48 is not touched. |

@@ -714,7 +714,8 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - An extension. R30, R32 and R33 gave a thing a rate of turning at rest and let components' turning add. They did not say that interaction energy follows the same budget.
 - "At rest" is fixed without reference to absolute motion: at rest relative to a free pattern travelling alongside.
 - Gives: no interaction can reveal absolute motion through any rate of turning of any arrangement (RESULTS 256–257).
-- Status: Working. Applied at Allen's direction; not declared on trial.
+- **Exchange 49 (RESULTS 261–264):** by itself this does not fix every observable: two arrangements can have identical rates of turning and opposite passage. With the further condition that each alternative's energy can be adjusted separately (supplied by R8 and R22), a continuous change of motion cannot alter passage odds. It says nothing about the frequency of commitment (RESULTS 265).
+- Status: **On trial (Allen)**, exchange 49, "with interaction energy included."
 
 ### F. Identified but not adopted
 
@@ -797,6 +798,13 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - What it leaves as a real question: whether every kind of influence and passage uses the **same** links. If turning-only links ran where nothing can pass, there would be two systems of links, and two geometries. One universal geometry is to be derived if possible (Allen).
 - A candidate. Not adopted.
 - **Exchange 48:** on trial as R74.
+
+**G19. The frequency of commitment is reckoned in the own turning of what is involved.**
+- From: Claude, exchange 49, identified as what would be needed for commitment not to reveal absolute motion. A candidate, not adopted.
+- Says: whatever sets how often commitments occur, it is a number per turn of the thing, of the responder, or of their interaction, and not a number per unit of some time that belongs to no pattern.
+- No existing rule requires it. The budget rules concern turning, which is reversible. R27b leaves the chance open.
+- All three candidates of RESULTS 209 (the thing's mass, the responder's turning, the interaction's energy) satisfy it automatically, each being a rate of turning. So does Allen's G5 and R71 in its narrowed form.
+- A rate fixed in a time belonging to no pattern would reveal absolute motion (RESULTS 265).
 
 **G6. The time quality and the space quality are equal in size.**
 - From: observation. The bending of light needs both, in equal measure, to two parts in 100,000.

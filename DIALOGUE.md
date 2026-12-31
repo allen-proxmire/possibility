@@ -1649,3 +1649,36 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Limits (result 260).** R75 excludes absolute motion being revealed, not its being written into a description.
 
 **Asked of Allen:** R75 on trial; whether to try to prove the general statement.
+
+---
+
+## 49. Passage, motion and commitment
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Take the composite budget on trial, with interaction energy included.
+>
+> Pursue the general proof before investigating distant links.
+>
+> GPT found a three-place counterexample where identical turning rates produce opposite observable passage. However, GPT also found a conditional proof that continuous changes of motion cannot alter passage odds if every alternative's energy can be independently adjusted by a fixed amount.
+>
+> Can our existing rules justify that last condition?
+>
+> Then investigate commitment separately. Could the frequency of commitment reveal absolute motion even if every reversible process obeys the budget?
+>
+> Keep those two questions distinct.
+
+**Decisions recorded:** R75 on trial, interaction energy included.
+
+**Claude**
+
+- **The counterexample (result 261).** Confirmed with a rebuilt version: three places in a ring, the round trip adding +1.2 or −1.2. Identical rates of turning; opposite passage (0.956 at place 2 against 0.956 at place 3). Claude's general claim in exchange 48 is false as stated.
+- **Adjustable energies (result 262).** They expose any mixing of alternatives. They cannot expose turning each alternative's contribution by its own angle, which changes nothing, or the mirror arrangement, which does.
+- **The conditional proof (result 263).** Confirmed. A mirror cannot be reached continuously without passing through arrangements that differ. Motion changes continuously. So passage odds are unchanged by motion.
+- **Is the condition justified? (result 264).** Conditionally yes. R8: a delay on one route is an independent adjustment. R22: an alternative is something that can be responded to alone. R75 makes the amount fixed, by closing off the other alternatives. Gaps: R8 was fitted; "can be closed off" is not a numbered rule.
+- **Commitment (result 265).** Yes, its frequency could reveal absolute motion. The budget concerns turning, which is reversible. A rate per unit of a time belonging to no pattern makes a moving thing commit more often per turn of its own. A rate per turn of something involved does not. No rule requires the second, but every candidate for the rate is of that kind.
+- **Kept apart (result 266).**
+
+**Asked of Allen:** G19; whether the adjustability condition needs to be a rule.

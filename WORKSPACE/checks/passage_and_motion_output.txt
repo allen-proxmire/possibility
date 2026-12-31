@@ -1,0 +1,29 @@
+1. Three places in a ring. Going once round adds an angle +1.2 or -1.2 to a contribution.
+   rates of turning (energies):  +: [-1.8421  0.2466  1.5956]   -: [-1.8421  0.2466  1.5956]
+   started at place 1; odds of places (1, 2, 3):
+   t = 0.4:   +: [0.7163 0.1947 0.089 ]    -: [0.7163 0.089  0.1947]
+   t = 0.8:   +: [0.2106 0.6824 0.107 ]    -: [0.2106 0.107  0.6824]
+   t = 1.2:   +: [0.0207 0.9563 0.023 ]    -: [0.0207 0.023  0.9563]
+   Now let each place's energy be adjusted by its own fixed amount, (0.3, -0.5, 0.9):
+   energies:  +: [-1.7359  0.4532  1.9827]   -: [-1.7359  0.4532  1.9827]   (still identical)
+
+2. Adjusting each alternative's energy separately: what it can and cannot detect. Four places, a random arrangement H.
+   arrangement compared with H                      same energies   same energies after adjusting   same passage odds
+   each alternative's contribution turned by its own angle True            True                           True
+   alternatives mixed together (same energies)          True            False                          False
+   every round trip reversed (the mirror arrangement)   True            True                           False
+   So adjusting the energies exposes any mixing of alternatives. It cannot expose the mirror arrangement.
+
+3. A continuous change from the ring with +1.2 to the ring with -1.2 must pass through other rings on the way:
+   angle +1.2: energies with the adjustment (0.3, -0.5, 0.9): [-1.7359  0.4532  1.9827]
+   angle +0.6: energies with the adjustment (0.3, -0.5, 0.9): [-1.8414  0.7561  1.7854]
+   angle +0.0: energies with the adjustment (0.3, -0.5, 0.9): [-1.8776  0.9     1.6776]
+   angle -0.6: energies with the adjustment (0.3, -0.5, 0.9): [-1.8414  0.7561  1.7854]
+   angle -1.2: energies with the adjustment (0.3, -0.5, 0.9): [-1.7359  0.4532  1.9827]
+
+4. Frequency of commitment. A thing with a commitment rate of 1 per 1000 of its own turns when at rest (illustration).
+   speed   own turns in one unit of outside time   commitments per own turn if the rate is fixed in own time   if fixed in outside time
+   0.00                       1.0000                                 0.001000                               0.001000
+   0.60                       0.8000                                 0.001000                               0.001250
+   0.90                       0.4359                                 0.001000                               0.002294
+   0.99                       0.1411                                 0.001000                               0.007089

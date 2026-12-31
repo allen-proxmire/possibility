@@ -49,6 +49,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/43-passage-and-interaction.md](notes/43-passage-and-interaction.md) | The limiting-speed correction; influence needs passage; the chessboard excluded; one nearness required, one geometry assumed. Results 242–248. |
 | [notes/44-turning-only-interaction.md](notes/44-turning-only-interaction.md) | A turning-only interaction between distant patterns; no existing rule prohibits it; two candidates; what is left of one geometry. Results 249–254. |
 | [notes/45-budget-for-composites.md](notes/45-budget-for-composites.md) | Whether an interaction can reveal absolute motion when composites obey the budget; not assuming the composite's rest energy. Results 255–260. |
+| [notes/46-passage-motion-and-commitment.md](notes/46-passage-motion-and-commitment.md) | Identical turning rates with opposite passage; the conditional proof and its condition; whether commitment frequency could reveal absolute motion. Results 261–267. |
+| [checks/passage_and_motion.py](checks/passage_and_motion.py) | Results 261–263, 265. Needs numpy. Output in passage_and_motion_output.txt. |
 | [checks/budget_for_composites.py](checks/budget_for_composites.py) | Results 256, 259. Needs numpy. Output in budget_for_composites_output.txt. |
 | [checks/turning_only_interaction.py](checks/turning_only_interaction.py) | Result 249. Needs numpy. Output in turning_only_interaction_output.txt. |
 | [checks/chessboard.py](checks/chessboard.py) | Results 242, 245. Needs numpy. Output in chessboard_output.txt. |
