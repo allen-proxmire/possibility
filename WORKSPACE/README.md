@@ -66,6 +66,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [checks/routes_from_order_and_number.py](checks/routes_from_order_and_number.py) | Results 329, 330, 332, 333. Needs numpy. Output in routes_from_order_and_number_output.txt. |
 | [notes/57-refinement-and-all-successions.md](notes/57-refinement-and-all-successions.md) | GPT's break verified; what independence of description establishes; whether adding over all successions favours the greatest. Results 336–343. |
 | [checks/refinement_and_all_successions.py](checks/refinement_and_all_successions.py) | Results 336, 338, 340, 341. Needs numpy. Output in refinement_and_all_successions_output.txt. |
+| [notes/58-borrowed-rule-and-interference.md](notes/58-borrowed-rule-and-interference.md) | What independence of description excludes; what the borrowed rule for adding over successions supplies and lacks against the earliest interference results. Results 344–351. |
+| [checks/borrowed_rule_and_interference.py](checks/borrowed_rule_and_interference.py) | Results 344, 346, 348–350. Re-runs part of refinement_and_all_successions.py. Needs numpy. Output in borrowed_rule_and_interference_output.txt. |
 | [checks/thread_web_motion.py](checks/thread_web_motion.py) | Results 303, 304. Needs numpy. Output in thread_web_motion_output.txt. |
 | [checks/arrival_channels.py](checks/arrival_channels.py) | Results 296–300. Needs numpy. Output in arrival_channels_output.txt. |
 | [checks/all_destinations.py](checks/all_destinations.py) | Results 290, 291, 293, 294. Needs numpy. Output in all_destinations_output.txt. |

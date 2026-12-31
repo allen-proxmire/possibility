@@ -786,7 +786,18 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why introduced: to get a route's duration from its parts.
 - What else it explains: with the requirement that the answer not depend on how finely the route is described, it forces duration of a fully specified route to be a sum over its direct steps (RESULTS 337).
 - Replaceable? Might follow from turning adding along a route (R31–R33 used the like for components sharing a route).
+- **Allen, exchange 61:** "Don't assume every direct step counts alike. Their interiors are identical, but their relationships with the rest of the web can differ." So R84 says duration is a sum over steps; it does not say the steps contribute equally.
 - Status: **On trial.**
+
+**R85. The borrowed rule for adding over successions, and what had to be added to it.** *(Borrowed mathematics; examined in exchange 61, not adopted)*
+- The rule (Johnston, from memory; one space dimension): from an emission to a place, add over every succession of places a factor ½ per step and −m²/density per place passed.
+- What it supplies: RESULTS 346–347. What it lacks: RESULTS 348–350.
+- To reproduce the earliest interference results it needs, from rules we already hold or have on trial:
+  - **(a)** the square rule for odds (R4). The borrowed rule gives a sum, no odds.
+  - **(b)** a source that persists and turns steadily, supplying two contributions a quarter turn apart (R58 with single-rate parts turning in planes, exchange 34). Without it a lone delayed route changes its own odds.
+  - **(c)** something that stops possibility: a responder. Leaving places out of the web stops nothing.
+- And by hand: the rest rate m; the even scatter.
+- Status: **borrowed, under examination.** Not on trial. Allen (exchange 61): "Before deriving Johnston's weights, establish what they actually supply."
 
 ### F. Identified but not adopted
 
@@ -896,7 +907,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 
 **G23. Between two places with nothing said about the way, duration is the greatest available.** *(Candidate, exchange 60)*
 - From R83(b). Allen: "Keep greatest as a candidate."
-- RESULTS 337–339: independence of description does not single it out; least passes that test too. Least fails only against the budget. Mean passes against the budget roughly and fails the description test by a few per cent.
+- RESULTS 337–339: independence of description does not single it out; least passes that test too. Least fails only against the budget. ~~Mean fails the description test by a few per cent.~~ *Corrected in exchange 61 (RESULTS 344–345): mean passes too. My test had changed which successions were counted.*
 - RESULTS 340–342: adding contributions over all successions gives no reason for it. The greatest successions are a vanishing share. With borrowed weights the sum turns at the budget's rate without singling out any succession.
 - Status: **candidate, weakened.**
 

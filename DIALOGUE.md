@@ -2048,3 +2048,35 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **The two disagree about what is basic (result 342).**
 
 **Asked of Allen:** which to treat as basic; whether CO can supply the weights.
+
+---
+
+## 61. What independence of description excludes; what the borrowed rule supplies
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> I don't accept the choice between a route's duration and the sum over all successions. Keep both available.
+>
+> GPT reproduced your web. Only 8.58% of the successions pass through your chosen B. Keeping every succession and dividing each at its halfway-time crossing preserves the mean exactly. Please verify and reconsider what independence of description actually excludes.
+>
+> Don't assume every direct step counts alike. Their interiors are identical, but their relationships with the rest of the web can differ.
+>
+> Before deriving Johnston's weights, establish what they actually supply.
+>
+> Can the borrowed rule reproduce our earliest interference results, including the relationships between contributions and their response to a quarter-turn delay? What must be added to make it do so?
+>
+> Keep the investigation limited to that question.
+
+**Decisions recorded:** both a route's duration and the sum over all successions kept available. Steps not assumed to count alike. Weights not to be derived yet.
+
+**Claude**
+
+- **GPT's finding verified (result 344).** 8.58% exactly. Mean before 21.0871 + after 24.0983 = 45.1854 = mean of the whole.
+- **What the requirement excludes (result 345).** Only measures that are not sums over steps. Greatest, least and mean all pass. I had confused describing the same successions more finely with naming a place, which removes successions.
+- **What the borrowed rule supplies (results 346–347).** Adding, exactly (0.262501 − 0.126059 = 0.136441). Opposites. Dependence on duration. Each contribution a plain number.
+- **Where it fails (results 348–349).** A lone delayed route's odds swing 0.0375 → 0.0001. Quarter-turn delay on one of two routes: 0.0331 against the arrows' 0.0749.
+- **What must be added (result 350).** Squaring; a second component, which a source that persists and turns steadily supplies (pair turns, sum of squares 0.01252 throughout); a common sense of turning; a responder to stop possibility. The first two are held or on trial already.
+
+**Asked of Allen:** whether to derive the weights next or to ask what makes a source persist and turn.

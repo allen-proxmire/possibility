@@ -1,0 +1,47 @@
+A. The web of exchange 60 (duration 2, density 750).
+   successions of direct steps from O to P: 3.868e+20
+   share passing through the B on a greatest succession: 8.58%   (GPT: 8.58%)
+   share passing through the B on a least succession:    0.09%
+   every succession kept, each divided where it crosses the halfway time:
+     mean steps before 21.0871 + mean steps after 24.0983 = 45.1854;   mean of the whole 45.1854
+
+B. The borrowed rule.  m = 4, density 600.  A quarter turn at rest rate m is a delay of pi/(2m) = 0.3927.
+ B1. Contributions add. All successions from O to P sorted by where they were last before the halfway time:
+       left of centre      right of centre      left + right       all successions
+           0.262501            -0.126059           0.136441           0.136441
+           0.255006            -0.104697           0.150309           0.150309
+           0.250219            -0.128841           0.121378           0.121378
+
+ B2. One route alone, delayed. The earliest results: a delay turns the contribution; alone, its odds do not change.
+     delay (quarter turns)   contribution K     its square     square + square a quarter turn later    2/(pi m tau)/4 smooth value
+         0.00                 -0.194         0.0375                 0.0376                         0.0333
+         0.25                 -0.168         0.0281                 0.0333                         0.0307
+         0.50                 -0.126         0.0160                 0.0296                         0.0286
+         0.75                 -0.064         0.0041                 0.0231                         0.0267
+         1.00                  0.012         0.0001                 0.0221                         0.0250
+         1.25                  0.072         0.0051                 0.0196                         0.0236
+         1.50                  0.117         0.0137                 0.0203                         0.0223
+         1.75                  0.138         0.0190                 0.0204                         0.0211
+         2.00                  0.148         0.0219                 0.0220                         0.0201
+         2.25                  0.120         0.0145                 0.0177                         0.0191
+         2.50                  0.081         0.0066                 0.0141                         0.0183
+         2.75                  0.037         0.0014                 0.0137                         0.0175
+         3.00                 -0.008         0.0001                 0.0146                         0.0168
+         3.25                 -0.057         0.0032                 0.0143                         0.0161
+         3.50                 -0.087         0.0075                 0.0120                         0.0155
+     (scatter on each K about 0.006.  Exact continuum values of K at delays 0, 1, 2, 3 quarter turns: -0.198, 0.009, 0.149, -0.008)
+
+ B3. Two routes of equal duration, then one delayed by a quarter turn. Earliest result: the cross part vanishes,
+     and the odds become the sum of the two routes' own odds.
+     each route alone, undelayed: contribution -0.194, odds 0.0375
+     both undelayed: (-0.194 + -0.194)^2 = 0.1499      arrows predict 0.1499
+     one delayed a quarter turn: its contribution becomes 0.012;  (-0.194 + 0.012)^2 = 0.0331      arrows predict 0.0749
+
+ B4. What a steadily turning source adds (continuum form of the same sum, (1/2) J0; no web).
+     Source at rest turning at rate w = 1.5 m for a long time; receiver at distance 1. Two components: source's cos part and sin part.
+     receiver's time (quarter turns of the source)   cos part    sin part    sum of squares
+                0                             0.1087     -0.0265        0.01252
+                1                            -0.0265     -0.1087        0.01252
+                2                            -0.1087      0.0265        0.01252
+                3                             0.0265      0.1087        0.01252
+                4                             0.1087     -0.0265        0.01252

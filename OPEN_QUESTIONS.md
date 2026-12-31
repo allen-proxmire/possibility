@@ -8,7 +8,7 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **Result 342.** Which is basic: a route's duration (needing a rule such as greatest), or the sum over all successions (needing weights)?
+- **Result 350.** The borrowed rule supplies adding and duration, not the angle. Derive the weights next, or first ask what in CO makes a source persist and turn?
 - **Result 331.** Conservation over one outcome per succession: held briefly at your direction.
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
@@ -377,10 +377,16 @@ Result 335. Would touch gravity and the count on hold.
 Result 341. The borrowed weights give the budget's turning. They contain the rest rate by hand. Adding before squaring (R2) says contributions add; it does not say with what weight.
 
 **Q134. Is there a principle that separates greatest from least?**
-Result 338. Both are independent of description.
+Result 338. Both are independent of description. *Exchange 61 (result 345): so is the mean. The requirement excludes only measures that are not sums over steps.*
 
 **Q135. Do all direct steps count alike?**
-Result 337. If order is all there is, yes. Otherwise something further must distinguish them.
+Result 337. *Allen, exchange 61: "Don't assume every direct step counts alike. Their interiors are identical, but their relationships with the rest of the web can differ." So order alone can distinguish them, by what else each end is related to. Open.*
+
+**Q136. Where does the second component come from, if contributions over successions are plain numbers?**
+Results 347–350. From a source that persists and turns. Is a persisting source a pattern in the web, and what makes it turn in one sense?
+
+**Q137. What stops possibility at a place, if leaving the place out does not?**
+Result 350. A responder. Bears on closing off (R76) and on what a barrier is in a web of order.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -673,6 +679,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | Square root of number between segment ends, as the measure of a route's duration | Not independent of description. A coarse stand-in only. |
 | "Least is always a single step" (R83) | Least is 4 to 6 steps. It fails because it does not grow with duration. |
 | Greatest as following from adding over all successions, as stationary time does for light | The greatest successions are 1 in 10⁵ to 1 in 10¹⁰ of all. The sum is decided by the middle. |
+| "Independence of description removes averages" (result 338) | Naming a place B kept only 8.58% of the successions: a narrower route, not a finer description. (GPT.) Dividing every succession at the halfway time preserves the mean exactly (21.0871 + 24.0983 = 45.1854). |
+| The borrowed rule for adding over successions, as sufficient for interference | One component only. A lone delayed route's odds swing from 0.0375 to 0.0001; a quarter-turn delay gives 0.0331 where arrows give 0.0749. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |
