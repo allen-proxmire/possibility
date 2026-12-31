@@ -1140,3 +1140,40 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 - **Breaking (result 162).** The pair cannot tell a committed hidden record from an uncommitted one. R63 may be too strong; it is R20 made sharp and should be read conditionally.
 
 **Asked of Allen:** R63 on trial; R62's status.
+
+---
+
+## 35. Order and stages
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Yes to settling in stages on trial, restricted to ideal commitments once the device's other effects are accounted for.
+>
+> Keep no-signalling as a consistency requirement. Where it follows from other rules, count it as a consequence.
+>
+> One more investigation before binding.
+>
+> Can the earlier rule that separated commitments can be counted in either order, combined with settling in stages for an individual pattern, protect all the surviving relationships in a linked pair?
+>
+> Try counting B's exit first. Then apply settling in stages to A alone, given B's answer. Can you recover the entire joint result that way?
+>
+> Test both cases where B's answer makes A's first answer certain and where it leaves that answer uncertain.
+>
+> Also investigate whether a weaker rule suffices: asking a question whose answer is already certain changes nothing.
+>
+> Don't assume the standard measurement update. Identify exactly what the existing order rule permits, and try to break the argument.
+
+**Decisions recorded:** R63 on trial, restricted to ideal commitments. R62 a consistency requirement, counted as a consequence where it follows.
+
+**Claude**
+
+- **What the order rule permits (result 163).** Reckoning B first, and then treating A, given B's complete answer, as one pattern. Nothing about two commitments in succession on one side.
+- **The whole joint result (result 164).** Recovered, for three devices of B's, exactly matching the joint totals. So settling in stages need be assumed only for a single pattern; for a linked pair it follows.
+- **Rivals (result 165).** Half-turn, secret record, and a half-turn applied only when the answer was uncertain: each differs when B's device probes the relationship. A device that cannot see the relationship passes them all.
+- **Certain and uncertain (result 166).** When B's answer makes A's first answer certain, Allen's weaker rule is enough. When it does not, the weaker rule is silent and stages is needed. But for this pair the certain cases already fix everything, because B holds a complete record. The order rule turns the certain case into a constraint on the uncertain one.
+- **Where the weaker rule fails (result 167).** A pattern with no partner holding a record. It suffices there only if the commitment's action also preserves adding, which is established for devices and not for commitment.
+- **Breaking (result 168).** B's commitment must be complete; the argument uses a hypothetical examination of B; partial records not tried.
+
+**Asked of Allen:** R64; whether a commitment's action preserves adding.

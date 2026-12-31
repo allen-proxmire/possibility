@@ -8,8 +8,8 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 ## Waiting for Allen's decision
 
 - **R28.** Keep the block rule as a candidate, or set it aside? (R27 is left open without a rate, at your direction.)
-- **R63.** Take on trial: settling in stages changes nothing?
-- **R62.** Your requirement (nothing local changes another's unconditioned observations): on trial as a rule, or keep as a consequence?
+- **R64.** Your weaker rule (a certain answer changes nothing): on trial? It suffices with a complete record elsewhere, not otherwise.
+- **Result 167.** Does a commitment's action preserve adding, as a device's does? That would let the weaker rule replace settling in stages everywhere.
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
 - **Q33.** Is "possibility returns" what makes the odds total one again after each commitment?
@@ -246,6 +246,12 @@ Result 156. After A commits, B's pattern is definite where before it was definit
 
 *Q79, Allen (exchange 34):* "There needn't be a physically meaningful first commitment." R61 is on trial for separated local operations that cannot influence one another.
 
+**Q82. Does what a commitment leaves preserve adding?**
+Result 167. R15 and R19 say so for devices. For the commitment itself it is not established. If it holds, "a certain answer changes nothing" is enough to fix what a commitment leaves.
+
+**Q83. A partner with a partial record.**
+Results 166–167 are the two extremes. Between them, how much does the weaker rule fix?
+
 **Q80. Can a device's action always be separated from the bare settling?**
 Result 162. Assumed. If not, "what commitment itself preserves" has no clear meaning.
 
@@ -437,6 +443,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What turning loses, distance gains" as a slogan | Shaped by the answer. By itself it cannot exclude twice or half. |
 | "Speed independence holds only in empty space" | Around a charge a field's energy is present and it still holds, while the inverse-square law fails. Corrected by Allen. |
 | Mass alone as the cause of gravity (Claude's reading of R36 in exchange 22; the rule never said "only") | Light has no mass and is not caught, yet it changes a transparent cloud's volume. |
+| "A certain answer changes nothing" with the order rule, as enough for every pattern | A pattern with no partner holding a record: a rule adding a half-turn only when the answer was uncertain obeys both. |
+| A device of B's that cannot see the relationship, as a test of its protection | B recombining routes 1 and 2 passes every rival rule. |
 | No-signalling as protecting the relationship between surviving alternatives | A half-turn in one survivor, or a hidden record, passes it. It protects only their relative sizes. |
 | "B's routes record A's routes" (result 143 as first worded) | A's route and B's route are unrelated. A's route is recorded in the relation between B's possibilities; B's route goes with A's exit. |
 | "Nothing local changes the other's observations" as enough to fix what a commitment does to the rest | "Nothing follows for the rest" satisfies it and lets a cancelled joint alternative occur. |

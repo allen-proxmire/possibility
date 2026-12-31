@@ -1,0 +1,42 @@
+B's device: recombine 0,1 (answers +, -, route 2)
+   given B's answer, A's coarse answer is: ['certain', 'certain', 'certain']
+   joint odds (rows: B's answer; columns: A not-2 and exit +, exit -)
+   B first + stages for A alone : [0.3936 0.0064 0.0064 0.3936 0.     0.    ]
+   B first + weak rule only     : [0.3936 0.0064 0.0064 0.3936 0.     0.    ]
+   from the joint totals        : [0.3936 0.0064 0.0064 0.3936 0.     0.    ]
+   A first, rule 'kept as it is': agrees with B-first: True
+   A first, rule 'half-turn in one': agrees with B-first: False
+   A first, rule 'secret record': agrees with B-first: False
+   A first, rule 'half-turn only if the answer was uncertain': agrees with B-first: False
+
+B's device: recombine 1,2 (answers route 0, +', -')
+   given B's answer, A's coarse answer is: ['certain', 'uncertain (0.600)', 'uncertain (0.600)']
+   joint odds (rows: B's answer; columns: A not-2 and exit +, exit -)
+   B first + stages for A alone : [0.25  0.25  0.075 0.075 0.075 0.075]
+   B first + weak rule only     : [0.25 0.25  nan  nan  nan  nan]
+   from the joint totals        : [0.25  0.25  0.075 0.075 0.075 0.075]
+   A first, rule 'kept as it is': agrees with B-first: True
+   A first, rule 'half-turn in one': agrees with B-first: True
+   A first, rule 'secret record': agrees with B-first: True
+   A first, rule 'half-turn only if the answer was uncertain': agrees with B-first: True
+
+B's device: recombine all three
+   given B's answer, A's coarse answer is: ['uncertain (0.800)', 'certain', 'uncertain (0.500)']
+   joint odds (rows: B's answer; columns: A not-2 and exit +, exit -)
+   B first + stages for A alone : [0.2624 0.0042 0.0064 0.3936 0.1312 0.0021]
+   B first + weak rule only     : [   nan    nan 0.0064 0.3936    nan    nan]
+   from the joint totals        : [0.2624 0.0042 0.0064 0.3936 0.1312 0.0021]
+   A first, rule 'kept as it is': agrees with B-first: True
+   A first, rule 'half-turn in one': agrees with B-first: False
+   A first, rule 'secret record': agrees with B-first: False
+   A first, rule 'half-turn only if the answer was uncertain': agrees with B-first: False
+
+An unlinked pattern: A alone with contributions sqrt(.5,.3,.2) on routes 0,1,2 (B unrelated, any B answer leaves A as it was)
+   exit settled directly              : [0.7873 0.0127]
+   coarse first, rule 'kept as it is': [0.7873 0.0127]
+   coarse first, rule 'half-turn only if the answer was uncertain': [0.0127 0.7873]
+   For this pattern no answer of B makes A's coarse answer certain, so the order rule and the weak rule never apply.
+
+Weak rule with adding preserved: a fixed action K for the outcome 'not 2' must leave every pattern within routes 0,1 unchanged.
+   kept as it is      pattern (0 and 1 alike) -> likeness to itself afterwards +1.000
+   half-turn in one   pattern (0 and 1 alike) -> likeness to itself afterwards +0.000
