@@ -38,10 +38,10 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Answered by Allen, exchange 99:** README link corrected; commitment is comfortably a premise; continuous becoming, discrete occurrences and resolution of alternatives kept open as three things, with no third primitive (G32).
 - **Answered by Allen, exchange 100:** "between physically distinguished and actual" accepted as a provisional statement of the commitment problem; the three-things reading to be investigated; degrees of distinction relevant to his continuum of constraint; philosophical leads recorded (G33).
 - **Answered by Allen, exchange 101:** the supposition stays a reading; the expression stays a lead; the number of objects is not assumed the relevant count; blinking of the whole or of particular relationships kept open.
-- **Result 767.** Order, how many members must be included before a distinction exists, as a sixth dimension of relational richness. Is that part of what you mean?
-- **Result 773.** Under R22 an electron alone in a world would have certain existence and nothing actual about it. Is that a consequence you accept, or a reason to doubt R22?
-- **Result 771.** I know of no arrangement exactly blind to location throughout. Does existence without location need exact blindness, in your picture?
-- **Result 762.** Earlier statements of "no relationship" from the borrowed measure mean "no linked relationship". Do you want them rechecked for correlation?
+- **Answered by Allen, exchange 102:** order included; the audit done (result 776); not ready to accept that an electron alone has nothing actual about it.
+- **Result 787.** Contrast through succession needs a keeper: a second aspect that holds what was. Is that compatible with what you mean by blinking and identity by contrast?
+- **Result 782.** Blindness is needed only in what is left behind, unless becoming is continual. Does that bear on whether you want continuous becoming?
+- **Result 788.** The minimums for identity, distinction and actualization differ and depend on what is at issue. Does that fit, or do you expect one underlying minimum?
 - **Still open from exchange 87:** whether either kind of reserve (result 611) matches what you had in mind.
 - **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
 - **Kept available, not constructed:** a further web under the third reading.
@@ -833,10 +833,21 @@ Result 767. Something that stands to all the members at once.
 Results 770–771. Not settled by each being nearly blind.
 
 **Q260. Is anything actual about a thing to which nothing could respond?**
-Result 773. R22 says no.
+*Exchange 102 (result 784): R22 does not say no. It says no open distinction about it can be settled. Silent on a certain respect.*
+Result 773.
 
 **Q261. Which earlier "no relationship" statements hide a correlation?**
-Result 762. Results 690, 714, 749 used a measure of the linked kind only.
+*Exchange 102 (result 776): audited. Only results 749–750, already corrected. Results 447–448 stand (correlation 0). Result 690 sharpened.*
+Result 762.
+
+**Q262. What can keep an earlier condition within one thing?**
+Results 786–787, 790. A second aspect. Whether a pattern's value and rate can do it is not shown.
+
+**Q263. How much must a carrier hold to gather a given distinction in turn?**
+Result 778. One two-way alternative for even-or-odd. Not examined in general.
+
+**Q264. Is there memory within possibility?**
+Result 779. A condition depending on what was met, with nothing having happened.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -1206,6 +1217,9 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "Relationships are lost at commitments and only at commitments" (result 728) | Only the relationships between the alternatives settled, in the whole, and only for an open answer. (GPT, Allen.) |
 | "After C responds no pair is related; the relationship is held by the three and by no pair" (result 749) | The test measured entanglement only. Every pair is correlated: recombined exits agree with certainty. (GPT.) |
 | "Distant things respond hardly to where, so charge and mass can be actual with location open" (result 754) | Hardly is not not at all; many faint distinctions add up. Holds undisturbed only for exact blindness. (Allen, GPT.) |
+| "A distinction of order n needs something standing to all n at once" (result 767) | One responder meeting the members in turn, unsettled, ends holding it. (GPT.) |
+| "An electron alone has nothing actual about it", from R22 (result 773) | R22 is about settling among alternatives. Silent on a certain respect. (Allen.) |
+| "No arrangement is exactly blind to location throughout" as an obstacle (result 771) | Throughout is not needed: only in what is left behind when something becomes actual. (GPT.) |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

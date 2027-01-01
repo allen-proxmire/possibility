@@ -1,0 +1,19 @@
+1. A responder starting at 0 that switches whenever it meets a member on route 1
+   pattern 1: odds responder at 1  before 0.0, after A 0.5, after B 0.5, after C 0.0 ; original pattern recovered 1.000 ; responder's relationship with the members at the end 0.000
+   pattern 2: odds responder at 1  before 0.0, after A 0.5, after B 0.5, after C 1.0 ; original pattern recovered 1.000 ; responder's relationship with the members at the end 0.000
+   pattern 1, responder's answer settled after A: final odds at 1 0.0 ; original pattern recovered 0.500
+   pattern 1, settled after B:                    final odds at 1 0.0 ; original pattern recovered 0.500
+   pattern 1, settled after C (answer certain):   final odds at 1 0.0 ; original pattern recovered 1.000
+   between A and B the responder's relationship with the members is 1.0 (1 = it holds a full two-way distinction)
+
+2. One electron: L (odds 0.25), R (0.25), O outside (0.5). Presence in the region without location.
+   switches on L, then on R; nothing settled between       : odds of 'present' 0.50 ; given present, L-R interference recovered 1.00
+   the same, intermediate answer settled                   : odds of 'present' 0.50 ; given present, L-R interference recovered 0.50
+   the same, a second carrier keeps the first distinction  : odds of 'present' 0.50 ; given present, L-R interference recovered 0.50
+   starts at 1, switches only on O                         : odds of 'present' 0.50 ; given present, L-R interference recovered 1.00
+   after the first interaction only, nothing settled: L-R relationship left for the electron alone: 0.0
+
+3. Audit: where the linked measure read 0, were the two also independent?
+   result 447 (A linked to C1, B to C2; C1 and C2 asked jointly; answer not used): correlation between A and B = 0.0
+   result 749 (C has responded to agreement, nothing committed): correlation between A and B = 1.0
+   for a definite joint pattern, zero on the linked measure means a product, so independence (results 179, 567, 690, 693, 714).

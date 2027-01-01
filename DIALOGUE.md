@@ -5368,3 +5368,148 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Certain, distinguished, actual (result 773).** Three things.
 
 **Asked of Allen:** whether order is part of what he means; whether an electron alone has nothing actual about it.
+
+---
+
+## 102. Successive response; a distinction made and undone; minimum structures
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Yes, include order as an aspect of relational richness.
+>
+> Yes, audit the earlier uses of "no relationship" where
+> we established only the absence of entanglement.
+> Prioritise cases where the distinction might change
+> a conclusion. Don't simply replace terminology without
+> checking the reasoning.
+>
+> GPT has two further constructions.
+>
+> First, your statement that a distinction of order n
+> requires something responding to all n members at
+> once appears too strong.
+>
+> Take the two three-member patterns from last time.
+>
+> Introduce a responder initially at 0. It switches
+> whenever it encounters a member on route 1.
+>
+> Let it interact with A, B and C successively, without
+> anything committing in between.
+>
+> GPT obtains the following odds of the responder
+> being at 1:
+>
+> Before:             0,   0
+> After A:            0.5, 0.5
+> After B:            0.5, 0.5
+> After C:            0,   1
+>
+> Check this independently, including what happens
+> to the original patterns and their coherence.
+>
+> Distinguish the order of a relationship from the
+> number of simultaneous interacting members, the
+> number of successive interactions and the capacity
+> required to carry the distinction between them.
+>
+> Is the ability to integrate distinctions through
+> successive interactions another aspect of relational
+> richness?
+>
+> Second, consider existence within a region without
+> settling location within it.
+>
+> One electron has three coherent alternatives:
+>
+> L, inside the region on the left, odds 0.25.
+> R, inside the region on the right, odds 0.25.
+> O, outside the region, odds 0.5.
+>
+> One responder begins at 0, switches if the electron
+> is on L, then switches if it is on R.
+>
+> After the first interaction it distinguishes L from
+> R. After the second it distinguishes presence inside
+> the region from absence, with no remaining distinction
+> between L and R.
+>
+> Let the responder's final answer become actual.
+>
+> GPT obtains complete recovery of L-R interference
+> conditional on presence, but recovery of only 0.5
+> if the intermediate answer was settled.
+>
+> Check this independently.
+>
+> Also compare a responder initially at 1 which switches
+> only on O. It should distinguish the same final question
+> without ever distinguishing L from R.
+>
+> What is the difference between:
+>
+> - Never responding differently to two alternatives.
+> - Responding differently and subsequently undoing
+>   that distinction before anything commits.
+> - Settling that intermediate distinction.
+> - Retaining a distinction in some other carrier.
+>
+> Does exact blindness need to hold throughout an
+> interaction, or only in everything left behind?
+>
+> Keep actual existence itself distinct from presence
+> within a region. This construction assumes one electron.
+>
+> Regarding the electron alone in the universe, I am
+> not ready to accept that it could have nothing actual
+> about it.
+>
+> Distinguish:
+>
+> - One object.
+> - One independent aspect.
+> - Something with no internal or external relationships.
+>
+> Could a single patterned thing respond to differences
+> between its own conditions?
+>
+> Could a succession of conditions provide contrast
+> that would otherwise require an additional object?
+>
+> This bears on my earlier intuition about blinking,
+> on and off, and identity by contrast.
+>
+> What must persist between successive conditions for
+> one to have physical significance relative to another?
+>
+> Does that require a second aspect, a relationship,
+> memory, time, or something else?
+>
+> Do not assume the existence of a first instant or
+> a universal clock.
+>
+> Consider whether a minimum relational structure
+> is required for identity, physical distinction,
+> and actualization, and whether those three minimums
+> are necessarily the same.
+>
+> Keep "one is none, two to do, three to be" as a
+> philosophical lead only.
+>
+> No numerical threshold, formulation of N, commitment
+> mechanism or revival of the earlier formalisation.
+>
+> Leave the README unchanged.
+
+**Decisions recorded:** order included as an aspect of relational richness. Allen is not ready to accept that an electron alone has nothing actual about it (G33, R22 annotated). README unchanged.
+
+**Claude**
+
+- **Audit (result 776).** Definite patterns: zero on the linked measure is independence; those statements stand. Two cases needed checking: results 447–448 stand (correlation 0.000); results 749–750 were wrong and are corrected. Result 690 sharpened: a linked relationship becomes correlated facts.
+- **Successive responder (results 777–779).** Verified: 0, 0.5, 0.5, then 0 or 1. The patterns are recovered whole (1.000); the responder ends unrelated to the members. An answer settled on the way keeps the reading and halves the recovery (0.500). "At once" was wrong. Four counts distinguished. Integration is a seventh aspect.
+- **Presence without location (results 780–783).** Verified: 1.00 when the distinction is undone or never made; 0.50 when settled or kept by another carrier. "Never" and "undone" are the same present. Blindness is needed only in what is left behind, unless becoming is continual.
+- **The electron alone (results 784–788).** My consequence overreached: R22 concerns settling among alternatives. Succession can stand in for another object, not for another aspect: a keeper is needed. The minimums differ with what is at issue.
+
+**Asked of Allen:** whether a keeper fits his picture of blinking.

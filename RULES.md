@@ -244,6 +244,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Allen, exchange 39:** "Yes to internal relationships counting as responders, when something physically distinguishes the alternatives." So a thing's own insides can be the "surroundings" of its location.
 - **Exchange 39 (RESULTS 194):** the test of the chance candidate favours the *capable* reading. A chance tied to what the responder is capable of (the interaction) survives; a chance tied to whether it has in fact responded differently (a record) permits signalling.
 - **Exchange 99 (RESULTS 740–741):** this is the one thing in the rules that says which distinctions nature can settle, without choosing a description or a scale: a distinction to which something in the arrangement itself responds differently. It is necessary and not sufficient, since a response can be undone.
+- **Exchange 102 (RESULT 784), a limit on what this rule says:** it concerns differences that could be settled among alternatives. It is silent on whether something with no alternative to it, such as a thing's certain existence, can be actual.
 - Status: **On trial (Allen)**, exchange 9: "Take the surroundings responding differently as a trial assumption."
 - Allen's distinction (exchange 9): "distinguish between something capable of having consequences and something that must already have had consequences." Two forms, kept apart:
   - **R22a, capable.** The surroundings *would* respond differently, whether or not anything has yet. This is the form on trial. It matches R3: every trace "might eventually disappear," and "it will still have happened."
@@ -1224,6 +1225,8 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - The numbers are not made fundamental. The old formalisation is not revived.
 - **Allen, exchange 101:** the expression stays "a philosophical lead only". "Do not assume that the number of physical objects is the relevant count. My interest is in the richness of relational structure, including relationships between relationships and identity through contrast."
 - **Exchange 101 (RESULTS 765–769):** a distinction can exist only for three members together, with every member and every pair described identically; and a "third" need not be a third object, since a thing's own further aspects can respond.
+- **Allen, exchange 102:** order is included as an aspect of relational richness. On the electron alone: "I am not ready to accept that it could have nothing actual about it." To be kept apart: one object; one independent aspect; something with no internal or external relationships. The expression remains a lead only.
+- **Exchange 102 (RESULTS 784–788):** my consequence of result 773 overreached. R22 is about which alternatives can be settled. It does not say that nothing can be actual about a thing to which nothing responds. A succession of conditions can stand in for a second object, and not for a second aspect: something must keep while something else changes.
 - Status: **Philosophical leads.**
 
 ## Retired and superseded
