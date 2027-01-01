@@ -3907,3 +3907,117 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Consolidation (result 635).** Five of six, qualitatively. Three need nothing else.
 
 **Asked of Allen:** whether a direction without commitments troubles the picture; whether to re-derive the eraser as a test.
+
+---
+
+## 90. Keeping distinctions: counterexamples, the stronger principle, the eraser
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Yes, re-examine the eraser, but first address GPT's
+> counterexamples concerning preservation and capacity.
+>
+> Your finite-capacity argument tested a finite number
+> of complete patterns. Our earlier meaning of capacity
+> was largely a finite number of independent alternatives.
+>
+> These are different. Two routes can support infinitely
+> many patterns through variations in relative sizes
+> and angles.
+>
+> Consider a hypothetical world with two alternatives
+> A and B, whose full pattern is given by their odds.
+>
+> At every step, the odds move halfway toward even odds.
+>
+> p' = 1/4 + p/2
+>
+> Every initially different pattern remains different
+> at every finite step. Total odds are conserved.
+> The earlier pattern is mathematically recoverable
+> from the later one.
+>
+> Nevertheless, the patterns become progressively less
+> distinguishable, the inverse doesn't act validly on
+> every permitted pattern, and there is a direction of
+> change with nothing becoming actual.
+>
+> Which existing principles exclude this world?
+> Do not exclude it merely because it isn't standard
+> quantum mechanics.
+>
+> Also consider three independent alternatives turning
+> at relative rates 0, 1 and sqrt(2).
+>
+> Every distinction is preserved and the change is
+> mathematically reversible, but a pattern containing
+> all three never returns exactly to its original
+> relative angles at any positive time.
+>
+> Reconsider the distinctions between:
+>
+> - Keeping different patterns different.
+> - Keeping the degree of distinguishability unchanged.
+> - Mathematical recovery of an earlier pattern.
+> - A physically available inverse.
+> - Exact recurrence.
+> - Approximate recurrence.
+> - Symmetry between directions of time.
+>
+> Do these really form a hierarchy?
+>
+> Then investigate whether the stronger principle,
+> preservation of the full ability to distinguish
+> patterns, has consequences beyond the weaker
+> principle that different patterns stay different.
+>
+> Can it constrain the form of reversible change?
+> Does it give any independent reason for preserving
+> the sizes and relationships of contributions?
+> Does it bear on the angle, the square rule or addition?
+>
+> Be careful not to define distinguishability using the
+> very quantum rules we are trying to obtain.
+>
+> Then re-examine the quantum eraser as an independent
+> test of what the principle actually supplies and what
+> still has to be assumed.
+>
+> Regarding time, keep open that patterned possibility
+> may have change, duration and even some direction of
+> its own, while commitments supply the accumulation
+> of actual history. Don't assume these directions must
+> have the same origin.
+>
+> Do not pursue another web, capacity mechanism or
+> threshold yet.
+>
+> The central question is whether the following two
+> principles work together:
+>
+> Everything the past can still influence is carried
+> by the present.
+>
+> Until something happens, everything about the present
+> that can make a difference remains available to the
+> future.
+>
+> The second is a candidate. Investigate its possible
+> meanings before adopting it.
+
+**Decisions recorded:** the second principle in Allen's wording is a candidate (annotated on G26); its meanings to be investigated before adoption. Possibility may have a direction of its own; origins of directions not assumed the same.
+
+**Claude**
+
+- **The blurring world (results 637–638).** Verified. Among rules held, only R97 excludes it.
+- **Capacity error (result 639).** I counted patterns, not alternatives.
+- **Three rates; no ladder (result 640).** Near return, never exact. Two branches.
+- **Telling apart, defined by odds and procedures only (result 641).** No process raises it; an available inverse keeps it.
+- **What the stronger principle adds (results 642–644).** Excludes blurring; with limited alternatives an inverse and near return; with averaging, ordinary chances allow only leave and swap. Not the angle, not addition; the square rule only by the earlier route.
+- **Five meanings (result 645).**
+- **The two principles together (result 646).** Not mirror images: the first lets the past be lost, the second forbids the present to be, until something happens. Histories merge only at happenings.
+- **The eraser (result 647).** The principle supplies where the distinction went and that it can return. The rest needs R61, R62, the pair rules, the square rule. Result 635's eraser row was too generous.
+
+**Asked of Allen:** which meaning he intends.

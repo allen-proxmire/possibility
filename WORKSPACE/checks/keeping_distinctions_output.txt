@@ -1,0 +1,46 @@
+A. The contracting world: two alternatives, pattern = odds p, p' = 1/4 + p/2
+   step   p1       p2       difference
+     0   1.00000  0.00000  1.00000
+     1   0.75000  0.25000  0.50000
+     2   0.62500  0.37500  0.25000
+     3   0.56250  0.43750  0.12500
+     5   0.51562  0.48438  0.03125
+    10   0.50049  0.49951  0.00098
+   different at every step; total odds 1 throughout; earlier odds = 2p' - 1/2.
+   the inverse applied to permitted patterns p'=0, 0.1, 0.9, 1: [-0.5, -0.3, 1.3, 1.5] -> not odds.
+   As a rule on shares it is [[3/4,1/4],[1/4,3/4]]: ordinary spreading of chance.
+   Best odds of telling p1 from p2 in one trial = 1/2 + |p1-p2|/2: [1.0, 0.75, 0.625, 0.5156, 0.5005] at steps 0,1,2,5,10
+
+B. Three alternatives turning at relative rates 0, 1, sqrt(2)
+   greatest change of any relative angle from the start, least value found up to time T:
+     T=   10: least 1.02671 at t=5.205
+     T=  100: least 0.07676 at t=75.475
+     T= 1000: least 0.01331 at t=439.836
+     T= 4000: least 0.00240 at t=2563.542
+   exact return needs t = 2*pi*k and sqrt(2)*t = 2*pi*j: sqrt(2) = j/k, impossible.
+   So: nearly, again and again, and never exactly.
+
+C. Which of the seven properties each world has
+   world                   differ  degree  recover  inverse  exact  nearly  two-way
+   contracting world       yes     no      yes      no       no     no      no
+   three rates             yes     yes     yes      yes      no     yes     yes
+   adding one, from zero   yes     yes     yes      no       no     no      no
+   re-arrangement of 4     yes     yes     yes      yes      yes    yes     yes
+
+D. Ordinary chances over 2 alternatives: which rules on shares keep the degree of telling apart?
+   of 10201 rules, those with |p1'-p2'| = |p1-p2| for all pairs: [(np.float64(0.0), np.float64(1.0)), (np.float64(1.0), np.float64(0.0))]
+   Only 'leave' and 'swap'.  No gradual spreading keeps it.
+
+E. The eraser, in the signed form (an illustration; it uses the form we are trying to obtain)
+   no marker           : odds at entrances 1, 2 = 1.000, 0.000
+   faint marker (0.3)  : odds at entrances 1, 2 = 0.946, 0.054
+   faint marker (0.6)  : odds at entrances 1, 2 = 0.794, 0.206
+   perfect marker      : odds at entrances 1, 2 = 0.500, 0.500
+   perfect marker, then undone: 1.000, 0.000
+   marker asked 'which route':
+     answer 1 (odds 0.50): thing at entrances 1, 2 = 0.500, 0.500
+     answer 2 (odds 0.50): thing at entrances 1, 2 = 0.500, 0.500
+   marker asked the crosswise question:
+     answer 1 (odds 0.50): thing at entrances 1, 2 = 1.000, 0.000
+     answer 2 (odds 0.50): thing at entrances 1, 2 = 0.000, 1.000
+   unsorted, either question: [0.5 0.5]

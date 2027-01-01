@@ -27,8 +27,10 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Answered by Allen, exchange 87:** specificity of form and of occurrence are two things; necessity is a fourth source of form; differentiation is not constraint; "unconditional constraint" withdrawn; reserve kept open.
 - **Answered by Allen, exchange 88:** cancellation examined; four conservative requirements of patterning recorded as candidates (G24); two assessments of progress kept apart.
 - **Answered by Allen, exchange 89:** A, B, D, E on trial (R96–R99); F provisional; C not adopted in its strongest form; GPT's weaker condition a candidate (G25); preservation of distinctions a candidate (G26); R7 recorded as conditionally derived.
-- **Result 633.** Preservation of distinctions gives reversibility only with limited capacity. With unlimited room possibility could have a direction without commitments. Does that trouble your picture, or fit it?
-- **Result 635.** Five earlier results connect through the one principle, qualitatively. Do you want the eraser re-derived under it alone, as a test?
+- **Answered by Allen, exchange 90:** eraser re-examined (result 647); possibility may have change, duration and some direction of its own; the second principle a candidate whose meanings are to be investigated first.
+- **Result 645.** Five possible meanings of the second principle. Which do you intend? The wording reads nearest to "how well patterns can be told apart is unchanged", with availability to the whole.
+- **Result 643.** The stronger meaning bites only with "unsorted cases behave as their average". Take that on trial?
+- **Result 649.** Is a where needed in "available to the future"?
 - **Still open from exchange 87:** whether either kind of reserve (result 611) matches what you had in mind.
 - **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
 - **Kept available, not constructed:** a further web under the third reading.
@@ -686,13 +688,26 @@ Result 621. Needs other devices. Our earlier route to one angle was a fit (R12) 
 Result 633. Ties the capacity question to the direction of time.
 
 **Q217. Does the eraser follow from preservation of distinctions alone?**
-Results 635–636. Read off, not re-derived.
+*Exchange 90 (result 647): no. The principle supplies where the distinction went and that it can return. That the thing alone fails to return needs order independence and no signalling; sorted recovery needs the pair rules; amounts need the square rule.*
+Results 635–636.
 
 **Q218. Is an irreversible loss that is not a commitment a case of "something happens"?**
 Results 579, 636. G26 is one-way and leaves it open.
 
 **Q219. Does closing off a route count as something happening?**
 Results 630, 636. Level 2 is stated about isolated routes.
+
+**Q220. Which meaning of "remains available to the future"?**
+Result 645. Five candidates.
+
+**Q221. What supplies changes confined to one route that no isolated route shows?**
+Result 644. Needed for a continuous relationship, an angle, beyond two signs.
+
+**Q222. Does patterned possibility have a direction of its own?**
+Results 637, 642. Under the stronger principle only from unlimited alternatives or a pattern with no predecessor.
+
+**Q223. Do unsorted cases behave as the average of their cases?**
+Results 643, 649. Near the old grouping clause.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -1042,6 +1057,10 @@ Full entries are under "Retired and superseded" in RULES.md.
 | The particular form of a pattern as a difficulty for "commitment supplies particularity" (result 599) | Two kinds of specificity, of form and of occurrence. (Allen.) |
 | Condition C in its strongest form: no alternatives beyond those named (result 623) | Not adopted. GPT's weaker condition, that an isolated route does not tell the entrance, suffices for level 2 and allows internal alternatives. |
 | "The ignorance reading gives 0.5 at the wrong entrance" (exchange 88) | Only some wrong value without further symmetry. 0.5 is the signed case. |
+| "Keeping distinctions with limited capacity gives reversal and return" (result 633) | Counted a limited number of patterns. Two alternatives have unlimited patterns; a world that blurs toward even odds keeps every distinction, has no reverse, and has a direction. (GPT.) Repaired with the stronger principle: result 642. |
+| "A closed confined arrangement returns" (result 560) | As nearly as you please, not exactly: rates 0, 1, √2. (GPT.) |
+| The five (now seven) properties of preservation as one ladder (result 632) | Two branches, through degree and through an available inverse. |
+| The eraser as following from preservation of distinctions alone (result 635) | Only the book-keeping does. The rest needs order independence, no signalling, the pair rules and the square rule. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

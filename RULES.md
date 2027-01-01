@@ -1120,6 +1120,9 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Where it stands to the original picture (RESULT 634): it follows from R89 (direction comes from commitments) where capacity is finite. It does not follow from the premise R1–R3.
 - Five things it must be kept apart from (RESULT 632): keeping distinctions; recoverability in principle; invertibility on reachable patterns; an available reversing process; sameness of the two directions of time.
 - What it may consolidate: RESULT 635.
+- **Allen's wording of the pair, exchange 90:** "Everything the past can still influence is carried by the present." (R65.) "Until something happens, everything about the present that can make a difference remains available to the future." ("The second is a candidate. Investigate its possible meanings before adopting it.")
+- **Possible meanings, exchange 90 (RESULT 645):** (i) patterns that differ go on differing; (ii) how well they can be told apart is unchanged; (iii) what could be brought out can still be brought out by an available process; (iv) only what a happening itself settles is excepted; (v) available to the future of the whole, not of each part. The first is too weak to exclude a world that blurs (RESULT 637). Allen's wording reads nearest to (ii) with (v). Not chosen.
+- **Corrected, exchange 90 (RESULT 639):** my statement that this gives reversibility "with limited capacity" counted a limited number of complete patterns. With a limited number of alternatives and unlimited patterns, meaning (i) does not give it. Meaning (ii) does.
 - Status: **Candidate.**
 
 ## Retired and superseded
