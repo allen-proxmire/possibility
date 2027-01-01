@@ -89,4 +89,4 @@ A good deal. Relativity's law is E = ±√(m² + k²). Item 2 is its beginning, 
 
 If the inertias are right to a share δ and speeds are capped at 1 + η/2, the pairing holds with error of order N(δ + η), whatever the ratio of the masses. But masses too close for that cannot be told apart, and a may join each to the other's opposite (GPT's exchange 123). The proof keeps them apart only if they differ by more than about the square root of the error. In the example found, the two shares are alike in size.
 
-Numbers: `inertia_and_opposites.py`, `_out.txt`.
+Numbers: [`inertia_and_opposites.py`](inertia_and_opposites.py), `_out.txt`.

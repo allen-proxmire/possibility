@@ -2589,3 +2589,19 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - [PAPERS/inertia_and_opposites.md](PAPERS/inertia_and_opposites.md)
 
 **Claude:** added and linked from the README. Both documents refer to material outside this repository (a `verify.py` in another repository; `../opposites_traced/`, `inertia_and_opposites.py` and a numbered exchange not in this record). By Allen's standing instruction other repositories are not consulted unless he asks, so those were not opened, and nothing from the two documents has been entered in RULES or RESULTS.
+
+---
+
+## 74. Check scripts for the papers
+
+*(1 January 2027.)*
+
+**Allen** supplied two scripts with the message:
+
+> put these in PAPERS folder and change the links in the .mds
+
+**Decisions recorded:** `PAPERS/verify.py` and `PAPERS/inertia_and_opposites.py` added unaltered. Links changed in the two papers, and nowhere else in them:
+- in the constraints draft, the link to `verify.py` now points to the copy in the same folder instead of another repository;
+- in the inertia note, the mention of `inertia_and_opposites.py` is now a link to the copy in the same folder.
+
+**Claude:** done. Left as written because no file was supplied for them: the inertia note's `_out.txt` and its reference to `../opposites_traced/`. The scripts were not run.

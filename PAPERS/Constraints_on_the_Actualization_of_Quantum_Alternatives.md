@@ -268,7 +268,7 @@ The same apparatus can be described by a reversible interaction that correlates 
 
 ## Origin and checks
 
-This draft grew out of Allen Proxmire's Commitment Ontology investigation. Claude and ChatGPT assisted with model development, criticism and drafting. The accompanying [`verify.py`](https://github.com/allen-proxmire/commitment-ontology-2027/blob/main/GPT_WORKSPACE/constraints_on_actualization/verify.py) checks finite examples and the constructions. The proofs and comparison with prior work remain open to independent review.
+This draft grew out of Allen Proxmire's Commitment Ontology investigation. Claude and ChatGPT assisted with model development, criticism and drafting. The accompanying [`verify.py`](verify.py) checks finite examples and the constructions. The proofs and comparison with prior work remain open to independent review.
 
 ## References
 

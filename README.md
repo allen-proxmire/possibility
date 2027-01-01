@@ -127,7 +127,7 @@ Drafts supplied by Allen, kept unaltered in [PAPERS/](PAPERS/):
 - [Constraints on the Actualization of Quantum Alternatives](PAPERS/Constraints_on_the_Actualization_of_Quantum_Alternatives.md): research draft for review.
 - [Inertia equal to rest energy, and the need for opposites](PAPERS/inertia_and_opposites.md): a statement with its proof.
 
-Both refer to checks and files kept elsewhere, not in this repository. Their contents have not been entered in RULES or RESULTS here.
+Their check scripts are alongside them: [PAPERS/verify.py](PAPERS/verify.py) and [PAPERS/inertia_and_opposites.py](PAPERS/inertia_and_opposites.py) (both need NumPy and SciPy). The inertia note still mentions an output file and a folder `../opposites_traced/` that are not in this repository. The papers' contents have not been entered in RULES or RESULTS here.
 
 ## Allen's research note, 1 January 2027
 
