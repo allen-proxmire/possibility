@@ -20,8 +20,9 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Waiting at Allen's direction (exchange 75):** whether the laws fix the kind of structure that accumulates (result 454).
 - **Results 478–479, 487, 493.** Of what is N to be a measure? Still open (Allen, exchange 77). Candidates now: constraint, coherence, multiplicity, the reading set, the recovery whole, how much is settled, a ratio of capacities. Nothing selected.
 - **Answered by Allen, exchange 78:** he leans toward whatever continues to have physical consequences being represented in the present, without requiring permanent marks. What exceeded capacity, in his earlier words: a place "over capacity with possibility". Supplied as philosophical leads only.
-- **Result 500.** Can reversible continuation ever be impossible for want of room? The intuition "over capacity, it commits" depends on that.
-- **Result 501.** Pursue whether the capacity of a place and the capacity in measurement are one limitation? It reopens the paused question of what a place is.
+- **Result 517.** Run the test: for a pattern from one origin in a scattered web, can the number of relationships in mid-passage fall, so that no place-by-place norm-keeping rule exists? This is the first calculation that could establish or refute a shortage of room.
+- **Result 511.** "Every fact leaves a permanent mark" and "commitment relieves a shortage of room" cannot both hold. Which, if either, do you want to keep?
+- **Result 515.** Which meaning of a place's capacity is nearest your picture: how much can be at a place, how many ways lead on, or how many places a region holds?
 - **Result 464.** Should relationships that are identical under both alternatives affect how readily something commits? The rules allow it through what is common to both, and do not require it.
 - **Result 452.** Treat the arrangements taken for granted since R4 as history, and say so in the rules?
 - **Held at your direction:** order from reachability.
@@ -543,6 +544,7 @@ Result 489. Shown in two mirror cases only.
 - Two separate quantities in the earlier formalisation: a capacity of a place, and a stopping number associated with measurement.
 
 **Q178. Is there ever nowhere to put what arrives?**
+*Exchange 79 (results 513, 516–517): not established either way. Room at hand is bounded by the ways on and the time allowed, so an unlimited world does not settle it. The test that would is named in result 517.*
 Results 499–500. If redistribution, restructuring and undoing are always available, no capacity is ever exceeded.
 
 **Q179. Are the capacity of a place and the capacity involved in measurement one limitation?**
@@ -553,6 +555,18 @@ Result 503. A second reading, beside result 365's.
 
 **Q181. Is maintaining a relationship an activity?**
 Result 496. Not for a link; yes for a binding, which is an interaction that goes on.
+
+**Q182. Does a commitment's answer have to be kept somewhere?**
+Results 509–511. If yes, commitment cannot relieve a shortage of room. If no, it can.
+
+**Q183. Can the number of relationships in mid-passage fall, for a pattern from one origin?**
+Result 517. Untested.
+
+**Q184. Is anything limited at a place: odds, or the number of things?**
+Result 515. Not in our rules.
+
+**Q185. Does bringing alternatives together after a commitment respect energy?**
+Result 519. Not examined.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -877,6 +891,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "Multiplicity may be better put as the size of the smallest whole in which coherence is still intact" (result 480) | Not equivalent. Five faint records: multiplicity nil, recovery needs all five. One record held jointly by five: multiplicity nil, readable only from all five, recovery needs one. |
 | N as "how much is settled" influencing commitment | Not readable from the present, so by history-independence it cannot influence later odds (GPT). And a chance that follows how definite a pattern is permits signalling (result 198). Excluded twice as a cause; stands as a description. |
 | "Relational size" as the extent of the recovery whole alone (result 491) | Extent counts heads. A billion extremely faint carriers are large in extent and negligible in effect. Strength and occupancy weigh them; only occupancy is a share of a capacity. (Allen, exchange 78.) |
+| "A commitment is the one process that fits more into less" (result 500) | It reduces the alternatives open in one case, not the possible outcomes across cases. (GPT.) With a record kept, room needed is 3 either way. It saves room (2 instead of 3) only if the answer is kept nowhere. |
+| "An unlimited surrounding world always offers somewhere to redistribute" (result 506) | Room at hand is bounded by the ways on and the time allowed. (GPT.) |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

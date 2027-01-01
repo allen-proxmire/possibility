@@ -1,0 +1,24 @@
+1. Reversible continuation of all three into two conditions: is there a rule that keeps every distinction?
+   the greatest number of mutually distinguishable conditions in a space of two is 2. Three cannot be kept apart. (Counting.)
+
+2. Carrying on with nothing settled first (the rule M). Total odds afterwards, for five arriving patterns (should be 1):
+     0.960     1.018     1.159     0.522     0.347
+   -> odds are not conserved. This rule is not available to possibility alone.
+
+3. A commitment first ('among 1 and 2', or '3'), then the same carrying-on. The two answers exhaust the odds:
+   K_A'K_A + K_B'K_B = identity on the three alternatives: True
+     odds of 'among 1 and 2' 0.921, of '3' 0.079, total 1.000
+     odds of 'among 1 and 2' 0.807, of '3' 0.193, total 1.000
+     odds of 'among 1 and 2' 0.550, of '3' 0.450, total 1.000
+   Given 'among 1 and 2', the relationship between alternatives 1 and 2 is carried on intact (likeness of the carried pattern to V applied to the kept part = 1).
+
+4. Counting conditions across all cases.
+   (a) no commitment, a further thing takes up which branch: conditions needed = 2 (continuation) x 2 (further thing), of which 3 independent are used. Needs room for 3.
+   (b) commitment, and a responder keeps a record of the answer: joint conditions (2 for 'among 1 and 2') + (1 for '3') = 3. Needs room for 3.
+   (c) commitment, and nothing keeps the answer: every case ends somewhere in the 2 conditions. Needs room for 2.
+   In (c) the answer is not recoverable afterwards: the condition left by '3' overlaps what is left by alternatives 1 and 2 (likeness 0.64 and 0.76).
+
+5. Copies against independent distinctions. One two-way distinction copied onto n carriers:
+     n =  1: carriers fully taken up: 1;  joint conditions in use: 2 of 2
+     n =  3: carriers fully taken up: 3;  joint conditions in use: 2 of 8
+     n = 10: carriers fully taken up: 10;  joint conditions in use: 2 of 1024

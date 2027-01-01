@@ -85,6 +85,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [checks/fact_and_possibility.py](checks/fact_and_possibility.py) | Results 422, 423, 427. Needs numpy. Output in fact_and_possibility_output.txt. |
 | [notes/67-the-eight-challenged.md](notes/67-the-eight-challenged.md) | Contributing to a fact against being required by it; each of the eight consequences of exclusion challenged; a world of pure possibility tried for each. Results 432–444. |
 | [checks/challenging_the_eight.py](checks/challenging_the_eight.py) | Results 432–434, 436. Needs numpy. Output in challenging_the_eight_output.txt. |
+| [notes/74-room-and-commitment.md](notes/74-room-and-commitment.md) | Whether commitment relieves a shortage of room (only if its answer is kept nowhere); capacity that exists but cannot be reached in time; three meanings of a place's capacity. Results 507–519. |
+| [checks/three_into_two.py](checks/three_into_two.py) | Results 509, 510, 514. Needs numpy. Output in three_into_two_output.txt. |
 | [notes/73-capacity-for-the-unresolved.md](notes/73-capacity-for-the-unresolved.md) | Conceptual: whether the existing rules give capacity a physical meaning; what sustaining a relationship takes; what happens when a capacity is reached; extent, strength and occupancy. Results 495–506. |
 | [notes/72-the-recovery-whole.md](notes/72-the-recovery-whole.md) | Second investigation of exchange 77: multiplicity, the reading set and the recovery whole are three quantities; the whole grows while constituents look classical. Results 488–494. |
 | [checks/smallest_whole.py](checks/smallest_whole.py) | Results 488, 491. Needs numpy. Output in smallest_whole_output.txt. |

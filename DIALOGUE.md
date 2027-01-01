@@ -2872,3 +2872,65 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Contains against required (result 503).** Capacity against occupancy. The two readings of capacity are one capacity seen from two sides, for a single thing. A commitment elsewhere frees what a thing held in relationship: a second reading of "possibility returns".
 
 **Asked of Allen:** whether there is ever nowhere to put what arrives; whether to take up the capacity of a place.
+
+---
+
+## 79. Does commitment solve a shortage of room? Accessible capacity; the capacity of a place
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Yes, I want to reopen the question of the capacity of a place.
+>
+> I don't know whether there is ever nowhere to put what arrives. That is something I want to discover rather than assume.
+>
+> Before reopening the geometry of places, investigate two challenges from GPT.
+>
+> First, does commitment actually solve the capacity problem?
+>
+> Suppose three independent alternatives arrive where only two independent conditions are available for continuation.
+>
+> Reversible continuation cannot preserve all three distinctions.
+>
+> Suppose a commitment occurs and one alternative becomes actual.
+>
+> Where is the distinction between which of the three became actual subsequently carried?
+>
+> If that distinction must be preserved, have we actually reduced the capacity required, or merely transferred the requirement somewhere else?
+>
+> If it needn't be preserved, does our earlier result that different histories can become physically indistinguishable supply something essential here?
+>
+> Distinguish the number of alternatives open in an individual case from the number of possible resulting conditions across all cases.
+>
+> Include the responder, records, surroundings and anything else required for commitment. Don't give commitment an uncounted source of extra capacity.
+>
+> Can a commitment genuinely accomplish something with less total capacity than reversible continuation requires, under the rules we already have?
+>
+> Second, an unlimited surrounding world doesn't necessarily offer unlimited immediately accessible capacity.
+>
+> We have a limit on how quickly controllable influence can pass.
+>
+> Could there be ample capacity elsewhere but insufficient capacity locally accessible through the available relationships in the available interval?
+>
+> Distinguish total capacity, locally available capacity, capacity for passage and the rate at which capacity becomes available.
+>
+> Also distinguish the number of independent distinctions from the number of relationships carrying copies of the same distinction.
+>
+> Then reopen the capacity of a place, keeping my original picture of a place as where relationships meet available but unassumed.
+>
+> Do not assume that commitment resolves a shortage of capacity, that new places must be created, or that reversible continuation ever actually becomes impossible.
+>
+> I want to establish those things if possible.
+>
+> Keep the old formalisation separate. No fitted constants or proposed threshold yet.
+
+**Decisions recorded:** the capacity of a place reopened. Nothing assumed about shortage, new places, or impossibility of reversible continuation. Allen's picture of a place available, unassumed.
+
+**Claude**
+
+- **First challenge (results 507–511).** GPT is right. A commitment reduces the alternatives open in one case, not the outcomes possible across cases. With the answer recorded anywhere, room needed is 3 with or without commitment. Only if the answer is kept nowhere does 3 go into 2: total odds 1.000, where the same carrying-on without commitment gives 0.960, 1.018, 1.159, 0.522, 0.347. The earlier result that histories can become indistinguishable is essential. "Every fact leaves a mark" and "commitment relieves a shortage" cannot both hold.
+- **Second challenge (results 512–514).** GPT is right. Room at hand is bounded by the ways on and the time allowed. Copies do not use up room for independent distinctions (2 joint conditions of 1024 for ten copies); they do take up each carrier.
+- **The capacity of a place (results 515–517).** Three meanings. Established: with finitely many direct relationships, places have unequal ways in and on, and a place with fewer ways on cannot carry on every pattern that might arrive. Not established: that this ever bites. The test is named.
+
+**Asked of Allen:** whether to run the test; which meaning of a place's capacity is his.
