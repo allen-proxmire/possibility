@@ -1,0 +1,41 @@
+A. Ordinary positive contributions, two alternatives each side.
+   Forward rule F[exit, entrance] with non-negative shares, columns total 1.
+   Search for a reverse rule with non-negative shares that undoes it.
+   forward rules on a grid of 441 with a non-negative reverse: [(np.float64(0.0), np.float64(1.0)), (np.float64(1.0), np.float64(0.0))]
+   (1,0) and (0,1) are the two rules that spread nothing.
+   the equal-odds device itself: determinant 0.0 -> no reverse at all;
+   both entrances give the same exit weights [0.5 0.5] [0.5 0.5]
+
+B. A hidden internal alternative (coin i, open half and half).
+   Device: exit = entrance XOR i, coin kept.  A re-labelling of four conditions.
+   entrance 1: exit odds [0.5, 0.5]; after reversal, entrance odds [1.0, 0]
+   entrance 2: exit odds [0.5, 0.5]; after reversal, entrance odds [0, 1.0]
+   Each exit alone, with the coin as it then is, returns to ONE entrance:
+     exit a, coin 0 -> entrance 1
+     exit a, coin 1 -> entrance 2
+     exit b, coin 0 -> entrance 2
+     exit b, coin 1 -> entrance 1
+   So in each single case nothing spread.  No cancellation, and no spreading
+   from a pattern with nothing open: the coin was open beforehand.
+
+C. A retained label of the entrance.
+   Entrance 1 -> (a,label1),(b,label1) half each.  Reverse sends both to entrance 1.
+   Conditions at the exits: 4.  At the entrances: 2.
+   Reverse applied to (a,label1) alone -> entrance 1.  Forward again -> a or b.
+   Started certain of a; ended 0.5/0.5.  The reverse device is not itself reversed
+   by the forward device.
+
+D. Four conditions re-labelled (the spread patterns as extra alternatives).
+   1->R1, 2->R2, 3->a, 4->b.  Reversible; a alone returns to 3, never to 1 or 2.
+   Perfectly distinguishable patterns at the exits: R1, R2, a, b = 4,
+   though the exit question only ever answers a or b.
+
+E. Contributions that can oppose (the smallest case; real numbers, two signs).
+   entrance 1: contributions at exits [0.707 0.707], odds [0.5 0.5]
+   entrance 2: contributions at exits [ 0.707 -0.707], odds [0.5 0.5]
+   reverse device undoes it: True ; and is undone by it: True
+   a alone: after the reverse device, contributions [0.707 0.707], odds at entrances [0.5 0.5]
+   b alone: after the reverse device, contributions [ 0.707 -0.707], odds at entrances [0.5 0.5]
+   pattern from entrance 1, taken apart: via a -> [0.5 0.5]  via b -> [ 0.5 -0.5]
+   at entrance 2 the two parts are 0.4999999999999999 and -0.4999999999999999 : total 0.0
+   odds at entrance 2 if the pattern were 'a or b, unknown which': 0.4999999999999999

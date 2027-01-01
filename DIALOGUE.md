@@ -3679,3 +3679,122 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **The central question (result 612).** Coherent. Evidence partial and conditional. The first thing to examine would be cancellation.
 
 **Asked of Allen:** what patterning itself requires; whether to examine cancellation.
+
+---
+
+## 88. Cancellation
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Yes. Investigate cancellation next. I think this is
+> particularly important to the original objective.
+>
+> First, keep two separate assessments of progress:
+>
+> 1. What follows from the ontology itself.
+> 2. How much independently supplied physics can be
+>    consolidated into fewer principles once the
+>    ontology is adopted.
+>
+> Conditional necessity and explanatory economy are
+> genuine gains, even where the remaining principles
+> are themselves unexplained. Consilience remains
+> central to the objective.
+>
+> For the requirements of patterning itself, begin as
+> conservatively as possible:
+>
+> - Something distinguishable.
+> - Relationships between distinguishable aspects.
+> - Physical consequences independent of how the same
+>   pattern is described.
+> - Any difference capable of having consequences must
+>   be carried somewhere in the complete present pattern.
+>
+> These are candidates for examination, not adopted rules.
+>
+> Now investigate GPT's suggestion for cancellation.
+>
+> Set aside the observed fact of interference. Do not
+> use the double-slit experiment to motivate opposites.
+>
+> Suppose possibility can spread among alternatives
+> without anything becoming actual.
+>
+> Suppose also that this spreading can be completely
+> reversed.
+>
+> A device has two possible entrances. Either entrance
+> produces equal odds at each of two exits.
+>
+> When the device is reversed, a pattern originally
+> entering through entrance 1 must return entirely to
+> entrance 1. The same must hold for entrance 2.
+>
+> The intermediate odds are identical, so something
+> must preserve the distinction between the original
+> entrances.
+>
+> What must that something be?
+>
+> If contributions through the intermediate alternatives
+> can each reach both original entrances under reversal,
+> how can the wrong entrance receive nothing?
+>
+> Does opposition follow from spreading, preservation
+> of distinctions, and reversible recombination?
+>
+> Try to break the argument with:
+>
+> - Ordinary positive contributions.
+> - Additional internal alternatives.
+> - A retained label of the original entrance.
+> - Relationships carrying the distinction without
+>   anything resembling opposition.
+> - Nonlinear rules of combination.
+> - Reversible arrangements that never produce
+>   cancellation.
+>
+> Identify exactly which assumptions exclude each rival.
+>
+> In particular, do not assume that reversibility follows
+> from nothing becoming actual. Examine that separately.
+> We have already distinguished irreversible loss from
+> actualization.
+>
+> Also distinguish the necessity of retaining a
+> distinction from the necessity of representing that
+> distinction through contributions capable of cancelling.
+>
+> If cancellation follows conditionally, identify the
+> weakest conditions you can justify independently of
+> observed interference.
+>
+> Do not consult or import the earlier formalisation
+> or the inertia paper. I want this investigation to
+> stand independently.
+>
+> Keep the reserve and capacity questions open.
+>
+> The objective is to discover whether opposition is
+> a requirement of the way patterned possibility can
+> change while remaining possibility, rather than
+> simply an observed feature of quantum mechanics
+> that we supplied at the beginning.
+
+**Decisions recorded:** two assessments of progress kept apart. Four conservative requirements of patterning as candidates (G24). The inertia paper and earlier formalisation not consulted.
+
+**Claude**
+
+- **Something besides odds (result 616).** A relationship between the two open exits, of two kinds.
+- **Reversibility (result 617).** Does not follow from nothing being actual, nor from the four requirements. Needs: a difference is not lost unless something happens.
+- **Positive shares fail (result 618).**
+- **Each exit alone leads back to both entrances; the spread pattern leads to one (results 619–620).** That is opposition as a fact about odds. The retained relationship decides whether ways annul or reinforce.
+- **Numbers that add need one more assumption (result 621).**
+- **Rivals (result 622).** Two survive without stipulation: a hidden coin, and four re-labelled conditions. Both are worlds in which nothing spreads and open is indistinguishable from unknown.
+- **Conditions A to F (result 623).**
+- **Assessment (result 625).** Not from the ontology alone. A gain of consolidation: R7 no longer needs observed interference. Known in outline in the literature.
+
+**Asked of Allen:** which conditions to accept on trial; whether to add the fifth requirement; whether to change R7's status.

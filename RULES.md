@@ -90,6 +90,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Why: odds are never negative, so odds alone cannot cancel.
 - Also explains: nothing by itself.
 - Replaceable: not by R9. Ordinary amounts also ignore order and grouping, so R9 cannot tell the two cases apart (OPEN_QUESTIONS Q4).
+- **Exchange 88 (RESULTS 616–626):** examined as a possible requirement of how patterned possibility can change while remaining possibility, with observed interference set aside. Opposition follows **conditionally** from: genuine spreading from a pattern with nothing open; reversal by a device that is itself reversible; no alternatives beyond those named; each spread-over alternative being a permitted pattern by itself; and a spread pattern's behaviour being made up from its alternatives. Signed numbers that add need one thing more. Status left as it is until Allen decides.
 - Status: Working (Claude). Supplied by observation.
 
 **R8. Delay comes in any fraction and leaves a lone route's odds unchanged.** *(Fit)*
@@ -1069,6 +1070,14 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Status: **moved.** Allen took it on trial in exchange 10. It is now R24.
 
 ---
+
+**G24. Requirements of patterning itself, begun as conservatively as possible.** *(Allen's candidates, exchange 88; "candidates for examination, not adopted rules")*
+- a. Something distinguishable.
+- b. Relationships between distinguishable aspects.
+- c. Physical consequences independent of how the same pattern is described.
+- d. Any difference capable of having consequences must be carried somewhere in the complete present pattern.
+- Used in RESULTS 616–626. Found there: these four do not by themselves give reversibility. That needs a further statement, that a difference is not lost unless something happens (RESULT 617), which is not on the list.
+- Status: **Candidates.**
 
 ## Retired and superseded
 

@@ -25,9 +25,11 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Paused at Allen's direction (exchange 85):** the search for places where more must go into less.
 - **Answered by Allen, exchange 86:** his statements do not conflict under one meaning (what exists, how organised, how available); three strengths of conservation, the third a stronger conjecture; absolute and patterned possibility as two conditions of one thing kept open.
 - **Answered by Allen, exchange 87:** specificity of form and of occurrence are two things; necessity is a fourth source of form; differentiation is not constraint; "unconditional constraint" withdrawn; reserve kept open.
-- **Result 608.** What do you count as the requirements of patterning itself? Four candidates listed.
-- **Result 612.** Cancellation (that contributions have opposites) carries most of what has moved toward necessity, and it was a fit. Do you want it examined as a possible requirement of patterning?
-- **Result 611.** A reserve available to particular places is already patterned; one available to nothing in particular is the inexhaustibility of differentiation. Does either match what you had in mind?
+- **Answered by Allen, exchange 88:** cancellation examined; four conservative requirements of patterning recorded as candidates (G24); two assessments of progress kept apart.
+- **Result 623.** Opposition follows from conditions A to E. Which do you accept on trial? In particular C (nothing hidden) and E (a spread pattern is made up from its alternatives).
+- **Result 617.** Reversibility needs a fifth statement: a difference is not lost unless something happens. Do you want it among the candidate requirements?
+- **R7.** Its status is still "Fit". Change it to a conditional consequence?
+- **Still open from exchange 87:** whether either kind of reserve (result 611) matches what you had in mind.
 - **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
 - **Kept available, not constructed:** a further web under the third reading.
 - **Waiting at Allen's direction:** confinement (result 532).
@@ -659,13 +661,26 @@ Results 597–598. The scale of conditional constraint ends at certainty.
 Result 608. Until this is said, "necessary" has no definite meaning.
 
 **Q209. Must possibility, once differentiated and related, have contributions that oppose?**
-Results 606, 612. R7 was a fit. Never examined as a requirement.
+*Exchange 88 (results 616–626): conditionally yes, given genuine spreading, reversal, nothing hidden, each alternative permitted alone, and composition.*
+Results 606, 612.
 
 **Q210. How much of what is taken for law is inherited arrangement?**
 Result 607. The line between the second and third headings.
 
 **Q211. Is any of the "consistency" requirements physics after all?**
 Results 608, 613.
+
+**Q212. Why should change within possibility be reversible?**
+Result 617. Not from nothing being actual; not from the four candidate requirements. A reason in R89.
+
+**Q213. Can hidden alternatives be excluded by anything other than stipulation?**
+Results 622, 626. The hidden coin and the four re-labelled conditions.
+
+**Q214. Do contributions add?**
+Result 621. Needed for signed numbers. Not obtained from reversal.
+
+**Q215. Two signs, or an angle?**
+Result 621. Needs other devices. Our earlier route to one angle was a fit (R12) and then three partial derivations.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
