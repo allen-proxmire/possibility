@@ -856,7 +856,19 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Tested in exchange 70 (RESULTS 433–442): of eight things listed as made possible by exclusion, what survives as commitment's own is particularity in one exact sense: **this part and not the others.** The rest is either that again, or something possibility already does, or part of the premise.
 - What else it would explain: where to look for the forms of law (possibility) and where not (commitment).
 - Replaceable? Unknown.
-- Status: **working supposition (Allen), subject to testing.**
+- **Allen, exchange 71:** "The division of labour is a restatement of my original premise. Keep it as such. Don't count it as a result." So it is not counted as a result. RESULTS 428 and 442 are marked accordingly.
+- Status: **a restatement of Allen's premise.** Not a result.
+
+**R92. Absolute and patterned possibility.** *(Allen's supposition, exchange 71)*
+- Allen: "Absolute possibility has no differentiation. Patterned possibility already has differentiation. Whether the first patterned possibility must be symmetrical, asymmetrical, or anything else remains open. Don't assume an initially symmetrical universe."
+- Consequence for the work: an even or featureless start may be used as a test arrangement. It is not assumed of the universe.
+- Status: **Allen's supposition.** The form of the first patterned possibility is open.
+
+**R93. Commitment restructures subsequent possibility.** *(Allen's supposition, exchange 71; under investigation)*
+- Allen: "Patterned possibility gives rise to commitment. Commitment restructures subsequent possibility. That restructured possibility gives rise to further commitments. This is related to what I've always meant by consequences cascading." His example: "a meteor hitting the Moon. The particular crater that results determines subsequent possibilities for light, shadows, rover movements, further impacts".
+- Also Allen, exchange 71, on two routes and an arrival: "I see no requirement for a fact of which route. The pattern can occupy both routes. The arrival becomes actual."
+- RESULTS 445–454: under the rules, everything a commitment does to later possibility is present beforehand as a relationship made by the interaction. What the commitment adds is that one of those structured alternatives is the one there is. With that, later things meet a particular arrangement, and a succession of commitments leaves a particular structure that the laws and the start do not contain.
+- Status: **Allen's supposition.** Consistent with the rules in the form just stated.
 
 ### F. Identified but not adopted
 

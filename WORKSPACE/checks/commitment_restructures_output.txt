@@ -1,0 +1,24 @@
+A. Two routes in step, recombined; exits 1 and 2. Odds of an arrival at exit 2:
+   no interaction on the way:                                     0.00
+   a responder takes a complete record of the route; no commitment: 0.50   (responder not looked at)
+   the route is committed (either answer):                         0.50
+   -> an exit with no odds acquires odds. The interaction alone does it. The commitment adds nothing to these odds.
+
+B. A is linked to C1, B is linked to C2. A and B have never met. Then C1 and C2 are asked one joint question with four answers.
+   before anything is asked:                      A-B relatedness -0.00
+   C1, C2 committed, answer 1 (odds 0.25):            A-B relatedness 1.00
+   C1, C2 committed, answer 2 (odds 0.25):            A-B relatedness 1.00
+   C1, C2 committed, answer 3 (odds 0.25):            A-B relatedness 1.00
+   C1, C2 committed, answer 4 (odds 0.25):            A-B relatedness 1.00
+   C1, C2 committed, answer not used to sort:     A-B relatedness -0.00
+   C1 and C2 interact reversibly, nothing committed, C's not looked at: A-B relatedness -0.00
+   -> given the answer, A and B are wholly related though they never met. Without a commitment that relationship exists only relative to each part of the C's.
+
+C. Twelve places in a ring, all alike. Each arriving thing starts spread evenly, changes for a fixed time under one fixed rule
+   (passing between neighbours; turning a little faster at a place for every mark already there), then arrives at one place and leaves a mark.
+   arrival number:                                             1      2      3      5     10     20     40
+   unevenness of its odds, given the marks (0 even, 1 certain): 0.000  0.024  0.051  0.102  0.174  0.154  0.112
+   its odds with the marks NOT used (averaged over histories), greatest departure from 1/12: 0.000  0.004  0.006  0.005  0.008  0.008  0.006
+   odds of arriving where an earlier mark is, against 0.083 if marks made no difference: 0.083  0.172  0.183  0.190  0.180  0.143  0.120
+   what must be said to give the particular history so far (yes/no questions):   3.6    7.0   10.4   17.0   32.2   61.9  124.3
+   The rule and the start never change. They take the same few lines to state throughout.

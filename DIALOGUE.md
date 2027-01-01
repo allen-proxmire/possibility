@@ -2503,3 +2503,59 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **What is left (result 442).** One thing: this part and not the others. Allen's wording passes; my list did not.
 
 **Asked of Allen:** whether there is a fact of which route; how particular the beginning is; where to go next.
+
+---
+
+## 71. Commitment restructuring subsequent possibility
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> The division of labour is a restatement of my original premise. Keep it as such. Don't count it as a result.
+>
+> 1. In the interference example, I see no requirement for a fact of which route. The pattern can occupy both routes. The arrival becomes actual.
+>
+> 2. Absolute possibility has no differentiation. Patterned possibility already has differentiation. Whether the first patterned possibility must be symmetrical, asymmetrical, or anything else remains open. Don't assume an initially symmetrical universe.
+>
+> 3. Before returning to the rules of patterned possibility, I want to investigate something your division of labour may have overlooked.
+>
+> Commitment supplies particularity. But that particularity can determine the structure of subsequent possibility.
+>
+> Consider a meteor hitting the Moon. The particular crater that results determines subsequent possibilities for light, shadows, rover movements, further impacts, etc.
+>
+> Patterned possibility gives rise to commitment.
+> Commitment restructures subsequent possibility.
+> That restructured possibility gives rise to further commitments.
+>
+> This is related to what I've always meant by consequences cascading.
+>
+> Investigate this under our existing rules.
+>
+> - Can a commitment change the structure of subsequent possibility, beyond narrowing the existing alternatives?
+> - Can it establish new relationships or make new alternatives available?
+> - Can a succession of commitments generate increasingly structured possibility from comparatively little initial structure?
+> - Which aspects of that process could occur entirely within patterned possibility, without commitment?
+> - Could the particular structure of the universe we observe be partly accumulated history, even if the underlying rules of possibility remain unchanged?
+>
+> Keep separate the laws governing possibility, the particular pattern present, and the history that contributed to that pattern.
+>
+> Be careful not to assume that commitment creates the relationships that the interaction itself already created. Compare explicitly against the same arrangement with no commitment.
+>
+> I'm interested in whether this relationship between possibility and commitment reduces how much structure we must independently specify.
+>
+> Don't introduce a commitment mechanism yet. Keep gravity's response to possibility open.
+
+**Decisions recorded:** the division of labour is a restatement of the premise, not a result. No fact of which route required. R92: absolute possibility has no differentiation, patterned has, the first pattern's form is open. R93: commitment restructures subsequent possibility, as Allen's supposition under investigation.
+
+**Claude**
+
+- **Beyond narrowing? (result 445)** Over everything, no. For a later thing by itself, yes: it meets a different set of possibilities.
+- **New alternatives (result 446).** Yes: exit 2 goes from 0.00 to 0.50. The interaction alone does it (0.50 with a record and no commitment).
+- **New relationships (result 447).** Given the answer, A and B are wholly related though they never met (0.00 to 1.00). Without commitment the same holds relative to each part.
+- **A succession (result 449).** From an even start and one fixed rule: unevenness 0, 0.024, 0.051, 0.102, 0.174, then 0.154, 0.112; marked places about twice as likely; history 3.6 to 124 questions. Structure accumulates; not without limit here.
+- **Without commitment (result 450).** The whole stays even; each part has the full cascade.
+- **Laws, pattern, history (result 452).** Effective law for later things = laws + frozen facts. R4's arrangement was history all along.
+- **Accumulated history (results 453–454).** Consistent with the rules. It moves structure from "specified" to "happened". A true reduction would need the laws to fix the kind of structure that accumulates.
+
+**Asked of Allen:** whether to examine the kind of structure that accumulates.

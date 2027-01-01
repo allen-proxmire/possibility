@@ -16,9 +16,9 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Result 385.** GPT's note did not reach this session. The construction is rebuilt from your description; please say if it differs.
 - **Result 406/420.** Accepted provisionally by Allen (exchange 68), as amended.
 - **Kept open at your direction:** whether exclusion exhausts the meaning of becoming actual; whether gravity answers to the whole pattern or to its parts.
-- **Result 432.** Two routes contribute to an arrival and neither is settled. Is there, in your picture, any fact of which route?
-- **Result 434.** How particular is the beginning? It decides how much particularity commitment must supply.
-- **Result 443.** With structure on the side of possibility, return to the rules of patterned possibility next, or stay with "which, and when"?
+- **Answered by Allen, exchange 71:** no fact of which route is required; the form of the first patterned possibility is open (R92).
+- **Result 454.** Examine whether the laws fix the *kind* of structure a succession of commitments leaves? That is where a true reduction would be.
+- **Result 452.** Treat the arrangements taken for granted since R4 as history, and say so in the rules?
 - **Held at your direction:** order from reachability.
 - **Kept open at your direction:** whether an event that was already certain can become actual.
 - **Result 372.** Pursue order independence from order as reachability, as the next consolidation step?
@@ -482,6 +482,15 @@ Results 434, 444.
 
 **Q162. What, besides exclusion, might becoming actual mean?**
 Allen, exchange 70. Open.
+
+**Q163. Do the laws fix the kind of structure that accumulated commitments leave?**
+Results 449, 454. One toy case: marked places attract later arrivals; unevenness rises then falls.
+
+**Q164. Are any features now treated as law or as measured inputs frozen facts?**
+Result 453. A suggestion only.
+
+**Q165. Can accumulated structure be told from structure inherited from the start?**
+Results 444, 453. Not by the rules.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
