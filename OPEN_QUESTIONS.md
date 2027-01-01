@@ -22,8 +22,10 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Answered by Allen, exchange 78:** he leans toward whatever continues to have physical consequences being represented in the present, without requiring permanent marks. What exceeded capacity, in his earlier words: a place "over capacity with possibility". Supplied as philosophical leads only.
 - **Answered by Allen, exchange 82:** he favours rules that depend on what is physically available at a place, including its existing relationships; not future facts or a global routing plan. A third reading of future places offered: a present arrangement having the capacity to support a future place or relationship.
 - **Answered by Allen, exchange 84:** upkeep on trial in its weakest form (R94), with no assumption of consumption; conservation of possibility a supposition distinct from conservation of odds (R95); history accumulating while possibility returns kept open.
-- **Result 575.** Commitment is necessary exactly where more must go into less and nothing else can take the difference. Three candidates for such a place. Which, if any, do you want examined?
-- **Result 571.** "The pattern is the relationship": is a pattern's turning what you meant by the activity of maintaining it, or did you mean an exchange with something outside the pattern?
+- **Paused at Allen's direction (exchange 85):** the search for places where more must go into less.
+- **Result 583.** "Possibility" has been used in at least four senses. Consistent on a two-level reading: possibility itself, and its patterning. Is that your distinction?
+- **Result 586.** Is "possibility is conserved" the claim that an amount stays the same, or that possibility is not the kind of thing that is used up?
+- **Result 587.** On 25 December, was "a place over capacity with possibility" about patterned possibility exceeding its room, or about possibility itself?
 - **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
 - **Kept available, not constructed:** a further web under the third reading.
 - **Waiting at Allen's direction:** confinement (result 532).
@@ -617,13 +619,27 @@ Result 562. Possibility's demand for room never grows under reversible change; t
 Result 563. Not in our rules. Bears on gravity, kept open.
 
 **Q197. Is "possibility" the number of alternatives, or the openness of the pattern?**
-Results 571, 576. Two readings of R95. On the first it is conserved through everything; on the second a commitment reduces it and later change restores it.
+*Exchange 85 (results 581–582): both are features of patterned possibility. Neither measures possibility itself.*
+Results 571, 576.
 
 **Q198. Is there a limit on how much activity an arrangement can sustain at once?**
-Result 569. By the rules, through energy. Separate from capacity.
+*Exchange 85 (result 578): not from the rules. No least energy per interaction; energies of interaction need not be positive. What follows is a limit on relationships per party and on rates, not on number.*
+Result 569.
 
 **Q199. Is there anywhere that more must go into less with nowhere else for the difference?**
 Result 575. The one condition under which commitment would be necessary.
+
+**Q200. Does possibility itself have any amount?**
+Results 581–587. Nothing in the rules supplies one. Every quantity in this record is a feature of patterning.
+
+**Q201. Can distinctions be lost for good without anything becoming actual?**
+Result 579. Conceivable. Not in the rules. Irreversible loss, exclusion and actualization are three things.
+
+**Q202. Is "the ability to become actual" part of possibility itself?**
+Results 582, 588. The one item the patterned level does not account for.
+
+**Q203. How does absolute possibility become patterned, if not by change that can be run backward?**
+Result 581. Left open by Allen since exchange 45.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -963,6 +979,10 @@ Full entries are under "Retired and superseded" in RULES.md.
 | Allen's intuition about upkeep as a claim that possibility is consumed (results 558, 563) | He did not say so. In its weakest form it is occupancy plus ongoing activity with no net consumption, which the rules require and permit. |
 | "If upkeep drew on something finite, commitment would be necessary" (result 563) | Exhaustion shows only that something must change. Relationships could weaken, cease, be redistributed, or fail to form, all reversibly. (Allen.) |
 | A link as persisting "with no activity", against a binding (result 496) | Too sharp. A relationship is the joint pattern, and a pattern turns. They differ in how, not in whether. |
+| "Maintaining a relationship is what a pattern is: a pattern turns" (results 566, 571) | Turning is not maintenance. Two things sharing "A higher, B lower" and "A lower, B higher" turn as a whole while their relationship never changes, with no interaction. (GPT.) |
+| "A fixed store of energy limits how much activity can go on at once" (result 569) | No least energy per interaction, and interaction energies need not be positive. (GPT.) |
+| "Commitment is necessary where more must go into less" (result 575) | An irreversible loss of distinctions would be necessary. That one alternative becomes actual is a further claim. (GPT.) |
+| The number of alternatives, or the openness of the pattern, as the amount of possibility (results 571, 576) | Both are features of patterned possibility. Absolute possibility has no alternatives to count. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

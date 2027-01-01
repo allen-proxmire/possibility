@@ -875,6 +875,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - What it does **not** say (Allen, exchange 84): "I have not said that maintaining a relationship necessarily consumes possibility. I have previously entertained the idea that possibility is continually drawn upon and returned, possibly in a one-to-one exchange."
 - Four readings distinguished (RESULTS 565–566): a relationship simply exists; it occupies capacity while it exists; it is an ongoing activity with no net consumption; it consumes something finite. The existing rules require the second, permit and in part realise the third, and exclude the fourth.
 - So in its weakest form this is **consistent with the existing rules and largely contained in them**: a relationship occupies capacity in its parties (result 433), and a pattern is never at rest but turns (R30), a bound pair at a rate that includes its interaction (R75).
+- **Corrected in exchange 85 (RESULT 577), on GPT's challenge:** the second half of that is wrong. Turning does not establish that maintaining a relationship is an activity. Two things sharing "A higher, B lower" and "A lower, B higher" turn as a whole while their relationship never changes, with no interaction at all. So the rules support "requiring possibility" in the sense of occupying capacity, and do **not** establish "an ongoing physical activity". They permit it (an interaction that goes on) and do not require it.
 - What it would explain beyond its job: nothing yet.
 - No source of upkeep is chosen (Allen: "First establish whether there is anything requiring a source"). Under the rules nothing requires one (RESULT 570).
 - Status: **On trial, in its weakest form.** No assumption of consumption.
@@ -883,6 +884,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Allen: "I am comfortable keeping open the possibility that history accumulates while possibility returns and its total amount remains unchanged. Treat conservation of possibility as a supposition, distinct from conservation of odds."
 - Distinct from R14 (devices conserve total odds) and from R48 (local conservation of what passes).
 - One reading under which the existing rules already give it (RESULT 571): the amount of possibility is the number of independent alternatives an arrangement has. That number is unchanged by reversible change and by commitment alike; what changes is how it is held. Offered as a reading, not adopted.
+- **Exchange 85 (RESULTS 580–587):** that reading, and the other I offered (the openness of the pattern), are both features of **patterned** possibility, not measures of possibility itself. Allen's statements use "possibility" in several senses. They are consistent on a two-level reading: possibility itself, which is what is organised and is not consumed by becoming actual; and its patterning, which has alternatives, openness, odds, relationships and capacity, and which narrows and widens. Whether possibility itself has any amount is open. Nothing adopted.
 - Status: **Allen's supposition.** Kept open.
 
 ### F. Identified but not adopted

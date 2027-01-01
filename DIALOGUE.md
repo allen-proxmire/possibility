@@ -3358,3 +3358,120 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **The question answered (results 574–575).** Sustaining imposes two requirements, both met for ever by reversible change. Only a requirement that comes to fitting more into less could distinguish the two worlds.
 
 **Asked of Allen:** whether a pattern's turning is the activity he meant.
+
+---
+
+## 85. What is meant by possibility
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Pause the search for places where more must go into less.
+>
+> I want to reconsider what we mean by possibility itself
+> before proceeding with capacity.
+>
+> First, three challenges from GPT.
+>
+> 1. Take two identical things sharing the alternatives
+>    "A higher, B lower" and "A lower, B higher."
+>
+>    Both alternatives have the same total energy. The
+>    whole pattern turns, but their relationship never
+>    changes, even with the interaction that established
+>    it switched off.
+>
+>    Does the turning of a pattern establish that maintaining
+>    its relationships is an ongoing physical activity?
+>    Keep existence, turning and maintenance separate.
+>
+> 2. A finite amount of energy does not by itself establish
+>    a finite number of simultaneous interactions. There
+>    is no established minimum energy per interaction,
+>    and interaction energies needn't all be positive.
+>
+>    What limitation on simultaneous activity actually
+>    follows from our rules?
+>
+> 3. The impossibility of reversible continuation does not
+>    by itself establish the necessity of commitment.
+>    Could a fundamentally irreversible change destroy
+>    distinctions without making one alternative actual?
+>
+>    Keep irreversible loss, exclusion and actualization
+>    separate.
+>
+> Then return to my original meaning of possibility.
+>
+> You offered two readings: the number of alternatives,
+> and the openness of the pattern. I want to examine
+> whether both are already properties of patterned
+> possibility rather than measures of possibility itself.
+>
+> Consider absolute possibility as I originally described
+> it: without differentiation, relationships, space, time
+> or becoming.
+>
+> How many distinguishable alternatives does it have?
+> Does that question even apply before differentiation?
+>
+> Consider these statements I've made at various times:
+>
+> - Possibility is conserved.
+> - Possibility returns.
+> - Possibility is drawn upon.
+> - Possibility becomes patterned.
+> - Possibility precedes differentiation.
+> - Maintaining relationships requires possibility.
+>
+> Do these statements have a consistent common meaning?
+> Or have I been using possibility in several different
+> senses?
+>
+> Distinguish possibility itself from:
+>
+> - The number of distinguishable alternatives.
+> - The number of alternatives remaining open.
+> - Their odds.
+> - The relationships between them.
+> - The capacity to sustain those relationships.
+> - The ability to become actual.
+> - The structure that determines what can happen.
+>
+> In particular, consider whether differentiation could
+> increase the number of alternatives without increasing
+> the amount of possibility, if an amount is meaningful
+> at all.
+>
+> And whether a commitment could reduce the alternatives
+> currently open without destroying any possibility itself.
+>
+> Do not assume possibility is a substance, a quantity,
+> a resource, a mathematical space or a conserved amount.
+> Equally, don't rule those readings out prematurely.
+>
+> Return to the original premise and my own statements.
+> Identify what they require, what they permit, and where
+> they may be inconsistent.
+>
+> No new calculations, mechanism, threshold, constants,
+> web or formalisation.
+>
+> I want to understand what it is we've been trying to
+> conserve before trying to explain its conservation.
+
+**Decisions recorded:** the search for places where more must go into less paused. Possibility not assumed to be a substance, quantity, resource, mathematical space or conserved amount; none ruled out.
+
+**Claude**
+
+- **Turning is not maintenance (result 577).** GPT's case has existence and turning and no maintenance. The rules support "requiring possibility" as occupying capacity, and do not establish "an ongoing physical activity". Result 571 withdrawn.
+- **Simultaneous activity (result 578).** No limit on number follows. What follows: relationships per party, rates, reach.
+- **Irreversible loss, exclusion, actualization (result 579).** Three things. A loss of distinctions with nothing becoming actual is conceivable, though not in our rules. Result 575 claimed too much.
+- **Absolute possibility's alternatives (result 581).** The question does not apply.
+- **Both my readings are of patterned possibility (result 582).** So is every quantity in this record, except perhaps the ability to become actual.
+- **Allen's statements (result 583).** At least four senses: the ground, openness, room, what can happen. In one sense they conflict. On a two-level reading, possibility itself and its patterning, they are consistent.
+- **Differentiation and commitment (results 584–585).** More alternatives without more possibility; fewer open alternatives with no possibility destroyed. Both yes, on that reading.
+- **What we have been conserving (result 586).** Total odds; what passes locally; the number of distinctions. None is possibility itself. "Conserved" may mean not the kind of thing that is used up.
+
+**Asked of Allen:** whether the two-level reading is his distinction; which sense of "conserved" he means.

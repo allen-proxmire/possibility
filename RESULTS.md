@@ -5511,7 +5511,7 @@ Allen puts his original intuition on trial in its original and weakest form (R94
 |---|---|---|
 | 1. simply exists | **true as far as it goes:** nothing need be done to keep it. **False if it means it takes nothing up** | results 496, 433 |
 | 2. occupies capacity, released on ceasing | **required** | result 433: a thing bound up in a relationship has to that extent no pattern of its own; when the relationship is undone it has one again |
-| 3. ongoing activity, no net consumption | **permitted, and in part already there** | a pattern is never at rest: it turns (R30). A pair turns jointly, at the sum or difference of its members' rates (results 136–141). A bound pair turns at a rate that includes its interaction (R75) |
+| 3. ongoing activity, no net consumption *("in part already there" withdrawn, exchange 85, result 577: turning is not maintenance)* | **permitted, and in part already there** | a pattern is never at rest: it turns (R30). A pair turns jointly, at the sum or difference of its members' rates (results 136–141). A bound pair turns at a rate that includes its interaction (R75) |
 | 4. continual consumption of something finite | **excluded** | change that can be run backward loses nothing (result 375); total odds are kept (R14); a closed arrangement returns (result 560) |
 
 - So the rules do distinguish them. They require the second, allow the third, and rule out the fourth.
@@ -5536,7 +5536,7 @@ Allen puts his original intuition on trial in its original and weakest form (R94
 **569. Could an arrangement exhaust its ability to sustain further relationships without exhausting its possibility?** *(Deduction)*
 - **Yes, and in two different ways.**
   - *By occupancy.* A thing wholly bound up has every alternative still open, and nothing available for a further independent relationship (result 498). Its possibility is intact; its ability to take on more is gone.
-  - *By rate.* Under the rules the rate at which a pattern turns is its energy (R30), and energy is conserved (R48). Every interaction that goes on has an energy of its own (R75). So an arrangement with a fixed store of energy can sustain only so much activity at once. Established physics has a limit of this kind on how fast any arrangement can change (from memory; not derived here). This is a limit on **simultaneous activity**, separate from how many alternatives there are.
+  - *By rate.* Under the rules the rate at which a pattern turns is its energy (R30), and energy is conserved (R48). Every interaction that goes on has an energy of its own (R75). So an arrangement with a fixed store of energy can sustain only so much activity at once. *(Does not follow. Exchange 85, result 578: there is no least energy per interaction, and interaction energies need not be positive.)* Established physics has a limit of this kind on how fast any arrangement can change (from memory; not derived here). This is a limit on **simultaneous activity**, separate from how many alternatives there are.
 - The second is the nearer to "drawn upon and returned": each turn returns to where it began, nothing is consumed, and how much turning can go on at once is finite.
 - Neither way forces anything (result 499).
 
@@ -5548,7 +5548,7 @@ Allen puts his original intuition on trial in its original and weakest form (R94
 **571. "The pattern is the relationship."** *(Deduction)*
 - Allen's earlier statement. Have we been assuming a distinction between a pattern and the activity that sustains its relationships, which his picture does not require? **Yes, I have, and the rules do not require it either.**
 - In the rules a relationship is not a thing held in place by something else. It **is** the joint pattern: the arrangement of the alternatives of several things together. And a pattern is not a still arrangement. It turns. Its turning is what it is to be that pattern over a duration (R30).
-- So there is no separate activity that sustains a relationship. The relationship's going on and its being sustained are one thing.
+- So there is no separate activity that sustains a relationship. The relationship's going on and its being sustained are one thing. *(Overstated. Exchange 85, result 577: I ran existence, turning and maintenance together. A relationship can exist with nothing whatever going on in it.)*
 - My distinction in result 496, a link that "persists with no activity" against a binding that is "an interaction that goes on", was drawn too sharply. Both are patterns turning. They differ in whether the members pass possibility between them and whether there is an energy of interaction, and so in **how** they turn. Not in whether anything is happening.
 - On this reading Allen's sentence is not an additional claim. "Maintaining a relationship is itself an ongoing physical activity" says what a pattern is.
 - And conservation of possibility (R95) has a reading the rules already give. If the amount of possibility is the number of independent alternatives an arrangement has, then it never changes: not under reversible change (result 560), and not under commitment, which changes which alternative is actual and not how many the thing has. What changes is how it is held: as a thing's own, jointly, or settled. "Possibility returns, and its total amount remains unchanged" is then true by the rules, while history, which is not an amount of possibility, accumulates. Offered as a reading. Not adopted.
@@ -5578,7 +5578,7 @@ Allen puts his original intuition on trial in its original and weakest form (R94
 **575. Could that requirement distinguish a world of pure possibility from one in which things become actual?** *(Assessment)*
 - **Not as the rules stand.** A world of pure possibility meets both requirements indefinitely.
 - **The one kind of requirement that could:** a requirement that change which can be run backward cannot meet. There is exactly one such thing in our rules: fitting more distinguishable conditions into fewer. Any physical requirement that comes to that, a region whose room is bounded whatever enters, a meeting place with fewer ways on than independent patterns arriving, a room that shrinks as it is used, would be met by a world with commitment and not by a world without.
-- So the last several exchanges reduce to one statement: **commitment is necessary, and not merely permitted, exactly where more must go into less and nothing else can take the difference.** Whether there is any such place is not established. Three candidates are on the table (result 563, items 2 to 4, with item 1 now restated as: upkeep that shrinks the room).
+- So the last several exchanges reduce to one statement: **commitment is necessary, and not merely permitted, exactly where more must go into less and nothing else can take the difference.** *(Too strong. Exchange 85, result 579: what would be necessary there is an irreversible loss of distinctions. That one alternative becomes actual is a further claim.)* Whether there is any such place is not established. Three candidates are on the table (result 563, items 2 to 4, with item 1 now restated as: upkeep that shrinks the room).
 - This does not decide Allen's premise. It says what would have to be true of the world for becoming actual to be something possibility cannot do without.
 
 **576. Attempts to break.** *(Deduction)*
@@ -5587,3 +5587,133 @@ Allen puts his original intuition on trial in its original and weakest form (R94
 - **Does commitment conserve "the number of alternatives"?** The thing has as many after as before; its pattern is narrower. If "possibility" means the pattern's openness, a commitment reduces it and later change restores it. If it means the number of alternatives, nothing changes. Two readings of R95; both kept.
 - **Could weakening or ceasing be excluded, leaving commitment?** Only by a rule that forbids relationships to be undone. That is close to "every fact leaves a permanent mark", applied to relationships. Not in the rules.
 - **Have I dismissed upkeep?** No. In its weakest form it is on trial and consistent. What was wrong was my reading consumption into it, and my inference from exhaustion to commitment.
+
+---
+
+## What is meant by possibility (exchange 85)
+
+The search for places where more must go into less is paused. Conceptual only: no calculation, mechanism, threshold, constant, web or formalisation. Possibility is not assumed to be a substance, a quantity, a resource, a mathematical space or a conserved amount, and none of those readings is ruled out.
+
+### Three challenges from GPT
+
+**577. Does the turning of a pattern establish that maintaining its relationships is an ongoing activity? No.** *(Deduction; corrects results 566 and 571)*
+- GPT's case: two like things sharing the alternatives "A higher, B lower" and "A lower, B higher". Both alternatives have the same total energy. The whole turns. The relationship between the two alternatives never changes, and the interaction that made it can be switched off.
+- Three things I ran together:
+  - **existence:** the relationship is there;
+  - **turning:** the whole pattern turns at the rate of its total energy. Where every alternative turns at the same rate this makes no difference to anything within the pattern (result 229);
+  - **maintenance:** something being done to keep the relationship as it is.
+- In GPT's case there is existence and turning and **no maintenance whatever.** Nothing is going on in the relationship. So turning does not establish that a relationship is an activity.
+- What the rules do support in R94: that a relationship **requires possibility**, in the sense that it takes up capacity in its parties (result 567). What they do not establish: that it is **an ongoing physical activity**. They permit that, in an interaction that goes on. They do not require it.
+- My statement in result 571 that "maintaining a relationship is what a pattern is" is withdrawn. Allen's sentence remains a claim the rules neither contain nor exclude.
+
+**578. What limitation on simultaneous activity follows from our rules?** *(Deduction; corrects result 569)*
+- I said a fixed store of energy limits how much activity can go on at once. **That does not follow.** As GPT says: nothing in our rules sets a least energy for an interaction, and the energies of interactions need not all be positive, so a finite total does not bound their number.
+- What does follow, and it is less:
+  - **a limit on independent full relationships per party**, through occupancy (result 498). That limits relationships, not activity;
+  - **a limit on how fast a pattern can come to differ from itself**, set by how different the rates of turning of its alternatives are (R14, R30). That limits a rate, given the pattern, and not how many things go on together;
+  - **a limit on how far an influence reaches in a given time** (R79, provisional).
+- No limit on the number of simultaneous interactions follows from the rules. Result 568's fourth quantity, "the ability to sustain simultaneous activity", has no definite meaning under them yet.
+
+**579. Irreversible loss, exclusion and actualization.** *(Deduction; corrects result 575)*
+- Three different things:
+  - **irreversible loss:** a distinction, or a relationship between alternatives, is destroyed and cannot be recovered. Nothing need be selected;
+  - **exclusion:** some alternatives are no longer available;
+  - **actualization:** one alternative is what happened.
+- They come apart:
+  - exclusion without actualization: walls that remove alternatives (results 268–270). Nothing has happened;
+  - irreversible loss without exclusion: a relationship between two alternatives lost for good, both alternatives still available with their odds;
+  - actualization brings exclusion of the other alternatives. Allen keeps open whether it is more than that.
+- **Could a fundamentally irreversible change destroy distinctions without making one alternative actual? Conceivably, yes.** A world in which patterns simply lose relationships for good, by law, with no selection of anything, is not contradictory. What it leaves would be a pattern that is not definite, with no partner holding the remainder and no fact behind it. Our rules have no such thing (a pattern that is not definite is, in them, either bound up with something else or a description of unsorted facts). But that is a feature of the rules, not a proof.
+- So result 575 claimed too much. Where reversible continuation is impossible, what is necessary is **an irreversible loss of distinctions.** That the loss takes the form of one alternative becoming actual is a further step. Within our rules commitment is the only irreversible change there is, so the two coincide there. That is because of what the rules contain.
+- And, as before, the unsorted odds are the same either way (results 418, 422). The difference is that in one case something happened.
+
+### Possibility itself
+
+**580. Allen's own statements.** *(Collected from START_HERE and this record)*
+- "A pattern is a way possibility is organized."
+- "Even if there were no particles, no places and nothing happening anywhere, I think there could still be possibility." A "pre-thing".
+- Absolute possibility: "no form, relationships, space, time or becoming." Later: "Absolute possibility has no differentiation."
+- "I picture possibility as conserved … I don't yet know what conservation could mean here, whether there is an amount to count".
+- "By conservation I mean that becoming actual doesn't consume underlying possibility. Possibility returns. History accumulates."
+- "I do not yet know whether 'returns' is the correct description, or whether possibility was ever consumed in the first place."
+- "if a place is over capacity with possibility it commits"; "maintaining a relationship is itself an ongoing physical activity requiring possibility".
+- "Possibility supplies the structure of what can happen."
+
+**581. How many distinguishable alternatives does absolute possibility have?** *(Deduction)*
+- **The question does not apply.** An alternative is one of several that differ. Where there is no differentiation there is nothing to tell apart and so nothing to count. The answer is not none, not one, and not without limit.
+- One could say "one, undivided". But then becoming patterned would turn one into many, and that is exactly what change that can be run backward cannot do (result 560). So either becoming patterned is not a change of that kind, which Allen has left open, or "one" was the wrong thing to say.
+- So a count of alternatives begins only with differentiation. **It is a feature of patterned possibility.**
+
+**582. Both my readings of "possibility" are properties of patterned possibility.** *(Deduction; Allen's suspicion confirmed)*
+- I offered: the number of alternatives; the openness of the pattern. By result 581 neither applies before differentiation. Each describes how possibility is patterned. Neither measures possibility itself.
+- The same is true of every item on Allen's list:
+
+| | a feature of |
+|---|---|
+| the number of distinguishable alternatives | a pattern |
+| the number of alternatives remaining open | a pattern, given what is actual |
+| their odds | a pattern |
+| the relationships between them | a pattern |
+| the capacity to sustain those relationships | the things a pattern is of |
+| the structure that determines what can happen | a pattern and the laws |
+| the ability to become actual | **not obviously a feature of a pattern.** The nearest of the seven to possibility itself |
+
+- So everything we have counted, conserved or found limits on in this investigation belongs to patterned possibility. We have not been measuring possibility itself at any point.
+
+**583. Do Allen's statements have one common meaning?** *(Deduction)*
+- **Not if "possibility" means the same in each.** The words are used in at least four senses:
+
+| sense | what it is | statements that use it |
+|---|---|---|
+| **the ground** | what there is before any differentiation; what a pattern is an organisation *of* | "precedes differentiation"; "becomes patterned"; "underlying possibility" |
+| **openness** | the alternatives of a pattern that are still open | "returns"; "is drawn upon" |
+| **room** | how much an arrangement or place can accommodate or sustain | "requires possibility"; "over capacity with possibility" |
+| **what can happen** | the structure of what is possible | "supplies the structure of what can happen" |
+
+- Taken in one sense throughout they conflict:
+  - **"conserved", "drawn upon" and "returns".** If it is conserved it never went. Allen has noticed this himself: "whether possibility was ever consumed in the first place".
+  - **"requires possibility" and "becoming actual doesn't consume underlying possibility".** A thing that is required and occupied behaves like a resource. A thing that cannot be consumed does not.
+  - **"over capacity with possibility" and "no … space".** An amount at a place presupposes places. Absolute possibility has none.
+- **They are consistent on a two-level reading:**
+  - *possibility itself:* the ground. Not differentiated, not counted, not consumed by anything becoming actual;
+  - *its patterning:* alternatives, openness, odds, relationships, room. This is what narrows when something becomes actual and widens again, what is occupied and released, what has structure.
+  On that reading "conserved" is said of the first level and "drawn upon", "returns" and "requires" of the second.
+- That reading is permitted by Allen's statements. It is not forced by them. "A pattern is a way possibility is organized" is the sentence that most supports it.
+
+**584. Could differentiation increase the number of alternatives without increasing the amount of possibility?** *(Deduction)*
+- **Yes, if the number of alternatives is a feature of the patterning.** Dividing something into more parts gives more parts and no more of it.
+- That holds whether or not possibility has an amount. If it has none, there is nothing to increase. If it has one, the number of alternatives is not it.
+
+**585. Could a commitment reduce the alternatives currently open without destroying any possibility itself?** *(Deduction)*
+- **Yes, on the same reading.** A commitment changes the patterning: fewer alternatives are open, in that case, for the time being. It does nothing to what is patterned.
+- And under our rules even the patterning loses nothing lasting: the thing has as many alternatives as before, and later change opens them again (results 365, 571).
+- This is what Allen said at the start: "becoming actual doesn't consume underlying possibility." On the two-level reading that sentence is not a conservation law about an amount. It says that the second level's narrowing does not touch the first.
+
+**586. What, then, have we been trying to conserve?** *(Accounting)*
+- Three different things in this record have been called conservation, and **none is possibility itself:**
+  1. **total odds** (R14): the odds over a complete set of alternatives total one;
+  2. **what passes from place to place** (R48): energy and the like;
+  3. **the number of independent distinctions** (result 560): unchanged by change that can be run backward.
+- Each is a feature of patterned possibility.
+- Which is nearest to what Allen meant? His own gloss is negative: becoming actual **does not consume** it. Two of the three say something of that kind: after a commitment the odds again total one (noted as a maybe in exchange 13, Q33); and the thing has as many alternatives as before. Neither says there is an amount of possibility that is kept.
+- So "possibility is conserved" may not be a statement that some quantity stays the same. It may be the statement that **possibility is not the kind of thing that is used up.** Those are different, and only the first needs an amount.
+- Allen asked that conservation of possibility be kept distinct from conservation of odds. On this analysis they are distinct: the second is a fact about patterns; the first, if it is a fact, is about what patterns are patterns of.
+
+**587. What the premise and the statements require, permit, and where they may be inconsistent.** *(Summary)*
+- **Require:**
+  - that possibility itself be distinguished from its patterning, since absolute possibility has none of the features by which a pattern is described;
+  - that becoming actual does not diminish it;
+  - that patterned possibility has structure and relationships with nothing actual.
+- **Permit:**
+  - possibility as not a quantity at all;
+  - possibility as a whole that patterning divides, in which case the odds are shares of it. This reading would make conservation of possibility and conservation of odds one thing, which Allen has asked be kept apart. Noted, not adopted;
+  - possibility as having an amount of some other kind. Nothing in the record says what.
+- **May be inconsistent,** unless the two levels are kept apart: "conserved" with "drawn upon" and "returns"; "requires possibility" with "is not consumed"; an amount "at a place" with a ground that has no places.
+- **One consequence for the capacity question.** Every capacity we found is a count of alternatives, which is a feature of patterning. "A place over capacity with possibility" is then about patterned possibility exceeding the room its own patterning provides. It is not about possibility itself running out or overflowing. Whether that is what Allen meant on 25 December is for him to say.
+
+**588. Attempts to break.** *(Deduction)*
+- **Is the two-level reading just the premise restated?** It is in START_HERE ("A pattern is a way possibility is organized"; absolute against patterned). What is added is the observation that every quantity in this record belongs to the second level. Not a result.
+- **Does "the ground" smuggle in a substance?** Allen: "Possibility can't fill a sail." The reading needs only that a pattern be a pattern *of* something. It does not say what kind of thing.
+- **Could possibility itself have a measure we have not found?** Nothing excludes it. Nothing in the rules supplies one.
+- **Is "the ability to become actual" really outside patterning?** The rules place no such ability in any pattern: they fix what a commitment does and nothing that makes one occur (result 418). So it is the one item on the list that the patterned level does not account for. That fits its being the part of the premise that is still primitive.
+- **Has result 579 reopened whether CO needs commitment at all?** It has shown that "something irreversible" and "something becomes actual" are different claims. The premise asserts the second.
