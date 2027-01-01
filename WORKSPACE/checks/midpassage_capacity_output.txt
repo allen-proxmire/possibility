@@ -1,0 +1,37 @@
+A. GPT's counterexample.
+   the three answers exhaust the odds at A (sum of K'K = identity): True
+   odds of the answers: [0.36 0.25 0.39]  total 1.0
+   joint conditions left: answer 1 -> (left, B holds 1); answer 2 -> (right, B holds 2); answer 3 -> (left, B holds 3): True
+   B's own odds before: [0.36 0.25 0.39]  after (answer not used): [0.36 0.25 0.39]   -> nothing at B changes: no signalling
+   the three resulting joint conditions are mutually distinguishable: True
+   The same carrying-on at A with nothing settled (1->L, 2->R, 3->L as one rule):
+     on this joint pattern, total odds afterwards = 1.000000  (kept, because B's records keep 1 and 3 apart)
+     on a pattern at A with 1 and 3 in step and no record anywhere, total odds = 2.000  (not kept)
+     so it is not a rule that keeps odds for every pattern that could be at A. A reversible change confined to A needs three conditions.
+   room used: at A, 2 conditions for 3 alternatives; over A and B together, 3 distinguishable conditions out of 2 x 3 = 6.
+
+B. Independent distinctions in mid-passage.
+   6 origins close together; six webs of 1300 places. Averages.
+   moment    relationships in mid-passage    independent distinctions that can be carried that far, if each origin can vary
+             (routes available)              in as many ways as it has ways on  |  in one way  |  in one way, and a place holds one condition
+    0.20                  236.5                                 41.0                   6.0                6.0
+    0.35                  417.5                                 41.0                   6.0                6.0
+    0.50                  582.5                                 41.0                   6.0                6.0
+    0.65                  669.5                                 41.0                   6.0                6.0
+    0.80                  600.8                                 41.0                   6.0                6.0
+    0.95                  264.8                                 41.0                   6.0                6.0
+   ways on from the 6 origins together: 42.0
+   places in the middle of the web with fewer ways on than ways in: 47%
+
+C. A single place, if its ways of arriving are separate alternatives (the 'where relationships meet' picture).
+   Origins: every place in an early band, each able to vary in as many ways as it has ways on.
+   For each of a sample of places: how many independent distinctions can be brought to it at once (on separate ways in),
+   against how many ways lead on from it.
+   places sampled: 75.  mean ways in 6.0;  mean independent distinctions that can be brought at once 6.0;  mean ways on 5.7
+   places to which MORE independent distinctions can be brought than there are ways on: 52%
+   yet over the whole web, from those same origins: ways on from the origins 829; independent distinctions that can be carried to the moment 0.8: 635
+
+D. Many origins over a wide band: does a shortage develop as time goes on?
+   (i) every place in the early band an origin;  (ii) only those early places none of which can reach another.
+   (i) origins 122, ways on from them 872;  independent distinctions that can be carried to the moments 0.2, 0.4, 0.6, 0.8: 661, 654, 654, 654
+   (ii) origins 34, ways on from them 252;  independent distinctions that can be carried to the moments 0.2, 0.4, 0.6, 0.8: 252, 252, 252, 252

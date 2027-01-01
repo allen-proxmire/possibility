@@ -20,8 +20,9 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Waiting at Allen's direction (exchange 75):** whether the laws fix the kind of structure that accumulates (result 454).
 - **Results 478–479, 487, 493.** Of what is N to be a measure? Still open (Allen, exchange 77). Candidates now: constraint, coherence, multiplicity, the reading set, the recovery whole, how much is settled, a ratio of capacities. Nothing selected.
 - **Answered by Allen, exchange 78:** he leans toward whatever continues to have physical consequences being represented in the present, without requiring permanent marks. What exceeded capacity, in his earlier words: a place "over capacity with possibility". Supplied as philosophical leads only.
-- **Result 517.** Run the test: for a pattern from one origin in a scattered web, can the number of relationships in mid-passage fall, so that no place-by-place norm-keeping rule exists? This is the first calculation that could establish or refute a shortage of room.
-- **Result 511.** "Every fact leaves a permanent mark" and "commitment relieves a shortage of room" cannot both hold. Which, if either, do you want to keep?
+- **Result 529.** The test is run. No shortage for independent origins. A shortfall only where what originates at a place competes with what passes through. Not established that reversible continuation ever becomes impossible.
+- **Result 532.** A confined pattern is the untested case nearest your original picture. It needs something that confines, which a web of places alone does not supply. Take that up?
+- **Result 530.** The ratio that arose: how much originates at a place against how many ways lead on. Worth pursuing, or a feature of this test?
 - **Result 515.** Which meaning of a place's capacity is nearest your picture: how much can be at a place, how many ways lead on, or how many places a region holds?
 - **Result 464.** Should relationships that are identical under both alternatives affect how readily something commits? The rules allow it through what is common to both, and do not require it.
 - **Result 452.** Treat the arrangements taken for granted since R4 as history, and say so in the rules?
@@ -557,16 +558,27 @@ Result 503. A second reading, beside result 365's.
 Result 496. Not for a link; yes for a binding, which is an interaction that goes on.
 
 **Q182. Does a commitment's answer have to be kept somewhere?**
+*Exchange 80 (results 521–523): it may be kept elsewhere and still relieve a local shortage. Only a global shortage requires the distinction to be lost.*
 Results 509–511. If yes, commitment cannot relieve a shortage of room. If no, it can.
 
 **Q183. Can the number of relationships in mid-passage fall, for a pattern from one origin?**
-Result 517. Untested.
+*Exchange 80 (results 525–529): tested with independent distinctions counted. They do not fall: 41 of 42, and 6 of 6, at every moment, while routes run to hundreds.*
+Result 517.
 
 **Q184. Is anything limited at a place: odds, or the number of things?**
 Result 515. Not in our rules.
 
 **Q185. Does bringing alternatives together after a commitment respect energy?**
 Result 519. Not examined.
+
+**Q186. Can a confined pattern run short of room?**
+Result 532. The web tested cannot confine anything. Confinement needs responders.
+
+**Q187. Is a place's capacity shared between what originates there and what passes through?**
+Result 528. 654 of 872 where origins compete; 252 of 252 where they do not.
+
+**Q188. Does the actual rule of passage use the room that exists?**
+Result 532. The count shows a rule exists. Which rule holds is not known.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -893,6 +905,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "Relational size" as the extent of the recovery whole alone (result 491) | Extent counts heads. A billion extremely faint carriers are large in extent and negligible in effect. Strength and occupancy weigh them; only occupancy is a share of a capacity. (Allen, exchange 78.) |
 | "A commitment is the one process that fits more into less" (result 500) | It reduces the alternatives open in one case, not the possible outcomes across cases. (GPT.) With a record kept, room needed is 3 either way. It saves room (2 instead of 3) only if the answer is kept nowhere. |
 | "An unlimited surrounding world always offers somewhere to redistribute" (result 506) | Room at hand is bounded by the ways on and the time allowed. (GPT.) |
+| "A commitment saves room only if its answer is kept nowhere"; "every fact leaves a mark and commitment relieves a shortage cannot both hold" (results 511, 518) | GPT's counterexample: B already holds the record; a commitment at A puts three alternatives into two conditions with odds 0.36, 0.25, 0.39, nothing changed at B, and all three outcomes still distinguishable. The condition is that the answer is not kept where room is short. |
+| A shortage of room from places having fewer ways on than ways in (results 296, 516) | 47% of places are so, and 52% can be over-filled by some rule. But 41 of 42 independent distinctions are carried at every moment. The over-filling belongs to a chosen rule, not to the web. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

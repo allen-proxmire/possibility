@@ -2934,3 +2934,67 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **The capacity of a place (results 515–517).** Three meanings. Established: with finitely many direct relationships, places have unequal ways in and on, and a place with fewer ways on cannot carry on every pattern that might arrive. Not established: that this ever bites. The test is named.
 
 **Asked of Allen:** whether to run the test; which meaning of a place's capacity is his.
+
+---
+
+## 80. Local and global shortage; independent distinctions in mid-passage
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Yes, run the test on relationships in mid-passage, with the following qualifications.
+>
+> First, GPT offers a counterexample to the claim that commitment relieves a shortage only when the answer is kept nowhere.
+>
+> Suppose A has three independent incoming alternatives and two outgoing conditions.
+>
+> A distant B already holds a complete record distinguishing the three incoming alternatives.
+>
+> After a commitment at A:
+>
+> 1 goes to left, B retains 1.
+> 2 goes to right, B retains 2.
+> 3 goes to left, B retains 3.
+>
+> Can a commitment accomplish this locally while preserving the distinction globally, with nothing done at B?
+>
+> Test this explicitly against our existing rules, including no signalling, the joint commitment rule and conservation of odds. Compare it with what a reversible operation confined to A can accomplish.
+>
+> Distinguish local shortage from global shortage. Do not assume that a permanent distinction elsewhere prevents a local saving of capacity.
+>
+> Second, in the mid-passage investigation, count independent distinctions, not merely routes or relationships.
+>
+> One origin spreading through a thousand routes need not supply a thousand independent incoming patterns.
+>
+> Establish what patterns can actually arrive, what independent variations are physically available, and what must be preserved when the arriving pattern is linked to something outside the region.
+>
+> Test whether any shortage persists under those conditions.
+>
+> Regarding the meaning of capacity, my original intuition concerned how much possibility a place could accommodate. However, keep the following separate:
+>
+> - Capacity to accommodate what is present.
+> - Capacity to pass possibility onward.
+> - The rate at which possibility arrives.
+> - The rate at which additional capacity becomes accessible.
+>
+> It may be the relationship between these that matters.
+>
+> Keep my original inclination toward a ratio available, without adopting a formula.
+>
+> Also keep separate an arrangement that cannot continue under a particular chosen rule from an arrangement that cannot possibly continue reversibly under any allowed rule.
+>
+> If a shortage is established, do not immediately assume commitment is the solution. Identify every available resolution.
+>
+> No new mechanism or fitted constant.
+
+**Decisions recorded:** test run with independent distinctions counted. Four capacities kept separate. A ratio kept available without a formula. "Cannot under a chosen rule" kept apart from "cannot under any allowed rule". Commitment not assumed to be the solution.
+
+**Claude**
+
+- **GPT's counterexample (results 520–523).** It works: odds 0.36, 0.25, 0.39 totalling 1; B's odds unchanged; all three outcomes distinguishable. A reversible change confined to A cannot do it. My condition was wrong: the answer need only not be kept where room is short. Local and global shortage distinguished; the incompatibility claimed in result 511 withdrawn.
+- **Mid-passage (results 524–529).** Routes 236 to 670; independent distinctions 41 of 42, or 6 of 6, at every moment. No shortage for independent origins. 52% of places can be over-filled by some rule, but a rule exists that carries everything. A shortfall (654 of 872) only where origins can reach one another and a place's ways on are wanted twice.
+- **Four capacities (result 530).** What decided the one shortfall was how much originates at a place against how many ways lead on. A ratio, unsought. No formula.
+- **Resolutions (result 531).** Eight; six need no commitment.
+
+**Asked of Allen:** whether to take up a confined pattern.
