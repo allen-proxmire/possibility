@@ -3149,3 +3149,118 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Nine explanations (result 551).**
 
 **Asked of Allen:** whether to pursue a web of the third reading without persistent thread identity.
+
+---
+
+## 83. Confinement, and whether sustaining possibility could make commitment necessary
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Take up confinement next. Keep the third reading of a future
+> place available, but don't construct another web yet.
+>
+> GPT found a counterexample to the claim that only a law
+> without spreading or interference passes on the ninth web.
+>
+> Using your law_of_passage.py construction, same 33 origins,
+> same cutoff 0.8:
+>
+> Each origin sends its contribution equally down its first
+> two outgoing relationships, ordered by numerical index.
+>
+> At each later place, order the incoming channels available
+> under this preparation family by their originating place's
+> index. Mix the first two by their sum and difference,
+> divided by sqrt(2), and hand any remaining channels on
+> unchanged. Use the first available outgoing relationships
+> in numerical index order.
+>
+> Keep the available channels fixed across preparations,
+> including when their actual contribution happens to vanish.
+>
+> Result: 220 places visited, 57 mixing events, zero
+> overfilled places, all 33 independent combinations
+> preserved, maximum error in M transpose M against identity
+> 6.7e-16. Interference occurs.
+>
+> The first failure comes at place 146, time
+> 0.8068594158511471, with three independent incoming
+> directions and one outgoing.
+>
+> This is a counterexample to the general prohibition only.
+> The ordering and knowledge of available channels are
+> unjustified physically. Don't pursue improvements to
+> this particular rule.
+>
+> Also, in your hand-on rule, the two equally weighted
+> origins 919 and 928 together give total odds of
+> 1.10050378 when agreeing and 0.89949622 when opposing.
+> This illustrates why preserving each origin separately
+> is insufficient.
+>
+> On the third reading of a future place:
+>
+> I am interested in the idea that the capacity to support
+> further relationships belongs to present possibility,
+> without requiring that the future already exists.
+>
+> But why should that imply as many ways on as in?
+> That appears to be a further assumption. Keep it separate.
+>
+> Now return to the original capacity question through
+> confinement.
+>
+> Distinguish:
+>
+> 1. A pattern passing through a region.
+> 2. A pattern confined to a region.
+> 3. A confined pattern continually entering new
+>    relationships.
+> 4. A confined pattern continually renewing existing
+>    relationships.
+> 5. A confined pattern whose relationships are also
+>    confined.
+>
+> Does any of these require increasing capacity over time?
+>
+> In particular, distinguish the capacity needed to sustain
+> a relationship from that needed to establish another
+> independent relationship. Is an existing relationship
+> something that must continually be maintained, or does it
+> simply persist under the rules?
+>
+> Include the means of confinement in the complete
+> arrangement. Don't assume an external wall with unlimited
+> capacity, and don't assume confinement reduces the
+> number of independent alternatives.
+>
+> Keep separate a shortage of room for passage, a shortage
+> of room for relationships, and a shortage of room for
+> distinguishable alternatives.
+>
+> Does confinement bring us any closer to a physical
+> meaning of capacity relevant to commitment?
+>
+> Do not assume that it does. No commitment mechanism,
+> threshold, new constant or new space yet.
+>
+> The objective is to understand whether anything about
+> sustaining patterned possibility could make commitment
+> necessary, rather than simply permitted.
+
+**Decisions recorded:** confinement taken up. Third reading kept available; no further web. Balance kept separate from the third reading. GPT's rule not to be improved.
+
+**Claude**
+
+- **GPT's counterexample (result 554).** Reproduced: 57 mixing events, no place over-filled, all 33 combinations whole, 6.7 × 10⁻¹⁶; first failure at place 146, time 0.8068594158511471, three in and one on. My general statement was wrong.
+- **919 and 928 together (result 555).** 1.10050378 and 0.89949622, each alone 1.00000000.
+- **Third reading and balance (result 556).** Separate. Balance came from a further assumption.
+- **The five cases (result 557).** Only a confined pattern continually entering new relationships needs more capacity, and it arrives with the new partners.
+- **Sustaining against establishing (result 558).** A relationship simply persists under the rules. Another independent one needs capacity to spare.
+- **The central fact (result 560).** Reversible change keeps the number of distinctions. A closed confined arrangement never needs more room.
+- **Where a need for room comes from (result 562).** The structure of places; and commitments themselves, whose history grows.
+- **Does confinement help? (result 563)** A meaning for capacity, yes. Necessity for commitment, no. Four additions that would give it, the first being that relationships need upkeep.
+
+**Asked of Allen:** whether to take upkeep of relationships on trial.

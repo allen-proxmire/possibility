@@ -1,0 +1,10 @@
+A. GPT's spreading law, rebuilt.
+   places visited 187 (with the 33 origins: 220);  mixing events 57;  over-filled places 0
+   greatest departure of M'M from the identity: 6.7e-16;  combinations of the 33 carried whole: 33
+   interference occurs: 57 places combine two incoming contributions by sum and difference.
+   first failure beyond the cutoff: place 146, time 0.8068594158511471, independent incoming directions 3, ways on 1
+
+B. The hand-on rule, origins 919 and 928 together.
+   919 and 928 equally weighted, agreeing: total odds 1.10050378
+   919 and 928 equally weighted, opposing: total odds 0.89949622
+   each alone: 1.00000000, 1.00000000

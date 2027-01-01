@@ -21,9 +21,10 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Results 478–479, 487, 493.** Of what is N to be a measure? Still open (Allen, exchange 77). Candidates now: constraint, coherence, multiplicity, the reading set, the recovery whole, how much is settled, a ratio of capacities. Nothing selected.
 - **Answered by Allen, exchange 78:** he leans toward whatever continues to have physical consequences being represented in the present, without requiring permanent marks. What exceeded capacity, in his earlier words: a place "over capacity with possibility". Supplied as philosophical leads only.
 - **Answered by Allen, exchange 82:** he favours rules that depend on what is physically available at a place, including its existing relationships; not future facts or a global routing plan. A third reading of future places offered: a present arrangement having the capacity to support a future place or relationship.
-- **Result 546.** Under a fixed law that spreads, and every permitted preparation, the ninth web is short at 1109. Four questions now kept apart.
-- **Result 550.** The third reading gives balance at a place and removes this kind of shortage, at the price of the thread web's detectable rest. Pursue a version without persistent thread identity?
-- **Result 551.** Nine explanations of the shortage, none selected.
+- **Result 563.** Under the existing rules nothing about sustaining patterned possibility makes commitment necessary. Four additions that would. The first is your earlier intuition that relationships need upkeep. Do you want to take it on trial, or leave it as a lead?
+- **Result 562.** History is what grows, not possibility. Does that fit your picture?
+- **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
+- **Kept available, not constructed:** a further web under the third reading.
 - **Waiting at Allen's direction:** confinement (result 532).
 - **Candidate only:** a ratio of demand to available capacity (results 528, 530, 541).
 - **Result 515.** Which meaning of a place's capacity is nearest your picture: how much can be at a place, how many ways lead on, or how many places a region holds?
@@ -558,6 +559,7 @@ Result 501. Five conditions.
 Result 503. A second reading, beside result 365's.
 
 **Q181. Is maintaining a relationship an activity?**
+*Exchange 83 (results 558, 563): under the rules a relationship persists at no cost. If it needed upkeep from something finite, that alone would make commitment necessary. The premise the rules lack.*
 Result 496. Not for a link; yes for a binding, which is an interaction that goes on.
 
 **Q182. Does a commitment's answer have to be kept somewhere?**
@@ -576,6 +578,7 @@ Result 515. Not in our rules.
 Result 519. Not examined.
 
 **Q186. Can a confined pattern run short of room?**
+*Exchange 83 (results 557–561): not under our rules. Reversible change keeps the number of distinctions, so a closed confined arrangement never needs more room; an open one receives room with whatever arrives.*
 Result 532. The web tested cannot confine anything. Confinement needs responders.
 
 **Q187. Is a place's capacity shared between what originates there and what passes through?**
@@ -601,6 +604,15 @@ Result 546. Every independently permitted preparation carried by one law. Fails 
 
 **Q193. Is there a web of the third reading with no detectable rest?**
 Result 550. Returns to Q120.
+
+**Q194. Do relationships need upkeep?**
+Results 558, 563. Allen's intuition of 21 December. Not in the rules. Would make commitment necessary and not merely permitted.
+
+**Q195. Is the growth of history what calls for room?**
+Result 562. Possibility's demand for room never grows under reversible change; the number of facts does.
+
+**Q196. Is a region's capacity bounded whatever enters it?**
+Result 563. Not in our rules. Bears on gravity, kept open.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -934,6 +946,9 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "A commitment at A loses nothing globally" (result 523) | Which alternative occurred is kept at B. The relationships between the alternatives over A and B are lost (0.000 to 0.656 from a single definite pattern). |
 | "Rules acting place by place lose about half the odds" (results 538, 541) | True of random mixing (0.53). Handing each way in on to a way on keeps 1.000 per origin; GPT's rules 98.8% to 100%. What holds for every local rule: a place receiving more independent patterns than it has ways on cannot carry every combination. |
 | "The shortage disappears with one variation per origin" (result 537) | True of routing, where origins choose their routes. Under a law that fixes the spread, 919 and 928 each send an independent contribution to 1109, which has one way on. (GPT.) |
+| "Only a law without spreading passes the fourth question" (result 546) | GPT's law spreads over two ways on, mixes at 57 places, and carries all 33 combinations to 6.7 × 10⁻¹⁶. Its ordering and its knowledge of available channels are unjustified; it refutes the general statement only. |
+| The third reading of a future place as implying as many ways on as in (result 550) | A further assumption (that what leaves continues what arrived). Kept separate at Allen's direction. |
+| Confinement as a source of a shortage that would make commitment necessary | Reversible change keeps the number of distinctions. A closed confined arrangement never needs more room. Necessity needs an added premise. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |
