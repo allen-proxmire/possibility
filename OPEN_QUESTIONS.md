@@ -18,7 +18,9 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Kept open at your direction:** whether exclusion exhausts the meaning of becoming actual; whether gravity answers to the whole pattern or to its parts.
 - **Answered by Allen, exchange 71:** no fact of which route is required; the form of the first patterned possibility is open (R92).
 - **Waiting at Allen's direction (exchange 75):** whether the laws fix the kind of structure that accumulates (result 454).
-- **Results 478–479.** Of what is N to be a measure: constraint, coherence, multiplicity, how much is settled, or a relation between two of them? Allen keeps this open (exchange 76). Nothing selected.
+- **Results 478–479, 487, 493.** Of what is N to be a measure? Still open (Allen, exchange 77). Candidates now: constraint, coherence, multiplicity, the reading set, the recovery whole, how much is settled, a ratio of capacities. Nothing selected.
+- **Result 483.** If N is how much is settled, which of the three resolutions do you prefer: N is a property of the present; every fact leaves a present mark; or N is inert?
+- **Result 486.** In your earlier thought, what was it that exceeded a capacity?
 - **Result 464.** Should relationships that are identical under both alternatives affect how readily something commits? The rules allow it through what is common to both, and do not require it.
 - **Result 452.** Treat the arrangements taken for granted since R4 as history, and say so in the rules?
 - **Held at your direction:** order from reachability.
@@ -520,6 +522,18 @@ Results 460, 475, 479. Allen's note, section 2.
 **Q173. Does more multiplicity mean more opportunities for something to be settled?**
 Result 473. Implied by R27b with result 21. No threshold. Not a mechanism.
 
+**Q174. Can N both describe how real an arrangement is and condition commitment?**
+Results 483–487. Under the rules the two roles come apart: the description may use what is settled; the condition may use only odds and fixed properties such as capacities.
+
+**Q175. What is a capacity a capacity for?**
+Results 481, 486. Jointly settleable answers; relationship a thing can carry; what a responder can settle. Possibly one thing.
+
+**Q176. Is "relational size" the size of the recovery whole?**
+Result 491. One definite candidate. Belongs to a pair of alternatives; can shrink.
+
+**Q177. Is there a general law behind "easy to read, hard to undo"?**
+Result 489. Shown in two mirror cases only.
+
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
 
@@ -840,6 +854,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | A count of relationships as deciding whether something has become actual (R25 as a trigger; X12–X14) | The counts measured loss of coherence, which is independent of occurrence (result 458). The inference from one to the other is what failed. Reconsidered as a ratio in Allen's note; nothing selected. |
 | "Constraint, coherence and occurrence are independent" (result 458) | Shown one way only. (GPT.) An occurrence among a set of alternatives changes the constraint on that set. Accurate form: constraint and coherence do not determine occurrence; occurrence determines constraint for the alternatives it selects among. |
 | "How a distinction is divided among carriers makes no difference to anything seen" (result 462) | True of the thing's own coherence only. One perfect record and a billion differ in what recovery takes, how available and robust the distinction is. (GPT.) |
+| "Multiplicity may be better put as the size of the smallest whole in which coherence is still intact" (result 480) | Not equivalent. Five faint records: multiplicity nil, recovery needs all five. One record held jointly by five: multiplicity nil, readable only from all five, recovery needs one. |
+| N as "how much is settled" influencing commitment | Not readable from the present, so by history-independence it cannot influence later odds (GPT). And a chance that follows how definite a pattern is permits signalling (result 198). Excluded twice as a cause; stands as a description. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

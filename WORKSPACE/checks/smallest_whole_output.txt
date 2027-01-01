@@ -1,0 +1,22 @@
+ (1: every carrier a complete record)  carriers: 5
+     carriers included with S:                0      1      2      3      4      5
+     coherence between the routes:        0.000  0.000  0.000  0.000  0.000  1.000
+     how well that many carriers tell the routes apart: 0.000  1.000  1.000  1.000  1.000  1.000
+     carriers that each hold a complete record alone: 5;   smallest whole with coherence intact: S and 5 carriers
+ (2: every carrier a faint record)  carriers: 5
+     carriers included with S:                0      1      2      3      4      5
+     coherence between the routes:        0.590  0.656  0.729  0.810  0.900  1.000
+     how well that many carriers tell the routes apart: 0.000  0.436  0.586  0.685  0.755  0.807
+     carriers that each hold a complete record alone: 0;   smallest whole with coherence intact: S and 5 carriers
+ (3: one complete record held only jointly)  carriers: 5
+     carriers included with S:                0      1      2      3      4      5
+     coherence between the routes:        0.000  1.000  1.000  1.000  1.000  1.000
+     how well that many carriers tell the routes apart: 0.000  0.000  0.000  0.000  0.000  1.000
+     carriers that each hold a complete record alone: 0;   smallest whole with coherence intact: S and 1 carriers
+
+ Faint records, many carriers (likeness 0.9 each), by the same rule as case 2:
+     carriers n:                                             1       5      20     100    1000
+     S alone: coherence between its routes:              0.900   0.590   0.122   0.000   0.000
+     any one carrier: how well it tells the routes apart:  0.436   0.436   0.436   0.436   0.436
+     all carriers together: how well they tell them apart:  0.436   0.807   0.993   1.000   1.000
+     smallest whole with coherence intact: S and             1       5      20     100    1000

@@ -4620,7 +4620,7 @@ Allen keeps the original meaning of N open. Everything here is kept as questions
 - Result 462 said of many carriers that "how it is divided among carriers makes no difference to anything seen". True for the thing's own coherence. **Not true in general.** Corrected here.
 
 **472. What multiplicity does, with nothing actual.** *(Deduction from results cited)*
-1. **What recovery takes.** To restore coherence, every carrier must be brought back together with the thing. Leave one out and recovery fails to the same extent as if a fact had occurred (result 422: 0.52 with one holder left out, 1.00 with it included). So the work of reversal grows with the number of carriers, though the possibility of it does not end.
+1. **What recovery takes.** *(Exchange 77, result 490: this effect belongs to the smallest whole needed for recovery, not to multiplicity. Effects 2 and 3 belong to multiplicity.)* To restore coherence, every carrier must be brought back together with the thing. Leave one out and recovery fails to the same extent as if a fact had occurred (result 422: 0.52 with one holder left out, 1.00 with it included). So the work of reversal grows with the number of carriers, though the possibility of it does not end.
 2. **How available the distinction is.** Any one carrier suffices to learn the route. Many parties can each consult a different carrier, disturb nothing the others use, and agree. With one carrier, only one can.
 3. **How robust it is.** Losing carriers, or asking some of them crosswise questions, leaves the distinction in the rest. To remove every present distinction between histories, every carrier must be asked crosswise (results 363, 385).
 4. **The gap between "never" and "cannot".** Result 415 turned on whether a joint examination of a thing with a further carrier is impossible or merely not made. With a billion dispersed carriers the joint examination is as near to impossible as anything gets, without any rule making it so. Multiplicity is the scale along which "never recombined" approaches "cannot be recombined".
@@ -4689,8 +4689,136 @@ Allen keeps the original meaning of N open. Everything here is kept as questions
 - Allen has not selected a meaning. None is selected here.
 
 **480. Attempts to break.** *(Deduction)*
-- **Is multiplicity just coherence reckoned for a larger whole?** For the thing with one carrier, coherence is intact; for the thing alone it is gone. With a billion carriers, coherence is intact only for the thing with all of them. So multiplicity is the size of the smallest whole in which coherence is still intact. That is a fair alternative reading, and a sharper one.
+- **Is multiplicity just coherence reckoned for a larger whole?** For the thing with one carrier, coherence is intact; for the thing alone it is gone. With a billion carriers, coherence is intact only for the thing with all of them. So multiplicity is the size of the smallest whole in which coherence is still intact. That is a fair alternative reading, and a sharper one. *(Not equivalent. Tested in exchange 77, results 488–490: they separate in both directions.)*
 - **Does result 472 need the carriers to be independent?** Yes. A billion carriers that are copies reachable through one handle behave as one.
 - **Is "how much is settled" different from constraint once facts exist?** In a single case, what is settled is a constraint. The difference is in its source, and by obstacle 3 the source may not show.
 - **Does case 2 of result 470 rest on something the rules cannot see?** Yes. It rests on Allen's distinction between certainty and actuality. Under the rules alone it is not a difference.
 - **Could "how much could be settled" be unbounded for a thing with unboundedly many alternatives?** Then the ratio needs a stated set of alternatives, as constraint does.
+
+---
+
+## First investigation: capacity, and whether N can matter without breaking history-independence (exchange 77)
+
+Kept distinct from the second investigation, at Allen's direction. Conceptual, from existing results. History-independence is not changed. No mechanism, threshold or constant; no meaning selected for N.
+
+**481. Three quantities, kept distinct.** *(Definitions, following Allen)*
+- **How much has happened:** the facts. Can only grow.
+- **How much is presently settled:** what must be true now, given what has happened. Can rise and fall.
+- **How much could simultaneously be settled:** the most that can be true of the arrangement together. A capacity, fixed by the arrangement's alternatives and not by its pattern.
+- The second can never exceed the third. The first is not bounded by either.
+- This bears on "History accumulates. Possibility returns" as Allen suggests: the first quantity is the one that accumulates; the second is the one that gives back (result 476).
+
+**482. The tension, stated.** *(Deduction; GPT's point)*
+- By result 477, how much is settled is fixed by the history and cannot be read from the present pattern. Two identical present patterns could differ in it.
+- History-independence (R65): identical present patterns behave identically. "Everything the past can still influence is carried by the present."
+- So if N is how much is settled, and N influences whether or when something commits, two identical presents would behave differently. **GPT is right. That contradicts R65 as it stands.**
+
+**483. Can N be physically consequential without being a property of the present pattern, and without adding to the complete present?** *(Deduction)*
+- **No.** Under R65, whatever makes a difference to later odds is a function of the complete present. A quantity that is not such a function makes no difference to later odds. There is no third way inside the rule.
+- The ways the tension can be resolved, with R65 untouched, are therefore exactly these:
+  1. **N is a property of the present pattern after all.** Then it is not "how much is owed to facts". It is "how much is presently definite, relative to capacity", whatever the source. Consequential; blind to whether the definiteness came from facts or from the start.
+  2. **Every fact leaves a present mark.** Then how much is settled could be read from the present, and the two versions coincide. But that is the question Allen has kept open (whether "history accumulates" requires permanent physical distinguishability), answered yes. And our rules presently allow the marks to be removed (result 385). It would need a new rule.
+  3. **N is owed to history and is inert.** True of the arrangement; makes no difference to anything later. It could still be what "more real" means, as a fact about the world that no later odds depend on. Allen does not require a commitment to have a detectable signature in every case; the same allowance would apply here.
+- Not available: a hidden tally carried alongside the pattern. That is an addition to the complete present, and R65 read as "the present has no hidden part" (result 381) is the statement that there is none.
+
+**484. A second limit, on the first resolution.** *(Deduction from result 198)*
+- Take N as a property of the present: how definite the arrangement's own pattern is, given everything actual. May the chance of commitment depend on that?
+- **Not where the commitment makes a difference.** Result 198 tested exactly this. A distant partner, by choosing its question, leaves a thing in patterns of different definiteness with the same unsorted description. A chance that follows "how definite the marker is" averaged to 1, 0, 0.70 for three choices: the partner can signal. Only a chance that is the odds of a fixed alternative survived.
+- How definite a thing's own pattern is, is not the odds of any alternative. So even the present-definable N cannot set a chance of commitment, under the existing principles.
+- So the tension GPT found is one of two. **By R65 a history-defined N cannot influence commitment. By the signalling result a definiteness-defined N cannot either.**
+
+**485. What may influence commitment, then.** *(Deduction)*
+- From results 198, 209, 464: a chance of commitment may depend on
+  - the **odds of fixed alternatives** in the present pattern; and
+  - **fixed properties of the things and of the interaction**, the same whatever the pattern: the mass, the interaction's own energy, and, it now appears, **capacities**.
+- A capacity is of the second kind. It is a property of the arrangement (how many alternatives it has; how many levels a responder has), not of its pattern. No partner can steer it.
+- So a ratio that may matter for commitment can be built from **capacities and odds**, and not from how much is presently settled or how definite the pattern is.
+- Our records already hold one such ratio: what a responder with a ladder of levels can settle exactly is 2/3 with three levels, and rises with the number of levels (results 221–222). It is a ratio of the responder's capacity to what the question demands. It bounds what a commitment can accomplish. It does not say that one occurs.
+
+**486. Allen's earlier thought: an arrangement exceeding a capacity and having to commit.** *(Deduction; kept as a question)*
+- What is presently settled cannot exceed capacity, by definition. So if something is to "exceed a capacity", it must be something else: a **demand**.
+- One candidate for what a capacity limits, from results 433 and 436: how much relationship a thing can carry. A thing with two alternatives can be bound up in relationships with other things only up to the point where it has no pattern of its own left (0.5 on the scale of result 433). Further interactions cannot take it beyond that. Its capacity is then shared out between what is definite about it alone and what it holds in relationship with others. A commitment elsewhere turns the second into the first (result 433, last row).
+- Under the existing rules, reaching that limit forces nothing. A thing can sit at it indefinitely.
+- So "exceeding a capacity compels a commitment" is not in the rules and not excluded by them, **provided** the capacity and the demand are both fixed properties of the arrangement and the interaction (result 485). If the demand is measured by the pattern's present definiteness or by its history, results 483 and 484 exclude it.
+- This is a constraint on the idea, not a version of it. No such rule is proposed.
+
+**487. What the first investigation leaves.** *(Summary)*
+- N as "how much is settled relative to how much could be" is a well-formed description of an arrangement. As a *cause* of commitment it is excluded twice over.
+- The denominator, capacity, is the part that survives as something commitment may depend on.
+- So the two roles Allen's N has had, a description of how real an arrangement is and a condition for commitment, come apart under the rules: the description may use what is settled; the condition may not.
+- Whether they should be one quantity is open. Nothing selected.
+
+---
+
+## Second investigation: multiplicity and the smallest whole needed to recover interference (exchange 77)
+
+Kept distinct from the first. One small calculation, in `WORKSPACE/checks/smallest_whole.py`. Nothing commits anywhere in it.
+
+**488. Three ways a distinction can be held, and three quantities.** *(Calculation)*
+- A thing on two routes and five carriers whose conditions depend on the route:
+
+| how the distinction is held | carriers that each hold a complete record alone | fewest carriers from which the route can be told | fewest carriers needed, with the thing, to recover its interference |
+|---|---|---|---|
+| (1) every carrier holds a complete record | 5 | 1 | **5** |
+| (2) every carrier holds a faint record | 0 | none suffices; all five together tell it 0.81 of perfectly | **5** |
+| (3) one complete record, held only by all five jointly | 0 | 5 | **1** |
+
+- In every case the thing alone has lost coherence (0.59 in case 2; none in cases 1 and 3).
+- So there are three quantities here, not one:
+  - **multiplicity:** how many things each hold the distinction alone;
+  - **the reading set:** the fewest things from which the distinction can be learned;
+  - **the recovery whole:** the fewest things that must be taken together with the thing to recover its interference.
+
+**489. Are multiplicity and the recovery whole equivalent? No.** *(Deduction from result 488)*
+- **They agree in case 1.** Each of the carriers holds a complete record; all must be included to recover.
+- **Case 2 separates them one way.** No carrier holds a record worth the name, so multiplicity is nil. Yet every one of them must be included to recover in full: leave one out and recovery falls to 0.9.
+- **Case 3 separates them the other way, and more sharply.** No carrier, and no four carriers, hold any trace of the route. The route can be read only from all five. Yet interference is recovered with the thing and **any one** carrier.
+- **Cases 1 and 3 are mirror images.** Where the distinction can be read from any one, recovery needs all. Where it can be read only from all, recovery needs one. What is easy to read is hard to undo, and the reverse.
+- The only general relation: every carrier that holds a complete record alone must be in the recovery whole. So the recovery whole is at least as large as the multiplicity, and can exceed it without limit.
+- So my suggestion in result 480, that multiplicity "may be better put as the size of the smallest whole in which coherence is still intact", is **wrong as an equivalence.** They are different quantities.
+
+**490. Which effects belong to which.** *(Deduction; corrects result 472)*
+
+| effect | belongs to |
+|---|---|
+| what recovery takes | the recovery whole |
+| how near "never recombined" is to "cannot be recombined" | the recovery whole |
+| how available the distinction is to many independently | multiplicity |
+| how robust the distinction is to loss of carriers | multiplicity |
+| whether the distinction can be learned at all, and from how little | the reading set |
+
+- "A distinction distributed among many things with no individual holding a complete record" has two opposite meanings, which cases 2 and 3 show: many faint independent shares (hard to undo); or one record held only jointly (easy to undo, hard to read).
+
+**491. Can the relevant whole grow while its constituents behave more and more classically? Yes.** *(Calculation)*
+- Faint records, each carrier's two conditions 0.9 alike:
+
+| carriers | 1 | 5 | 20 | 100 | 1000 |
+|---|---|---|---|---|---|
+| the thing alone: coherence between its routes | 0.900 | 0.590 | 0.122 | 0.000 | 0.000 |
+| any one carrier: how well it tells the routes apart | 0.436 | 0.436 | 0.436 | 0.436 | 0.436 |
+| all carriers together | 0.436 | 0.807 | 0.993 | 1.000 | 1.000 |
+| recovery whole: the thing and | 1 | 5 | 20 | 100 | 1000 |
+
+- The thing alone comes to behave as if it simply took one route or the other. No single carrier ever holds a record. And the arrangement in which the interference still lives is the thing with all thousand.
+- **So the relevant whole grows without limit while every constituent, taken alone, looks less and less like anything with open alternatives.** The openness has not gone. It has moved to a whole too large to handle.
+- This gives one definite meaning to Allen's "relational size", distinct from mass, number of constituents and extent: **the size of the recovery whole for a stated pair of alternatives.** A bound thing of thousands of constituents whose internals stand the same under both alternatives has a recovery whole of one: itself.
+
+**492. What follows from our rules, and what is established physics.** *(Accounting)*
+- **From our rules:** all of results 488–491. They use only that contributions add, that a relationship takes coherence out of a thing's own pattern (R17), and that reversible change can undo it. Nothing about commitment.
+- **Established physics:** the loss of a thing's own coherence into a growing whole is the ordinary account of why large things show no interference. Many independent records of one distinction, readable by many, is also a studied idea. The mirror relation of cases 1 and 3 is the familiar complementarity between two ways of questioning the same linked arrangement (it is the same pair of questions as in result 385). All from memory; no literature was searched, at Allen's earlier direction.
+- So this is standard physics by another route. What the route adds is the sorting into three quantities and the assignment of effects to each.
+
+**493. What this contributes to the question of commitment itself.** *(Assessment)*
+- **Directly, nothing.** Every number above is obtained with nothing actual. Allen's instruction in his note, "Do not identify decoherence with commitment", is borne out: a recovery whole of any size is still a whole in which nothing has happened.
+- **Indirectly, three things:**
+  1. *Where a commitment's sign can be looked for.* The one potential sign is failure of recovery with everything included (result 422). "Everything" is the recovery whole. So its size is the scale on which a commitment becomes indistinguishable, in practice, from an unexamined relationship.
+  2. *What "a complete response" and "an irreversible response" are degrees of.* Completeness is how well the routes can be told from the reading set. Irreversibility, in degree, is the size of the recovery whole. Neither is being settled.
+  3. *A caution for any N.* Multiplicity, reading set and recovery whole are all continua on the side of possibility. If N is one of them it describes how classical things look. By result 465 it does not then say that anything happened.
+- And one observation, not a proposal: case 3 shows that a large number of things can be involved in a distinction that a single act on one of them undoes. So "many things are involved" does not by itself mean "hard to reverse". Any measure of relational size has to say which of the three it is.
+
+**494. Attempts to break.** *(Deduction)*
+- **Is "recovery whole" well defined when recovery is only partial?** In case 2 leaving out one carrier gives 0.9, two 0.81. So it needs a stated degree of recovery. For full recovery it is every carrier with any trace.
+- **Does case 3 cheat by using a specially arranged joint record?** It is special. That is its use: it shows the quantities are separable in principle. Ordinary surroundings are like cases 1 and 2.
+- **In case 3, is the interference "intact" with one carrier, or only recoverable?** Recoverable by a reversible act on the thing and that one carrier alone, with certainty. That is the sense of "recover" in Allen's question.
+- **Does the recovery whole depend on which alternatives?** Yes. Like multiplicity, it belongs to a pair of alternatives.
+- **Could the recovery whole shrink?** Yes: any reversible change that undoes part of the record shrinks it (result 433). It is not a one-way quantity.

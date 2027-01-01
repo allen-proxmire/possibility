@@ -2726,3 +2726,71 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Five quantities (result 478)**, and the candidates for N as questions (result 479).
 
 **Asked of Allen:** nothing to decide; questions offered.
+
+---
+
+## 77. Capacity and history-independence; multiplicity and the smallest whole
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Two directions interest me particularly.
+>
+> First, capacity.
+>
+> In much earlier versions of my thinking, before this investigation, I considered whether an arrangement could exceed a capacity and consequently have to commit. My original inclination concerning N was that it might be a ratio.
+>
+> Your observation that the denominator of "how much is settled" would have to be a capacity therefore interests me.
+>
+> Keep three quantities distinct:
+>
+> - How much has happened.
+> - How much is presently settled.
+> - How much could simultaneously be settled.
+>
+> History might accumulate indefinitely while what is presently settled increases and decreases. This may bear on my earlier supposition that history accumulates and possibility returns.
+>
+> However, GPT identifies a serious tension.
+>
+> If how much is settled cannot be determined from the present pattern, and N measures how much is settled, then two identical present patterns could have different N because of their histories.
+>
+> If N subsequently influences commitment, that appears to violate history-independence.
+>
+> Investigate this tension. In particular, can N be physically consequential without either being a property of the present pattern or requiring an addition to what constitutes the complete present?
+>
+> Don't change history-independence to accommodate N.
+>
+> Second, investigate your final suggestion:
+>
+> "Multiplicity may be better put as the size of the smallest whole in which coherence is still intact."
+>
+> I find this particularly interesting in relation to relational size.
+>
+> Is the extent of the smallest arrangement needed to recover interference actually equivalent to multiplicity? Try to separate them, including cases where a distinction is distributed among many things but no individual thing holds a complete record.
+>
+> Can the relevant quantum whole grow progressively larger while its individual constituents exhibit increasingly classical behaviour?
+>
+> What of this follows from our existing rules? What is already established in physics? What, if anything, does it contribute to the question of commitment itself?
+>
+> Keep these two investigations distinct for now.
+>
+> No commitment mechanism, threshold or fitted constants. Don't select a meaning for N yet.
+
+**Decisions recorded:** the two investigations kept distinct. History-independence not changed. No mechanism, threshold or constants. No meaning selected for N.
+
+**Claude**
+
+*First investigation (results 481–487).*
+- GPT's tension is real. Under R65 a quantity not readable from the complete present makes no difference to later odds. So: N is a property of the present after all; or every fact leaves a present mark (a new rule, and the question Allen keeps open); or N is inert. No hidden tally.
+- A second limit: even N as present definiteness cannot set a chance of commitment (result 198: it permits signalling).
+- What may: odds of fixed alternatives, and fixed properties, among them capacities. A ratio of capacities is already in our results (2/3 with three levels).
+- On exceeding a capacity: what is settled cannot exceed it; a demand might. Not in the rules; not excluded if capacity and demand are fixed properties.
+
+*Second investigation (results 488–494).*
+- Not equivalent. Five complete records: multiplicity 5, readable from 1, recovery needs 5. Five faint records: multiplicity 0, recovery needs 5. One record held jointly: multiplicity 0, readable only from 5, recovery needs 1.
+- Three quantities: multiplicity, the reading set, the recovery whole.
+- The whole can grow while constituents look classical: thing's coherence 0.9, 0.59, 0.12, 0, 0 as carriers go 1 to 1000; no carrier ever tells the routes better than 0.436.
+- For commitment: nothing directly. Indirectly, the recovery whole is the scale on which a commitment's one sign becomes unobservable.
+
+**Asked of Allen:** which resolution of the tension he prefers; what it was that exceeded a capacity.
