@@ -4188,7 +4188,7 @@ Allen: "I am not yet requiring that commitment have a detectable signature in ev
 **426. One sharpening of Allen's definition that does follow.** *(Deduction from R20, result 21)*
 - "A consequence that can itself have consequences." By result 424 a possibility fits those words too.
 - But: a commitment settles "whatever necessarily follows", whatever must be true given it. If a possibility occasions a commitment downstream whose answer goes with it, then that it was so must be true given the answer. **A possibility cannot have an actual consequence and remain a possibility.** Where it is only partly tied to the answer, it is re-weighted to that extent.
-- So a difference in kind, not in power: **a fact's consequences can become facts without anything further happening to it. A possibility's cannot.** Actuality, once anywhere along a chain of strict relationships, reaches the whole chain (*check, by the same structure:* a commitment of any one member of the chain brings recovery to 0.5200 for all).
+- So a difference in kind, not in power: **a fact's consequences can become facts without anything further happening to it. A possibility's cannot.** *(Wrong as stated. Withdrawn in exchange 70, result 432, on GPT's challenge.)* Actuality, once anywhere along a chain of strict relationships, reaches the whole chain (*check, by the same structure:* a commitment of any one member of the chain brings recovery to 0.5200 for all).
 - Whether that makes the earlier thing actual *at the earlier time* Allen has kept open (exchange 9). Unchanged.
 
 **427. What the exclusion of alternatives itself makes possible.** *(Deduction)*
@@ -4201,6 +4201,7 @@ Allen: "I am not yet requiring that commitment have a detectable signature in ev
 7. **A bounded present.** Without exclusion, what the present must carry grows with every interaction. With it, history-independence can hold with a present of limited extent.
 8. **Definite amounts in the single case.** Energy conserved in each part of the pattern becomes energy of one actual run.
 - Not on the list: anything dynamical. Exclusion supplies no force, no speed, no rate, no form of law.
+- *Each of the eight challenged in exchange 70 (results 433–442). Most do not survive as stated.*
 
 **428. A division of labour this suggests.** *(Conjecture)*
 - **From patterned possibility:** the forms. How contributions add, turning and the budget, what answers to what, conservation, the waiting law for a component.

@@ -46,7 +46,8 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Status: Granted.
 
 **R3. A commitment is a fact.** *(Premise)*
-- *Exchange 69 (RESULTS 424–430):* under the existing rules an uncommitted possibility is also a consequence that has consequences, within its own part of the pattern: it forms relationships, produces records, and can occasion commitments. What the rules leave to a fact alone is the exclusion of the alternatives that did not happen. One sharpening that does follow: a possibility cannot have an actual consequence and remain a possibility.
+- *Exchange 69 (RESULTS 424–430):* under the existing rules an uncommitted possibility is also a consequence that has consequences, within its own part of the pattern: it forms relationships, produces records, and can occasion commitments. What the rules leave to a fact alone is the exclusion of the alternatives that did not happen. ~~One sharpening that does follow: a possibility cannot have an actual consequence and remain a possibility.~~ *(Withdrawn in exchange 70, RESULT 432: two routes can contribute to an actual arrival and neither become actual. What a fact settles is what it logically requires, not what contributed to it.)*
+- **Allen, exchange 70:** "Exclusion may be the only physical distinction, but keep that open. Becoming actual is still part of my premise. I haven't decided that exclusion exhausts its meaning." Kept open.
 - Says: something happened, "whether anybody knows it or not." It is "a consequence that can itself have consequences." Every trace might disappear; "it will still have happened."
 - From: START_HERE.
 - Why: fixes what "actual" means.
@@ -847,6 +848,15 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Allen: "My speculation that everything eventually returns to absolute possibility is considerably less certain. Keep that separate from the starting premises."
 - Not used in any result.
 - Status: **speculation, separate.**
+
+**R91. The division of labour.** *(Allen's working supposition, exchange 70; subject to testing)*
+- Allen: "Possibility supplies the structure of what can happen. Commitment supplies the particularity of what does happen."
+- Origin: proposed by Claude as a conjecture (RESULT 428); taken by Allen as a working supposition in his own words.
+- Why: result 425 found that under the rules a possibility does, within its own part, everything a fact does except exclude the alternatives that did not happen.
+- Tested in exchange 70 (RESULTS 433–442): of eight things listed as made possible by exclusion, what survives as commitment's own is particularity in one exact sense: **this part and not the others.** The rest is either that again, or something possibility already does, or part of the premise.
+- What else it would explain: where to look for the forms of law (possibility) and where not (commitment).
+- Replaceable? Unknown.
+- Status: **working supposition (Allen), subject to testing.**
 
 ### F. Identified but not adopted
 
