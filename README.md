@@ -131,7 +131,7 @@ Their check scripts are alongside them: [PAPERS/verify.py](PAPERS/verify.py) and
 
 ## Allen's research note, 1 January 2027
 
-[POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md](POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md): exploratory thoughts and working suppositions in Allen's own words, on determinacy as accumulated history, relational size, N as a ratio, a continuum of constraint alongside definite occurrence, whether commitment requires uncertainty, and what the present is. Nothing in it is an adopted rule or a result. It is there to preserve the direction of thought before any of it is formalised.
+[POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md](POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md): exploratory thoughts and working suppositions in Allen's own words, on determinacy as accumulated history, relational size, N as a ratio, a continuum of constraint alongside definite occurrence, whether commitment requires uncertainty, and what the present is. Nothing in it is an adopted rule or a result. It is there to preserve the direction of thought before any of it is formalised. A first conceptual pass at its sections 5, 6 and 8 is in [WORKSPACE/notes/69-constraint-coherence-occurrence.md](WORKSPACE/notes/69-constraint-coherence-occurrence.md): how constrained a pattern is, how much coherence it keeps, and whether anything has become actual are three independent things under our rules, and a measure N has first to say which of them it measures.
 
 ## Commitment, history and time
 

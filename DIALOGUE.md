@@ -2605,3 +2605,65 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - in the inertia note, the mention of `inertia_and_opposites.py` is now a link to the copy in the same folder.
 
 **Claude:** done. Left as written because no file was supplied for them: the inertia note's `_out.txt` and its reference to `../opposites_traced/`. The scripts were not run.
+
+---
+
+## 75. Constraint, coherence and occurrence; what N could measure
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Start with sections 5, 6 and 8 together. Let yesterday's investigation into the kind of structure that accumulates wait.
+>
+> I want to reconsider relational size, N as a ratio, and the continuum of constraint alongside a definite occurrence.
+>
+> Before proposing a mathematical expression for N, establish what we would actually be measuring.
+>
+> Distinguish at least three things:
+>
+> 1. How constrained a pattern's possibilities are.
+> 2. How much coherence remains between those possibilities.
+> 3. Whether something has become actual.
+>
+> GPT points out that an electron could be increasingly constrained until only two routes remain available, while retaining perfect interference between those routes.
+>
+> Are these three quantities necessarily related under our existing rules? Can each vary independently of the others?
+>
+> Consider the following arrangements:
+>
+> - An isolated electron with many available routes.
+> - An electron confined to two coherent routes.
+> - A tightly bound molecule whose centre remains free.
+> - A molecule whose internal relationships respond differently depending on its route.
+> - A spacecraft with an enormous number of mutually constraining relationships.
+>
+> Distinguish relationships that constrain the constituents from relationships that constrain the whole, and relationships that distinguish competing alternatives.
+>
+> Then consider my original inclination that N might be a ratio.
+>
+> What could such a ratio meaningfully measure? What would have to count, and what should make no difference?
+>
+> In particular, if we add thousands of internal relationships that are identical under both alternatives, should that increase, decrease or leave unchanged whatever N measures? Can our existing principles answer that?
+>
+> Keep open the possibility that N measures something other than the likelihood of commitment. It may concern the extent of constraint or the emergence of classical behaviour.
+>
+> Do not assume that a threshold exists. Do not fit anything to the sodium experiment. Do not attempt another commitment mechanism yet.
+>
+> Start conceptually, using our existing results. I want to understand the question before we start calculating answers.
+>
+> Keep the distinction between a continuum of constraint and a definite occurrence central.
+
+**Decisions recorded:** sections 5, 6 and 8 of the note taken together. The question of what kind of structure accumulates waits. No expression for N; no threshold assumed; nothing fitted; no mechanism. Conceptual only: no new calculation.
+
+**Claude**
+
+- **The three are independent under the rules (result 458).** Constraint without loss of coherence (closing off; GPT's two routes); loss of coherence without constraint (the faint record); either with nothing actual; something actual with coherence remaining.
+- **Three kinds of relationship (result 459).** Binding among constituents; shared constraints on the whole; relationships that distinguish alternatives. The first two make constraint. The third removes coherence. Opposite jobs.
+- **The five arrangements (result 460).** Constraint is not one number for a thing. The spacecraft's determinacy has three sources: its mass, relationships that distinguish its places, and facts.
+- **What a ratio could measure (result 463).** For constraint: open relative to available. For coherence: the likeness, with no place for shared relationships. For what a responder can settle: already in our results (two thirds with three levels). Distinguishing over shared: given no role by the rules.
+- **Thousands of identical internal relationships (result 464).** Coherence: unchanged, derived. Constraint of the whole's later spreading: increased, derived. Occurrence: not determined; allowed only through what is common to both alternatives.
+- **Continuum and occurrence (result 465).** They coexist. The whole continuum can lie on the side of possibility.
+- **The question stated (result 466).** Of what is N a measure; of which alternatives; which relationships count.
+
+**Asked of Allen:** which of the three N was meant to measure.

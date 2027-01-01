@@ -85,6 +85,7 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [checks/fact_and_possibility.py](checks/fact_and_possibility.py) | Results 422, 423, 427. Needs numpy. Output in fact_and_possibility_output.txt. |
 | [notes/67-the-eight-challenged.md](notes/67-the-eight-challenged.md) | Contributing to a fact against being required by it; each of the eight consequences of exclusion challenged; a world of pure possibility tried for each. Results 432–444. |
 | [checks/challenging_the_eight.py](checks/challenging_the_eight.py) | Results 432–434, 436. Needs numpy. Output in challenging_the_eight_output.txt. |
+| [notes/69-constraint-coherence-occurrence.md](notes/69-constraint-coherence-occurrence.md) | Conceptual: constraint, coherence and occurrence as three independent things; three kinds of relationship; what a ratio N could measure. No calculation. Results 457–468. |
 | [../POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md](../POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md) | **Allen's research note, 1 January 2027.** Exploratory; not rules, not results. Kept at the top level. |
 | [notes/68-commitment-restructures.md](notes/68-commitment-restructures.md) | Whether a commitment restructures later possibility; compared each time with no commitment; structure accumulating from a featureless start; laws, pattern and history kept apart. Results 445–456. |
 | [checks/commitment_restructures.py](checks/commitment_restructures.py) | Results 446, 447, 449, 450. Needs numpy. Output in commitment_restructures_output.txt. |
