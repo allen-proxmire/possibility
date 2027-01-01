@@ -929,6 +929,13 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Near the old grouping clause, but about facts not known, not about parts of a pattern.
 - Status: **On trial.**
 
+**R101. There can be truths about the whole that no part can establish.** *(Allen, provisionally accepted, exchange 93)*
+- Allen: "Distinguish an occurrence, a truth about occurrences, and a further occurrence that establishes that truth. The agreement of two facts needn't require a third commitment."
+- Says: that two facts agree is true or not whether or not any place can hold both. Establishing it would be a further occurrence, and that occurrence may be impossible.
+- From: R3 (a fact is something that happened, whether anybody knows it or not) with R61 (RESULTS 664–666).
+- Used in: RESULTS 672–682.
+- Status: **Provisionally accepted (Allen).**
+
 ### F. Identified but not adopted
 
 **G9. Where nothing is present, nothing is singled out.**
@@ -1141,6 +1148,8 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Allen, exchange 92:** "keep restoration as a stronger candidate, rather than building it into availability." So restoration is a separate, stronger candidate and is not part of this one.
 - **Allen, exchange 92:** my proposed completion ("can still be brought out wherever influence from all that carries it can meet") "becomes automatically satisfied if there is nowhere the influences can meet". Accepted (RESULT 669): withdrawn as a completion. It describes where a relationship can be demonstrated, not whether it persists.
 - **Exchange 92 (RESULTS 663–670), a reading under examination:** what is kept is what can become actual and with what joint odds, whether or not any one place can examine it.
+- **Allen, exchange 93, against the wording "change in possibility doesn't narrow what can become actual, or with what joint odds":** "A reversible change of relative angle can make an exit that was certain become impossible, without anything committing. What precisely survives while the available outcomes and their odds change?" Accepted (RESULT 672). And separation alone narrows what can be settled (RESULT 679). That wording is withdrawn.
+- **A wording that survives the four cases of exchange 93 (RESULT 682), a candidate, not adopted:** *Until something becomes actual, change in possibility leaves every difference between patterns of the whole as it was: whatever an examination of the whole could tell apart before, a correspondingly changed examination of the whole could tell apart after. Which examinations can be carried out, and so what can be settled, depends besides on where the parts are and on what other relationships they hold.*
 - Status: **Candidate.**
 
 **G28. Two kinds of relationship.** *(Allen's question, exchange 92; a candidate distinction)*
@@ -1148,6 +1157,8 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - b. Relationships that constrain what can become actual jointly.
 - Under the existing rules they are already different things (RESULT 667): the first is a link (R74); the second is the joint pattern of a linked pair, which passes no influence (R62). I ran them together in RESULTS 658–659.
 - How they depend on each other: establishing or examining the second needs the first. Its existing and constraining does not.
+- **Allen, exchange 93:** "don't yet describe it as outside space." Three readings of the second kind, all kept open: (1) it is independent of spatial structure; (2) its members have spatial locations, but maintaining their joint constraint requires no continuing spatial passage; (3) relationships are more fundamental than space, and spatial relationships are a particular kind. My phrase "has no where" in RESULT 667 is withdrawn as a description.
+- What the test with the four linked patterns shows (RESULT 681): where the members are makes no difference to the constraint and a large difference to what can be settled; and a second joint relationship can stand in for being together.
 - Status: **Candidate distinction.** Not every relationship in patterned possibility is assumed spatial.
 
 ## Retired and superseded

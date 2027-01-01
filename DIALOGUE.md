@@ -4264,3 +4264,123 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Breaking (result 670).** A rival with a geographic clause cannot be refuted by observation; it costs a rule and, usually, R26. The reading commits CO to facts about the whole that no part can reach.
 
 **Asked of Allen:** whether he accepts that commitment; whether the second kind of relationship is outside space.
+
+---
+
+## 93. The four linked patterns, together and apart
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Yes, provisionally accept that there can be truths about
+> the whole that no part can establish.
+>
+> Distinguish an occurrence, a truth about occurrences,
+> and a further occurrence that establishes that truth.
+> The agreement of two facts needn't require a third
+> commitment.
+>
+> Regarding the second kind of relationship, don't yet
+> describe it as outside space.
+>
+> Consider three readings:
+>
+> 1. It is independent of spatial structure.
+> 2. Its members have spatial locations, but maintaining
+>    their joint constraint requires no continuing
+>    spatial passage.
+> 3. Relationships are more fundamental than space,
+>    and spatial relationships are a particular kind.
+>
+> Keep all three open.
+>
+> There is a problem with the proposed wording of the
+> second principle.
+>
+> "Change in possibility doesn't narrow what can become
+> actual, or with what joint odds."
+>
+> A reversible change of relative angle can make an
+> exit that was certain become impossible, without
+> anything committing.
+>
+> What precisely survives while the available outcomes
+> and their odds change?
+>
+> GPT suggests a further test using the four Bell
+> patterns.
+>
+> Consider the four joint patterns distinguished by
+> whether routes agree or disagree, and whether
+> recombined exits agree or disagree.
+>
+> Examine them under four arrangements:
+>
+> 1. The two members are together and a joint examination
+>    is possible.
+>
+> 2. The members are separated, only local examinations
+>    are possible, and their answers can later be compared.
+>
+> 3. The members are permanently separated and their
+>    answers cannot ever be compared.
+>
+> 4. As in the third, but the two parties share another
+>    suitably prepared linked pair from beforehand.
+>
+> Use a single copy of the original pattern throughout.
+>
+> Established physics says the four Bell patterns can
+> be perfectly distinguished together, cannot all be
+> perfectly distinguished by local operations and
+> classical communication alone, and can be distinguished
+> with an additional suitable entangled resource.
+>
+> Check this independently. You may consult the relevant
+> literature, including Ghosh et al., Distinguishability
+> of Bell states, and work on entanglement-assisted
+> nonlocal measurement.
+>
+> In each arrangement, distinguish:
+>
+> - Whether the original relationship survives.
+> - Whether it constrains which joint histories can occur.
+> - Whether the complete distinction can be settled
+>   through the available interactions.
+> - Whether any one place can establish the answer.
+> - Whether an earlier pattern can be restored.
+>
+> Does an additional relationship make it possible to
+> settle a distinction that couldn't otherwise be
+> settled locally?
+>
+> If so, what does this tell us about capacity,
+> availability and the role of existing relationships
+> in determining what can subsequently become actual?
+>
+> Does separation alone reduce physical availability
+> without destroying the original relationship?
+>
+> What wording of the preservation principle survives
+> all four cases?
+>
+> Separate what follows from CO's existing rules from
+> what is supplied by established quantum theory.
+>
+> No commitment mechanism, threshold, gravity or
+> cosmological model yet.
+
+**Decisions recorded:** R101 provisionally accepted. Three readings of the second kind of relationship kept open (G28 annotated). The wording "doesn't narrow what can become actual" withdrawn (G27 annotated). Literature consulted for this question at Allen's direction.
+
+**Claude**
+
+- **What survives (result 672).** Not odds under a fixed examination. The pattern's place among patterns; there is still a correspondingly changed examination with a certain answer.
+- **Four arrangements (results 674–679).** Together: settled and established by one joint question, which leaves the pattern as it was. Apart: one two-way part; 0.5 at best for naming (my check of one class; the general statement is Ghosh et al.'s). Apart for good: the same as a truth about the whole. With a second pair: the whole four-way distinction settled in the pair of local answers; no place establishes it; the second pair is used up.
+- **Separation reduces what can be settled and destroys nothing. A further relationship restores it.**
+- **Capacity and availability (result 680).** What can become actual depends on pattern, passage, and other relationships held. Relationships are a means and are spent.
+- **Three readings (result 681).** Evidence for each noted; all open.
+- **A surviving wording (result 682).** Candidate.
+- **Accounting (result 683).**
+
+**Asked of Allen:** whether to take the wording as the candidate; whether result 680 is near his meaning of capacity.

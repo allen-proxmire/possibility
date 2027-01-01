@@ -1,0 +1,39 @@
+0. The four patterns: odds that the two answers agree
+   pattern                        which-route asked of both   recombined-exit asked of both   one of each
+   routes agree, exits agree      1.00                        1.00                            0.50     (each alone: 0.50/0.50)
+   routes agree, exits differ     1.00                        0.00                            0.50     (each alone: 0.50/0.50)
+   routes differ, exits agree     0.00                        1.00                            0.50     (each alone: 0.50/0.50)
+   routes differ, exits differ    0.00                        0.00                            0.50     (each alone: 0.50/0.50)
+
+1. Together: one joint question with four answers
+   odds of each answer for each pattern:
+ [[1. 0. 0. 0.]
+ [0. 1. 0. 0.]
+ [0. 0. 1. 0.]
+ [0. 0. 0. 1.]]
+   Each pattern gives one answer with certainty, so (R64) asking changes nothing: the pattern is left as it was.
+
+2. Apart, local questions, answers compared afterwards
+   best odds of naming the pattern (equal prior odds), first party any question, second adapting: 0.5
+   bound for any such scheme: after the first answer the second holds one of 4 arrows in 2 dimensions: at most 2/4.
+   both ask which route: answers agree?  {'routes agree, ex. agree': 1, 'routes agree, ex. differ': 1, 'routes differ, ex. agree': 0, 'routes differ, ex. differ': 0}
+   both ask recombined exit: answers agree?  {'routes agree, ex. agree': 1, 'routes agree, ex. differ': 0, 'routes differ, ex. agree': 1, 'routes differ, ex. differ': 0}
+   One of the two two-way distinctions is settled. The other is gone: after 'which route' with answers 0,0 the pair is
+   the same whichever of the two 'routes agree' patterns it was: [np.float64(0.5), np.float64(0.5)]
+
+3. Apart for good: the same odds as in 2 hold for the pair of answers; nothing can be compared.
+
+4. Apart for good, with a second linked pair shared beforehand
+   Each party asks one four-answer joint question of its two members (own member of each pair).
+   routes agree, exits agree      odds of first party's answer: [0.25 0.25 0.25 0.25]  second's: [0.25 0.25 0.25 0.25]
+   routes agree, exits differ     odds of first party's answer: [0.25 0.25 0.25 0.25]  second's: [0.25 0.25 0.25 0.25]
+   routes differ, exits agree     odds of first party's answer: [0.25 0.25 0.25 0.25]  second's: [0.25 0.25 0.25 0.25]
+   routes differ, exits differ    odds of first party's answer: [0.25 0.25 0.25 0.25]  second's: [0.25 0.25 0.25 0.25]
+   which pairs of answers (i, j) can occur, by pattern:
+   routes agree, exits agree      [(0, 0), (1, 1), (2, 2), (3, 3)]
+   routes agree, exits differ     [(0, 1), (1, 0), (2, 3), (3, 2)]
+   routes differ, exits agree     [(0, 2), (1, 3), (2, 0), (3, 1)]
+   routes differ, exits differ    [(0, 3), (1, 2), (2, 1), (3, 0)]
+   any pair of answers belonging to two patterns? False
+   So the pair of answers fixes the pattern with certainty; each answer alone is even over its four values.
+   Without the second pair the parties have one member each: section 2 applies (at most 0.5).

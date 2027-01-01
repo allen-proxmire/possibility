@@ -30,9 +30,10 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Answered by Allen, exchange 90:** eraser re-examined (result 647); possibility may have change, duration and some direction of its own; the second principle a candidate whose meanings are to be investigated first.
 - **Answered by Allen, exchange 91:** averaging on trial for genuine mixtures only (R100); stronger reading of the second principle a candidate (G27).
 - **Answered by Allen, exchange 92:** a fourth reading of the case with no meeting place (the relationship still constrains what becomes actual jointly); restoration a separate stronger candidate; the three counts of capacity kept distinct, the second not necessarily physical capacity; compactness a mathematical requirement only.
-- **Result 669.** The second principle as: change in possibility does not narrow what can become actual, or with what joint odds. Is that the wording you want examined?
-- **Result 670.** This commits CO to facts about the whole that no part can reach. Do you accept that?
-- **Result 667.** Two kinds of relationship (G28). Is the second kind outside space in your picture, or should space somehow include it?
+- **Answered by Allen, exchange 93:** truths about the whole that no part can establish, provisionally accepted (R101); three readings of the second kind of relationship kept open; the wording "doesn't narrow what can become actual" fails.
+- **Result 682.** A wording that survives the four arrangements. Do you want it as the candidate form of the second principle?
+- **Result 680.** What can become actual depends on the pattern, on passage, and on other relationships held, which are spent. Is that near what you mean by physical capacity?
+- **Result 681.** A second relationship can stand in for being together. Does that bear on your third reading, relationships as more fundamental than space?
 - **Still open from exchange 87:** whether either kind of reserve (result 611) matches what you had in mind.
 - **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
 - **Kept available, not constructed:** a further web under the third reading.
@@ -734,6 +735,18 @@ Result 667, G28. Passage is needed to establish and to examine a joint constrain
 **Q230. What is physical capacity, if not the number of parameters of a pattern?**
 Results 653, 671. Allen: not necessarily the second count.
 
+**Q231. Is physical capacity the joint matter of alternatives at hand and relationships held?**
+Result 680. Two limits, neither the number of parameters of a pattern.
+
+**Q232. How far can a joint relationship stand in for nearness?**
+Results 678, 681. It settles; it does not establish.
+
+**Q233. Which parts of results 679–680 depend on the signed form?**
+Result 684. Not examined.
+
+**Q234. What does the second principle assert where no examination of the whole can ever be carried out?**
+Result 682.
+
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
 
@@ -1092,6 +1105,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "The present contains only what a later examination can reveal", read into the first principle (result 658) | The principle says what the present must contain. (Allen.) |
 | The completion of the second principle by "wherever influence from all that carries it can meet" (result 660) | Satisfied automatically where there is nowhere to meet. (Allen.) |
 | "What has parted can always come together again", as suggested by the second principle (result 659) | Rested on running together relationships of passage and relationships of joint constraint. |
+| The second principle as "change in possibility doesn't narrow what can become actual, or with what joint odds" (result 669) | A turn of relative angle makes a certain exit impossible with nothing committing; separation alone narrows what can be settled. (Allen; result 679.) |
+| The second kind of relationship described as having "no where" (result 667) | Not yet to be described as outside space. Three readings open. (Allen.) |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |
