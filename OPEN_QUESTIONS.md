@@ -519,7 +519,7 @@ Result 453. A suggestion only.
 **Q165. Can accumulated structure be told from structure inherited from the start?**
 Results 444, 453. Not by the rules.
 
-**Allen's research note of 1 January 2027** ([POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md](POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md)) preserves fifteen questions for future investigation (its section 14). They are kept there in his words and not copied here. None has been taken up. No calculations were requested.
+**Allen's research note of 1 January 2027** ([POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md](NOTES/POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md)) preserves fifteen questions for future investigation (its section 14). They are kept there in his words and not copied here. None has been taken up. No calculations were requested.
 
 **Q166. What is N a measure of?**
 Results 457–466. Allen's note, sections 5, 6, 8. Three candidates (constraint, coherence, occurrence) which the rules make independent. Kept open; no expression proposed; no threshold assumed.

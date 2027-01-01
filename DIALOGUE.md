@@ -4956,3 +4956,5 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Where a new assumption would go (result 731).** Three alternatives.
 
 **Asked of Allen:** which of the three to examine.
+
+*Housekeeping, same exchange:* Allen moved his research note to `NOTES/POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md` (his commit b47b45d). Links in OPEN_QUESTIONS.md and WORKSPACE/README.md were updated to the new path. The README's link to it was left as it was, since Allen asked that the README be left unchanged in this exchange; it now points to the old path.
