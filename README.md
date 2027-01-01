@@ -70,10 +70,12 @@ This is not an established physical theory. It is an attempt to find out how far
 | Document | What it holds |
 |---|---|
 | [START_HERE.md](START_HERE.md) | The question, the motivation and the method, in my words |
-| [RULES.md](RULES.md) | Every assumption, its origin and its status |
-| [RESULTS.md](RESULTS.md) | What has been established and what each result depends on |
-| [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md) | Open questions and abandoned approaches |
+| [STATUS.md](STATUS.md) | Where the investigation stands now |
+| [RULES.md](RULES.md) | Every assumption, with its status |
+| [RESULTS.md](RESULTS.md) | What has been found, by subject |
+| [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md) | What is open |
 | [DIALOGUE.md](DIALOGUE.md) | The investigation in order |
 | [POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md](NOTES/POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md) | A research note of exploratory ideas |
-| [WORKSPACE/README.md](WORKSPACE/README.md) | Working notes and runnable checks |
+| [WORKSPACE/README.md](WORKSPACE/README.md) | The detailed investigations and runnable checks |
+| [ARCHIVE/README.md](ARCHIVE/README.md) | The original record and abandoned approaches |
 | [Critical review of the programme](WORKSPACE/notes/60-review-of-the-programme.md) | An assessment, including the strongest reasons for doubt |
