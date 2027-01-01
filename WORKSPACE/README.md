@@ -168,8 +168,13 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [checks/output.txt](checks/output.txt) | Output of the last run. |
 | [REFERENCES.md](REFERENCES.md) | Sources, marked as checked or quoted from memory. |
 
+Papers
+
+The two drafts in [../PAPERS/](../PAPERS/) were supplied by Allen and are kept unaltered, apart from two links he asked to have changed. Their check scripts are alongside them: [verify.py](../PAPERS/verify.py) and [inertia_and_opposites.py](../PAPERS/inertia_and_opposites.py). Both need NumPy and SciPy, and neither has been run here. The inertia note still mentions an output file and a folder `../opposites_traced/` that are not in this repository. The papers' contents have not been entered in RULES or RESULTS.
+
 Conventions
 
 - Plain picture first, then the mathematics.
 - Every note says which rules it uses and where each one enters.
+- The top-level README is a stable introduction (Allen, 1 January 2027). Individual investigations are not appended to it. It changes only when the central premise, the overall assessment, the major direction or the navigation materially changes.
 - A new investigation gets a new numbered note. Existing notes are corrected in place, with the correction marked.

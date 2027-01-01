@@ -4495,3 +4495,22 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **CO's reading (result 695).** Spent relationship becomes a truth about occurrences; capacity is released.
 
 **Asked of Allen:** whether R21 should be restated as a property of a device; whether released capacity is what he means by possibility returning.
+
+---
+
+## 95. The README rewritten as a public introduction
+
+*(1 January 2027. No physics investigation.)*
+
+**Allen** asked for the top-level README to be rewritten as a public-facing introduction of about 500–800 words, with a stated structure, and gave a standing instruction:
+
+> Going forward, treat the README as a stable introduction.
+>
+> Do not append individual investigations to it after
+> each exchange. Update it only when the central premise,
+> overall assessment, major direction or repository
+> navigation materially changes.
+>
+> Continue recording research in the dedicated documents.
+
+**Claude:** rewritten. Before: 4036 words. The previous text is in the git history at commit 221e132. One item was found only in the README and moved to WORKSPACE/README.md: the housekeeping note on the two papers (scripts need NumPy and SciPy and were not run; an output file and a folder they mention are absent; their contents are not entered in RULES or RESULTS). The README's tables of recovered physics, of rules that explained separate things, and of retired ideas were digests of RESULTS, RULES, OPEN_QUESTIONS and the review of the programme, and were not moved. The standing instruction is recorded among the conventions in WORKSPACE/README.md.
