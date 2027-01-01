@@ -28,9 +28,10 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Answered by Allen, exchange 88:** cancellation examined; four conservative requirements of patterning recorded as candidates (G24); two assessments of progress kept apart.
 - **Answered by Allen, exchange 89:** A, B, D, E on trial (R96–R99); F provisional; C not adopted in its strongest form; GPT's weaker condition a candidate (G25); preservation of distinctions a candidate (G26); R7 recorded as conditionally derived.
 - **Answered by Allen, exchange 90:** eraser re-examined (result 647); possibility may have change, duration and some direction of its own; the second principle a candidate whose meanings are to be investigated first.
-- **Result 645.** Five possible meanings of the second principle. Which do you intend? The wording reads nearest to "how well patterns can be told apart is unchanged", with availability to the whole.
-- **Result 643.** The stronger meaning bites only with "unsorted cases behave as their average". Take that on trial?
-- **Result 649.** Is a where needed in "available to the future"?
+- **Answered by Allen, exchange 91:** averaging on trial for genuine mixtures only (R100); stronger reading of the second principle a candidate (G27).
+- **Result 658.** Where no future meeting place exists: does that not occur, does the present include what can make no difference, or does the distinction go? Three readings.
+- **Result 653.** Reversal on every pattern and near return need a pattern to be fixed by a limited number of numbers. Is that part of what you mean by capacity?
+- **Result 651.** Does "whatever the present makes available" include the pattern itself, so that the principle means restoration?
 - **Still open from exchange 87:** whether either kind of reserve (result 611) matches what you had in mind.
 - **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
 - **Kept available, not constructed:** a further web under the third reading.
@@ -709,6 +710,18 @@ Results 637, 642. Under the stronger principle only from unlimited alternatives 
 **Q223. Do unsorted cases behave as the average of their cases?**
 Results 643, 649. Near the old grouping clause.
 
+**Q224. Can a distinction become unavailable with nothing happening, by its carriers parting for good?**
+Results 657–659. Not in the plain arrangement with an endless future.
+
+**Q225. Does the second principle constrain the relationships through which possibility passes?**
+Result 659. "What has parted can always come together again."
+
+**Q226. Is a pattern fixed by a limited number of numbers?**
+Result 653. A third meaning of capacity, and the one reversal needs.
+
+**Q227. Does a relationship that no procedure can ever show belong to the present?**
+Results 658, 662.
+
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
 
@@ -1061,6 +1074,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "A closed confined arrangement returns" (result 560) | As nearly as you please, not exactly: rates 0, 1, √2. (GPT.) |
 | The five (now seven) properties of preservation as one ladder (result 632) | Two branches, through degree and through an available inverse. |
 | The eraser as following from preservation of distinctions alone (result 635) | Only the book-keeping does. The rest needs order independence, no signalling, the pair rules and the square rule. |
+| Keeping the degree of telling two patterns apart, as the whole of "what is available" (result 641) | Three patterns, one question: every two-way comparison kept, naming which of three falls to 2/3. Examinations with any number of answers must be kept. (GPT.) |
+| "Limited alternatives, with the stronger principle, give an inverse and near return" (result 642) | Arrows in a ball of unlimited dimension: two alternatives, every degree kept, no inverse, no return. Needs a pattern fixed by a limited number of numbers. (GPT.) |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

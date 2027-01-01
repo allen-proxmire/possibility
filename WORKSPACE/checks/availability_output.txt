@@ -1,0 +1,25 @@
+A. Three patterns A, B, C; afterwards any ONE yes-or-no question, answered perfectly.
+   best odds of naming which of the three, equal prior odds: 0.6667 (before the change: 1)
+   every pair told apart perfectly: A|B by 'is it A?', A|C by 'is it A?', B|C by 'is it B?'
+   2000 random pairs of mixtures: greatest loss in telling two mixtures apart: 0.0
+   So every two-way comparison is kept and the three-way one is not.
+
+B. Arrows in a ball of unlimited dimension (cut off at 60 for the check).
+   lengths before/after: 0.5 0.5 ; x.y before/after: -0.014363 -0.014363
+   a question u on x, and the shifted question on the shifted x: 0.487811 0.487811
+   arrow along the first axis: distance from its start after 1..12 steps: [1.4142 1.4142 1.4142 1.4142 1.4142 1.4142 1.4142 1.4142 1.4142 1.4142
+ 1.4142 1.4142]
+   any pattern with a non-zero first component comes from nothing: after a step the first component is 0.0
+   perfectly told apart needs u.x = 1 and u.y = -1, so x = u, y = -u: two at a time, never three.
+   In a ball of limited dimension the same kind of change is a turning, and returns nearly:
+   turning by 1 each step: least distance from the start within 10, 100, 2000 steps: 0.2822 0.0177 6e-05
+
+C. Where: two things leave one place at speed v each way (limit speed 1).
+   A distinction carried only in their relationship can be brought out where influence from both can arrive.
+   Earliest meeting of influences sent at time t: at the middle, at time t(1+v).
+   Endless future: a meeting place exists for every t.  If there is a last time T:
+     v=0.1: a meeting place exists only while t <= T/(1+v) = 0.909 T
+     v=0.5: a meeting place exists only while t <= T/(1+v) = 0.667 T
+     v=0.9: a meeting place exists only while t <= T/(1+v) = 0.526 T
+     v=1.0: a meeting place exists only while t <= T/(1+v) = 0.500 T
+   After that no procedure anywhere has odds that depend on the relationship.

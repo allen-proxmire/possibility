@@ -922,6 +922,13 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Needed only for the third level of R7.
 - Status: **On trial.**
 
+**R100. Unsorted cases behave as their average.** *(Physical; on trial, exchange 91, with Allen's restriction)*
+- Says: where a preparation is one of several, and which one is a fact not known, the odds of any procedure are the average of the odds for each preparation.
+- **Restricted to genuine mixtures of preparations.** Allen: "Keep it distinct from combining unresolved alternatives within one pattern." It says nothing about how the open alternatives of one pattern combine (that is R99 and R19).
+- Why: needed for RESULT 643 (what reversible change is allowed).
+- Near the old grouping clause, but about facts not known, not about parts of a pattern.
+- Status: **On trial.**
+
 ### F. Identified but not adopted
 
 **G9. Where nothing is present, nothing is singled out.**
@@ -1123,6 +1130,13 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Allen's wording of the pair, exchange 90:** "Everything the past can still influence is carried by the present." (R65.) "Until something happens, everything about the present that can make a difference remains available to the future." ("The second is a candidate. Investigate its possible meanings before adopting it.")
 - **Possible meanings, exchange 90 (RESULT 645):** (i) patterns that differ go on differing; (ii) how well they can be told apart is unchanged; (iii) what could be brought out can still be brought out by an available process; (iv) only what a happening itself settles is excepted; (v) available to the future of the whole, not of each part. The first is too weak to exclude a world that blurs (RESULT 637). Allen's wording reads nearest to (ii) with (v). Not chosen.
 - **Corrected, exchange 90 (RESULT 639):** my statement that this gives reversibility "with limited capacity" counted a limited number of complete patterns. With a limited number of alternatives and unlimited patterns, meaning (i) does not give it. Meaning (ii) does.
+- Status: **Candidate.**
+
+**G27. Whatever the complete present makes physically available remains physically available through change in possibility, until something becomes actual.** *(Allen's stronger reading of the second principle, exchange 91; "This is a candidate. Do not adopt it yet.")*
+- Three strengths it could have (RESULT 651): every single question is kept; every set of questions that can be asked together is kept; the earlier pattern can be restored. Each is stronger than the one before. "Whatever … makes physically available", taken to include the pattern itself as something further processes can use, is the third.
+- It has a causal requirement (RESULTS 655–659): a distinction is available only where influence from everything that carries it can arrive. For a distinction carried in a relationship between distant things, that is where influences from both can meet.
+- A case it does not decide (RESULT 658): where no future meeting place exists.
+- Does not say that something unrecoverable has become actual.
 - Status: **Candidate.**
 
 ## Retired and superseded

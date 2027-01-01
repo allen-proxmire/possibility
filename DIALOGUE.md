@@ -4021,3 +4021,130 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **The eraser (result 647).** The principle supplies where the distinction went and that it can return. The rest needs R61, R62, the pair rules, the square rule. Result 635's eraser row was too generous.
 
 **Asked of Allen:** which meaning he intends.
+
+---
+
+## 91. What it means for possibility to remain available
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Take "unsorted cases behave as their average" on trial,
+> restricted to genuine mixtures of preparations. Keep
+> it distinct from combining unresolved alternatives
+> within one pattern.
+>
+> Regarding the second principle, I want to investigate
+> a stronger reading:
+>
+> Whatever the complete present makes physically
+> available remains physically available through change
+> in possibility, until something becomes actual.
+>
+> This is a candidate. Do not adopt it yet.
+>
+> GPT has two challenges.
+>
+> 1. Preserving pairwise distinguishability may be weaker
+> than preserving what is physically available.
+>
+> Suppose A, B and C can initially be distinguished in
+> one examination.
+>
+> After a change, any single yes-or-no question about
+> A, B and C remains available with perfect accuracy,
+> but only one such question can be asked before the
+> pattern is consumed.
+>
+> Every pair remains perfectly distinguishable. Even the
+> best binary discrimination between arbitrary mixtures
+> is preserved. Yet identifying which of the three is
+> present falls from certainty to at most 2/3 for equal
+> prior odds.
+>
+> Does your stronger principle permit this loss?
+> What would have to be preserved to exclude it?
+>
+> Distinguish preserving every individual question,
+> preserving sets of questions that can be asked
+> together, and preserving the ability to restore the
+> earlier pattern.
+>
+> 2. Your repaired capacity argument appears to require
+> compactness of the space of patterns, which doesn't
+> follow from a finite number of perfectly distinguishable
+> alternatives alone.
+>
+> Consider a hypothetical world of arrows in an
+> infinite-dimensional real unit ball.
+>
+> A permitted question chooses a unit direction u, with
+> yes probability (1 + u dot x)/2 for pattern x.
+>
+> Only opposite unit arrows can be perfectly distinguished,
+> so no more than two patterns are perfectly distinguishable
+> at once.
+>
+> Let change insert a zero as the first component and
+> shift all existing components one position along.
+>
+> All lengths, angles and degrees of distinguishability
+> are preserved. Yet some patterns have no predecessor,
+> and an arrow initially along the first axis never
+> approaches its starting pattern again.
+>
+> Check this counterexample. Identify exactly what
+> additional assumption gives near recurrence and an
+> inverse on every pattern.
+>
+> Then pursue your question about WHERE.
+>
+> Consider a distinction carried entirely in the
+> relationship between two distant things.
+>
+> It is available to neither separately, but can be
+> recovered wherever their influences can meet.
+>
+> Now distinguish:
+>
+> - They have not yet met.
+> - They could meet but never actually do.
+> - They could meet only after an arbitrarily long time.
+> - No future place exists where their influences can
+>   ever meet.
+>
+> In the last case, in what physical sense is the
+> distinction preserved?
+>
+> Does the complete present include relationships
+> that can never again have any physical consequence?
+>
+> How does that fit history-independence, my picture
+> of space as relationships through which possibility
+> can pass, and the proposed preservation principle?
+>
+> Do not assume unrecoverability constitutes commitment.
+> We have already distinguished irreversible loss from
+> actualization.
+>
+> But examine whether the availability of a distinction
+> to the future has a geographic or causal requirement.
+>
+> Keep gravity, horizons, cosmology, mechanisms and
+> thresholds out of the first investigation. Start with
+> the conceptual question and the simplest arrangements.
+>
+> The objective is to understand what it actually means
+> for possibility to remain available.
+
+**Decisions recorded:** R100 on trial, restricted to genuine mixtures of preparations. G27, Allen's stronger reading, a candidate, not adopted.
+
+**Claude**
+
+- **Three patterns, one question (results 650–651).** Verified; my principle permitted the loss. What must be kept: examinations with any number of answers; or, if the pattern itself counts as available, restoration.
+- **The ball of unlimited dimension (results 652–653).** Verified. The missing assumption: a pattern is fixed by a limited number of numbers. Three meanings of capacity.
+- **Where (results 655–660).** Availability has a causal requirement: the common future of the carriers. The first three cases keep the distinction. In the plain arrangement with an endless future the fourth does not arise. Where it does: the first principle is untroubled, the second is strained; three readings, none chosen. With Allen's picture of space, the second principle suggests that what has parted can always come together again.
+- **Not a commitment** in any case.
+
+**Asked of Allen:** which reading of the fourth case; whether a limited number of numbers is part of capacity.
