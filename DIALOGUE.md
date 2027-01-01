@@ -4514,3 +4514,182 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 > Continue recording research in the dedicated documents.
 
 **Claude:** rewritten. Before: 4036 words. The previous text is in the git history at commit 221e132. One item was found only in the README and moved to WORKSPACE/README.md: the housekeeping note on the two papers (scripts need NumPy and SciPy and were not run; an output file and a folder they mention are absent; their contents are not entered in RULES or RESULTS). The README's tables of recovered physics, of rules that explained separate things, and of retired ideas were digests of RESULTS, RULES, OPEN_QUESTIONS and the review of the programme, and were not moved. The standing instruction is recorded among the conventions in WORKSPACE/README.md.
+
+---
+
+## 96. Commitment as what it initiates
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> I want to return to the nature of commitment itself.
+>
+> My recent thought, in my own words:
+>
+> "Things become actual when their possibilities reset.
+> I'm a wave, then a new wave, because something happened."
+>
+> GPT expressed it this way, which I accept:
+>
+> "A commitment ends one question and supplies the
+> conditions for the next."
+>
+> Record that sentence as my working description of
+> commitment.
+>
+> We've spent considerable time examining commitment
+> through what it excludes. I want to examine it through
+> what it initiates.
+>
+> Consider the following:
+>
+> An electron exists as patterned possibility. Something
+> happens. That occurrence becomes a fact. The electron's
+> subsequent possibilities are organised around the new
+> fact. It continues as patterned possibility.
+>
+> The same applies to a meteor striking the Moon. The
+> impact becomes a fact, and subsequent possibilities
+> are organised around the resulting arrangement.
+>
+> In both cases something ends, something begins, and
+> history accumulates while possibility returns.
+>
+> Examine this picture against our existing results.
+>
+> 1. What actually resets?
+>
+> Distinguish the pattern, its alternatives, its odds,
+> its relationships, its constraints and its available
+> capacity.
+>
+> What persists through a commitment? What is genuinely
+> new? What is released? What becomes unavailable?
+>
+> 2. Is a reset distinguishable from ordinary change
+> within patterned possibility?
+>
+> A reversible interaction can completely rearrange
+> possibilities. A relationship can form and disappear.
+> Interference can vanish and return.
+>
+> What distinguishes those changes from a reset through
+> an actual occurrence?
+>
+> Do not define reset in terms of commitment and then
+> use reset to explain commitment.
+>
+> 3. Does every commitment require a change of pattern?
+>
+> Reconsider the already-certain outcome.
+>
+> If something inevitable actually happens, and the
+> pattern before and after is identical, has anything
+> reset?
+>
+> Could the relevant change be in what subsequent
+> possibilities are conditioned upon, even when their
+> odds and form remain unchanged?
+>
+> 4. Does every commitment initiate new possibility?
+>
+> Consider whether a commitment merely selects an
+> existing part of a pattern, or whether it establishes
+> a new physical starting condition for subsequent
+> possibility.
+>
+> Distinguish the view of the complete arrangement
+> from that of an individual thing within it.
+>
+> 5. What happens to a question that has been settled?
+>
+> An electron committed to a location can spread again.
+> The earlier location remains a fact while its present
+> location becomes an open question.
+>
+> Is this the physical meaning of possibility returning?
+>
+> Is there a distinction between reopening the same
+> question and opening a new instance of that question?
+>
+> 6. Does this connect our recent results concerning
+> capacity and relationships?
+>
+> Consider the Bell procedures, where relationships
+> are redistributed through reversible interactions,
+> then spent at local commitments, leaving new patterns
+> and particular answers.
+>
+> Does commitment release capacity for subsequent
+> relationships? Is that a general consequence or
+> something peculiar to these arrangements?
+>
+> 7. Does this bear on the direction of time?
+>
+> Perhaps patterned possibility supplies change and
+> duration, while commitment establishes successive
+> conditions from which further possibilities proceed.
+>
+> Does a succession of such resets supply anything
+> toward explaining the direction of becoming, or
+> does it merely restate that direction?
+>
+> Do not assume a universal present or a single ordering
+> of separated commitments.
+>
+> 8. Does this description improve the original premise?
+>
+> Compare:
+>
+> "A commitment is a consequence that can itself
+> have consequences."
+>
+> "A commitment makes one possibility actual."
+>
+> "A commitment ends one question and supplies the
+> conditions for the next."
+>
+> Are these equivalent? Does any contain physical
+> content the others lack? Can any be ruled out by
+> our existing results?
+>
+> Keep the word "question" independent of observers,
+> consciousness, measurement apparatus and human
+> knowledge. It refers to something physically open
+> in patterned possibility.
+>
+> Try to break the description, particularly with cases
+> where nothing observable changes, where histories
+> converge, where relationships survive, and where
+> multiple separated commitments occur.
+>
+> No commitment mechanism, threshold, new constant
+> or new mathematical formalisation yet.
+>
+> I want to understand whether commitment is the
+> transition through which patterned possibility
+> becomes the condition of further patterned possibility,
+> with an actual occurrence between them.
+>
+> Keep the central distinction:
+>
+> Possibility supplies the structure of what can happen.
+> Commitment supplies the particularity of what does happen.
+>
+> Do not update the README for this investigation.
+
+**Decisions recorded:** "A commitment ends one question and supplies the conditions for the next" is Allen's working description of commitment (R102). "Question" is independent of observers and apparatus. README not updated.
+
+**Claude**
+
+- **What resets (result 698).** The pattern, the odds, relationships holding the settled distinction. The alternatives persist. Capacity is released. A fact is new.
+- **A reset told from ordinary change, without the word commitment (result 699).** The later pattern depends on less than the earlier carried, and on something the earlier did not fix. Applied to the complete arrangement.
+- **Certain outcome (results 701–702).** No change of pattern. Only what is conditioned upon. The description strains here: three readings.
+- **Select or initiate (result 703).** Both, by the view; and more than selection even for the whole.
+- **A settled question (result 704).** Stays answered. Only new instances open. The plainest meaning of possibility returning.
+- **Capacity (result 705).** Released in general, with qualifications. Interaction occupies; commitment releases and records.
+- **Time (result 706).** A partial order with no universal present. Mostly restates the direction.
+- **Three descriptions (result 708).** Not equivalent. The third gathers R20, R93 and "possibility returns", and adds a requirement of openness.
+
+**Asked of Allen:** whether a certain outcome commits.

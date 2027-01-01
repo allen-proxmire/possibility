@@ -936,6 +936,14 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Used in: RESULTS 672–682.
 - Status: **Provisionally accepted (Allen).**
 
+**R102. A commitment ends one question and supplies the conditions for the next.** *(Allen's working description of commitment, exchange 96)*
+- Allen's thought, in his words: "Things become actual when their possibilities reset. I'm a wave, then a new wave, because something happened."
+- GPT's expression of it, which Allen accepts and asks to be recorded as his working description: "A commitment ends one question and supplies the conditions for the next."
+- "Question" is independent of observers, consciousness, measurement apparatus and human knowledge. "It refers to something physically open in patterned possibility."
+- Where it stands to the other descriptions (RESULT 708): it contains "a commitment makes one possibility actual" and adds three things already among Allen's suppositions: that one question is settled and not everything (R20); that the fact conditions what follows (R93); that something is open again afterwards ("possibility returns"). It also requires that something was open beforehand, which the other descriptions do not.
+- The case it strains on (RESULT 702): an outcome already certain.
+- Status: **Allen's working description.** Not a mechanism, and not a rule for when a commitment occurs.
+
 ### F. Identified but not adopted
 
 **G9. Where nothing is present, nothing is singled out.**

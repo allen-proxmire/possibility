@@ -32,9 +32,10 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Answered by Allen, exchange 92:** a fourth reading of the case with no meeting place (the relationship still constrains what becomes actual jointly); restoration a separate stronger candidate; the three counts of capacity kept distinct, the second not necessarily physical capacity; compactness a mathematical requirement only.
 - **Answered by Allen, exchange 93:** truths about the whole that no part can establish, provisionally accepted (R101); three readings of the second kind of relationship kept open; the wording "doesn't narrow what can become actual" fails.
 - **Answered by Allen, exchange 94:** the wording of result 682 accepted as a candidate, with a reservation about examinations that can never be performed; third reading of space kept open; relationships may both constrain and enable.
-- **Result 689.** Leaving a thing in the pattern the answer names is the device's doing, and between separated parties it costs a pair more than the commitment. Should R21 be restated as a property of a kind of device?
-- **Result 695.** Spent relationship becomes history; capacity is released at the commitment. Is that what you mean by "possibility returns"?
-- **Result 697.** In the one-pair case, was a question about the original pair settled, if nothing at the pair bears the answer out?
+- **Still open from exchange 94:** whether R21 should be restated as a property of a kind of device (result 689); whether a question was settled in the one-pair case (result 697).
+- **Result 702.** The working description needs something open beforehand. Does a certain outcome commit? Three readings.
+- **Result 704.** After a commitment only new instances of a question open; the old one stays answered. Is that what you mean by possibility returning?
+- **Result 705.** Interaction occupies capacity; commitment releases it and records. Does that fit your picture of becoming more determinate?
 - **Still open from exchange 87:** whether either kind of reserve (result 611) matches what you had in mind.
 - **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
 - **Kept available, not constructed:** a further web under the third reading.
@@ -759,6 +760,18 @@ Result 694. Expected from the faint marker. Not calculated.
 
 **Q238. What does it mean to settle a question about a thing that is not left as the answer says?**
 Result 697.
+
+**Q239. Does a commitment require that something was open?**
+Results 701–702. The certain outcome; Allen's note, section on whether commitment requires uncertainty.
+
+**Q240. Open relative to what?**
+Result 702. A thing's own pattern, or the whole with the facts so far.
+
+**Q241. Why does a fact condition only one side of itself?**
+Result 706. Where the direction lies; unexplained.
+
+**Q242. Is there always a next question?**
+Result 709. Against R90, kept apart.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
