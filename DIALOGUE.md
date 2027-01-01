@@ -4148,3 +4148,119 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Not a commitment** in any case.
 
 **Asked of Allen:** which reading of the fourth case; whether a limited number of numbers is part of capacity.
+
+---
+
+## 92. A relationship that constrains what becomes actual without being demonstrable
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> I think there may be a fourth reading of your fourth
+> case. Examine this before choosing among the three.
+>
+> Consider two things sharing a joint pattern which
+> subsequently travel into regions whose futures never
+> overlap again.
+>
+> Compare two joint patterns.
+>
+> In the first, each thing alone has even odds, but
+> if both undergo the relevant commitments their
+> answers must agree.
+>
+> In the second, each thing alone has even odds, but
+> their answers must disagree.
+>
+> Now let both commitments occur, each in its own
+> region, with no possibility of bringing the answers
+> together afterwards.
+>
+> Under our existing joint commitment rule, must the
+> answers still respect the original relationship?
+>
+> Does there have to be somewhere their answers can
+> be compared for the relationship to constrain what
+> becomes actual?
+>
+> Distinguish:
+>
+> 1. A relationship continuing to exist.
+> 2. A relationship continuing to constrain what can
+>    become actual jointly.
+> 3. The ability to establish that relationship by
+>    a physical examination.
+> 4. The ability to restore the earlier pattern.
+>
+> Do not assume these are equivalent.
+>
+> If the joint odds still differ, then the relationship
+> has consequences for the possible history of the
+> whole, even though no individual region can examine
+> those consequences together.
+>
+> Is that compatible with our existing rules, including
+> history-independence, order independence and no
+> signalling?
+>
+> Also correct one point of logic.
+>
+> "The present carries everything the past can still
+> influence" states what the present must contain.
+> It doesn't say the present contains ONLY what can
+> be revealed by a subsequent examination.
+>
+> We've already distinguished the existence of a fact
+> from the ability to establish that it occurred.
+> Should the same distinction apply to relationships
+> in patterned possibility?
+>
+> Consider also whether there are two different kinds
+> of relationship:
+>
+> - Relationships through which possibility and
+>   controllable influence can pass.
+> - Relationships that constrain what can become
+>   actual jointly.
+>
+> My statement about space concerned the first.
+> Have we assumed that every relationship within
+> patterned possibility must itself be spatial?
+>
+> Your proposed completion of the preservation principle
+> also becomes automatically satisfied if there is
+> nowhere the influences can meet. Does that weaken it
+> to the point of leaving the original question open?
+>
+> For now, keep restoration as a stronger candidate,
+> rather than building it into availability.
+>
+> Keep the number of independent alternatives, the
+> number of parameters specifying a pattern, and the
+> number of complete patterns distinct. The second
+> isn't necessarily what I meant by physical capacity.
+> Also retain compactness as a mathematical requirement
+> until its conditions are actually established.
+>
+> I want to examine whether a relationship can remain
+> physically consequential to what becomes actual,
+> without ever again being physically demonstrable
+> from any one place.
+>
+> Do not introduce gravity, cosmological models,
+> mechanisms or thresholds yet.
+
+**Decisions recorded:** restoration a stronger, separate candidate (G27 annotated). The three counts of capacity distinct; the second not necessarily physical capacity; compactness a mathematical requirement until its conditions are established (G26 annotated). Two kinds of relationship recorded as a candidate distinction (G28).
+
+**Claude**
+
+- **Yes (result 664).** R61 has no clause about where answers can be compared. The two patterns lead to different pairs of answers.
+- **The logic (result 665).** Corrected. The relationship does influence what becomes actual, so the present carries it; and presents that can lead to different facts are different presents.
+- **Facts and relationships (result 666).** The distinction carries over, from R3 with R61.
+- **Four things (result 667).** 4 ⇒ 3 ⇒ 2 ⇔ 1. Two kinds of relationship; I had run them together.
+- **Compatibility (result 668).** With every rule named; required by history-independence.
+- **The second principle (result 669).** My completion was empty where it mattered. On Allen's reading the principle concerns what can become actual; it holds with no meeting place, with no requirement on space.
+- **Breaking (result 670).** A rival with a geographic clause cannot be refuted by observation; it costs a rule and, usually, R26. The reading commits CO to facts about the whole that no part can reach.
+
+**Asked of Allen:** whether he accepts that commitment; whether the second kind of relationship is outside space.

@@ -1130,6 +1130,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Allen's wording of the pair, exchange 90:** "Everything the past can still influence is carried by the present." (R65.) "Until something happens, everything about the present that can make a difference remains available to the future." ("The second is a candidate. Investigate its possible meanings before adopting it.")
 - **Possible meanings, exchange 90 (RESULT 645):** (i) patterns that differ go on differing; (ii) how well they can be told apart is unchanged; (iii) what could be brought out can still be brought out by an available process; (iv) only what a happening itself settles is excepted; (v) available to the future of the whole, not of each part. The first is too weak to exclude a world that blurs (RESULT 637). Allen's wording reads nearest to (ii) with (v). Not chosen.
 - **Corrected, exchange 90 (RESULT 639):** my statement that this gives reversibility "with limited capacity" counted a limited number of complete patterns. With a limited number of alternatives and unlimited patterns, meaning (i) does not give it. Meaning (ii) does.
+- **Allen, exchange 92, on capacity:** keep distinct the number of independent alternatives, the number of parameters specifying a pattern, and the number of complete patterns. "The second isn't necessarily what I meant by physical capacity. Also retain compactness as a mathematical requirement until its conditions are actually established." So the inverse-on-every-pattern and near-return conclusions (RESULT 653) stand only as conditional on a mathematical requirement whose physical conditions are not established.
 - Status: **Candidate.**
 
 **G27. Whatever the complete present makes physically available remains physically available through change in possibility, until something becomes actual.** *(Allen's stronger reading of the second principle, exchange 91; "This is a candidate. Do not adopt it yet.")*
@@ -1137,7 +1138,17 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - It has a causal requirement (RESULTS 655–659): a distinction is available only where influence from everything that carries it can arrive. For a distinction carried in a relationship between distant things, that is where influences from both can meet.
 - A case it does not decide (RESULT 658): where no future meeting place exists.
 - Does not say that something unrecoverable has become actual.
+- **Allen, exchange 92:** "keep restoration as a stronger candidate, rather than building it into availability." So restoration is a separate, stronger candidate and is not part of this one.
+- **Allen, exchange 92:** my proposed completion ("can still be brought out wherever influence from all that carries it can meet") "becomes automatically satisfied if there is nowhere the influences can meet". Accepted (RESULT 669): withdrawn as a completion. It describes where a relationship can be demonstrated, not whether it persists.
+- **Exchange 92 (RESULTS 663–670), a reading under examination:** what is kept is what can become actual and with what joint odds, whether or not any one place can examine it.
 - Status: **Candidate.**
+
+**G28. Two kinds of relationship.** *(Allen's question, exchange 92; a candidate distinction)*
+- a. Relationships through which possibility and controllable influence can pass. (Allen: "My statement about space concerned the first.")
+- b. Relationships that constrain what can become actual jointly.
+- Under the existing rules they are already different things (RESULT 667): the first is a link (R74); the second is the joint pattern of a linked pair, which passes no influence (R62). I ran them together in RESULTS 658–659.
+- How they depend on each other: establishing or examining the second needs the first. Its existing and constraining does not.
+- Status: **Candidate distinction.** Not every relationship in patterned possibility is assumed spatial.
 
 ## Retired and superseded
 

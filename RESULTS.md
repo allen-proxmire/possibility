@@ -6350,9 +6350,9 @@ Allen takes "unsorted cases behave as their average" on trial, restricted to gen
 - One more condition, separate from geometry: that there is something to carry the distinction to the meeting place. Two things that interact with nothing and are never turned back take their relationship with them.
 
 **658. No future place where their influences can ever meet.** *(Deduction; not decided)*
-- **In what physical sense is the distinction preserved? In none that any procedure can show.** No examination, anywhere, ever, has odds that depend on it. By the definition of result 641, two presents differing only in such a relationship are not different.
+- **In what physical sense is the distinction preserved? In none that any procedure can show.** No examination, anywhere, ever, has odds that depend on it. By the definition of result 641, two presents differing only in such a relationship are not different. *(Wrong. Exchange 92, results 663–666, Allen: under the joint commitment rule the two presents lead to different joint facts. They differ in what can become actual, though no one place can show it.)*
 - **Does the complete present include relationships that can never again have any physical consequence?**
-  - By the first principle, no. The present carries everything the past can still influence. This can influence nothing. Allen, exchange 78: "I lean toward whatever continues to have physical consequences being represented in the present."
+  - By the first principle, no. The present carries everything the past can still influence. This can influence nothing. *(An error of logic, corrected by Allen, exchange 92, result 665: the principle says what the present must contain, not that it contains only what an examination can reveal. And the relationship does influence what becomes actual.)* Allen, exchange 78: "I lean toward whatever continues to have physical consequences being represented in the present."
   - So history-independence is untroubled. Two such presents are the same present.
 - **The second principle is what is strained.** If the two things could once have met and now cannot, then something the present made available has ceased to be available, with nothing having become actual. Three ways to take that, none chosen:
   1. **It cannot occur.** Then the second principle places a requirement on the relationships through which possibility passes: what has been related can always be brought together in influence again. A requirement on space, from a principle about possibility.
@@ -6363,14 +6363,14 @@ Allen takes "unsorted cases behave as their average" on trial, restricted to gen
 
 **659. How it fits the picture of space.** *(Assessment)*
 - Allen's picture: space is the relationships through which possibility can pass. Then whether two things' influences can meet is not a fact beside the pattern. **It is part of the pattern:** a matter of which relationships there are for possibility to pass through.
-- On that picture the fourth case is a loss of relationships of the spatial kind, and the question "can a distinction become unavailable with nothing happening" becomes "can the relationships through which possibility passes be lost with nothing happening". The second principle, applied to them too, says no.
+- *(Exchange 92, result 667: this ran together two kinds of relationship. Allen's statement about space concerns those through which possibility passes, not those that constrain what becomes actual jointly.)* On that picture the fourth case is a loss of relationships of the spatial kind, and the question "can a distinction become unavailable with nothing happening" becomes "can the relationships through which possibility passes be lost with nothing happening". The second principle, applied to them too, says no.
 - So the second principle and the picture of space together suggest the first of the three readings: **possibility that has parted can always come together again.** That is near one sense of "possibility returns", and I note the resemblance without leaning on it.
 - It also restates locality. No signalling says what is done here does not show there. This says what is carried between here and there shows only where the two meet. The first is about odds; the second about where a distinction is.
 
 **660. Is there a geographic or causal requirement on availability?** *(Summary)*
 - **Causal: yes.** A distinction is available only within the common future of whatever carries it (result 655). This follows from the limit on influence and from procedures being somewhere.
 - **Geographic: only through that.** In the plain arrangement with an endless future the common future is never empty (result 657). Where it is empty, the principle is either a constraint on the structure of places, or limited in scope, or the present contains what can make no difference (result 658).
-- **For the second principle's wording:** "remains physically available" needs "somewhere in the future". Candidate completion, not adopted: *until something becomes actual, whatever the complete present makes available can still be brought out wherever influence from all that carries it can meet.*
+- *(The completion is withdrawn, exchange 92, result 669: it is satisfied automatically where there is nowhere to meet, and so leaves the question open.)* **For the second principle's wording:** "remains physically available" needs "somewhere in the future". Candidate completion, not adopted: *until something becomes actual, whatever the complete present makes available can still be brought out wherever influence from all that carries it can meet.*
 
 **661. What "remaining available" has come to mean.** *(Summary)*
 1. Available is what can be done, not what is done.
@@ -6385,3 +6385,92 @@ Allen takes "unsorted cases behave as their average" on trial, restricted to gen
 - **Could handing-on rescue the fourth case?** If each thing hands the relationship to slower carriers that can meet, yes. Then it was not the fourth case.
 - **Is "no procedure can show it" the same as "it is not there"?** Only on the operational test. Allen's note warns: do not treat inability to reconstruct a history as evidence it never occurred. That was said of facts. A relationship in possibility is not a fact, and the warning may not carry over. Left open.
 - **Does the three-pattern world contradict anything else we hold?** R97, if read as restoration. Nothing older.
+
+---
+
+## A relationship that constrains what becomes actual without being demonstrable (exchange 92)
+
+Allen proposes a fourth reading of the case with no future meeting place. Conceptual; no gravity, cosmological models, mechanisms or thresholds. Restoration is kept as a separate, stronger candidate. The three counts of capacity stay distinct, and compactness stays a mathematical requirement whose conditions are not established.
+
+**663. The arrangement.** *(Allen's)*
+- Two things share a joint pattern and travel into regions whose futures never overlap again.
+- *Pattern one:* each alone has even odds; if both undergo the relevant commitments, their answers agree. *Pattern two:* each alone has even odds; their answers disagree.
+- Both commitments occur, each in its own region. The answers can never be brought together.
+
+**664. Under the existing joint commitment rule, must the answers still respect the relationship? Yes.** *(Deduction)*
+- R61: when two separate things each commit, the odds of the pair of outcomes are fixed by the joint pattern, and are the same whichever commitment is counted first. Allen's condition on it: "for separated local operations that cannot influence one another. There needn't be a physically meaningful first commitment."
+- The rule has no clause about where the answers can be compared. It applies to this case as it stands, and more simply than usual, since here there is no first commitment in any sense.
+- So under pattern one the pair of answers is (0,0) or (1,1). Under pattern two it is (0,1) or (1,0). **The two patterns lead to different joint histories.**
+- **There does not have to be anywhere the answers can be compared for the relationship to constrain what becomes actual.** Under the rules as they are.
+
+**665. The point of logic.** *(Correction; Allen's)*
+- "The present carries everything the past can still influence" says what the present must contain. I read it as saying the present contains only what a later examination can reveal. That does not follow.
+- And even on its own terms I misapplied it. The relationship **does** still influence something: which pairs of answers can become actual. I counted as influence only what can be examined at one place.
+- So by the first principle the relationship **is** carried in the present. Indeed it must be: the two presents can lead to different facts, so by history-independence (R65) they cannot be the same present.
+- Result 658's statement that two such presents "are not different" is withdrawn.
+
+**666. Should the distinction between a fact and the ability to establish it apply to relationships in possibility?** *(Deduction)*
+- Allen's premise: a fact is something that happened "whether anybody knows it or not" (R3).
+- A relationship in possibility is not a fact. Nothing has happened. But it constrains facts. If facts do not depend on being established, then a constraint on which facts can occur together does not depend on anyone's being able to establish that they occurred together.
+- **So yes, and it is not a further assumption: it follows from R3 with R61.** The pair (0,0) occurred, or it did not, whether or not any place can hold both answers.
+- The one way to refuse it is to hold that there is no fact about the pair beyond the two facts singly, unless some place can hold both. That is a different ontology from Allen's.
+
+**667. Four things that are not equivalent.** *(Deduction)*
+
+| | what | what it needs |
+|---|---|---|
+| 1 | the relationship continues to exist | nothing |
+| 2 | it continues to constrain what can become actual jointly | nothing further, under our rules: a relationship is the joint odds |
+| 3 | it can be established by a physical examination | a place where the two things, or their answers, can meet |
+| 4 | the earlier pattern can be restored | the things brought together, no commitment yet, and an available inverse |
+
+- 4 ⇒ 3 ⇒ 2 ⇔ 1. Not backward: Allen's case has 2 without 3. Answers compared after both commitments give 3 without 4.
+- **Two kinds of relationship (G28).** Under the rules they were already different:
+  - *those through which possibility and controllable influence pass:* links (R74). Allen's picture of space concerns these;
+  - *those that constrain what can become actual jointly:* the joint pattern of a linked pair. It passes nothing (R62).
+- **I had assumed, in results 658–659, that a relationship persists only where the first kind is available to it.** The rules do not say that. The second kind needs the first in order to be **established** (things must have met, or facts about intermediaries must be sorted: result 448) and in order to be **examined**. It needs nothing of the first kind in order to **exist and constrain**.
+- So not every relationship in patterned possibility is spatial. The second kind has no where. It belongs to the whole. This agrees with the earlier finding that the present is not a set of places (results 297, 329, 354).
+
+**668. Is it compatible with the existing rules?** *(Deduction)*
+
+| rule | compatible? |
+|---|---|
+| history-independence (R65) | yes, and required: presents that can lead to different joint facts are different presents |
+| order independence (R61) | yes: it is the rule being applied; no first commitment is needed |
+| no signalling (R62) | yes: each thing alone has even odds under both patterns, whatever is done at the other. Nothing can be sent. It is because nothing passes that the constraint needs no path |
+| a fact is independent of future events (R26) | yes. And it tells against the rival (result 670) |
+| a certain prediction is not an actual event (exchange 34) | yes: after one commitment the other thing is certain, and nothing has happened there until its own commitment |
+| limit on controllable influence (R79) | yes: nothing here is controllable |
+
+- **So a relationship can remain physically consequential to what becomes actual without ever again being demonstrable from any one place.** Nothing in the rules forbids it, and R61 as it stands asserts it.
+
+**669. The second principle in this light.** *(Deduction)*
+- **My completion was empty where it mattered.** "Can still be brought out wherever influence from all that carries it can meet" is satisfied automatically if there is nowhere to meet. As Allen says, it leaves the original question open. Withdrawn as a completion. It is a true statement about demonstrability (item 3), and it is not a statement of preservation.
+- **Allen's fourth reading:** what change in possibility must not narrow is **what can become actual, and with what joint odds.** Not what can be examined from a place.
+- On that reading, in the case with no meeting place:
+  - the relationship is **kept** (items 1 and 2);
+  - demonstrability and restorability are **lost** (items 3 and 4), and their loss is not a loss of anything the present contains. It is a limit on what any one place can do.
+- So the strain I reported in result 658 goes. The second principle holds in that case, with no requirement on space, and with nothing in the present that makes no difference.
+- **It still excludes the earlier counterexamples.** The blurring world narrows what can become actual with what odds. "Three patterns, one question" removes a three-way answer that could have become actual. Neither depended on a where.
+- **What it no longer gives:** restoration (kept as a stronger, separate candidate, as Allen directs); and any constraint on the relationships through which possibility passes. Result 659's suggestion, that what has parted can always come together again, loses its support.
+- Where the relationship ends up: when both commitments occur, it has become a pair of facts that respect it. Its consequence is then in the history of the whole for good, though in no one place.
+
+**670. Attempts to break.** *(Deduction)*
+- **A rival rule: the joint constraint holds only where the answers can be compared.** No observation from any place could tell it from R61. Against it:
+  - whether answers can be compared is usually a matter of what happens later (a mirror, a turning back). Then the facts at the two things would depend on future events, against R26. Only where the absence of any meeting place is fixed by the present does the rival escape that;
+  - it needs a geographic clause added to R61;
+  - it is discontinuous: a meeting after any length of time, however great, requires the constraint; no meeting at all removes it.
+  So the rival is not refuted. It costs an extra rule, and R26 in most cases.
+- **Is "the history of the whole" meaningful where no place can hold it?** On Allen's premise a fact does not need a holder. But this commits CO to there being a fact of the matter about the whole that no part can reach. That is a real commitment, and some would decline it. It is compatible with every rule we have.
+- **Can it ever be tested?** Not in this case, by construction. Its standing rests on the generality of R61 and on R3, not on observation.
+- **Does the constraint need anything to pass between the regions at the time of the commitments?** Under the rules, no: R62. That a joint constraint is honoured with nothing passing is the same feature we accepted in exchange 34. This case removes the last appearance of a path.
+- **Does a relationship that never meets a commitment have any consequence?** None in what is actual. It exists as what would constrain, like an opportunity not used.
+- **Is item 2 really the same as item 1?** Under our rules a relationship is nothing over and above joint odds for some pair of questions. If there were relationships that constrain no possible pair of answers, they would be 1 without 2. We have none.
+
+**671. What this does to "remaining available".** *(Summary; replaces result 661 in part)*
+- Three things were run together under "available":
+  1. **can constrain what becomes actual:** kept by change in possibility, everywhere, with no where;
+  2. **can be demonstrated:** needs a place where the carriers' influences meet;
+  3. **can be restored:** needs that and an available inverse.
+- The second principle, on Allen's fourth reading, is about the first. The causal requirement of result 655 is about the second and third.
+- The three counts of capacity stay apart, and the physical meaning of capacity is not identified with the number of parameters of a pattern.
