@@ -74,6 +74,6 @@ This is not an established physical theory. It is an attempt to find out how far
 | [RESULTS.md](RESULTS.md) | What has been established and what each result depends on |
 | [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md) | Open questions and abandoned approaches |
 | [DIALOGUE.md](DIALOGUE.md) | The investigation in order |
-| [POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md](POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md) | A research note of exploratory ideas |
+| [POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md](NOTES/POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md) | A research note of exploratory ideas |
 | [WORKSPACE/README.md](WORKSPACE/README.md) | Working notes and runnable checks |
 | [Critical review of the programme](WORKSPACE/notes/60-review-of-the-programme.md) | An assessment, including the strongest reasons for doubt |
