@@ -3582,3 +3582,100 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **A difficulty (result 599).** The particularity of the pattern present.
 
 **Asked of Allen:** whether there is a reserve; where a pattern's particular form comes from.
+
+---
+
+## 87. Specificity of form and specificity of occurrence
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Your question about where a pattern's own particularity
+> comes from deserves priority.
+>
+> First, distinguish two meanings of particularity.
+>
+> An electron pattern can have a perfectly definite form,
+> with definite physical properties and relationships,
+> while its eventual outcome remains open.
+>
+> Possibility supplies the structure of what can happen.
+> Commitment supplies the particularity of what does happen.
+>
+> The first sentence already permits specificity of form.
+> The second concerns specificity of occurrence.
+>
+> Do these two kinds of specificity require the same
+> explanation?
+>
+> Consider a fourth possibility alongside your three
+> explanations of where a pattern's particular form comes
+> from:
+>
+> Certain forms of patterned possibility may be necessary
+> consequences of the requirements for patterning itself.
+>
+> That has been part of the original objective throughout.
+>
+> Examine what we've already established under four
+> headings:
+>
+> 1. Structure required by the consistency of patterned
+>    possibility itself, if any.
+>
+> 2. Structure supplied independently as physical law.
+>
+> 3. Structure inherited from earlier arrangements and
+>    accumulated history.
+>
+> 4. Particularity supplied by actual occurrences.
+>
+> Which distinctions genuinely hold? Which overlap?
+> How much have we actually moved from the second
+> heading into the first?
+>
+> Be especially careful about necessity conditional on
+> assumptions that themselves need explaining.
+>
+> Two further challenges:
+>
+> Differentiation and constraint may be different.
+> Differentiation can make alternatives available that
+> didn't previously exist as distinguishable alternatives.
+> A relationship can subsequently constrain their
+> combinations. Don't assume differentiation necessarily
+> reduces possibility.
+>
+> Also, a commitment can be highly conditional upon what
+> preceded it. What is unconditional is that once something
+> has happened, its having happened is no longer an open
+> question. Is calling commitment an unconditional
+> constraint adding anything to the original definition?
+>
+> Keep the reserve question open. Consider whether a
+> reserve that is available to particular things or places
+> would already be patterned to that extent, and whether
+> that matters for the distinction between absolute and
+> patterned possibility.
+>
+> No new mechanism, calculation, threshold or formalisation.
+>
+> The central question is whether the specificity of
+> patterned possibility might arise in part from necessity,
+> while the specificity of what actually happens arises
+> through commitment.
+
+**Decisions recorded:** two kinds of specificity, and necessity as a fourth source of form (annotated on R91). Reserve kept open.
+
+**Claude**
+
+- **Two specificities (results 602–603).** They cannot have wholly the same explanation: occurrence can shape form, form never supplies occurrence, and every occurrence presupposes a form.
+- **The four headings (results 604–607).** Strictly nothing has moved from law to necessity. Conditionally, one region: how possibilities combine and respond, given cancellation and no signalling. It is standard physics by another route. Two clean lines around necessity; two movable lines around law; occurrence flows into history.
+- **What necessity would need (result 608).** A statement of what patterning itself requires.
+- **Differentiation is not constraint (result 609).** It opens; relationship conditions.
+- **"Unconditional constraint" withdrawn (result 610).**
+- **The reserve (result 611).** Available to particular places: already patterned, and is capacity. Available to nothing in particular: the inexhaustibility of differentiation.
+- **The central question (result 612).** Coherent. Evidence partial and conditional. The first thing to examine would be cancellation.
+
+**Asked of Allen:** what patterning itself requires; whether to examine cancellation.

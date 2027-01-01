@@ -857,6 +857,8 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - What else it would explain: where to look for the forms of law (possibility) and where not (commitment).
 - Replaceable? Unknown.
 - **Allen, exchange 71:** "The division of labour is a restatement of my original premise. Keep it as such. Don't count it as a result." So it is not counted as a result. RESULTS 428 and 442 are marked accordingly.
+- **Allen, exchange 87. Two kinds of specificity:** "An electron pattern can have a perfectly definite form, with definite physical properties and relationships, while its eventual outcome remains open. … The first sentence already permits specificity of form. The second concerns specificity of occurrence." So "particularity" here means particularity of what happens, not of form.
+- **Allen, exchange 87, a fourth source of a pattern's form, alongside history, inclusion of every pattern, and a particularity that is not commitment:** "Certain forms of patterned possibility may be necessary consequences of the requirements for patterning itself. That has been part of the original objective throughout." Audit of how far this has been achieved: RESULTS 604–608.
 - Status: **a restatement of Allen's premise.** Not a result.
 
 **R92. Absolute and patterned possibility.** *(Allen's supposition, exchange 71)*
