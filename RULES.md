@@ -1210,7 +1210,17 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Allen: "I want to keep open the possibility that continuous becoming, discrete occurrences and the resolution of particular alternatives are three different things. Do not invent a third primitive simply to accommodate this possibility."
 - Under the existing rules the three can be kept apart with commitment alone (RESULT 743): a distinction that is physically distinguished and whose answer is certain could be actual continually, with no effect on any pattern (R64); a distinction whose answer is open is resolved only by something further, and discretely. Offered as a reading. **Not adopted**, and continuous becoming is not adopted.
 - Goes back to Allen's lead of exchange 12: committing to existence need not mean committing to a particular location.
+- **Allen, exchange 100:** "Between physically distinguished and actual" is "a good provisional statement of the commitment problem". The reading is to be investigated further. "Do not infer that certainty constitutes actuality." Kept open: "whether identity, physical distinction and actuality are different levels of relational organisation or fundamentally different concepts."
+- **Exchange 100 (RESULTS 753–758):** a respect can be actual while others stay open exactly so far as what responds to it responds alike across the open alternatives. The reading survives the eraser, partial commitment, certain answers, history-independence and no signalling. It still adds an assumption: that something occurs where a respect is distinguished and certain.
 - Status: **Kept open.**
+
+**G33. Reality is relational and dynamic to the bones.** *(Allen's philosophical leads, exchange 100; "Treat these as philosophical leads only")*
+- Allen: "It seems to me that reality is relational and dynamic to the bones." He has been thinking about identity through contrast, the prevalence of opposites and dualities, and the way relationships can themselves enter relationships.
+- An old expression of his: "One is none, two to do, three to be." "Do not assume this is true or attempt to make the numbers fundamental."
+- His intuition: "two identical things in a completely symmetrical relationship have a relatively poor relationship. Two different things, or three otherwise identical things, can have a richer relational structure." This was part of how he first came to the idea of blinking, on and off, as a possible source of contrast.
+- Where the existing rules touch these (RESULTS 746–751): a difference has physical significance only where something would respond to it differently (R22); two identical things can differ only in their relationships to others; a third thing can respond to the relationship between two without responding to either.
+- The numbers are not made fundamental. The old formalisation is not revived.
+- Status: **Philosophical leads.**
 
 ## Retired and superseded
 

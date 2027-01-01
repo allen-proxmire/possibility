@@ -5092,3 +5092,151 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Three things with no third primitive (result 743).** A reading, not adopted.
 
 **Asked of Allen:** whether that reading should be examined.
+
+---
+
+## 100. Relationship, identity, and what becomes actual
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Yes. "Between physically distinguished and actual"
+> is a good provisional statement of the commitment
+> problem.
+>
+> Yes, investigate the three-things reading further.
+> And yes, physical distinguishability coming in degrees
+> appears relevant to my continuum of constraint.
+>
+> Before proceeding, I want to introduce some recent
+> philosophical thoughts I've been discussing with GPT.
+>
+> It seems to me that reality is relational and dynamic
+> to the bones.
+>
+> I've been thinking about identity through contrast,
+> the prevalence of opposites and dualities, and the
+> way relationships can themselves enter relationships.
+>
+> An old expression of mine is:
+>
+> "One is none, two to do, three to be."
+>
+> Do not assume this is true or attempt to make the
+> numbers fundamental.
+>
+> My intuition is that two identical things in a
+> completely symmetrical relationship have a relatively
+> poor relationship. Two different things, or three
+> otherwise identical things, can have a richer
+> relational structure.
+>
+> This was also part of how I originally arrived at
+> the idea of blinking, on and off, as a possible
+> source of contrast.
+>
+> Treat these as philosophical leads only.
+>
+> First examine identity and physical distinction.
+>
+> Does a difference acquire physical significance
+> only through a relationship in which something
+> responds differently?
+>
+> Can two intrinsically identical things acquire
+> distinct physical identities entirely through their
+> different relationships?
+>
+> What does a third thing make possible that two
+> things alone cannot provide?
+>
+> Consider GPT's example.
+>
+> A and B each have two alternatives. A third thing
+> C responds only to whether A and B agree or differ.
+>
+> C distinguishes neither A nor B individually.
+> It distinguishes their relationship.
+>
+> Suppose C commits to an answer.
+>
+> Can something become actual about the relationship
+> between A and B while neither member acquires a
+> definite individual answer?
+>
+> Starting with two independent equal superpositions,
+> does such a commitment establish an entangled
+> relationship between them?
+>
+> Examine what this says about commitment establishing,
+> preserving and releasing relationships.
+>
+> Distinguish the following possible aspects of
+> relational richness:
+>
+> - The strength of a distinction.
+> - The number of things responding to it.
+> - The number of independent distinctions to which
+>   an arrangement can respond.
+> - Relationships between relationships.
+> - The ability of the arrangement to distinguish
+>   its own conditions.
+>
+> Do not formulate N yet.
+>
+> Then return to your proposal about continuous
+> becoming, discrete occurrences and resolution.
+>
+> Could something be continuously actual in some
+> respects while remaining patterned possibility
+> in others?
+>
+> In particular, revisit my early thought that
+> commitment to existence needn't imply commitment
+> to location.
+>
+> Consider an electron with definite charge, mass
+> and existence but unresolved location.
+>
+> Which of those properties are merely definite in
+> the pattern, which could be actual, and what physical
+> difference would the distinction make?
+>
+> Could blinking concern particular relationships
+> or properties rather than an entire thing?
+>
+> Would such commitments preserve interference in
+> the unresolved alternatives?
+>
+> Try to break this reading with our existing results,
+> especially the eraser, partial commitment, certain
+> answers, history-independence and no signalling.
+>
+> Do not infer that certainty constitutes actuality.
+>
+> Keep open whether identity, physical distinction
+> and actuality are different levels of relational
+> organisation or fundamentally different concepts.
+>
+> No new mechanism, numerical threshold, fitted
+> constant or revival of the old formalisation.
+>
+> I want to understand whether the relational nature
+> of patterned possibility can tell us anything about
+> what becomes actual, and whether becoming actual
+> can itself establish new relationships.
+>
+> Leave the README unchanged.
+
+**Decisions recorded:** philosophical leads recorded as leads (G33); the numbers not made fundamental. The three-things reading investigated (G32 annotated). README unchanged.
+
+**Claude**
+
+- **Identity and distinction (results 746–748).** Under R22 a difference is physical only where something would respond differently. Identical things differ only in their relationships. A third thing lets a relationship itself be responded to.
+- **GPT's example (results 749–751).** Verified. After C responds the relationship is held by the three and by no pair. After C commits A and B are fully linked and each is still even. Something is actual about the relationship and nothing about either member. The commitment turns a relationship among three into one between two, with a fact. It establishes, preserves, releases and binds at once.
+- **Richness (result 752).** Five dimensions, varying separately. N not formulated.
+- **The reading (results 753–758).** A respect can be actual with the rest open so far as its responder is blind to the rest (1.000, 0.988, 0.707, 0). Charge and mass seen from far off are candidates. No difference to any odds. Blinking respect by respect is what R20 gives. Not broken; two limits; one added supposition.
+- **The larger question (results 759–760).** Four things the relational nature says about what can become actual. Identity and distinction are relational; actuality is not reduced to relationship by the rules.
+
+**Asked of Allen:** whether to take the added supposition on trial.

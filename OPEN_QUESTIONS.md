@@ -36,9 +36,10 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Answered by Allen, exchange 97:** "Possibility can return without history returning" a working statement (R103); reluctant to require uncertainty for commitment; my slogan about capacity replaced by his candidate (G29); what resets may be what is given (G30).
 - **Answered by Allen, exchange 98:** "an outcome becomes a condition" accepted as working description (R104); his three-sentence articulation a candidate (G31); no signature of becoming actual required beyond consequences; determinacy depends on what persists of history in the present.
 - **Answered by Allen, exchange 99:** README link corrected; commitment is comfortably a premise; continuous becoming, discrete occurrences and resolution of alternatives kept open as three things, with no third primitive (G32).
-- **Result 743.** A reading under which the three are distinct with commitment alone: what is physically distinguished and certain is actual as it goes; open distinctions resolve discretely by something further. Do you want it examined or set aside?
-- **Result 741.** The gap is between "physically distinguished" and "actual". Is that the right statement of the commitment problem for you?
-- **Result 745.** "Physically distinguished" comes in degrees. Does that connect with your continuum of constraint?
+- **Answered by Allen, exchange 100:** "between physically distinguished and actual" accepted as a provisional statement of the commitment problem; the three-things reading to be investigated; degrees of distinction relevant to his continuum of constraint; philosophical leads recorded (G33).
+- **Result 758.** The reading adds one supposition: that something occurs where a respect is distinguished and certain. Take it on trial, or leave it as a reading?
+- **Result 752.** Five dimensions of relational richness. Which, if any, is nearest to what you mean by becoming more real?
+- **Result 754.** Distant things respond to how much charge or mass there is and hardly to where. Is that the kind of thing you had in mind by commitment to existence without location?
 - **Still open from exchange 87:** whether either kind of reserve (result 611) matches what you had in mind.
 - **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
 - **Kept available, not constructed:** a further web under the third reading.
@@ -810,6 +811,18 @@ Result 745. Near the continuum of constraint and multiplicity.
 
 **Q253. Does nature supply responders that respond alike to several alternatives?**
 Results 734, 745. Needed for a coarse commitment that leaves finer interference intact.
+
+**Q254. Does something occur wherever a respect is physically distinguished and certain?**
+Results 755, 758. The one supposition the three-things reading adds.
+
+**Q255. Which respects of a thing have responders blind to everything else left open?**
+Results 753–754, 757. Charge and mass seen from far off are candidates.
+
+**Q256. Can actuality be reduced to relational organisation?**
+Result 760. Identity and physical distinction can. Actuality, not under the rules as they stand.
+
+**Q257. Is relational richness one quantity?**
+Result 752. At least five dimensions.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?

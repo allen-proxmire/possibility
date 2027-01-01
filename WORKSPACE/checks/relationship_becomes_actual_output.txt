@@ -1,0 +1,19 @@
+A and B independent, each open evenly between its two alternatives
+  relationship between A and B: 0.0
+C has responded (agree -> c0, differ -> c1); nothing committed
+  A and B, C left out of account: relationship -0.0
+  A and C, B left out of account: relationship -0.0  (C tells nothing about A alone)
+  A alone: [0.4999999999999998, 0.4999999999999998] ; C alone: [0.4999999999999998, 0.4999999999999998]
+C commits
+  answer 'agree' (odds 0.50): A-B pattern [0.707 0.    0.    0.707], relationship 1.000; A alone [0.5000000000000001, 0.5000000000000001]
+  answer 'differ' (odds 0.50): A-B pattern [0.    0.707 0.707 0.   ], relationship 1.000; A alone [0.5000000000000001, 0.5000000000000001]
+  cases not sorted by the answer: relationship -0.0
+the same by a reversible interaction between A and B directly (A's alternative switched if B is on 1, from A on 0 and B open):
+  relationship 1.0 ; nothing committed; can be undone
+
+A coarse responder and interference
+three routes, a responder that answers alike to A and B (strength of its distinction between A and B = d):
+  d = 0.0: A-B relationship left 1.000 ; A-C left 0.000
+  d = 0.1: A-B relationship left 0.988 ; A-C left 0.000
+  d = 0.5: A-B relationship left 0.707 ; A-C left 0.000
+  d = 1.0: A-B relationship left 0.000 ; A-C left 0.000
