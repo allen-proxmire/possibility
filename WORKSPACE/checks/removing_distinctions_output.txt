@@ -1,0 +1,21 @@
+Odds of each triple of new answers (member 1, member 2, R0), twelve in all:
+  no earlier commitment  [0.0833 0.0833 0.0833 0.0833 0.0833 0.0833 0.0833 0.0833 0.0833 0.0833
+ 0.0833 0.0833]
+  committed 00           [0.0833 0.0833 0.0833 0.0833 0.0833 0.0833 0.0833 0.0833 0.0833 0.0833
+ 0.0833 0.0833]
+  committed 11           [0.0833 0.0833 0.0833 0.0833 0.0833 0.0833 0.0833 0.0833 0.0833 0.0833
+ 0.0833 0.0833]
+Greatest difference in odds between any two histories: 4.2e-17
+After each triple of answers the pattern of pair and R0 is the definite one named by the answers, the same in every history.
+The askers' records are the answers themselves, so their odds are the table above: identical.
+
+So the whole present after the procedure, as a list of possible presents with their odds, is the same for all three histories.
+
+What the same procedure does NOT do: return a predetermined state.
+  Every answer is open (odds 1/12 each). The present afterwards is one of twelve, by chance, in every history.
+
+Comparison with asking X of both members (the procedure of result 373): odds that the two answers agree
+  no earlier commitment  1.00
+  committed 00           0.50
+  committed 11           0.50
+Asking X of both leaves the occurrence visible; asking Y of one and X of the other does not.

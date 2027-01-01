@@ -2257,3 +2257,44 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Meeting point (result 383).** Part of Allen's picture of history follows from the five.
 
 **Asked of Allen:** whether R88 is meant without exception; next consolidation step.
+
+---
+
+## 66. Removing distinctions; the core rechecked; the commitment specification
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> GPT has constructed a counterexample to results 376, 377 and 383. The physical distinction between all three starting histories can be removed statistically by a fixed procedure, including every new answer record, without selecting favourable outcomes.
+>
+> Please reproduce the calculation in the attached note.
+>
+> Keep distinct:
+>
+> Making something never have happened.
+>
+> Removing every present physical distinction between histories.
+>
+> Restoring a particular predetermined physical state.
+>
+> I haven't decided that "history accumulates" requires permanent physical distinguishability. Keep that question open. Don't replace it with "settledness by chance" yet.
+>
+> Recheck the five independence tests against the complete wording of the remaining rules, particularly the rival for R26 against R61 and already-certain alternatives.
+>
+> Then proceed to the commitment specification. Before seeking another mechanism, establish exactly what a commitment must accomplish, what it may accomplish, and what it cannot accomplish under our existing rules.
+>
+> Hold the order-from-reachability
+
+*(The message ends there. Read as: hold the order-from-reachability investigation. No note was attached to the message as received.)*
+
+**Decisions recorded:** whether "history accumulates" requires permanent distinguishability kept open; "settledness by chance" not adopted; order from reachability held.
+
+**Claude**
+
+- **The note did not arrive.** A construction was rebuilt from Allen's description (result 385): two different crosswise questions to the pair and a three-way question to the responder give odds 0.0833 for each of twelve triples in all three histories, difference 4 × 10⁻¹⁷. Results 376, 377 and 383 are wrong where they say the occurrence cannot be reliably erased.
+- **Three things kept distinct (result 386).** Never happened: no. Removing every present distinction: yes, by further commitments. Restoring a predetermined state of everything: no.
+- **The core rechecked (results 389–391).** The R26 rival breaks R61's complete wording; no signalling follows from R61 and R14 without R26. R20's second clause presupposes R61. R61's own content is that separated commitments count as one joint commitment. Four principles about commitment on top of the single-thing rules; R26 independent and unused there.
+- **The specification (results 392–396).** Ten musts, nine mays, nine cannots, six things unspecified. The "how" is nearly fixed; the "when" is untouched. A mechanism must add an occasion, a rate and a criterion of completeness.
+
+**Asked of Allen:** whether the rebuilt construction matches GPT's; what follows the specification.
