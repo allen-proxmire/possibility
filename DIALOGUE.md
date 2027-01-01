@@ -2559,3 +2559,17 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Accumulated history (results 453–454).** Consistent with the rules. It moves structure from "specified" to "happened". A true reduction would need the laws to fix the kind of structure that accumulates.
 
 **Asked of Allen:** whether to examine the kind of structure that accumulates.
+
+---
+
+## 72. Allen's research note
+
+*(1 January 2027.)*
+
+**Allen** supplied a note, "Possibility, Constraint, and the Continuum of Reality", with the message:
+
+> make this a .md and save to the main page. read it as my spitballing and ideas to consider going forward.
+
+**Decisions recorded:** the note is saved unaltered at the top level of the repository as [POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md](POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md). It is Allen's own document. Its contents are exploratory suppositions, to be considered going forward. Nothing in it is promoted to a rule or counted as a result. No calculation or mechanism is begun. Its own instructions for later sessions stand, among them: do not identify decoherence with commitment; do not assume relational size is a count; do not assume N is an absolute threshold or that a ratio removes the need for a constant; do not treat the inability to reconstruct a history as evidence that it never occurred; do not assume a physically certain future has already become actual; do not mistake the recovery of an original premise for a newly derived result.
+
+**Claude:** saved and linked from the README and OPEN_QUESTIONS. Noted for Allen where the note touches records already in the repository; nothing investigated.

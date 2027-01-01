@@ -492,6 +492,8 @@ Result 453. A suggestion only.
 **Q165. Can accumulated structure be told from structure inherited from the start?**
 Results 444, 453. Not by the rules.
 
+**Allen's research note of 1 January 2027** ([POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md](POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md)) preserves fifteen questions for future investigation (its section 14). They are kept there in his words and not copied here. None has been taken up. No calculations were requested.
+
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
 
