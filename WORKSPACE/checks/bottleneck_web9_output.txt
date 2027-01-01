@@ -1,0 +1,50 @@
+A. Ninth web. Independent origins: 33;  ways on from them: 244
+   moment:    0.20   0.30   0.39   0.40   0.60   0.80   0.95
+   carried:    244    244    244    243    243    243    241
+   place 919: time 0.023, position 2.291, ways in 0, ways on 9
+   place 928: time 0.090, position 1.633, ways in 0, ways on 11
+   place 1109: time 0.399, position 1.934, ways in 9, ways on 1 -> [np.int64(331)]
+   place 331: time 0.404, position 1.936, ways in 3, ways on 9
+   919 an origin: True;  928 an origin: True;  919 -> 1109 direct: True;  928 -> 1109 direct: True
+   origin 919 alone: supplies 9, carried to 0.8: 9
+   origin 928 alone: supplies 11, carried to 0.8: 11
+   both together: supply 20, carried to 0.8: 19
+   one distinction fewer from origin 919: supplied 243, carried to 0.8: 243
+   one distinction fewer from origin 928: supplied 243, carried to 0.8: 243
+   one distinction fewer from origin 781: supplied 243, carried to 0.8: 242
+   one distinction fewer from origin 14: supplied 243, carried to 0.8: 242
+   (origin '14' read as the place with index 14: an origin: True)
+   one variation per origin: supplied 33, carried to 0.8 and 0.95: 33, 33
+   the whole web's future edge is at time 1. Light from 1109 reaches that edge between positions 1.33 and 2.54; the web spans 0 to 3.0.
+
+B. GPT's deliberate repair (no predictive credit): one place added at t = 1.01, just inside 1109's light line.
+   ways on from 1109 now: 2;  demand kept at 244;  carried to 0.8: 244
+
+C. Random extension beyond the original boundary, at the same density (not a repair): times 1 to 2, positions -1 to 4;
+   and the sides filled in for times 0 to 1 (positions -1 to 0 and 3 to 4). Demand kept as in A. Twelve extensions.
+   extension:                       1     2     3     4     5     6     7     8     9    10    11    12
+   ways on from 1109:               5     5     3     3     3     2     3     3     3     4     3     4
+   carried to 0.80 (of 244):      244   244   244   244   244   244   244   244   244   244   244   244
+   carried to 0.95:               244   244   244   244   244   244   244   244   244   244   244   244
+   carried to 1.50:               244   244   244   244   244   244   244   244   244   244   244   244
+   carried to 1.90:               244   244   244   244   244   244   244   244   244   244   244   244
+   (the demand of 244 was fixed from the original web; in an extended web the origins themselves gain ways on, not counted here.)
+
+D. The three webs of the original section D, web by web (that section printed only averages to the nearest whole number).
+   web 10: origins 32, supplied 244; carried to 0.2, 0.4, 0.6, 0.8, 0.95: 244, 244, 244, 244, 244
+   web 11: origins 36, supplied 270; carried to 0.2, 0.4, 0.6, 0.8, 0.95: 270, 270, 270, 270, 269
+   web 12: origins 34, supplied 243; carried to 0.2, 0.4, 0.6, 0.8, 0.95: 243, 243, 243, 243, 243
+
+E. Does a rule that uses only what is at each place achieve the routing? Ninth web, original boundary.
+   Each place turns what arrives on its ways in into what leaves on its ways on by a fixed rule of its own, chosen without
+   regard to anything downstream: norm-keeping where it has at least as many ways on as in; as nearly so as possible otherwise.
+   places reached: 1015;  places asked to pass on more independent distinctions than they have ways on: 441
+   of 244 supplied, at moment 0.8: kept whole (strength 1): 20;  weakened: 223;  lost entirely: 1
+   total odds kept, averaged over the 244: 0.533
+   one pattern per origin (spread evenly over its ways on), same place-by-place rules: total odds kept at 0.8, over the 33 origins: mean 0.534, least 0.388, greatest 0.693
+   places in the middle of this web with fewer ways on than ways in: 49%
+
+F. The earlier counterexample (result 521): what is kept and what is lost over A and B together.
+   before the commitment: one joint pattern; how far A and B together are from a single definite pattern: 0.000
+   after (answer not used): which of the three is still told by B with certainty; distance from a single definite pattern: 0.656
+   A reversible change on A and B together, with the same routing, would leave it at 0.000.

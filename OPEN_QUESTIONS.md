@@ -20,9 +20,11 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Waiting at Allen's direction (exchange 75):** whether the laws fix the kind of structure that accumulates (result 454).
 - **Results 478–479, 487, 493.** Of what is N to be a measure? Still open (Allen, exchange 77). Candidates now: constraint, coherence, multiplicity, the reading set, the recovery whole, how much is settled, a ratio of capacities. Nothing selected.
 - **Answered by Allen, exchange 78:** he leans toward whatever continues to have physical consequences being represented in the present, without requiring permanent marks. What exceeded capacity, in his earlier words: a place "over capacity with possibility". Supplied as philosophical leads only.
-- **Result 529.** The test is run. No shortage for independent origins. A shortfall only where what originates at a place competes with what passes through. Not established that reversible continuation ever becomes impossible.
-- **Result 532.** A confined pattern is the untested case nearest your original picture. It needs something that confines, which a web of places alone does not supply. Take that up?
-- **Result 530.** The ratio that arose: how much originates at a place against how many ways lead on. Worth pursuing, or a feature of this test?
+- **Result 541.** One shortage found (1 in 244), reproducible; gone under random extension and under one variation per origin. Not established either way for the web as a whole. Established: rules acting place by place with no knowledge ahead lose about half the odds.
+- **Result 538.** Which rules are allowed: only those using what is at each place, or ones tuned to the web ahead? Everything about capacity turns on this.
+- **Result 539.** Are later places already there as possibility, or do they come into being? It decides whether ways on can bear on a commitment without depending on the future.
+- **Waiting at Allen's direction:** confinement (result 532).
+- **Candidate only:** a ratio of demand to available capacity (results 528, 530, 541).
 - **Result 515.** Which meaning of a place's capacity is nearest your picture: how much can be at a place, how many ways lead on, or how many places a region holds?
 - **Result 464.** Should relationships that are identical under both alternatives affect how readily something commits? The rules allow it through what is common to both, and do not require it.
 - **Result 452.** Treat the arrangements taken for granted since R4 as history, and say so in the rules?
@@ -563,6 +565,7 @@ Results 509–511. If yes, commitment cannot relieve a shortage of room. If no, 
 
 **Q183. Can the number of relationships in mid-passage fall, for a pattern from one origin?**
 *Exchange 80 (results 525–529): tested with independent distinctions counted. They do not fall: 41 of 42, and 6 of 6, at every moment, while routes run to hundreds.*
+*Exchange 81 (results 533–537): they can, by one or a few in some hundreds, at the finite future edge and under the greatest demand. Not under random extension or one variation per origin.*
 Result 517.
 
 **Q184. Is anything limited at a place: odds, or the number of things?**
@@ -578,7 +581,17 @@ Result 532. The web tested cannot confine anything. Confinement needs responders
 Result 528. 654 of 872 where origins compete; 252 of 252 where they do not.
 
 **Q188. Does the actual rule of passage use the room that exists?**
-Result 532. The count shows a rule exists. Which rule holds is not known.
+*Exchange 81 (result 538): a rule using only what is at each place does not. It keeps 0.53 of the odds. The count showed a routing, not a rule.*
+Result 532.
+
+**Q189. Is a rule of passage allowed to be tuned to what lies ahead in the web?**
+Results 538, 539. If not, places with fewer ways on than in are over capacity for what generically arrives.
+
+**Q190. Are later places already there?**
+Result 539. Bears on R26 and on G22's reading of places as possible events.
+
+**Q191. Does a shortage appear when demand grows as fast as the web is extended?**
+Result 536. Not tested.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -907,6 +920,9 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "An unlimited surrounding world always offers somewhere to redistribute" (result 506) | Room at hand is bounded by the ways on and the time allowed. (GPT.) |
 | "A commitment saves room only if its answer is kept nowhere"; "every fact leaves a mark and commitment relieves a shortage cannot both hold" (results 511, 518) | GPT's counterexample: B already holds the record; a commitment at A puts three alternatives into two conditions with odds 0.36, 0.25, 0.39, nothing changed at B, and all three outcomes still distinguishable. The condition is that the answer is not kept where room is short. |
 | A shortage of room from places having fewer ways on than ways in (results 296, 516) | 47% of places are so, and 52% can be over-filled by some rule. But 41 of 42 independent distinctions are carried at every moment. The over-filling belongs to a chosen rule, not to the web. |
+| "Origins independent of one another: everything is carried, at every moment" (results 528, 529) | Ninth web, seed 80: 243 of 244 from moment 0.40, 241 at 0.95 (GPT). The claim rested on three webs, averages rounded to whole numbers, four moments. |
+| "A rule exists that carries everything" from a count of routes (result 527) | The count shows a routing given the whole web. Rules acting place by place with no knowledge ahead keep 0.53 of the odds, even for one pattern. |
+| "A commitment at A loses nothing globally" (result 523) | Which alternative occurred is kept at B. The relationships between the alternatives over A and B are lost (0.000 to 0.656 from a single definite pattern). |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |
