@@ -1,0 +1,21 @@
+Ninth web: 33 independent origins, one independently variable pattern each.
+
+A. Two rules that use only what is at each place, and two ways an origin's one pattern may leave it.
+   rule at each place        origin's pattern       odds kept per origin (mean, least)    combinations of the 33 kept whole    places receiving more independent patterns than they have ways on
+   own fixed mixing         spread evenly             0.534    0.388                              0 of 33                          249 of 792
+   own fixed mixing         all on one way on         0.495    0.064                              3 of 33                          150 of 664
+   hand in to on, in turn   spread evenly             1.000    1.000                             12 of 33                           11 of 466
+   hand in to on, in turn   all on one way on         1.000    1.000                             33 of 33                            0 of 93
+
+B. The meeting at place 1109, with each origin's pattern spread evenly (the law fixes the spread; the origins do not choose).
+   919 sends 0.1111 of its pattern's odds directly to 1109; 928 sends 0.0909.  1109 has 1 way on.
+   The two contributions arrive on different ways in and can vary independently: two independent directions, one way on.
+   Any rule at 1109 is one fixed combination of what arrives. Best it can do (keep the larger contribution whole):
+     919's pattern alone: nothing lost;   928's pattern alone: 0.0909 of its odds lost;   worst combination of the two: 0.0909 lost
+   origins from which 1109 can be reached at all: 14
+
+C. Is this the future edge again? The web extended at random (times 1 to 2, positions -1 to 4, sides filled), same origins and law.
+   extension 1: ways on from 1109: 5;  places in the middle with fewer ways on than in: 24%;  mix: odds kept 0.886, over-filled places 105 of 796;  assign: odds kept 1.000, over-filled places 3 of 468
+   extension 2: ways on from 1109: 5;  places in the middle with fewer ways on than in: 23%;  mix: odds kept 0.887, over-filled places 98 of 796;  assign: odds kept 1.000, over-filled places 1 of 467
+   extension 3: ways on from 1109: 3;  places in the middle with fewer ways on than in: 24%;  mix: odds kept 0.879, over-filled places 104 of 799;  assign: odds kept 1.000, over-filled places 0 of 466
+   extension 4: ways on from 1109: 3;  places in the middle with fewer ways on than in: 25%;  mix: odds kept 0.881, over-filled places 101 of 797;  assign: odds kept 1.000, over-filled places 1 of 466

@@ -3080,3 +3080,72 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **6. Corrected (result 540).** Which occurred is kept; the relationships between the alternatives over A and B are lost (0.000 to 0.656).
 
 **Asked of Allen:** which rules are allowed; whether later places are already there.
+
+---
+
+## 82. A routing, a local rule, a law, and every preparation
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> GPT examined your code and independently tested alternative rules on the ninth web.
+>
+> Your conclusion that place-by-place rules lose approximately half the odds is too broad. Your random mixing rule does, but alternative local routing rules can retain considerably more.
+>
+> GPT obtained examples retaining 98.8% with 244 independent inputs, 99.4% with 33 evenly spread origins, and 100% with 33 origins each using one outgoing route.
+>
+> These are illustrative, not optimized. Some use coordinates and information about the subspace of possible incoming patterns. Neither the physical availability of that information nor relativistic invariance is established.
+>
+> More importantly, GPT identified a possible shortage even with only one independent variation per origin.
+>
+> Take places 919 and 928. Give each one independently variable pattern, spread evenly over its outgoing relationships.
+>
+> Each supplies a contribution directly to 1109. The two contributions can vary independently, and 1109 has only one outgoing relationship.
+>
+> Can any local linear rule at 1109 preserve every possible incoming combination under those conditions, without extra capacity, redistribution elsewhere, or prior arrangement of the incoming patterns?
+>
+> Your maximum-flow result of 33 out of 33 allowed the origins to choose which routes they used. Distinguish that from a physical law of passage that already determines their distribution.
+>
+> Investigate this distinction before pursuing confinement.
+>
+> Regarding your two questions:
+>
+> I favour rules that depend on what is physically available at a place, including its existing relationships. Do not assume that a rule can consult future facts or a global routing plan.
+>
+> However, consider a third reading of future places.
+>
+> The capacity for a subsequent relationship or place may already belong to present patterned possibility, without that subsequent place having become actual.
+>
+> Distinguish:
+>
+> - A future place already existing.
+> - A future place coming into existence through becoming.
+> - A present arrangement having the capacity to support a future place or relationship.
+>
+> Does this third reading make sense under our existing rules? Does it provide anything beyond a restatement?
+>
+> Finally, distinguish the following questions:
+>
+> 1. Could any conceivable routing carry the supplied possibilities?
+> 2. Could a rule using only locally available information carry them?
+> 3. Could a fixed physical law of passage carry them?
+> 4. Could that same law carry every independently permitted preparation?
+>
+> These are different requirements.
+>
+> Do not assume that a failure requires commitment or the creation of space. Keep those possibilities available alongside every alternative explanation.
+
+**Decisions recorded:** Allen favours rules using what is physically available at a place, including its existing relationships; no future facts, no global routing plan. Three readings of a future place distinguished. Four questions kept apart. Confinement waits.
+
+**Claude**
+
+- **Too broad (result 543).** Mixing keeps 0.534; handing on keeps 1.000 per origin. My hand-on rule uses which ways in are in use.
+- **1109 (result 544).** No. Two independent directions, one way on. Best case loses 0.0909 of 928's odds there.
+- **Why the count missed it (result 545).** It let origins choose routes. A law fixes the distribution.
+- **Four questions (result 546).** Any routing: yes. A local rule: depends. A fixed law, each pattern alone: for some laws. Every permitted preparation: no with even spreading (12 of 33 combinations whole; 11 places over-filled); yes only with no spreading.
+- **The edge (result 547).** Reduced by extension, not removed. 14 origins can reach 1109.
+- **Third reading (results 548–550).** Makes sense; it is the premise's own form and matches candidate G20. Beyond restatement: capacity definable from the present; balance at a place; different counts. Cost: the thread web's detectable rest.
+- **Nine explanations (result 551).**
+
+**Asked of Allen:** whether to pursue a web of the third reading without persistent thread identity.

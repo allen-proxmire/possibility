@@ -20,9 +20,10 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Waiting at Allen's direction (exchange 75):** whether the laws fix the kind of structure that accumulates (result 454).
 - **Results 478–479, 487, 493.** Of what is N to be a measure? Still open (Allen, exchange 77). Candidates now: constraint, coherence, multiplicity, the reading set, the recovery whole, how much is settled, a ratio of capacities. Nothing selected.
 - **Answered by Allen, exchange 78:** he leans toward whatever continues to have physical consequences being represented in the present, without requiring permanent marks. What exceeded capacity, in his earlier words: a place "over capacity with possibility". Supplied as philosophical leads only.
-- **Result 541.** One shortage found (1 in 244), reproducible; gone under random extension and under one variation per origin. Not established either way for the web as a whole. Established: rules acting place by place with no knowledge ahead lose about half the odds.
-- **Result 538.** Which rules are allowed: only those using what is at each place, or ones tuned to the web ahead? Everything about capacity turns on this.
-- **Result 539.** Are later places already there as possibility, or do they come into being? It decides whether ways on can bear on a commitment without depending on the future.
+- **Answered by Allen, exchange 82:** he favours rules that depend on what is physically available at a place, including its existing relationships; not future facts or a global routing plan. A third reading of future places offered: a present arrangement having the capacity to support a future place or relationship.
+- **Result 546.** Under a fixed law that spreads, and every permitted preparation, the ninth web is short at 1109. Four questions now kept apart.
+- **Result 550.** The third reading gives balance at a place and removes this kind of shortage, at the price of the thread web's detectable rest. Pursue a version without persistent thread identity?
+- **Result 551.** Nine explanations of the shortage, none selected.
 - **Waiting at Allen's direction:** confinement (result 532).
 - **Candidate only:** a ratio of demand to available capacity (results 528, 530, 541).
 - **Result 515.** Which meaning of a place's capacity is nearest your picture: how much can be at a place, how many ways lead on, or how many places a region holds?
@@ -585,13 +586,21 @@ Result 528. 654 of 872 where origins compete; 252 of 252 where they do not.
 Result 532.
 
 **Q189. Is a rule of passage allowed to be tuned to what lies ahead in the web?**
+*Allen, exchange 82: he favours rules using what is physically available at a place, including its existing relationships. Not future facts or a global plan.*
 Results 538, 539. If not, places with fewer ways on than in are over capacity for what generically arrives.
 
 **Q190. Are later places already there?**
+*Exchange 82 (results 548–550): three readings. Already there; coming to be; or the present having the capacity to support them. The third is definable from the present and gives balance.*
 Result 539. Bears on R26 and on G22's reading of places as possible events.
 
 **Q191. Does a shortage appear when demand grows as fast as the web is extended?**
 Result 536. Not tested.
+
+**Q192. Does a law of passage that spreads pass the fourth question in any web?**
+Result 546. Every independently permitted preparation carried by one law. Fails in the ninth web under even spreading.
+
+**Q193. Is there a web of the third reading with no detectable rest?**
+Result 550. Returns to Q120.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -923,6 +932,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "Origins independent of one another: everything is carried, at every moment" (results 528, 529) | Ninth web, seed 80: 243 of 244 from moment 0.40, 241 at 0.95 (GPT). The claim rested on three webs, averages rounded to whole numbers, four moments. |
 | "A rule exists that carries everything" from a count of routes (result 527) | The count shows a routing given the whole web. Rules acting place by place with no knowledge ahead keep 0.53 of the odds, even for one pattern. |
 | "A commitment at A loses nothing globally" (result 523) | Which alternative occurred is kept at B. The relationships between the alternatives over A and B are lost (0.000 to 0.656 from a single definite pattern). |
+| "Rules acting place by place lose about half the odds" (results 538, 541) | True of random mixing (0.53). Handing each way in on to a way on keeps 1.000 per origin; GPT's rules 98.8% to 100%. What holds for every local rule: a place receiving more independent patterns than it has ways on cannot carry every combination. |
+| "The shortage disappears with one variation per origin" (result 537) | True of routing, where origins choose their routes. Under a law that fixes the spread, 919 and 928 each send an independent contribution to 1109, which has one way on. (GPT.) |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |
