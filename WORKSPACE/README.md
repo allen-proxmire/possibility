@@ -79,6 +79,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [checks/removing_distinctions.py](checks/removing_distinctions.py) | Result 385. Needs numpy. Output in removing_distinctions_output.txt. |
 | [notes/64-audit-of-the-specification.md](notes/64-audit-of-the-specification.md) | Each must and cannot traced to premise, rule on trial, particular calculation or imposed requirement; **the smallest defensible specification**. Results 397–409. |
 | [checks/audit_record_dependence.py](checks/audit_record_dependence.py) | Result 400. Needs numpy. Output in audit_record_dependence_output.txt. |
+| [notes/65-unused-opportunity.md](notes/65-unused-opportunity.md) | The unused opportunity within patterned possibility; waiting laws without facts; the record mechanism as a complete arrangement; settled, complete and irreversible kept apart. Results 410–421. |
+| [checks/unused_opportunity.py](checks/unused_opportunity.py) | Results 410, 411, 413, 415. Needs numpy. Output in unused_opportunity_output.txt. |
 | [checks/thread_web_motion.py](checks/thread_web_motion.py) | Results 303, 304. Needs numpy. Output in thread_web_motion_output.txt. |
 | [checks/arrival_channels.py](checks/arrival_channels.py) | Results 296–300. Needs numpy. Output in arrival_channels_output.txt. |
 | [checks/all_destinations.py](checks/all_destinations.py) | Results 290, 291, 293, 294. Needs numpy. Output in all_destinations_output.txt. |

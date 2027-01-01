@@ -2355,3 +2355,47 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Classification and smallest specification (results 404–406).** Five universal statements; nine conditional; three shown in particular arrangements; three not established.
 
 **Asked of Allen:** whether the smallest specification stands; whether "settled", "complete" and "never undone" are one question to take up next.
+
+---
+
+## 68. The unused opportunity; waiting; settled, complete, irreversible
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Accept the smaller specification provisionally, with the following qualifications.
+>
+> Keep settled, complete response and irreversible response separate. Investigate whether any actually imply another under our existing rules. Do not define commitment through irreversibility.
+>
+> First, investigate the unused opportunity more carefully.
+>
+> Suppose two alternatives are equally likely, but one is more likely to produce a response. Allow the interaction to proceed reversibly, with nothing committing. Examine the part of the resulting pattern in which no response has occurred.
+>
+> Has that part already been reweighted, despite nothing becoming actual?
+>
+> Can the entire interaction still be reversed?
+>
+> What physically distinguishes the possibility that nothing has happened yet from the fact that nothing has happened yet?
+>
+> Does the waiting law require repeated commitments to "not yet", or can it exist entirely within patterned possibility? Separate divisibility from any assumptions about constant rates or memory.
+>
+> Then revisit your alternative record-dependent mechanism. You established that the object's exit odds are unchanged. Have you established no signalling for every possible examination of the complete resulting arrangement? Keep "never recombined" separate from "cannot be recombined".
+>
+> Finally, qualify the fifth statement of my premise. What remains possible given the commitment stays open. I have not yet stipulated precisely what must be preserved about those possibilities.
+>
+> Keep order-from-reachability held. Don't propose a new mechanism yet.
+
+**Decisions recorded:** smaller specification accepted provisionally. Settled, complete response, irreversible response kept separate. Commitment not defined through irreversibility. Fifth statement qualified in Allen's words. Order-from-reachability held.
+
+**Claude**
+
+- **Already re-weighted (result 410).** Yes: the no-response part is 0.600 of the whole, alternatives 0.667 to 0.333, with nothing actual and the whole at 0.5, 0.5.
+- **Reversible (result 411).** Yes, odds 1.000000. Had "not yet" been a fact: 0.600.
+- **Possibility against fact (result 412).** Whether the other part still counts. Tested by anything that brings the parts together.
+- **Waiting (results 413–414).** No settled "not yet" is needed: a many-state responder gives 0.1356 against 0.1353 within possibility. Frequent settling stops the response (0.94 at 512). Divisibility holds for any reversible change; the law needs no memory and constant conditions.
+- **The record mechanism (result 415).** Not established. Object and carrier examined together give 0.150, 0.194, 0.300. Stands only if that examination is impossible.
+- **The three (results 416–418).** None implies another outright. Settled implies no one reversible change undoes it whichever answer. An irreversible complete response cannot be told from settled. The rules give "settled" no sign of its own.
+- **Specification amended (results 419–420).**
+
+**Asked of Allen:** whether "settled" having no sign under the rules is acceptable; where "no memory" comes from.

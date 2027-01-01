@@ -1,0 +1,20 @@
+A. Alternatives 0 and 1, equal odds. Responder starts 'ready'. The interaction moves it toward 'responded'
+   with odds 0.2 if the alternative is 0 and 0.6 if it is 1. Reversible. Nothing commits.
+   whole pattern, odds of each alternative (responder not looked at): [0.5 0.5]
+   the part in which no response has occurred: size 0.600 of the whole; within it, alternatives in proportion [0.667 0.333]
+   the whole interaction run backward: pattern is (equal alternatives, responder ready) with odds 1.000000
+   if instead 'no response yet' had become a FACT, and the interaction is then run backward: odds of (equal alternatives, responder ready) = 0.600;  responder found 'responded' with odds 0.333
+
+B. One alternative and its responder. 'Survival' = odds that no response has occurred by time T = 2.
+   responder                                                 survival at T, reversible throughout    [amplitude at T/2] squared, squared    survival with 'not yet' SETTLED n times (n = 2, 8, 32, 128, 512)
+   responder with one 'responded' state (keeps a memory)            0.3463                               0.0423               0.0423  0.5418  0.8595  0.9629  0.9906
+   responder with very many 'responded' states                      0.1356                               0.1391               0.1391  0.1606  0.3927  0.7806  0.9397
+   (a waiting law with rate 1 would give 0.1353.)
+   The same two halves, run reversibly one after the other, always give the whole: that is only the fact that the change for time T is the change for T/2 done twice.
+
+C. The mechanism of result 400 as a complete arrangement: object O and the further carrier K.
+   degree of record g (partner's choice)    O's own odds on the routes    joint question to O and K together: odds of 'yes'
+      1.000                                0.500, 0.500                                0.150
+      0.707                                0.500, 0.500                                0.194
+      0.000                                0.500, 0.500                                0.300
+   O alone shows nothing. O and K examined together show the partner's choice.

@@ -14,9 +14,9 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Result 371/381.** Statuses unchanged at your direction. Proposal stands when you want it: R62 and R24 (true reading) → consequences; R21 → derived; R64 → follows from R20.
 - **Result 388.** Kept open at your direction: whether "history accumulates" requires permanent physical distinguishability.
 - **Result 385.** GPT's note did not reach this session. The construction is rebuilt from your description; please say if it differs.
-- **Result 406.** Is the smallest specification acceptable as the basis for what comes next?
-- **Result 407.** Are "settled", "a complete response" and "a record that can never be undone" one question? Take that up next?
-- **Result 399.** Is every passing moment without a commitment a settled "not yet", or only where something settles it?
+- **Result 406/420.** Accepted provisionally by Allen (exchange 68), as amended.
+- **Result 418.** The rules give "settled" no sign that an irreversible complete response lacks. Is that acceptable, or must a rule supply one?
+- **Result 414.** Does "no memory" in a waiting law come from the responder's size or from facts? The rules do not say.
 - **Held at your direction:** order from reachability.
 - **Kept open at your direction:** whether an event that was already certain can become actual.
 - **Result 372.** Pursue order independence from order as reachability, as the next consolidation step?
@@ -443,6 +443,7 @@ Results 384, 395. Irreversibility depends on it; fading is smooth.
 Result 396.
 
 **Q151. Are "settled", "complete response" and "a record that can never be undone" the same thing?**
+*Exchange 68 (results 416–418): kept separate at Allen's direction. None implies another outright. Settled implies irreversibility in one limited sense; an irreversible complete response cannot be told from settled by any examination.*
 Results 384, 399, 400, 407.
 
 **Q152. Can conservation of each total-energy part be derived from the joint-commitment rule and gravity answering to energy?**
@@ -453,6 +454,12 @@ Result 402. Not excluded by any rule.
 
 **Q154. Can the bare commitment always be separated from a device's other action?**
 Results 162, 398, 403. Assumed in defining the ideal commitment.
+
+**Q155. What, if anything, makes a joint examination impossible and not merely unmade?**
+Result 415. "Never recombined" against "cannot be recombined". Must be a fact about the present (R26).
+
+**Q156. Is there any sign of being settled that the rules could be given?**
+Result 418.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -760,6 +767,11 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "Every commitment requires an interaction" as established (result 392) | Adopted from the cases examined and a reading of the premise. Not excluded otherwise. |
 | R66b as an independent borrowed assumption | Follows from the rules for a single thing. |
 | "The number of commitments is not carried by the present" (results 366, 394) | Shown only for a repeated question. The present need not carry the count. |
+| "The waiting law treats every passing moment as a settled 'not yet'" (result 399) | A many-state responder gives the law with nothing settled (0.1356 against 0.1353). Settling "not yet" 512 times leaves survival at 0.94: it stops the response. |
+| "Divisibility forces the waiting law" (result 199, R70) | Divisibility holds for any reversible change. The law needs no memory and constant conditions, assumed silently. |
+| "A chance of commitment may depend on a record wherever a record that is never undone exists" (result 400) | Only the object's exit odds were checked. A joint question to object and further carrier gives 0.150, 0.194, 0.300 by the partner's choice. Holds only if the joint examination is impossible. |
+| "The pattern is re-weighted only if 'not yet' is settled" (result 399) | The no-response part is re-weighted (0.667, 0.333) with nothing settled and the whole reversible. |
+| Irreversibility by reversible change as depending on a complete response (results 375, 384) | Two different answers leave distinguishable patterns with or without a responder. And commitment is not to be defined through irreversibility (Allen). |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

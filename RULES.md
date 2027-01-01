@@ -195,6 +195,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Status: **On trial (Allen)**, exchange 8.
 
 **R18. Working meaning of commitment.** *(Physical)*
+- **Allen, exchange 68:** "Do not define commitment through irreversibility." "Keep settled, complete response and irreversible response separate." So R18 is not a definition. At most it is a consequence to be shown (RESULTS 417: it follows, in a limited form, from the rule for what a commitment leaves).
 - Says: a commitment is what no later recombining can undo.
 - From: Claude, exchange 4, after "a record is a commitment" failed.
 - Why: to give commitment a meaning that an experiment can test.
@@ -212,6 +213,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Allen, exchange 34,** on the other member of a related pair: "B remains patterned possibility with a settled form. A fact has occurred at A. Nothing has necessarily happened at B. A certain prediction isn't an actual event." (His inclination.)
 - **Exchange 34 (RESULTS 157–162):** for a commitment that leaves several alternatives open, "what remains possible stays open" is made definite: the surviving alternatives keep their relative sizes and their relationship, once the device's own action is accounted for separately.
 - Status: **On trial (Allen)**, exchange 8.
+- **Allen's qualification, exchange 68:** "What remains possible given the commitment stays open. I have not yet stipulated precisely what must be preserved about those possibilities." The fifth statement of the premise is to be read so: *what remains possible given the commitment* stays open, and what is preserved about it is not stipulated.
 - Not included, by Allen's ruling: "Whether the remaining relationships stay intact is a separate question." See R21.
 - Allen's clarification (exchange 9): "By 'whatever necessarily follows,' I mean whatever must be true given the fact that occurred. Whether that makes an earlier event actual retroactively is a separate question. Keep it open." Claude's earlier reading ("strictly tied to it in the pattern") is replaced by this. Retroactive actuality is open (OPEN_QUESTIONS Q14).
 
@@ -663,6 +665,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 
 **R68. A chance of commitment may depend on the pattern only as odds do.** *(Result, conditional; RESULTS 198)*
 - *Audit, exchange 67 (RESULTS 400):* conditional on more than was stated. It holds when the commitment is itself what removes interference that could otherwise be recovered. Where a record that can never be undone has already removed it, signalling places no limit on what the chance of a fact depends on.
+- *Exchange 68 (RESULTS 415):* the exception is narrower than result 400 said. It holds only if the further record **cannot** be examined together with the object, not merely if it never is. Otherwise a joint examination shows the partner's choice.
 - Says: the chance that an opportunity ends in a given commitment is the odds, for the present pattern, of some alternative fixed by the interaction, times a fixed factor. It may not depend on features of the pattern that are not the odds of anything: how distinguishable a record is, how definite the pattern is, how related it is to something else.
 - From: Allen's challenge in exchange 40 ("Have you excluded every dependence on the pattern?"). The answer was no.
 - Follows from: no signalling (R62), order (R61), history-independence (R65), availability of a distant partner (R66 a).
@@ -677,6 +680,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Status: Working (Claude). Allen has not ruled.
 
 **R70. Dividing an opportunity changes nothing.** *(Physical; Allen's requirement)*
+- *Exchange 68 (RESULTS 413–414):* divisibility alone does not force a waiting law. It holds for any change that can be run backward. The waiting law needs two further things: what has responded does not come back (no memory), and conditions stay the same. Result 199 assumed both without saying so.
 - Says: one opportunity of a given length and two of half the length, one after the other, give the same predictions.
 - From: Allen, exchange 40.
 - Forces: a waiting law. The chance that a component has committed by time t is 1 − exp(−rate × t), with a rate that does not depend on how much of the pattern that component is (RESULTS 199).
