@@ -1,0 +1,9 @@
+joint pattern: sqrt(0.9)|00> + sqrt(0.05)|11> + sqrt(0.05)|22>
+relationship between the two things (same borrowed measure as before), before: 0.569
+local question: route 0, or one of routes 1 and 2 (survivors' relationship left intact)
+  answer 'route 0'      odds 0.90: afterwards -0.000
+  answer 'route 1 or 2' odds 0.10: afterwards 1.000
+  average afterwards: 0.1
+each thing's own pattern (odds over its three routes):
+  before: [0.9  0.05 0.05] ; after 'route 0': [1, 0, 0] ; after 'route 1 or 2': [0, 0.5, 0.5]
+a complete local question (which of the three routes): afterwards 0 in every case

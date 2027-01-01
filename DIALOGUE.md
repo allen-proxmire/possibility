@@ -4693,3 +4693,130 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Three descriptions (result 708).** Not equivalent. The third gathers R20, R93 and "possibility returns", and adds a requirement of openness.
 
 **Asked of Allen:** whether a certain outcome commits.
+
+---
+
+## 97. Determination, occurrence, and what is given
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Yes, the statement that only new instances open while
+> the old question stays answered is very close to what
+> I mean by possibility returning.
+>
+> Possibility can return without history returning.
+>
+> Keep that as a working statement.
+>
+> I am reluctant to require uncertainty for commitment.
+>
+> Consider two linked things whose answers must agree.
+> Reckoning A first makes B's answer certain. Reckoning
+> B first makes A's answer certain.
+>
+> If uncertainty is required for commitment, which one
+> committed?
+>
+> Does this depend on an order that our existing rules
+> say has no physical significance?
+>
+> Consider separately the case of an absolutely inevitable
+> collision between a spacecraft and an asteroid.
+>
+> There is a difference between:
+>
+> They will collide.
+> They are colliding.
+> They have collided.
+>
+> Certainty doesn't accomplish the collision.
+>
+> Distinguish determination, certainty, occurrence and
+> actualization. Are determination and commitment doing
+> different jobs in my picture?
+>
+> Consider whether an occurrence can be inevitable,
+> including its time of occurrence, and still supply
+> a new physical condition for what follows.
+>
+> Do not resolve this simply by inventing another open
+> question about whether it has happened yet. That may
+> already assume the becoming we are investigating.
+>
+> GPT also challenges the general claim that commitment
+> releases capacity.
+>
+> Take the joint pure pattern with contributions:
+>
+> sqrt(0.9)|00> + sqrt(0.05)|11> + sqrt(0.05)|22>.
+>
+> Make an ideal local commitment distinguishing route 0
+> from the group of routes 1 and 2, leaving the survivors'
+> relationship intact.
+>
+> Using your previous entanglement measure:
+>
+> Before: 0.569
+> After the first answer: 0
+> After the second answer: 1
+> Average afterward: 0.100
+>
+> Check this independently.
+>
+> A commitment can apparently settle one distinction
+> while concentrating another relationship.
+>
+> Also, reversible interaction can remove relationships,
+> and a commitment needn't leave a permanent record.
+>
+> Reconsider "interaction occupies, commitment releases
+> and records" in light of these cases.
+>
+> A more general candidate might be:
+>
+> Interaction reorganises possibility. Commitment
+> establishes a fact around which subsequent possibility
+> is organised.
+>
+> Finally, return to my description of a reset.
+>
+> Could what resets be what is GIVEN to subsequent
+> possibility, rather than necessarily the alternatives,
+> their odds or the amount of relationship?
+>
+> An outcome becomes a condition.
+>
+> The meteor's impact is an occurrence. The crater
+> becomes part of the given arrangement that subsequent
+> light encounters.
+>
+> Explore whether this connects:
+>
+> - Commitment ending a question.
+> - A fact supplying subsequent conditions.
+> - Possibility returning.
+> - History accumulating.
+> - Determinacy arising through accumulated history.
+> - The distinction between a certain prediction and
+>   an actual occurrence.
+>
+> Keep open the possibility that these are different
+> aspects of one underlying principle.
+>
+> No new mechanism, threshold, constant or model.
+> Do not update the README.
+
+**Decisions recorded:** R103 working statement. Reluctance to require uncertainty recorded on R102. G29 and G30 as candidates. README not updated.
+
+**Claude**
+
+- **The linked pair (result 711).** Yes, it depends on the order of reckoning. Requiring uncertainty relative to the facts so far is excluded by R61.
+- **Four things (result 712).** Determination and certainty belong to possibility; occurrence and actualization to commitment. Different jobs: determination narrows, commitment is the happening. Settling which is what a happening does when more than one thing was open.
+- **The inevitable collision (result 713).** In content, no new condition: R64. In standing, yes. That it makes a difference by occurring is the premise; not resolved by an open question about whether it has happened.
+- **GPT's example (result 714).** Verified: 0.569; 0 and 1.000; average 0.100. My general claim was wrong.
+- **The slogan withdrawn; Allen's candidate holds in every case tried (result 715).**
+- **What resets is what is given (results 716–720).** The one thing common to every commitment. Connects all six. Three distinctions needed. Articulates the premise; not derived.
+
+**Asked of Allen:** whether a physical mark of a certain occurrence should be sought; whether determinacy comes from facts or from what persists of them.

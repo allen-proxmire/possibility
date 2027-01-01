@@ -942,7 +942,15 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - "Question" is independent of observers, consciousness, measurement apparatus and human knowledge. "It refers to something physically open in patterned possibility."
 - Where it stands to the other descriptions (RESULT 708): it contains "a commitment makes one possibility actual" and adds three things already among Allen's suppositions: that one question is settled and not everything (R20); that the fact conditions what follows (R93); that something is open again afterwards ("possibility returns"). It also requires that something was open beforehand, which the other descriptions do not.
 - The case it strains on (RESULT 702): an outcome already certain.
+- **Allen, exchange 97:** "I am reluctant to require uncertainty for commitment." Supported by the rules (RESULT 711): for two linked things, requiring uncertainty relative to the facts so far would make which of them committed depend on an order that R61 says has no physical significance.
+- **Allen, exchange 97, on what resets:** "Could what resets be what is GIVEN to subsequent possibility, rather than necessarily the alternatives, their odds or the amount of relationship? An outcome becomes a condition." Examined in RESULTS 716–720. On that reading "ends one question" is what it comes to when an answer was open, and "an outcome becomes a condition" covers the certain case too.
 - Status: **Allen's working description.** Not a mechanism, and not a rule for when a commitment occurs.
+
+**R103. Possibility can return without history returning.** *(Allen's working statement, exchange 97)*
+- Allen: "the statement that only new instances open while the old question stays answered is very close to what I mean by possibility returning. Possibility can return without history returning. Keep that as a working statement."
+- Says: after a commitment the same alternatives are open again as new instances; the answered question stays answered.
+- From: RESULT 704; R87; R95.
+- Status: **Allen's working statement.**
 
 ### F. Identified but not adopted
 
@@ -1171,6 +1179,18 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Allen, exchange 94:** "Keep the third reading of space open. An existing relationship can substitute for certain capabilities of proximity, but not generally for the passage of controllable influence." And: "Keep open the possibility that relationships both constrain and enable patterned possibility." "Do not identify entanglement with possibility itself, or its consumption with the destruction of possibility."
 - What is occupied, made available, transferred and spent when a shared relationship is used: RESULTS 691–694.
 - Status: **Candidate distinction.** Not every relationship in patterned possibility is assumed spatial.
+
+**G29. Interaction reorganises possibility. Commitment establishes a fact around which subsequent possibility is organised.** *(Allen's candidate, exchange 97)*
+- Offered as more general than my "interaction occupies, commitment releases and records", which fails: a commitment can concentrate a relationship (RESULT 714), a reversible interaction can remove one, and a commitment need not leave a lasting record (RESULTS 385–388).
+- Survives every case examined so far (RESULT 715).
+- Status: **Candidate.**
+
+**G30. What resets is what is given to subsequent possibility: an outcome becomes a condition.** *(Allen's exploration, exchange 97; kept open as possibly one principle under several of his statements)*
+- Allen: "The meteor's impact is an occurrence. The crater becomes part of the given arrangement that subsequent light encounters."
+- What it may join (RESULT 718): commitment ending a question; a fact supplying subsequent conditions; possibility returning; history accumulating; determinacy arising through accumulated history; a certain prediction against an actual occurrence.
+- Distinctions it needs (RESULT 719): the fact, which stays, against the arrangement it leaves, which can change; what is given by occurrences against what is given otherwise; given along lines of influence against given to the whole.
+- It articulates the premise. It is not derived from the rules (RESULT 720).
+- Status: **Candidate, under exploration.**
 
 ## Retired and superseded
 

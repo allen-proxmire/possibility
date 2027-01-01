@@ -33,9 +33,10 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Answered by Allen, exchange 93:** truths about the whole that no part can establish, provisionally accepted (R101); three readings of the second kind of relationship kept open; the wording "doesn't narrow what can become actual" fails.
 - **Answered by Allen, exchange 94:** the wording of result 682 accepted as a candidate, with a reservation about examinations that can never be performed; third reading of space kept open; relationships may both constrain and enable.
 - **Still open from exchange 94:** whether R21 should be restated as a property of a kind of device (result 689); whether a question was settled in the one-pair case (result 697).
-- **Result 702.** The working description needs something open beforehand. Does a certain outcome commit? Three readings.
-- **Result 704.** After a commitment only new instances of a question open; the old one stays answered. Is that what you mean by possibility returning?
-- **Result 705.** Interaction occupies capacity; commitment releases it and records. Does that fit your picture of becoming more determinate?
+- **Answered by Allen, exchange 97:** "Possibility can return without history returning" a working statement (R103); reluctant to require uncertainty for commitment; my slogan about capacity replaced by his candidate (G29); what resets may be what is given (G30).
+- **Result 713.** That an inevitable occurrence makes a difference by occurring is the premise; the rules show no difference in any odds. Is that acceptable, or do you want a physical mark sought?
+- **Result 719.** Facts accumulate; the arrangement they leave need not. Does determinacy come from the facts, or from what of them persists in the present?
+- **Result 718.** A candidate wording of the one principle. Do you want it recorded as yours, changed, or left?
 - **Still open from exchange 87:** whether either kind of reserve (result 611) matches what you had in mind.
 - **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
 - **Kept available, not constructed:** a further web under the third reading.
@@ -762,7 +763,8 @@ Result 694. Expected from the faint marker. Not calculated.
 Result 697.
 
 **Q239. Does a commitment require that something was open?**
-Results 701–702. The certain outcome; Allen's note, section on whether commitment requires uncertainty.
+*Exchange 97 (results 711–712): not relative to the facts so far; R61 excludes that. Allen is reluctant to require it at all. Determination narrows; commitment is the happening.*
+Results 701–702.
 
 **Q240. Open relative to what?**
 Result 702. A thing's own pattern, or the whole with the facts so far.
@@ -772,6 +774,15 @@ Result 706. Where the direction lies; unexplained.
 
 **Q242. Is there always a next question?**
 Result 709. Against R90, kept apart.
+
+**Q243. Is there any physical mark of an occurrence whose outcome and time were certain?**
+Results 713, 720. None under the rules.
+
+**Q244. Do facts or their persisting consequences make the world determinate?**
+Result 719.
+
+**Q245. Is there a general rule for how a commitment changes the amount of relationship, case by case?**
+Results 714–715. Not releasing in general; not rising on average.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -1133,6 +1144,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "What has parted can always come together again", as suggested by the second principle (result 659) | Rested on running together relationships of passage and relationships of joint constraint. |
 | The second principle as "change in possibility doesn't narrow what can become actual, or with what joint odds" (result 669) | A turn of relative angle makes a certain exit impossible with nothing committing; separation alone narrows what can be settled. (Allen; result 679.) |
 | The second kind of relationship described as having "no where" (result 667) | Not yet to be described as outside space. Three readings open. (Allen.) |
+| "Commitment releases capacity in general"; "interaction occupies, commitment releases and records" (result 705) | A commitment can concentrate a relationship (0.569 to 1); reversible interaction can remove one; a commitment need not leave a lasting record. (GPT, Allen.) |
+| A commitment requires an answer open given the facts so far (result 702, reading 1) | For two linked things, which one committed would depend on the order of reckoning, which R61 says has no physical significance. (Allen.) |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |
