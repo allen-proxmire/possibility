@@ -870,6 +870,21 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - RESULTS 445–454: under the rules, everything a commitment does to later possibility is present beforehand as a relationship made by the interaction. What the commitment adds is that one of those structured alternatives is the one there is. With that, later things meet a particular arrangement, and a succession of commitments leaves a particular structure that the laws and the start do not contain.
 - Status: **Allen's supposition.** Consistent with the rules in the form just stated.
 
+**R94. Maintaining a relationship is an ongoing physical activity requiring possibility.** *(Allen's intuition, on trial in its original and weakest form; exchange 84)*
+- Allen's wording (21 December, supplied as a lead in exchange 78; put on trial in exchange 84): "Maintaining a relationship is itself an ongoing physical activity requiring possibility."
+- What it does **not** say (Allen, exchange 84): "I have not said that maintaining a relationship necessarily consumes possibility. I have previously entertained the idea that possibility is continually drawn upon and returned, possibly in a one-to-one exchange."
+- Four readings distinguished (RESULTS 565–566): a relationship simply exists; it occupies capacity while it exists; it is an ongoing activity with no net consumption; it consumes something finite. The existing rules require the second, permit and in part realise the third, and exclude the fourth.
+- So in its weakest form this is **consistent with the existing rules and largely contained in them**: a relationship occupies capacity in its parties (result 433), and a pattern is never at rest but turns (R30), a bound pair at a rate that includes its interaction (R75).
+- What it would explain beyond its job: nothing yet.
+- No source of upkeep is chosen (Allen: "First establish whether there is anything requiring a source"). Under the rules nothing requires one (RESULT 570).
+- Status: **On trial, in its weakest form.** No assumption of consumption.
+
+**R95. Possibility is conserved.** *(Allen's supposition, exchange 84; distinct from conservation of odds)*
+- Allen: "I am comfortable keeping open the possibility that history accumulates while possibility returns and its total amount remains unchanged. Treat conservation of possibility as a supposition, distinct from conservation of odds."
+- Distinct from R14 (devices conserve total odds) and from R48 (local conservation of what passes).
+- One reading under which the existing rules already give it (RESULT 571): the amount of possibility is the number of independent alternatives an arrangement has. That number is unchanged by reversible change and by commitment alike; what changes is how it is held. Offered as a reading, not adopted.
+- Status: **Allen's supposition.** Kept open.
+
 ### F. Identified but not adopted
 
 **G9. Where nothing is present, nothing is singled out.**

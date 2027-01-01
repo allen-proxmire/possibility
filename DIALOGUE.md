@@ -3264,3 +3264,97 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Does confinement help? (result 563)** A meaning for capacity, yes. Necessity for commitment, no. Four additions that would give it, the first being that relationships need upkeep.
 
 **Asked of Allen:** whether to take upkeep of relationships on trial.
+
+---
+
+## 84. Upkeep in its weakest form
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Put my original intuition about upkeep on trial, but in
+> its original and weakest form.
+>
+> "Maintaining a relationship is itself an ongoing physical
+> activity requiring possibility."
+>
+> I have not said that maintaining a relationship necessarily
+> consumes possibility. I have previously entertained the
+> idea that possibility is continually drawn upon and
+> returned, possibly in a one-to-one exchange.
+>
+> Distinguish at least four possibilities:
+>
+> 1. A relationship simply exists, requiring nothing further.
+> 2. A relationship occupies capacity while it exists,
+>    releasing that capacity when it ceases.
+> 3. A relationship requires ongoing activity, drawing upon
+>    and returning possibility without net consumption.
+> 4. A relationship continually consumes something finite.
+>
+> Do our existing rules distinguish these? Which do they
+> permit, require or exclude?
+>
+> In particular, could an arrangement exhaust its ability
+> to sustain additional relationships without exhausting
+> its supply of possibility?
+>
+> Consider two things initially unrelated, subsequently
+> fully related, and subsequently unrelated again. The total
+> number of independent conditions available to the whole
+> never changes. What has changed about the capacity
+> available to each party? Is anything meaningfully
+> occupied and released?
+>
+> Distinguish total capacity, occupied capacity, available
+> capacity, and the ability to sustain simultaneous activity.
+>
+> Also reconsider my earlier statement that the pattern is
+> the relationship. Are we assuming a distinction between
+> a pattern and the activity that sustains its relationships
+> that my picture doesn't actually require?
+>
+> Regarding history, I am comfortable keeping open the
+> possibility that history accumulates while possibility
+> returns and its total amount remains unchanged. Treat
+> conservation of possibility as a supposition, distinct
+> from conservation of odds.
+>
+> One correction to your last conclusion:
+>
+> Even if upkeep consumed something finite, exhaustion
+> would establish that something must change. It would
+> not establish that commitment must occur. Consider why
+> relationships couldn't weaken, cease, redistribute, or
+> why further relationships couldn't simply fail to form.
+>
+> What, if anything, would specifically require exclusion
+> of alternatives?
+>
+> Do not choose between the parties and the place as the
+> source of upkeep yet. First establish whether there is
+> anything requiring a source.
+>
+> No new mechanism, threshold, fitted constant, web or
+> assumption of consumption. Start conceptually.
+>
+> The question is whether sustaining patterned possibility
+> itself imposes a physical requirement, and whether that
+> requirement could ever distinguish a world of pure
+> possibility from a world in which things become actual.
+
+**Decisions recorded:** R94 on trial in its weakest form, with no assumption of consumption. R95: conservation of possibility as Allen's supposition, distinct from conservation of odds. No source of upkeep chosen.
+
+**Claude**
+
+- **Four readings (results 565–566).** The rules require the second (occupies capacity), permit and partly realise the third (ongoing activity with no net consumption: a pattern turns), exclude the fourth (consumption). Allen's weakest form is consistent and largely contained in the rules. I had read consumption into it.
+- **Unrelated, related, unrelated (result 567).** The whole's four conditions never change. What changes is how capacity is held: severally, then jointly, then severally. Something is occupied and released, testable on each party alone.
+- **Four quantities (result 568)**; exhausting the ability to sustain more without exhausting possibility, by occupancy and by rate (result 569).
+- **No source needed (result 570).**
+- **The pattern is the relationship (result 571).** I had assumed a distinction the rules do not need. Maintaining a relationship is what a pattern is. Conservation of possibility has a reading the rules already give.
+- **Exhaustion does not establish commitment (result 572).** Weaken, cease, redistribute, fail to form.
+- **What would specifically require exclusion (result 573).** Only a fall in the number of distinguishable conditions available with nowhere for the difference to go.
+- **The question answered (results 574–575).** Sustaining imposes two requirements, both met for ever by reversible change. Only a requirement that comes to fitting more into less could distinguish the two worlds.
+
+**Asked of Allen:** whether a pattern's turning is the activity he meant.

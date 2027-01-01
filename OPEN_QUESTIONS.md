@@ -21,8 +21,9 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Results 478–479, 487, 493.** Of what is N to be a measure? Still open (Allen, exchange 77). Candidates now: constraint, coherence, multiplicity, the reading set, the recovery whole, how much is settled, a ratio of capacities. Nothing selected.
 - **Answered by Allen, exchange 78:** he leans toward whatever continues to have physical consequences being represented in the present, without requiring permanent marks. What exceeded capacity, in his earlier words: a place "over capacity with possibility". Supplied as philosophical leads only.
 - **Answered by Allen, exchange 82:** he favours rules that depend on what is physically available at a place, including its existing relationships; not future facts or a global routing plan. A third reading of future places offered: a present arrangement having the capacity to support a future place or relationship.
-- **Result 563.** Under the existing rules nothing about sustaining patterned possibility makes commitment necessary. Four additions that would. The first is your earlier intuition that relationships need upkeep. Do you want to take it on trial, or leave it as a lead?
-- **Result 562.** History is what grows, not possibility. Does that fit your picture?
+- **Answered by Allen, exchange 84:** upkeep on trial in its weakest form (R94), with no assumption of consumption; conservation of possibility a supposition distinct from conservation of odds (R95); history accumulating while possibility returns kept open.
+- **Result 575.** Commitment is necessary exactly where more must go into less and nothing else can take the difference. Three candidates for such a place. Which, if any, do you want examined?
+- **Result 571.** "The pattern is the relationship": is a pattern's turning what you meant by the activity of maintaining it, or did you mean an exchange with something outside the pattern?
 - **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
 - **Kept available, not constructed:** a further web under the third reading.
 - **Waiting at Allen's direction:** confinement (result 532).
@@ -606,13 +607,23 @@ Result 546. Every independently permitted preparation carried by one law. Fails 
 Result 550. Returns to Q120.
 
 **Q194. Do relationships need upkeep?**
-Results 558, 563. Allen's intuition of 21 December. Not in the rules. Would make commitment necessary and not merely permitted.
+*Exchange 84 (results 565–573): on trial in its weakest form (R94). Consistent with the rules: a relationship occupies capacity, and a pattern is activity. Consumption is excluded by the rules and was not Allen's claim. Exhaustion would not establish commitment.*
+Results 558, 563.
 
 **Q195. Is the growth of history what calls for room?**
 Result 562. Possibility's demand for room never grows under reversible change; the number of facts does.
 
 **Q196. Is a region's capacity bounded whatever enters it?**
 Result 563. Not in our rules. Bears on gravity, kept open.
+
+**Q197. Is "possibility" the number of alternatives, or the openness of the pattern?**
+Results 571, 576. Two readings of R95. On the first it is conserved through everything; on the second a commitment reduces it and later change restores it.
+
+**Q198. Is there a limit on how much activity an arrangement can sustain at once?**
+Result 569. By the rules, through energy. Separate from capacity.
+
+**Q199. Is there anywhere that more must go into less with nowhere else for the difference?**
+Result 575. The one condition under which commitment would be necessary.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -949,6 +960,9 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "Only a law without spreading passes the fourth question" (result 546) | GPT's law spreads over two ways on, mixes at 57 places, and carries all 33 combinations to 6.7 × 10⁻¹⁶. Its ordering and its knowledge of available channels are unjustified; it refutes the general statement only. |
 | The third reading of a future place as implying as many ways on as in (result 550) | A further assumption (that what leaves continues what arrived). Kept separate at Allen's direction. |
 | Confinement as a source of a shortage that would make commitment necessary | Reversible change keeps the number of distinctions. A closed confined arrangement never needs more room. Necessity needs an added premise. |
+| Allen's intuition about upkeep as a claim that possibility is consumed (results 558, 563) | He did not say so. In its weakest form it is occupancy plus ongoing activity with no net consumption, which the rules require and permit. |
+| "If upkeep drew on something finite, commitment would be necessary" (result 563) | Exhaustion shows only that something must change. Relationships could weaken, cease, be redistributed, or fail to form, all reversibly. (Allen.) |
+| A link as persisting "with no activity", against a binding (result 496) | Too sharp. A relationship is the joint pattern, and a pattern turns. They differ in how, not in whether. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |
