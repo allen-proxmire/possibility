@@ -2159,3 +2159,61 @@ Claude had written "My first-session idea, that a record is what commits, is wro
 The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes/60-review-of-the-programme.md). No new investigation was made. Assessment in brief: a coherent framework for asking, with durable constraints; not yet an explanation. Strongest doubt: no commitment rule. While reviewing, wrong rule numbers in recent citations were found and corrected (result 359).
 
 **Asked of Allen:** whether to begin consolidation, and with which item.
+
+---
+
+## 64. Commitment, history and time; first consolidation
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> I've been thinking about commitment, history and time. I want to clarify my picture before we proceed.
+>
+> A commitment is something that actually happened. It cannot be undone in the sense of making it never have happened. Even a perfect physical reversal of an event would itself be a further event, with its own consequences.
+>
+> I suspect every commitment continues to have consequences for as long as becoming continues. Those consequences needn't constitute recognizable or recoverable records.
+>
+> My speculation that everything eventually returns to absolute possibility is considerably less certain. Keep that separate from the starting premises.
+>
+> I'm also reconsidering what I mean by time coming from becoming.
+>
+> Perhaps time, or something with the mathematical properties of time, already belongs to patterned possibility. Patterns can change, turn, interact and reverse. In the world of commitments, however, time has a direction because commitments accumulate and consequences cascade.
+>
+> Possibility returns. History accumulates.
+>
+> Keep these as my suppositions, with their uncertainties intact.
+>
+> Before beginning consolidation, investigate the following:
+>
+> Does the distinction between reversible patterned possibility and accumulating commitments give us a meaningful account of the direction of time? Where, if anywhere, am I assuming what I'm trying to explain?
+>
+> Can physical change be reversed completely while the history of commitments remains irreversible, consistently with our existing rules?
+>
+> Does every commitment continuing to have consequences require that two different histories remain physically distinguishable forever? Or can their consequences converge?
+>
+> Is history-independence compatible with all of this? Does the present carry everything the past can still influence without needing a separate store of history?
+>
+> Have we already encountered anything in our physics investigations that supports, constrains or contradicts this picture?
+>
+> Try to break it. In particular, distinguish the direction of time, the ordering of events, the measurement of duration and the occurrence of change. Don't assume these must all have the same origin.
+>
+> Then begin consolidation with the relationship between history-independence, locality, no-signalling, order independence and what commitment preserves. Determine which principles actually imply others and which remain independent.
+>
+> Hold new models of space, propagation weights and literature searches for now.
+>
+> Keep it in plain language. I'm interested in how much these ideas explain together and how much additional structure we still have to supply.
+
+**Decisions recorded:** suppositions R87–R89 and speculation R90 entered in Allen's words with their uncertainties. New models of space, weights and literature searches held.
+
+**Claude**
+
+- **Four things called time (result 360).** Change and duration are found in uncommitted patterns and have no direction. Order is in the relationships. Direction is facts lying on one side.
+- **Direction (result 361).** The derived commitment rule has none: forward and reversed experiments agree exactly when nothing is settled beforehand, and differ by 0.39 when a fact precedes. The account is economical, not a derivation. "Accumulate", R26 and the orientation of R82 each assume a direction.
+- **Reversal (result 362).** Consistent only if what can be wholly reversed was never a commitment. That is the missing rule again.
+- **Converging histories (results 363–364).** Allowed by the rules: after crosswise questions to object and responder, odds 0.25 each either way and identical patterns. "Consequences" must mean descent, not lasting difference, unless a rule is added.
+- **Possibility returns (result 365).** The first question is open again, 0.5 and 0.5, and the trace of its answer is gone.
+- **History-independence (result 366).** Compatible; no separate store. The count of commitments is not carried by the present.
+- **Consolidation (results 369–372).** Five independent statements: R20, R61, R26, R65 for definite patterns, R66. No signalling follows from order independence with R26; locality in its true reading is no signalling; R21, R63 and the update rule follow. Possible further reduction: order independence from order as reachability.
+
+**Asked of Allen:** statuses; whether a certain answer is a commitment; which reading of "consequences"; whether to pursue result 372 next.

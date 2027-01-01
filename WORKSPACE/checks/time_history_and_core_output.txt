@@ -1,0 +1,35 @@
+A1. Is there a direction in the commitment rule itself?
+    Experiment F: commit to question 1, let the pattern change (U), commit to question 2.  Odds of (a, b).
+    Experiment R: commit to question 2, undo the change (U reversed), commit to question 1.  Odds of (b, a).
+    nothing settled beforehand (every alternative equally open):  greatest difference between F and R odds = 0.0000
+    a fact beforehand (pattern definite at the start):  greatest difference between F and R odds = 0.3935
+
+A2. Can two different histories arrive at the same present?
+    Object and responder after fact A: (0, 'saw 0'); after fact B: (1, 'saw 1').
+    overlap of the two presents now: 0.000  (0 = perfectly distinguishable)
+    Then each is asked a question whose answer was fully open (the crosswise question).
+    new outcomes     odds after history A    odds after history B    same resulting pattern?
+      (0, 0)                0.250                  0.250                   True
+      (0, 1)                0.250                  0.250                   True
+      (1, 0)                0.250                  0.250                   True
+      (1, 1)                0.250                  0.250                   True
+    If only the object is asked and the responder is left alone: odds after A [0.5, 0.0, 0.5, 0.0]  after B [0.0, 0.5, 0.0, 0.5]
+    After the crosswise question, the original question is open again: odds of 0 and 1 on asking it once more: 0.5 0.5
+
+A3. Is the number of past commitments carried by the present?
+    the same question asked once, and asked twice (same answer both times): greatest difference in the resulting pattern = 0.0e+00
+
+B. Consolidation: which principles imply which. A linked pair, both asked the same question.
+    rule                                                                     joint odds, A first          joint odds, B first        B's own odds (A first, B first)
+    derived rule (results 163-174)                                           [0.7 0.  0.  0.3]   [0.7 0.  0.  0.3]   [0.7 0.3] [0.7 0.3]
+    rival 1: whoever commits second gets the opposite answer if A was first  [0.  0.7 0.3 0. ]   [0.7 0.  0.  0.3]   [0.3 0.7] [0.7 0.3]
+    rival 1 breaks order independence and ALSO changes B's own odds, so it signals.
+    rival 2, on an evenly linked pair: second committer gets the opposite answer if A was first.
+      joint A first [0.  0.5 0.5 0. ], joint B first [0.5 0.  0.  0.5];  B's own odds [0.5 0.5] and [0.5 0.5];  A's own odds [0.5 0.5] and [0.5 0.5]
+      -> no signalling here, yet order dependence.
+    rival 2b, any linked pair: if B commits first, A's answer is drawn afresh from A's own odds (no agreement).
+      joint A first [0.7 0.  0.  0.3], joint B first [0.49 0.21 0.21 0.09];  B's own odds [0.7 0.3] and [0.7 0.3];  A's own odds [0.7 0.3] and [0.7 0.3]
+      -> no signalling for any pair, yet order dependence. No signalling does not give order independence.
+    rival 3: the derived rule, followed by a fixed scrambling of whichever member just committed.
+      joint odds unchanged in either order (the scrambling comes after the local answer). Asked again at once, the same answer recurs with odds 0.50, not 1.
+      -> order independence, no signalling and history-independence all hold; 'a certain answer changes nothing' fails.

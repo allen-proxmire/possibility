@@ -216,6 +216,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Allen's clarification (exchange 9): "By 'whatever necessarily follows,' I mean whatever must be true given the fact that occurred. Whether that makes an earlier event actual retroactively is a separate question. Keep it open." Claude's earlier reading ("strictly tied to it in the pattern") is replaced by this. Retroactive actuality is open (OPEN_QUESTIONS Q14).
 
 **R21. Relationships among what remains stay intact.** *(Fit)*
+- *Consolidation, exchange 64 (RESULTS 370):* no longer a fit. Follows from R61, R64, R65 and R66 (results 163–174).
 - Says: after a commitment, the alternatives still open keep the same relationships to one another that they had before.
 - From: Claude, exchange 6, as part of the first wording of R20. Allen separated it in exchange 8.
 - Why: in the erasure experiments, cancellation in each sorted pile is complete, not reduced.
@@ -610,6 +611,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Status: **On trial (Allen)**, exchange 34, "for separated local operations that cannot influence one another. There needn't be a physically meaningful first commitment."
 
 **R62. Nothing done locally to one thing changes the unconditioned observations of anything else.** *(Physical; Allen's requirement)*
+- *Consolidation, exchange 64 (RESULTS 368–371):* for the choice of what to commit to, this follows from R61 with R26. It is the same statement as R24 read as "the chance is fixed locally". It does not imply R61.
 - Says: whatever is done to A, including whether A commits and to which kind of alternative, the odds for anything observed of B alone, or of B with other things, are unchanged, so long as A's outcome is not used to sort them.
 - From: Allen, exchange 33, as a requirement to test. Related to locality (R24), but about odds, not about what determines a commitment.
 - Follows from the kept-as-it-is rule (RESULTS 153). Does not by itself imply that rule.
@@ -807,6 +809,28 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **(d)** To fix how the frequencies are weighted against one another: something beyond conservation. R80 would do it (a total the same for every observer). Believed, from memory; not checked.
 - From: Claude, exchange 62.
 - Status: Working. Identified for one investigation. Not on trial.
+
+**R87. A commitment cannot be made never to have happened.** *(Allen's supposition, exchange 64)*
+- Allen: "A commitment is something that actually happened. It cannot be undone in the sense of making it never have happened. Even a perfect physical reversal of an event would itself be a further event, with its own consequences."
+- Relation to existing rules: sharpens R3 (a commitment is a fact) and R26.
+- RESULTS 362: consistent with the rules only if what can be completely reversed was never a commitment. That makes irreversibility part of what "commitment" means, and leaves open what physically makes it so.
+- Status: **Allen's supposition.**
+
+**R88. Every commitment continues to have consequences for as long as becoming continues.** *(Allen's supposition, exchange 64; held with uncertainty)*
+- Allen: "I suspect every commitment continues to have consequences for as long as becoming continues. Those consequences needn't constitute recognizable or recoverable records."
+- RESULTS 363–364: the existing rules allow two different histories to arrive at the same present, after which nothing distinguishes them. So R88 holds under the rules only if "consequences" means what descends from a commitment, not a lasting difference. Read as a lasting difference it would be a new rule.
+- Status: **Allen's supposition.** Not implied by the rules; not contradicted in its weaker reading.
+
+**R89. Time belongs to patterned possibility; its direction comes from commitments.** *(Allen's supposition, exchange 64; a reconsideration, held with uncertainty)*
+- Allen: "Perhaps time, or something with the mathematical properties of time, already belongs to patterned possibility. Patterns can change, turn, interact and reverse. In the world of commitments, however, time has a direction because commitments accumulate and consequences cascade." And: "Possibility returns. History accumulates."
+- Replaces, as the working reading, "time comes from becoming" taken whole. START_HERE is not changed.
+- RESULTS 360–361, 366–367: supported in part. Duration and change are found in uncommitted patterns; the derived commitment rule has no direction of its own; direction enters where facts lie on one side only. Two places where direction is assumed, not obtained, are identified.
+- Status: **Allen's supposition.**
+
+**R90. Everything eventually returns to absolute possibility.** *(Allen's speculation, exchange 64; kept apart from the premises)*
+- Allen: "My speculation that everything eventually returns to absolute possibility is considerably less certain. Keep that separate from the starting premises."
+- Not used in any result.
+- Status: **speculation, separate.**
 
 ### F. Identified but not adopted
 

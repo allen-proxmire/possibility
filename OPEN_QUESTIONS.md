@@ -11,7 +11,11 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Result 354.** Put "the present pattern includes what is in passage (how it is changing)" on trial, as what R65 requires under the borrowed rule?
 - **Result 357.** Check whether R80 fixes the weighting between frequencies?
 - **Held at your direction:** deriving the weights; what stops possibility (Q137).
-- **Review (note 60).** Begin consolidation? Which first: reducing the rules, the commitment specification, or the audit of exchanges 1–25?
+- **Result 371.** Change statuses to match the reduced core? Proposed: R62 and R24 (true reading) → consequences; R21 → derived, no longer a fit; R64 → follows from R20.
+- **Result 366.** Is asking a question whose answer is already certain a commitment?
+- **Result 364.** "Consequences" as descent, or as lasting difference?
+- **Result 372.** Pursue order independence from order as reachability, as the next consolidation step?
+- **Held at your direction:** new models of space; propagation weights; literature searches.
 - **Result 331.** Conservation over one outcome per succession: held briefly at your direction.
 - **R56.** Stays recorded as an assumption; say if it should go on trial.
 - **The count** (Q53) is on hold at your direction.
@@ -400,6 +404,21 @@ Result 357. Not conservation. Perhaps R80.
 
 **Q140. Does the one sense of turning come from the direction of time, and where does that come from?**
 Result 356. Bears on time coming from becoming.
+
+**Q141. What makes a commitment impossible to reverse, and not merely hard?**
+Result 362. The commitment problem from another side.
+
+**Q142. Do R26 and the orientation of R82 state one direction or two?**
+Results 361, 372.
+
+**Q143. Where does the one sense of turning come from if patterns have no direction?**
+Results 356, 367.
+
+**Q144. Are there consequences that are not consequences of commitments?**
+Result 367. Gravity answering to uncommitted patterns suggests so.
+
+**Q145. Does order independence follow from order as reachability?**
+Result 372.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?

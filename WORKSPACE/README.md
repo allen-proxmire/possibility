@@ -71,6 +71,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/59-value-and-rate.md](notes/59-value-and-rate.md) | A sharp emission gives a turning pair once the rate of change is kept; identical present values with different futures; what history-independence and conservation then require. Results 352–358. |
 | [checks/value_and_rate.py](checks/value_and_rate.py) | Results 352, 353, 355, 357. Needs numpy. Output in value_and_rate_output.txt. |
 | [notes/60-review-of-the-programme.md](notes/60-review-of-the-programme.md) | Review of the whole programme at Allen's request (exchange 63): what explained more than its job, what constrains CO, what was borrowed, reasons to doubt, priorities, possible papers. |
+| [notes/61-commitment-history-time.md](notes/61-commitment-history-time.md) | Allen's clarified picture of commitment, history and time, tested against the rules; first consolidation of the principles about commitment in pairs. Results 360–372. |
+| [checks/time_history_and_core.py](checks/time_history_and_core.py) | Results 361, 363, 365, 366, 370. Needs numpy. Output in time_history_and_core_output.txt. |
 | [checks/thread_web_motion.py](checks/thread_web_motion.py) | Results 303, 304. Needs numpy. Output in thread_web_motion_output.txt. |
 | [checks/arrival_channels.py](checks/arrival_channels.py) | Results 296–300. Needs numpy. Output in arrival_channels_output.txt. |
 | [checks/all_destinations.py](checks/all_destinations.py) | Results 290, 291, 293, 294. Needs numpy. Output in all_destinations_output.txt. |

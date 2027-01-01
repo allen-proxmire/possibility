@@ -18,7 +18,8 @@ The working method is in [START_HERE.md](START_HERE.md).
 
 Allen's further suppositions, held as suppositions:
 
-- Time comes from becoming.
+- Time comes from becoming. Reconsidered (December 2026): perhaps something with the properties of time already belongs to patterned possibility, which can change, turn and reverse, while time's direction comes from commitments accumulating.
+- A commitment cannot be made never to have happened. Every commitment may go on having consequences, though not necessarily as recoverable records.
 - Becoming actual does not use up possibility: "Possibility returns. History accumulates."
 - Space may consist of the relationships through which possibility passes.
 - Gravity responds to patterned possibility before commitment.
@@ -117,6 +118,10 @@ Retired ideas are kept, with the reason each failed. Among them:
 - Several assumptions are borrowed from established physics and not yet derived from the premises.
 
 The full list is in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md). The conversation that produced all of this, in order, is in [DIALOGUE.md](DIALOGUE.md).
+
+## Commitment, history and time
+
+Change and duration are found in uncommitted patterns and have no direction. The rule for commitment that we derived has no direction either: it is the presence of facts on one side only that gives one. So the picture locates the direction of time without deriving it. Our rules allow two different histories to arrive at the same present, so a commitment's consequences need not remain a lasting difference. The principles about commitment in pairs reduce to five independent statements; no signalling and the update rule follow from them. Details: [WORKSPACE/notes/61-commitment-history-time.md](WORKSPACE/notes/61-commitment-history-time.md).
 
 ## A review
 
