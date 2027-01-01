@@ -15,8 +15,9 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Result 388.** Kept open at your direction: whether "history accumulates" requires permanent physical distinguishability.
 - **Result 385.** GPT's note did not reach this session. The construction is rebuilt from your description; please say if it differs.
 - **Result 406/420.** Accepted provisionally by Allen (exchange 68), as amended.
-- **Result 418.** The rules give "settled" no sign that an irreversible complete response lacks. Is that acceptable, or must a rule supply one?
-- **Result 414.** Does "no memory" in a waiting law come from the responder's size or from facts? The rules do not say.
+- **Result 425.** Under the rules, excluding the alternatives that did not happen is all a fact does that a possibility cannot. Does that match your picture?
+- **Result 430.** Does gravity answer to the whole pattern at once, or part by part? It decides whether the parts ever act jointly.
+- **Result 428.** Take the division of labour (forms from possibility, particularity from commitment) as a working supposition?
 - **Held at your direction:** order from reachability.
 - **Kept open at your direction:** whether an event that was already certain can become actual.
 - **Result 372.** Pursue order independence from order as reachability, as the next consolidation step?
@@ -459,7 +460,17 @@ Results 162, 398, 403. Assumed in defining the ideal commitment.
 Result 415. "Never recombined" against "cannot be recombined". Must be a fact about the present (R26).
 
 **Q156. Is there any sign of being settled that the rules could be given?**
+*Exchange 69 (result 422): there is a potential one already: recovery fails even with everything included. What is missing is when, and a way to include everything. Allen does not require a sign in every case.*
 Result 418.
+
+**Q157. Do the parts of a pattern ever act jointly on anything?**
+Result 430. If not, exclusion shows only in recovery tests. Gravity is the candidate.
+
+**Q158. Can the eight things exclusion makes possible be tested against anything?**
+Results 427, 429.
+
+**Q159. Is a pattern whose components differ in readiness ever memoryless?**
+Result 423. No, unless something removes the re-weighting.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -772,6 +783,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "A chance of commitment may depend on a record wherever a record that is never undone exists" (result 400) | Only the object's exit odds were checked. A joint question to object and further carrier gives 0.150, 0.194, 0.300 by the partner's choice. Holds only if the joint examination is impossible. |
 | "The pattern is re-weighted only if 'not yet' is settled" (result 399) | The no-response part is re-weighted (0.667, 0.333) with nothing settled and the whole reversible. |
 | Irreversibility by reversible change as depending on a complete response (results 375, 384) | Two different answers leave distinguishable patterns with or without a responder. And commitment is not to be defined through irreversibility (Allen). |
+| "Settled has no sign under the rules" (result 418) | Recovery of the original pattern is 1.0000 with nothing committed and 0.5200 with a commitment of unknown answer. (GPT.) The sign exists; when it occurs, and telling it from an unexamined relationship, are what is missing. |
+| "No memory = what has responded does not return" (result 414) | With no return, two alternatives of unequal readiness give 0.60, 0.40, 0.288 against a memoryless 0.60, 0.36, 0.216. (GPT.) The re-weighting of the survivors is the memory. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

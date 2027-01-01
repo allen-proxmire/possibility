@@ -46,6 +46,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Status: Granted.
 
 **R3. A commitment is a fact.** *(Premise)*
+- *Exchange 69 (RESULTS 424–430):* under the existing rules an uncommitted possibility is also a consequence that has consequences, within its own part of the pattern: it forms relationships, produces records, and can occasion commitments. What the rules leave to a fact alone is the exclusion of the alternatives that did not happen. One sharpening that does follow: a possibility cannot have an actual consequence and remain a possibility.
 - Says: something happened, "whether anybody knows it or not." It is "a consequence that can itself have consequences." Every trace might disappear; "it will still have happened."
 - From: START_HERE.
 - Why: fixes what "actual" means.
@@ -681,6 +682,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 
 **R70. Dividing an opportunity changes nothing.** *(Physical; Allen's requirement)*
 - *Exchange 68 (RESULTS 413–414):* divisibility alone does not force a waiting law. It holds for any change that can be run backward. The waiting law needs two further things: what has responded does not come back (no memory), and conditions stay the same. Result 199 assumed both without saying so.
+- *Exchange 69 (RESULT 423):* and a third: that not having responded tells nothing about the pattern. With alternatives unequally ready the surviving part is re-weighted, and that re-weighting is a memory: 0.60, 0.40, 0.288 where a memoryless law gives 0.60, 0.36, 0.216.
 - Says: one opportunity of a given length and two of half the length, one after the other, give the same predictions.
 - From: Allen, exchange 40.
 - Forces: a waiting law. The chance that a component has committed by time t is 1 − exp(−rate × t), with a rate that does not depend on how much of the pattern that component is (RESULTS 199).

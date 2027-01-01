@@ -1,0 +1,24 @@
+A. Odds of recovering (even alternatives, responder ready) when the interaction is run backward:
+   nothing committed:                                      1.0000
+   'whether it responded' committed, answer 'no response' (odds 0.60): recovery 0.6000
+   'whether it responded' committed, answer 'responded' (odds 0.40): recovery 0.4000
+   committed, answer unknown:                              0.5200     (GPT: 52%)
+   no commitment, but a third thing K holds a complete record of whether it responded, and K is left out: 0.5200
+   the same with K included and its record undone first:   1.0000
+
+B. Survival (no response) with nothing ever returning, alternatives 0 and 1 with response odds 0.2 and 0.6 per interval:
+   after 1 interval(s): 0.6000     a memoryless law starting from 0.6 would give 0.6000     within the surviving part, alternatives stand 0.667 : 0.333
+   after 2 interval(s): 0.4000     a memoryless law starting from 0.6 would give 0.3600     within the surviving part, alternatives stand 0.800 : 0.200
+   after 3 interval(s): 0.2880     a memoryless law starting from 0.6 would give 0.2160     within the surviving part, alternatives stand 0.889 : 0.111
+   each alternative by itself: 0.8, 0.64, 0.512 and 0.4, 0.16, 0.064. Each is memoryless. The whole is not.
+   alternatives equally ready (0.4 and 0.4): 0.60, 0.36, 0.216; surviving part stays 0.5 : 0.5
+
+C. A chain: the first responder's condition is copied by a second, that by a third, and so on. All reversible.
+   chain of 1: every member holds a complete record of whether the first responded; recovery on running everything backward 1.0000; if ANY one member's condition is committed (answer unknown): 0.5200
+   chain of 3: every member holds a complete record of whether the first responded; recovery on running everything backward 1.0000; if ANY one member's condition is committed (answer unknown): 0.5200
+   chain of 6: every member holds a complete record of whether the first responded; recovery on running everything backward 1.0000; if ANY one member's condition is committed (answer unknown): 0.5200
+   Within the part where the chain says 'responded', each member stands exactly as it would had the response been a fact.
+
+D. Six places in a ring, a pattern spread evenly, and a change that treats all places alike (reversible).
+   odds at the six places after times 0.7 and 3.1, nothing committed: [0.167 0.167 0.167 0.167 0.167 0.167] [0.167 0.167 0.167 0.167 0.167 0.167]
+   after a commitment to place 3, then times 0.7 and 3.1:              [0.039 0.295 0.321 0.295 0.039 0.01 ] [0.443 0.    0.111 0.    0.443 0.003]

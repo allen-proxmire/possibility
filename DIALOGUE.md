@@ -2399,3 +2399,46 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Specification amended (results 419–420).**
 
 **Asked of Allen:** whether "settled" having no sign under the rules is acceptable; where "no memory" comes from.
+
+---
+
+## 69. What a fact can do that a possibility cannot
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Stay with commitment.
+>
+> I am not yet requiring that commitment have a detectable signature in every individual case.
+>
+> First, recheck your conclusion that settled has no sign of its own. In your reversible responder example, GPT calculates that recovery of the original pattern is 100% without commitment and 52% with commitment when the answer is unknown. Is that correct? Distinguish having a potential physical signature from knowing when it should occur, and from being able to distinguish it from an unexamined relationship.
+>
+> Second, GPT points out that no return doesn't establish memorylessness. Your two alternatives with response chances 0.2 and 0.6 leave 60% after one interval and 40% after two, even with no return. A memoryless law would leave 36%. Correct the accounting and identify what actually supplies memorylessness.
+>
+> Then return to my original definition of commitment as a consequence that can itself have consequences.
+>
+> We've established that uncommitted possibilities can influence other possibilities and that those influences can cascade. How far can that go?
+>
+> Is there anything a fact can physically accomplish that a possibility cannot, apart from excluding the alternatives that didn't happen?
+>
+> Investigate that question from the existing rules. Include relationships, subsequent interactions, the production of records and the ability to occasion further commitments.
+>
+> Don't assume the answer. Don't introduce a mechanism yet. If the exclusion of alternatives is the only distinction we find, examine what that distinction itself makes possible.
+>
+> Keep the original objective of CO in view. Given that reality begins with possibility and becomes actual through commitment, how much of the observed structure of the universe can we account for without independently specifying that structure?
+
+**Decisions recorded:** stay with commitment. A detectable signature is not required in every individual case.
+
+**Claude**
+
+- **GPT's 52% verified (result 422).** 1.0000, and 0.6 × 0.6 + 0.4 × 0.4 = 0.5200. Settled has a potential sign. Not known: when. Not distinguishable from an unexamined relationship (also 0.5200) unless everything is included (then 1.0000).
+- **Memorylessness corrected (result 423).** 0.60, 0.40, 0.288 against 0.60, 0.36, 0.216. The re-weighting is the memory. Needed besides no return: that not having responded tells nothing about the pattern.
+- **How far (result 424).** Without limit in the rules: relationships, later interactions, records of records, occasioning commitments.
+- **What only a fact does (result 425).** Excludes the alternatives that did not happen. Nothing else.
+- **A sharpening (result 426).** A possibility cannot have an actual consequence and remain a possibility.
+- **What exclusion makes possible (result 427).** Separate things; particularity (0.167 everywhere without it); conditions; direction; history; possibility returning; a bounded present; definite amounts.
+- **Division of labour (result 428)**, as a conjecture: forms from possibility, particular structure from commitment.
+- **Strongest objection (result 430).** The rules are indifferent to commitment except in recovery tests, unless parts ever act jointly.
+
+**Asked of Allen:** whether exclusion as the only distinction matches his picture; whether gravity answers to the whole pattern or part by part.
