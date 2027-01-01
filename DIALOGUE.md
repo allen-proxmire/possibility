@@ -4958,3 +4958,137 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 **Asked of Allen:** which of the three to examine.
 
 *Housekeeping, same exchange:* Allen moved his research note to `NOTES/POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md` (his commit b47b45d). Links in OPEN_QUESTIONS.md and WORKSPACE/README.md were updated to the new path. The README's link to it was left as it was, since Allen asked that the README be left unchanged in this exchange; it now points to the old path.
+
+---
+
+## 99. Which distinctions can become actual
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Yes, please correct the stale README link to
+> NOTES/POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md.
+> Make no other substantive changes to the README.
+>
+> GPT challenges both bounds on occurrence and the
+> claim that requiring openness adds nothing.
+>
+> 1. Does interference actually exclude continuous
+> becoming?
+>
+> An occurrence needn't settle the distinction
+> responsible for interference.
+>
+> With three routes A, B and C, a commitment settling
+> whether the pattern is among A and B or on C can
+> leave the interference between A and B completely
+> intact.
+>
+> With equal initial contributions, GPT obtains recovery
+> of the original pattern with odds:
+>
+> Nothing settled: 1
+> Among A and B or C settled: 5/9
+> Every route distinguished: 1/3
+>
+> If C had no contribution initially, the coarse answer
+> was already certain and its ideal commitment leaves
+> the interference intact.
+>
+> Does interference establish only what cannot have
+> been settled, rather than that nothing happened?
+>
+> Could becoming be continuous in some respect while
+> particular distinctions remain unresolved?
+>
+> Do not adopt continuous becoming, but reconsider
+> whether our existing rules actually exclude it.
+>
+> 2. Is the requirement that something happens at the
+> screen derived from our rules of possibility, or is
+> it my premise that something becomes actual?
+>
+> Acknowledge the difference. I am comfortable with
+> commitment being a premise.
+>
+> 3. Requiring uncertainty appears to be an addition.
+>
+> My premise says possibility becomes actual. Does
+> anything in it require two or more possible outcomes
+> immediately beforehand?
+>
+> Also examine what physically determines which
+> question is relevant.
+>
+> The same spacecraft collision can be certain as a
+> collision, uncertain as to the first molecule making
+> contact, certain as to some energy transfer, and
+> uncertain as to its precise distribution.
+>
+> If openness is required, how do we determine the
+> physical alternatives without choosing a convenient
+> description or scale?
+>
+> What makes one question a question that nature
+> actually settles?
+>
+> 4. Consider a different reading of commitment.
+>
+> Is an occurrence fundamentally the selection of one
+> alternative among several, or is it something becoming
+> actual, with selection accompanying it whenever
+> several outcomes were possible?
+>
+> Consider the absorption of a photon, its emission,
+> the formation and breaking of a bond, the collision
+> of two particles, and the transition of an electron
+> between patterns.
+>
+> For each, distinguish the physical change itself,
+> the availability of alternatives, the selection of
+> an alternative, and the occurrence.
+>
+> Consider reversible versions of these arrangements
+> as challenges.
+>
+> Do not assume an interaction is a commitment.
+>
+> 5. Reconsider the claim that relationships are lost
+> at commitments and only at commitments.
+>
+> Reversible interactions can remove particular
+> relationships. Our recent concentration example
+> shows that commitment can increase a relationship
+> in an individual outcome.
+>
+> Which relationships or distinctions, if any, are
+> lost exclusively through commitment?
+>
+> I want to keep open the possibility that continuous
+> becoming, discrete occurrences and the resolution of
+> particular alternatives are three different things.
+>
+> Do not invent a third primitive simply to accommodate
+> this possibility.
+>
+> Keep the central question philosophical and physical.
+> No mechanism, threshold, fitted constant or new web.
+>
+> The immediate question is what makes a distinction
+> one that can become actual, rather than simply one
+> we can use to describe an arrangement.
+
+**Decisions recorded:** the README link corrected and nothing else. Commitment is comfortably a premise. G32 kept open. Continuous becoming not adopted.
+
+**Claude**
+
+- **Three routes (results 734–735).** Verified: 1, 5/9, 1/3. Interference shows what has not been settled, not that nothing happened. The rules do not exclude continual occurrences with certain answers.
+- **The screen (result 736).** The premise with an observation.
+- **Uncertainty (results 737–738).** An addition; and it needs the alternatives fixed physically.
+- **Selection or becoming actual (result 739).** Each physical change has a version in which nothing is settled. The cases fit "something becomes actual, with selection accompanying it".
+- **Which distinctions (results 740–741).** Those to which something in the arrangement responds differently (R22). Three standings: describable only; physically distinguished; actual. The gap is between the second and the third.
+- **Relationships (result 742).** Only the relationships between the alternatives settled are lost exclusively through commitment, and only for an open answer.
+- **Three things with no third primitive (result 743).** A reading, not adopted.
+
+**Asked of Allen:** whether that reading should be examined.

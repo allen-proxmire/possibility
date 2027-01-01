@@ -243,6 +243,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Replaceable: it may already be contained in R3.
 - **Allen, exchange 39:** "Yes to internal relationships counting as responders, when something physically distinguishes the alternatives." So a thing's own insides can be the "surroundings" of its location.
 - **Exchange 39 (RESULTS 194):** the test of the chance candidate favours the *capable* reading. A chance tied to what the responder is capable of (the interaction) survives; a chance tied to whether it has in fact responded differently (a record) permits signalling.
+- **Exchange 99 (RESULTS 740–741):** this is the one thing in the rules that says which distinctions nature can settle, without choosing a description or a scale: a distinction to which something in the arrangement itself responds differently. It is necessary and not sufficient, since a response can be undone.
 - Status: **On trial (Allen)**, exchange 9: "Take the surroundings responding differently as a trial assumption."
 - Allen's distinction (exchange 9): "distinguish between something capable of having consequences and something that must already have had consequences." Two forms, kept apart:
   - **R22a, capable.** The surroundings *would* respond differently, whether or not anything has yet. This is the form on trial. It matches R3: every trace "might eventually disappear," and "it will still have happened."
@@ -1204,6 +1205,12 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 **G31. Possibility supplies the conditions for occurrence. Occurrence supplies the conditions for subsequent possibility. History accumulates through that succession.** *(Allen's candidate articulation of his picture, exchange 98)*
 - Against the rules: the first sentence agrees with an interaction supplying the opportunity (R27b) and with possibility supplying structure; the second with R93 and R104; the third with R87. "Succession" is an order along lines of conditioning, with no universal present (RESULT 706).
 - Status: **Candidate articulation.** The central premise remains Allen's original two sentences.
+
+**G32. Continuous becoming, discrete occurrences, and the resolution of particular alternatives may be three different things.** *(Allen, exchange 99; kept open, with no third primitive)*
+- Allen: "I want to keep open the possibility that continuous becoming, discrete occurrences and the resolution of particular alternatives are three different things. Do not invent a third primitive simply to accommodate this possibility."
+- Under the existing rules the three can be kept apart with commitment alone (RESULT 743): a distinction that is physically distinguished and whose answer is certain could be actual continually, with no effect on any pattern (R64); a distinction whose answer is open is resolved only by something further, and discretely. Offered as a reading. **Not adopted**, and continuous becoming is not adopted.
+- Goes back to Allen's lead of exchange 12: committing to existence need not mean committing to a particular location.
+- Status: **Kept open.**
 
 ## Retired and superseded
 

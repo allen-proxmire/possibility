@@ -1,0 +1,8 @@
+three routes A, B, C with equal contributions
+  nothing settled                      recovery 1.0000   A-B relationship left 1   A-C left 1
+  'among A and B' or 'on C' settled    recovery 0.5556   A-B relationship left 1   A-C left 0
+  every route distinguished            recovery 0.3333   A-B relationship left 0   A-C left 0
+  (5/9 = 0.5556 , 1/3 = 0.3333 )
+C with no contribution: the coarse answer is certain beforehand
+  'among A and B' or 'on C' settled: recovery 1.0000   A-B relationship left 1
+the same coarse commitment repeated any number of times: recovery stays 1.0
