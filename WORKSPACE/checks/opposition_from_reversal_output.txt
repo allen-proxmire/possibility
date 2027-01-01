@@ -39,3 +39,33 @@ E. Contributions that can oppose (the smallest case; real numbers, two signs).
    pattern from entrance 1, taken apart: via a -> [0.5 0.5]  via b -> [ 0.5 -0.5]
    at entrance 2 the two parts are 0.4999999999999999 and -0.4999999999999999 : total 0.0
    odds at entrance 2 if the pattern were 'a or b, unknown which': 0.4999999999999999
+
+
+==== Exchange 89 additions ====
+
+F. Under the ignorance reading, how much must the wrong entrance receive?
+   Isolated a returns to entrance 2 with odds q, isolated b with odds r (the same
+   whichever entrance was used: the weaker condition).  Exit odds p, 1-p.
+   Ignorance reading: wrong-entrance odds from entrance 1 = p*q+(1-p)*r ;
+                      right-entrance odds from entrance 2 = the same number.
+   Required: 0 for the first and 1 for the second.
+   p=0.5 q=0.5 r=0.5: mixture gives 0.50 at entrance 2 for BOTH entrances  -> fails for entrance 1 and 2
+   p=0.5 q=0.2 r=0.9: mixture gives 0.55 at entrance 2 for BOTH entrances  -> fails for entrance 1 and 2
+   p=0.5 q=0 r=0: mixture gives 0.00 at entrance 2 for BOTH entrances  -> fails for entrance 2
+   p=0.5 q=1 r=1: mixture gives 1.00 at entrance 2 for BOTH entrances  -> fails for entrance 1
+   p=0.3 q=0.7 r=0.1: mixture gives 0.28 at entrance 2 for BOTH entrances  -> fails for entrance 1 and 2
+   So the reading fails for at least one entrance whatever q and r are.
+   The value 0.5 needs more: in the signed form with equal exit odds,
+     device with a turn of 0.0: q = 0.500, r = 0.500
+     device with a turn of 0.7: q = 0.500, r = 0.500
+     device with a turn of 2.1: q = 0.500, r = 0.500
+
+G. Which rivals meet the weaker condition (an isolated route does not tell the entrance)?
+   hidden coin: exit a from entrance 1 has coin 0; from entrance 2 has coin 1 -> tells. Fails it.
+   retained label: tells. Fails it.
+   signed form: isolated a is the same pattern from either entrance -> meets it.
+
+H. Keeping every distinction without a reverse: the shift n -> n+1 on 0,1,2,...
+   images of 0..7: [1, 2, 3, 4, 5, 6, 7, 8] ; all different: True ; 0 is the image of nothing.
+   On a finite set every rule that keeps all distinctions is a re-arrangement with a reverse:
+   rules on 4 conditions keeping all distinct: 24 = 4! = 24 ; each has a reverse and returns after at most 4 steps.

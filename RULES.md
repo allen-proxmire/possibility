@@ -91,7 +91,12 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Also explains: nothing by itself.
 - Replaceable: not by R9. Ordinary amounts also ignore order and grouping, so R9 cannot tell the two cases apart (OPEN_QUESTIONS Q4).
 - **Exchange 88 (RESULTS 616–626):** examined as a possible requirement of how patterned possibility can change while remaining possibility, with observed interference set aside. Opposition follows **conditionally** from: genuine spreading from a pattern with nothing open; reversal by a device that is itself reversible; no alternatives beyond those named; each spread-over alternative being a permitted pattern by itself; and a spread pattern's behaviour being made up from its alternatives. Signed numbers that add need one thing more. Status left as it is until Allen decides.
-- Status: Working (Claude). Supplied by observation.
+- **Recorded as conditionally derived, at Allen's direction (exchange 89),** "retaining the original experimental motivation and the exact assumptions required". Three levels, each with its own requirements (RESULTS 628–631):
+  1. *a difference beyond the odds survives:* needs only that distinct patterns stay distinct (G26) and that differences are carried in the present (G24d);
+  2. *opening another route can eliminate an otherwise possible outcome:* needs also a fixed process that returns each pattern (R97), that each route can be isolated with what it carries left as it was (R98), and that an isolated route does not tell which entrance was used (G25);
+  3. *contributions have mathematical opposites:* needs also composition (R99) and addition (R19, provisional).
+- Original motivation, kept: observed cancellation when two routes are open.
+- Status: Working (Claude). Supplied by observation. **Also conditionally derived (exchange 89), on R96–R99, G25, G26 and R19.**
 
 **R8. Delay comes in any fraction and leaves a lone route's odds unchanged.** *(Fit)*
 - Says: a delay can be applied in parts; half the reversing delay, twice, is the reversing delay; a delay does not change the odds of a route taken alone.
@@ -893,6 +898,30 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Allen, exchange 86, a lead:** possibility itself could be inexhaustible while the ability to organise and sustain it in a particular arrangement is limited.
 - Status: **Allen's supposition.** Kept open.
 
+**R96. Possibility can spread among alternatives with nothing becoming actual.** *(Allen's supposition, exchange 88; on trial, exchange 89. Condition A)*
+- Says: a pattern can come to have further alternatives open without any of them happening.
+- Why introduced: the cancellation argument.
+- Also explains: it is what makes an open alternative differ from a settled one that is not known (RESULT 622).
+- Replaceable: by the weaker G25 for the purposes of RESULT 629.
+- Status: **On trial.**
+
+**R97. Spreading can be completely reversed by a fixed process.** *(Allen's supposition, exchange 88; on trial, exchange 89. Condition B)*
+- Says: one fixed device returns each entering pattern wholly to its own entrance.
+- Does **not** follow from nothing becoming actual (RESULT 617). A reason for it: G26, and R89.
+- What RESULT 629 actually uses is less than this: that a fixed process returns the two whole patterns. It does not need the reversing device to be itself reversed, nor sameness of the two directions in time.
+- Status: **On trial.**
+
+**R98. Each alternative a pattern is open at can be had by itself.** *(Physical; on trial, exchange 89. Condition D)*
+- Says: a route can be isolated, by closing off the other (R76) or by a commitment among them.
+- What isolation must preserve (RESULT 630): everything the route itself carries, every internal alternative included. It may remove only the other route and the relationship between the routes.
+- From: the premise allows a commitment among the alternatives; R76.
+- Status: **On trial.**
+
+**R99. A pattern open at several alternatives behaves as made up from what those alternatives would do alone, together with the relationship between them.** *(Physical; on trial, exchange 89. Condition E)*
+- Near R19 (whole routes add), without the adding.
+- Needed only for the third level of R7.
+- Status: **On trial.**
+
 ### F. Identified but not adopted
 
 **G9. Where nothing is present, nothing is singled out.**
@@ -1078,6 +1107,20 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - d. Any difference capable of having consequences must be carried somewhere in the complete present pattern.
 - Used in RESULTS 616–626. Found there: these four do not by themselves give reversibility. That needs a further statement, that a difference is not lost unless something happens (RESULT 617), which is not on the list.
 - Status: **Candidates.**
+
+**G25. An isolated route does not tell which entrance was used.** *(GPT's weaker replacement for condition C; candidate, exchange 89)*
+- As relayed by Allen: "With either route isolated, nothing about that route itself can tell the reversing device which entrance the pattern came from. There may be additional internal alternatives. What matters is whether they carry the entrance distinction independently of the relationship between the routes."
+- Suffices for the second level of R7 (RESULT 629). Excludes the hidden coin and the retained label. Does not fix the number of alternatives.
+- The stronger form, no alternatives beyond those named, is **not adopted** (Allen, exchange 89).
+- Status: **Candidate.**
+
+**G26. A difference is not lost unless something happens.** *(Candidate requirement, exchange 89; Allen: "Take it as a candidate, not an adopted rule")*
+- Says: in change that is only change of patterned possibility, every physically meaningful distinction is kept.
+- Does not say: that every commitment destroys a distinction, or that an irreversible loss is an actualization. (Allen: "Those are separate questions.")
+- Where it stands to the original picture (RESULT 634): it follows from R89 (direction comes from commitments) where capacity is finite. It does not follow from the premise R1–R3.
+- Five things it must be kept apart from (RESULT 632): keeping distinctions; recoverability in principle; invertibility on reachable patterns; an available reversing process; sameness of the two directions of time.
+- What it may consolidate: RESULT 635.
+- Status: **Candidate.**
 
 ## Retired and superseded
 

@@ -68,3 +68,33 @@ print("   pattern from entrance 1, taken apart: via a ->", parts[0], " via b ->"
 print("   at entrance 2 the two parts are", parts[0][1], "and", parts[1][1], ": total", parts[0][1] + parts[1][1])
 print("   odds at entrance 2 if the pattern were 'a or b, unknown which':",
       0.5 * (Rv @ np.array([1., 0]))[1]**2 + 0.5 * (Rv @ np.array([0, 1.]))[1]**2)
+
+print("\n\n==== Exchange 89 additions ====")
+print("\nF. Under the ignorance reading, how much must the wrong entrance receive?")
+print("   Isolated a returns to entrance 2 with odds q, isolated b with odds r (the same")
+print("   whichever entrance was used: the weaker condition).  Exit odds p, 1-p.")
+print("   Ignorance reading: wrong-entrance odds from entrance 1 = p*q+(1-p)*r ;")
+print("                      right-entrance odds from entrance 2 = the same number.")
+print("   Required: 0 for the first and 1 for the second.")
+for p, q, r in ((.5, .5, .5), (.5, .2, .9), (.5, 0, 0), (.5, 1, 1), (.3, .7, .1)):
+    m = p * q + (1 - p) * r
+    print(f"   p={p} q={q} r={r}: mixture gives {m:.2f} at entrance 2 for BOTH entrances"
+          f"  -> fails for entrance {'1' if m > 0 else ''}{' and ' if 0 < m < 1 else ''}{'2' if m < 1 else ''}")
+print("   So the reading fails for at least one entrance whatever q and r are.")
+print("   The value 0.5 needs more: in the signed form with equal exit odds,")
+for th in (0.0, 0.7, 2.1):
+    D2 = s * np.array([[1, np.exp(1j * th)], [1, -np.exp(1j * th)]])
+    R2 = D2.conj().T
+    print(f"     device with a turn of {th}: q = {abs((R2 @ np.array([1, 0]))[1])**2:.3f}, r = {abs((R2 @ np.array([0, 1]))[1])**2:.3f}")
+
+print("\nG. Which rivals meet the weaker condition (an isolated route does not tell the entrance)?")
+print("   hidden coin: exit a from entrance 1 has coin 0; from entrance 2 has coin 1 -> tells. Fails it.")
+print("   retained label: tells. Fails it.")
+print("   signed form: isolated a is the same pattern from either entrance -> meets it.")
+
+print("\nH. Keeping every distinction without a reverse: the shift n -> n+1 on 0,1,2,...")
+img = [n + 1 for n in range(8)]
+print("   images of 0..7:", img, "; all different:", len(set(img)) == 8, "; 0 is the image of nothing.")
+print("   On a finite set every rule that keeps all distinctions is a re-arrangement with a reverse:")
+cnt = sum(1 for f in itertools.product(range(4), repeat=4) if len(set(f)) == 4)
+print("   rules on 4 conditions keeping all distinct:", cnt, "= 4! =", 24, "; each has a reverse and returns after at most 4 steps.")

@@ -3798,3 +3798,112 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Assessment (result 625).** Not from the ontology alone. A gain of consolidation: R7 no longer needs observed interference. Known in outline in the literature.
 
 **Asked of Allen:** which conditions to accept on trial; whether to add the fifth requirement; whether to change R7's status.
+
+---
+
+## 89. Three levels of opposition; the preservation of distinctions
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Yes, record opposition as conditionally derived, retaining
+> the original experimental motivation and the exact
+> assumptions required. Separate three levels:
+>
+> 1. A difference beyond the odds must survive.
+> 2. Opening another route can eliminate an otherwise
+>    possible outcome.
+> 3. Contributions have mathematical opposites.
+>
+> State the weakest requirements for each separately.
+>
+> One small check: does the wrong entrance necessarily
+> receive probability 0.5 under the ignorance reading,
+> or only some nonzero probability without further
+> symmetry assumptions?
+>
+> Take A, B, D and E on trial, with F remaining provisional.
+> Do not adopt C in its strongest form yet.
+>
+> GPT suggests a weaker replacement for C:
+>
+> With either route isolated, nothing about that route
+> itself can tell the reversing device which entrance
+> the pattern came from.
+>
+> There may be additional internal alternatives. What
+> matters is whether they carry the entrance distinction
+> independently of the relationship between the routes.
+>
+> Does this suffice? Which levels of the result does it
+> establish?
+>
+> Be careful that isolation itself doesn't destroy a label
+> that previously existed. Identify exactly what isolation
+> must preserve.
+>
+> Then give priority to your proposed fifth requirement:
+>
+> "A difference isn't lost unless something happens."
+>
+> Take it as a candidate, not an adopted rule.
+>
+> Investigate whether it follows from anything in my
+> original picture, particularly the distinction between
+> change in patterned possibility and the accumulation
+> of facts.
+>
+> Distinguish:
+>
+> - Preservation of every physically meaningful distinction.
+> - Recoverability of the earlier pattern in principle.
+> - Mathematical invertibility on reachable patterns.
+> - Physical availability of a reversing process.
+> - Symmetry between directions of time.
+>
+> These may require different assumptions.
+>
+> In particular, a rule increasing every nonnegative
+> integer by one preserves every distinction but has no
+> predecessor for zero.
+>
+> Can a world of pure possibility preserve every
+> distinction without permitting physical reversal?
+> Can it have a direction of change without commitments?
+>
+> Then examine whether preservation of distinctions
+> could consolidate our earlier independent results
+> concerning:
+>
+> - Cancellation and opposites.
+> - The quantum eraser.
+> - Relationships and capacity.
+> - The convergence of histories.
+> - The direction of time.
+> - The distinction between possibility and commitment.
+>
+> Do not assume that every commitment destroys a
+> distinction, or that irreversible loss establishes
+> actualization. Those are separate questions.
+>
+> Keep the earlier formalisation and inertia paper
+> separate for now.
+>
+> I am particularly interested in whether one principle
+> concerning the preservation of distinctions in
+> patterned possibility could account for results we
+> previously reached through separate assumptions.
+
+**Decisions recorded:** R7 conditionally derived, original motivation kept. A, B, D, E on trial (R96–R99). F provisional. C not adopted in its strongest form; GPT's weaker condition a candidate (G25). Preservation of distinctions a candidate (G26).
+
+**Claude**
+
+- **0.5 (result 627).** Only some wrong value without further symmetry.
+- **Three levels (results 628–631),** each with its weakest requirements. GPT's condition suffices for level 2 by a shorter argument: the ignorance reading gives the same number for both entrances, where 0 and 1 are required.
+- **Isolation (result 630).** Must leave everything at the route and remove only the other route and the relationship. A label is what survives isolation; a relationship is what does not.
+- **Five meanings (result 632); the adding rule (result 633).** Pure possibility can keep every distinction with no reversal and with a direction, if alternatives are unlimited. Not if limited.
+- **From the original picture (result 634).** Not from the premise. Nearly from the distinction between change in possibility and accumulating facts, which is R89.
+- **Consolidation (result 635).** Five of six, qualitatively. Three need nothing else.
+
+**Asked of Allen:** whether a direction without commitments troubles the picture; whether to re-derive the eraser as a test.

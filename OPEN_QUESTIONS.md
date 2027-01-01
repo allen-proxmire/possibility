@@ -26,9 +26,9 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Answered by Allen, exchange 86:** his statements do not conflict under one meaning (what exists, how organised, how available); three strengths of conservation, the third a stronger conjecture; absolute and patterned possibility as two conditions of one thing kept open.
 - **Answered by Allen, exchange 87:** specificity of form and of occurrence are two things; necessity is a fourth source of form; differentiation is not constraint; "unconditional constraint" withdrawn; reserve kept open.
 - **Answered by Allen, exchange 88:** cancellation examined; four conservative requirements of patterning recorded as candidates (G24); two assessments of progress kept apart.
-- **Result 623.** Opposition follows from conditions A to E. Which do you accept on trial? In particular C (nothing hidden) and E (a spread pattern is made up from its alternatives).
-- **Result 617.** Reversibility needs a fifth statement: a difference is not lost unless something happens. Do you want it among the candidate requirements?
-- **R7.** Its status is still "Fit". Change it to a conditional consequence?
+- **Answered by Allen, exchange 89:** A, B, D, E on trial (R96–R99); F provisional; C not adopted in its strongest form; GPT's weaker condition a candidate (G25); preservation of distinctions a candidate (G26); R7 recorded as conditionally derived.
+- **Result 633.** Preservation of distinctions gives reversibility only with limited capacity. With unlimited room possibility could have a direction without commitments. Does that trouble your picture, or fit it?
+- **Result 635.** Five earlier results connect through the one principle, qualitatively. Do you want the eraser re-derived under it alone, as a test?
 - **Still open from exchange 87:** whether either kind of reserve (result 611) matches what you had in mind.
 - **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
 - **Kept available, not constructed:** a further web under the third reading.
@@ -682,6 +682,18 @@ Result 621. Needed for signed numbers. Not obtained from reversal.
 **Q215. Two signs, or an angle?**
 Result 621. Needs other devices. Our earlier route to one angle was a fit (R12) and then three partial derivations.
 
+**Q216. Is capacity limited? It now decides whether possibility alone can have a direction.**
+Result 633. Ties the capacity question to the direction of time.
+
+**Q217. Does the eraser follow from preservation of distinctions alone?**
+Results 635–636. Read off, not re-derived.
+
+**Q218. Is an irreversible loss that is not a commitment a case of "something happens"?**
+Results 579, 636. G26 is one-way and leaves it open.
+
+**Q219. Does closing off a route count as something happening?**
+Results 630, 636. Level 2 is stated about isolated routes.
+
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
 
@@ -1028,6 +1040,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | Differentiation as the first step on the scale of constraint (results 595–597) | It opens alternatives; it restricts nothing. Their exclusiveness belongs to occurrence, not form. (Allen.) |
 | Commitment as "the unconditional constraint" (result 598) | A commitment can be highly conditional on what preceded. What was meant was already established and is in Allen's definition. (Allen.) |
 | The particular form of a pattern as a difficulty for "commitment supplies particularity" (result 599) | Two kinds of specificity, of form and of occurrence. (Allen.) |
+| Condition C in its strongest form: no alternatives beyond those named (result 623) | Not adopted. GPT's weaker condition, that an isolated route does not tell the entrance, suffices for level 2 and allows internal alternatives. |
+| "The ignorance reading gives 0.5 at the wrong entrance" (exchange 88) | Only some wrong value without further symmetry. 0.5 is the signed case. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |
