@@ -1150,6 +1150,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - **Exchange 92 (RESULTS 663–670), a reading under examination:** what is kept is what can become actual and with what joint odds, whether or not any one place can examine it.
 - **Allen, exchange 93, against the wording "change in possibility doesn't narrow what can become actual, or with what joint odds":** "A reversible change of relative angle can make an exit that was certain become impossible, without anything committing. What precisely survives while the available outcomes and their odds change?" Accepted (RESULT 672). And separation alone narrows what can be settled (RESULT 679). That wording is withdrawn.
 - **A wording that survives the four cases of exchange 93 (RESULT 682), a candidate, not adopted:** *Until something becomes actual, change in possibility leaves every difference between patterns of the whole as it was: whatever an examination of the whole could tell apart before, a correspondingly changed examination of the whole could tell apart after. Which examinations can be carried out, and so what can be settled, depends besides on where the parts are and on what other relationships they hold.*
+- **Allen, exchange 94:** the wording of RESULT 682 is accepted **as a candidate**, "with the reservation that an examination of the whole that can never be performed is a statement about underlying possibility beyond operational access."
 - Status: **Candidate.**
 
 **G28. Two kinds of relationship.** *(Allen's question, exchange 92; a candidate distinction)*
@@ -1159,6 +1160,8 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - How they depend on each other: establishing or examining the second needs the first. Its existing and constraining does not.
 - **Allen, exchange 93:** "don't yet describe it as outside space." Three readings of the second kind, all kept open: (1) it is independent of spatial structure; (2) its members have spatial locations, but maintaining their joint constraint requires no continuing spatial passage; (3) relationships are more fundamental than space, and spatial relationships are a particular kind. My phrase "has no where" in RESULT 667 is withdrawn as a description.
 - What the test with the four linked patterns shows (RESULT 681): where the members are makes no difference to the constraint and a large difference to what can be settled; and a second joint relationship can stand in for being together.
+- **Allen, exchange 94:** "Keep the third reading of space open. An existing relationship can substitute for certain capabilities of proximity, but not generally for the passage of controllable influence." And: "Keep open the possibility that relationships both constrain and enable patterned possibility." "Do not identify entanglement with possibility itself, or its consumption with the destruction of possibility."
+- What is occupied, made available, transferred and spent when a shared relationship is used: RESULTS 691–694.
 - Status: **Candidate distinction.** Not every relationship in patterned possibility is assumed spatial.
 
 ## Retired and superseded

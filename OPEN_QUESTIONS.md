@@ -31,9 +31,10 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Answered by Allen, exchange 91:** averaging on trial for genuine mixtures only (R100); stronger reading of the second principle a candidate (G27).
 - **Answered by Allen, exchange 92:** a fourth reading of the case with no meeting place (the relationship still constrains what becomes actual jointly); restoration a separate stronger candidate; the three counts of capacity kept distinct, the second not necessarily physical capacity; compactness a mathematical requirement only.
 - **Answered by Allen, exchange 93:** truths about the whole that no part can establish, provisionally accepted (R101); three readings of the second kind of relationship kept open; the wording "doesn't narrow what can become actual" fails.
-- **Result 682.** A wording that survives the four arrangements. Do you want it as the candidate form of the second principle?
-- **Result 680.** What can become actual depends on the pattern, on passage, and on other relationships held, which are spent. Is that near what you mean by physical capacity?
-- **Result 681.** A second relationship can stand in for being together. Does that bear on your third reading, relationships as more fundamental than space?
+- **Answered by Allen, exchange 94:** the wording of result 682 accepted as a candidate, with a reservation about examinations that can never be performed; third reading of space kept open; relationships may both constrain and enable.
+- **Result 689.** Leaving a thing in the pattern the answer names is the device's doing, and between separated parties it costs a pair more than the commitment. Should R21 be restated as a property of a kind of device?
+- **Result 695.** Spent relationship becomes history; capacity is released at the commitment. Is that what you mean by "possibility returns"?
+- **Result 697.** In the one-pair case, was a question about the original pair settled, if nothing at the pair bears the answer out?
 - **Still open from exchange 87:** whether either kind of reserve (result 611) matches what you had in mind.
 - **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
 - **Kept available, not constructed:** a further web under the third reading.
@@ -746,6 +747,18 @@ Result 684. Not examined.
 
 **Q234. What does the second principle assert where no examination of the whole can ever be carried out?**
 Result 682.
+
+**Q235. Is leaving the remaining pattern intact a property of a commitment, or of a kind of device?**
+Result 689. Same odds, different remainder, different cost.
+
+**Q236. Is a relationship between separated parties spent only at local commitments with singly open answers?**
+Result 693.
+
+**Q237. Can a relationship be used approximately and mostly kept?**
+Result 694. Expected from the faint marker. Not calculated.
+
+**Q238. What does it mean to settle a question about a thing that is not left as the answer says?**
+Result 697.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?

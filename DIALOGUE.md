@@ -4384,3 +4384,114 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Accounting (result 683).**
 
 **Asked of Allen:** whether to take the wording as the candidate; whether result 680 is near his meaning of capacity.
+
+---
+
+## 94. Shared relationships as means: one pair, two pairs
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Accept the latest wording of the second principle as
+> a candidate, with the reservation that an examination
+> of the whole that can never be performed is a statement
+> about underlying possibility beyond operational access.
+>
+> Keep the third reading of space open. An existing
+> relationship can substitute for certain capabilities
+> of proximity, but not generally for the passage of
+> controllable influence.
+>
+> GPT independently extended your Bell investigation
+> and found something I want examined.
+>
+> With the four Bell patterns separated between two
+> parties:
+>
+> - No additional shared pair prevents perfect local
+>   identification of all four.
+> - One additional shared Bell pair permits identification
+>   through the joint answers.
+> - Two additional shared Bell pairs permit identification
+>   while also leaving the original pair in the
+>   corresponding Bell pattern.
+>
+> GPT reproduced both procedures and checked the
+> established result concerning the different entanglement
+> costs in arXiv:quant-ph/0012148, section on nonlocal
+> measurements.
+>
+> Check this independently, including what is required
+> when the parties cannot communicate.
+>
+> Then examine a case where the answer is genuinely open
+> beforehand.
+>
+> Start the two original members independently on route
+> 0, so the four-way Bell question has two possible
+> answers with equal odds.
+>
+> Compare the one-additional-pair and two-additional-pair
+> procedures.
+>
+> GPT finds that both give the same answer probabilities,
+> but that only the second leaves the original members
+> in the indicated Bell pattern.
+>
+> Distinguish:
+>
+> 1. Identifying which pattern was supplied.
+> 2. Settling a question whose answer was previously open.
+> 3. Leaving the original system in the pattern indicated
+>    by the answer.
+> 4. Establishing that answer at one place.
+> 5. The physical resources required for each.
+>
+> How does this bear on our earlier distinction between
+> the device's own action and the bare commitment?
+>
+> Then reconsider capacity.
+>
+> A shared relationship appears to occupy some capacity
+> of its individual members while supplying the joint
+> arrangement with capabilities it otherwise lacks.
+>
+> Can these two statements be made precise within our
+> existing rules?
+>
+> What exactly is occupied, what becomes available,
+> what is transferred, and what is spent?
+>
+> Is the loss of a shared relationship in these
+> procedures due to commitment, to the device's action,
+> or to how the relationship is redistributed?
+>
+> Can a relationship supply such a capability without
+> being consumed? Distinguish exact reuse, approximate
+> reuse, and use that leaves a changed relationship.
+>
+> Keep open the possibility that relationships both
+> constrain and enable patterned possibility.
+>
+> Do not identify entanglement with possibility itself,
+> or its consumption with the destruction of possibility.
+>
+> No commitment threshold, new constant or mechanism.
+>
+> Separate established quantum theory, consequences of
+> our existing rules, and the interpretation supplied
+> by CO.
+
+**Decisions recorded:** the wording of result 682 a candidate, with Allen's reservation (G27 annotated). Third reading of space open; a relationship can substitute for certain capabilities of proximity, not generally for passage of controllable influence; relationships may both constrain and enable (G28 annotated).
+
+**Claude**
+
+- **Three statements verified (results 685–686),** with procedures needing no communication, rebuilt from Allen's description. The costs one and two are in Dür and Cirac, section VIII.
+- **Open answer (result 687).** Same odds, 0.5 and 0.5. Only the two-pair procedure leaves the originals in the named pattern; there they began unrelated and end fully related.
+- **Five things (result 688).** Identifying and settling cost the same; leaving the pattern costs a pair more; establishing needs passage and no number of pairs gives it.
+- **Device and commitment (result 689).** The odds belong to the commitment; what is left belongs to the device, and here has a cost.
+- **Capacity (results 691–694).** Occupied: each member's own pattern. Gained: joint alternatives, joint questions settled from apart, relationship handed on. The device's action redistributes and is undone exactly (2.0 to 2.0); the loss is at the commitments (to 1.0), because each local answer is singly open. Exact reuse in two cases; not for settling an open joint distinction from apart.
+- **CO's reading (result 695).** Spent relationship becomes a truth about occurrences; capacity is released.
+
+**Asked of Allen:** whether R21 should be restated as a property of a device; whether released capacity is what he means by possibility returning.
