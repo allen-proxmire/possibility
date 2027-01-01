@@ -120,6 +120,15 @@ Retired ideas are kept, with the reason each failed. Among them:
 
 The full list is in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md). The conversation that produced all of this, in order, is in [DIALOGUE.md](DIALOGUE.md).
 
+## Papers
+
+Drafts supplied by Allen, kept unaltered in [PAPERS/](PAPERS/):
+
+- [Constraints on the Actualization of Quantum Alternatives](PAPERS/Constraints_on_the_Actualization_of_Quantum_Alternatives.md): research draft for review.
+- [Inertia equal to rest energy, and the need for opposites](PAPERS/inertia_and_opposites.md): a statement with its proof.
+
+Both refer to checks and files kept elsewhere, not in this repository. Their contents have not been entered in RULES or RESULTS here.
+
 ## Allen's research note, 1 January 2027
 
 [POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md](POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md): exploratory thoughts and working suppositions in Allen's own words, on determinacy as accumulated history, relational size, N as a ratio, a continuum of constraint alongside definite occurrence, whether commitment requires uncertainty, and what the present is. Nothing in it is an adopted rule or a result. It is there to preserve the direction of thought before any of it is formalised.

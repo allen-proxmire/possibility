@@ -2573,3 +2573,19 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 **Decisions recorded:** the note is saved unaltered at the top level of the repository as [POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md](POSSIBILITY_CONSTRAINT_AND_THE_CONTINUUM.md). It is Allen's own document. Its contents are exploratory suppositions, to be considered going forward. Nothing in it is promoted to a rule or counted as a result. No calculation or mechanism is begun. Its own instructions for later sessions stand, among them: do not identify decoherence with commitment; do not assume relational size is a count; do not assume N is an absolute threshold or that a ratio removes the need for a constant; do not treat the inability to reconstruct a history as evidence that it never occurred; do not assume a physically certain future has already become actual; do not mistake the recovery of an original premise for a newly derived result.
 
 **Claude:** saved and linked from the README and OPEN_QUESTIONS. Noted for Allen where the note touches records already in the repository; nothing investigated.
+
+---
+
+## 73. Papers folder
+
+*(1 January 2027.)*
+
+**Allen** supplied two documents with the message:
+
+> make a PAPERS folder and add the attached docs
+
+**Decisions recorded:** a folder `PAPERS/` is added at the top level, holding the two documents unaltered:
+- [PAPERS/Constraints_on_the_Actualization_of_Quantum_Alternatives.md](PAPERS/Constraints_on_the_Actualization_of_Quantum_Alternatives.md)
+- [PAPERS/inertia_and_opposites.md](PAPERS/inertia_and_opposites.md)
+
+**Claude:** added and linked from the README. Both documents refer to material outside this repository (a `verify.py` in another repository; `../opposites_traced/`, `inertia_and_opposites.py` and a numbered exchange not in this record). By Allen's standing instruction other repositories are not consulted unless he asks, so those were not opened, and nothing from the two documents has been entered in RULES or RESULTS.
