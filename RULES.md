@@ -282,6 +282,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Allen's caution (exchange 12): "independence from the future doesn't necessarily imply a threshold or a chance based on some present amount. Keep other possibilities open." Claude had concluded exactly that (RESULTS 32, since corrected). R26 excludes rules that look to the future. It does not select a kind of rule.
 
 **R27. Commitment carrier by carrier, by chance.** *(Physical)*
+- *Audit, exchange 67 (RESULTS 402):* that every commitment requires an interaction (R27b) is adopted from the cases examined and from a reading of the premise (R22a). It is not established. A commitment with no interaction is not excluded by any rule; it is bounded by observation and by conservation.
 - Says: a commitment happens to one carrier at a time and settles that carrier's own condition, and with it whatever must be true given that (R20). It happens by chance. Two whole alternatives are separated to the extent that carriers telling them apart have committed. The count is then the number of chances, not a threshold.
 - From: Claude, exchange 12. It is what is left of the count after the three-alternative test.
 - Why: the sharp pairwise count is inconsistent for three alternatives (X14). This form is consistent for any number.
@@ -645,6 +646,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Status: **On trial (Allen)**, exchange 37, "as a physical principle."
 
 **R66. Two supporting assumptions used with R65.** *(Physical / borrowed)*
+- *Audit, exchange 67 (RESULTS 403):* (b) is not independent. It follows from the rules for a single thing (the square rule, and that every definite pattern answers some question with certainty). (a) is independent, and is a statement about what can exist.
 - **(a) Availability:** for any definite pattern of A, a linked pair exists in which a distant partner's choice of commitment prepares that pattern at A conditionally. Linked pairs of the needed form are taken to be possible in principle.
 - **(b) A definite pattern is not an average of two different ones.** If two descriptions average to a definite pattern, each is that pattern. Borrowed.
 - From: Claude, exchange 36, identified as used in RESULTS 171.
@@ -660,6 +662,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Status: **Accepted (Allen)**, exchange 38, "provided we mean that the separation itself remains confined over time."
 
 **R68. A chance of commitment may depend on the pattern only as odds do.** *(Result, conditional; RESULTS 198)*
+- *Audit, exchange 67 (RESULTS 400):* conditional on more than was stated. It holds when the commitment is itself what removes interference that could otherwise be recovered. Where a record that can never be undone has already removed it, signalling places no limit on what the chance of a fact depends on.
 - Says: the chance that an opportunity ends in a given commitment is the odds, for the present pattern, of some alternative fixed by the interaction, times a fixed factor. It may not depend on features of the pattern that are not the odds of anything: how distinguishable a record is, how definite the pattern is, how related it is to something else.
 - From: Allen's challenge in exchange 40 ("Have you excluded every dependence on the pattern?"). The answer was no.
 - Follows from: no signalling (R62), order (R61), history-independence (R65), availability of a distant partner (R66 a).
@@ -667,6 +670,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Status: Working (Claude), as a conditional result. Allen has not ruled.
 
 **R69. An unsuccessful opportunity changes the pattern.** *(Result, conditional; RESULTS 197, 200)*
+- *Audit, exchange 67 (RESULTS 399):* not a separate rule. It is the rule for what a commitment leaves, applied to the answer "not yet", and it applies when that answer is itself settled. Where it is not settled, nothing is conditioned on and the pattern changes only reversibly.
 - Says: if an opportunity passes with nothing committing, and the components of the pattern had different chances, the components that were more likely to commit are now less likely to be there, in proportion to their chance of surviving. Their relationship is otherwise kept.
 - Needed for: each alternative's total odds to be conserved (R14) and the partner undisturbed (R62).
 - Adds: that the bare opportunity does nothing beyond what its chances require, and changes nothing in the limit of no duration (R10).
@@ -688,6 +692,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Status: **A candidate (Allen)**, exchange 41: "Keep turning as a candidate." Broken as first stated; narrowed as above.
 
 **R72. Energy is conserved in every run.** *(Physical; a strengthening of R48 used as a test)*
+- *Audit, exchange 67 (RESULTS 401):* imposed, not derived. Nothing on trial yields form (a). What needs only conservation on average is marked in the specification.
 - Says: when a commitment occurs, the total energy of everything involved is the same after as before, in that single instance, and not only on average over many.
 - From: Claude, exchange 42, as the reading of conservation under which Allen's question about energy was tested. R48 as on trial says what passes through is locally conserved; it did not say run by run.
 - Consequences (RESULTS 213–216): no commitment to location in a lowest joint pattern; a responder must hold energy it can give up, and that energy must be indefinite by more than the cost.

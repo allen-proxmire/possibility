@@ -2298,3 +2298,60 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **The specification (results 392–396).** Ten musts, nine mays, nine cannots, six things unspecified. The "how" is nearly fixed; the "when" is untouched. A mechanism must add an occasion, a rate and a criterion of completeness.
 
 **Asked of Allen:** whether the rebuilt construction matches GPT's; what follows the specification.
+
+---
+
+## 67. Audit of the commitment specification
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> GPT checked your reconstruction. It works. Its manuscript uses a slightly different construction with eight outcomes and reaches the same conclusion.
+>
+> Hold only the order-from-reachability investigation. Keep permanent physical distinguishability open.
+>
+> Audit the commitment specification before proposing another mechanism.
+>
+> For every must and cannot, distinguish:
+>
+> What follows from my premise.
+>
+> What follows from additional rules on trial.
+>
+> What follows only under the conditions of a particular calculation.
+>
+> What is actually a requirement we have imposed.
+>
+> In particular, investigate these questions.
+>
+> Does leaving the remaining possibilities open necessarily preserve their relative sizes and relationships? Have we quietly strengthened my wording?
+>
+> What distinguishes an unused opportunity, an actual failure, and an interaction that never offered an opportunity? When does each change the pattern, and when does each constitute a fact?
+>
+> Does the record-dependent signalling result exclude every such mechanism, or only those with the particular unsuccessful branch we tested?
+>
+> Is conservation of each total-energy sector derived or independently required?
+>
+> Have we established that every commitment requires an interaction, or adopted that from the cases examined?
+>
+> Are the four remaining principles genuinely independent, including the two separate clauses of R66?
+>
+> Then give me the smallest defensible specification, with conditional requirements kept separate from universal ones.
+>
+> Don't seek a mechanism yet. Don't strengthen my premises to preserve a result. Keep the original question in view throughout.
+
+**Decisions recorded:** only order-from-reachability held. Permanent physical distinguishability open. No mechanism sought.
+
+**Claude**
+
+- **The premise alone gives five statements (result 397).**
+- **"Stays open" (result 398).** Does not preserve sizes or relationships. The specification had strengthened Allen's wording. Sizes come from the joint-commitment rule; relationships from that with R64, R65, R66a; both only for a bare commitment.
+- **Three cases (result 399).** No opportunity: reversible change, no fact. Unused opportunity and actual failure are one: "not yet" is an answer, a fact where settled, and the re-weighting is the ordinary rule. What separates the first from the others is not in the pattern.
+- **Record dependence (result 400).** Excluded only with the unsuccessful branch tested. With a record that can never be undone already present, exit odds are 0.850, 0.150 whatever the record. If that record can be undone, signalling returns.
+- **Energy (result 401).** Imposed. The lowest-pattern result needs only conservation on average.
+- **Interaction (result 402).** Adopted, not established.
+- **Independence (result 403).** R66b follows from the single-thing rules. Three independent additions: R61\*, R65, R66a; one convention with content.
+- **Classification and smallest specification (results 404–406).** Five universal statements; nine conditional; three shown in particular arrangements; three not established.
+
+**Asked of Allen:** whether the smallest specification stands; whether "settled", "complete" and "never undone" are one question to take up next.

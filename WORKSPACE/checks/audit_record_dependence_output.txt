@@ -1,0 +1,20 @@
+Chance that the route becomes a FACT: p x g, with p = 0.3 and g the degree of record the partner arranged.
+
+Mechanism T (the one tested in result 191): if no fact occurs, the pattern is left as it was.
+Mechanism H: the interaction first leaves, with chance p, a complete record of the route in some further carrier
+             that is never recombined. A fact occurs only on top of such a record, with chance g.
+
+   g      T: exit odds       H: exit odds       H: chance of a fact    H: unsuccessful branch = mix of (kept, gone) with weights
+   1.000  0.850, 0.150       0.850, 0.150            0.300             1.000, 0.000   (both between 0 and 1: True)
+   0.707  0.894, 0.106       0.850, 0.150            0.212             0.888, 0.112   (both between 0 and 1: True)
+   0.000  1.000, 0.000       0.850, 0.150            0.000             0.700, 0.300   (both between 0 and 1: True)
+
+T: the partner's choice of g changes the object's exit odds -> signalling. H: it does not.
+In H the chance of a fact depends on the record exactly as in T. What differs is only what happens when no fact occurs.
+
+The price of H. Suppose the further carrier's record can after all be undone (by a change run backward) before the routes recombine.
+A fact, once it has occurred, cannot be undone that way (R18, result 375). Then the exit odds after the undoing are:
+   g = 1.000:  0.850, 0.150
+   g = 0.707:  0.894, 0.106
+   g = 0.000:  1.000, 0.000
+-> signalling again. So H escapes only while the further record is one that can never be undone.

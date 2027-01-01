@@ -14,7 +14,9 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Result 371/381.** Statuses unchanged at your direction. Proposal stands when you want it: R62 and R24 (true reading) → consequences; R21 → derived; R64 → follows from R20.
 - **Result 388.** Kept open at your direction: whether "history accumulates" requires permanent physical distinguishability.
 - **Result 385.** GPT's note did not reach this session. The construction is rebuilt from your description; please say if it differs.
-- **Result 396.** Next: look for what could supply occasion, rate and completeness? Or audit the specification's grounds first?
+- **Result 406.** Is the smallest specification acceptable as the basis for what comes next?
+- **Result 407.** Are "settled", "a complete response" and "a record that can never be undone" one question? Take that up next?
+- **Result 399.** Is every passing moment without a commitment a settled "not yet", or only where something settles it?
 - **Held at your direction:** order from reachability.
 - **Kept open at your direction:** whether an event that was already certain can become actual.
 - **Result 372.** Pursue order independence from order as reachability, as the next consolidation step?
@@ -440,6 +442,18 @@ Results 384, 395. Irreversibility depends on it; fading is smooth.
 **Q150. Can one rate be low enough to spare interference and high enough to make everyday facts?**
 Result 396.
 
+**Q151. Are "settled", "complete response" and "a record that can never be undone" the same thing?**
+Results 384, 399, 400, 407.
+
+**Q152. Can conservation of each total-energy part be derived from the joint-commitment rule and gravity answering to energy?**
+Result 401. A suggestion only.
+
+**Q153. Can a commitment occur with no interaction?**
+Result 402. Not excluded by any rule.
+
+**Q154. Can the bare commitment always be separated from a device's other action?**
+Results 162, 398, 403. Assumed in defining the ideal commitment.
+
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
 
@@ -741,6 +755,11 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "The occurrence of a commitment cannot be reliably erased" (results 376, 377, 383) | A fixed procedure (two different crosswise questions to the pair, a three-way one to the responder) gives odds 1/12 for every triple of answers in all three histories. (GPT's counterexample; rebuilt here.) I had confused removing distinctions with restoring a predetermined state. |
 | The rival "A's answer equals B's chosen question" as showing R26 independent while R61 holds (result 381) | Breaks R61's complete wording: joint odds fixed by the contribution to the joint alternative. No signalling follows from R61 and R14 without R26. |
 | "Five independent principles" (results 371, 381) | Against the complete wording: four about commitment (R61's own content, R20's first clause, R65, R66 in two parts), on top of the single-thing rules; R26 independent and unused there. R20's second clause presupposes R61. |
+| Specification item: "among whatever remains open, relative sizes and relationships as they were", cited to R20 (result 392) | R20 says only that the rest stays open. Allen: "Whether the remaining relationships stay intact is a separate question." The form is a conditional result. |
+| "A chance of commitment cannot depend on a record" as a general prohibition (X16, R68, result 394) | Excluded only with the unsuccessful branch tested. Where a record that can never be undone already exists, exit odds are 0.850, 0.150 whatever the record, and the chance of a fact may depend on it. |
+| "Every commitment requires an interaction" as established (result 392) | Adopted from the cases examined and a reading of the premise. Not excluded otherwise. |
+| R66b as an independent borrowed assumption | Follows from the rules for a single thing. |
+| "The number of commitments is not carried by the present" (results 366, 394) | Shown only for a repeated question. The present need not carry the count. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

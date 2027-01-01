@@ -77,6 +77,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [checks/occurrence_and_boundaries.py](checks/occurrence_and_boundaries.py) | Results 373, 375, 376, 378. Needs numpy. Output in occurrence_and_boundaries_output.txt. |
 | [notes/63-commitment-specification.md](notes/63-commitment-specification.md) | Removing every present distinction between histories by a fixed procedure; the core rechecked against the rules' full wording; **what a commitment must, may and cannot do**. Results 385–396. |
 | [checks/removing_distinctions.py](checks/removing_distinctions.py) | Result 385. Needs numpy. Output in removing_distinctions_output.txt. |
+| [notes/64-audit-of-the-specification.md](notes/64-audit-of-the-specification.md) | Each must and cannot traced to premise, rule on trial, particular calculation or imposed requirement; **the smallest defensible specification**. Results 397–409. |
+| [checks/audit_record_dependence.py](checks/audit_record_dependence.py) | Result 400. Needs numpy. Output in audit_record_dependence_output.txt. |
 | [checks/thread_web_motion.py](checks/thread_web_motion.py) | Results 303, 304. Needs numpy. Output in thread_web_motion_output.txt. |
 | [checks/arrival_channels.py](checks/arrival_channels.py) | Results 296–300. Needs numpy. Output in arrival_channels_output.txt. |
 | [checks/all_destinations.py](checks/all_destinations.py) | Results 290, 291, 293, 294. Needs numpy. Output in all_destinations_output.txt. |
