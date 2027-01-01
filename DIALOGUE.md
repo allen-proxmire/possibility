@@ -2442,3 +2442,64 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Strongest objection (result 430).** The rules are indifferent to commitment except in recovery tests, unless parts ever act jointly.
 
 **Asked of Allen:** whether exclusion as the only distinction matches his picture; whether gravity answers to the whole pattern or part by part.
+
+---
+
+## 70. The eight challenged
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Take the division of labour as a working supposition, subject to testing.
+>
+> Possibility supplies the structure of what can happen.
+> Commitment supplies the particularity of what does happen.
+>
+> Exclusion may be the only physical distinction, but keep that open. Becoming actual is still part of my premise. I haven't decided that exclusion exhausts its meaning.
+>
+> First, GPT challenges your statement that a possibility cannot have an actual consequence and remain a possibility.
+>
+> Consider two routes interfering and producing an actual arrival. The relationship between the possibilities contributes to the actual arrival, yet neither individual route necessarily becomes actual.
+>
+> Distinguish contributing to a fact from being logically required by that fact.
+>
+> Can an uncommitted pattern have an actual consequence while remaining uncommitted in some or all of its alternatives? What precisely becomes actual in that situation?
+>
+> Then challenge each of the eight structural consequences you identified.
+>
+> In particular:
+>
+> 1. Possibility can both create and remove relationships. We've demonstrated this with reversible interactions. Does commitment really supply separateness?
+>
+> 2. An asymmetric pattern can exist without commitment. Under exactly what conditions does possibility preserve symmetry, and what does commitment supply beyond those conditions?
+>
+> 3. Why can only facts serve as conditions? We've already calculated conditional possibilities within wholly uncommitted patterns.
+>
+> 4. Does exclusion itself supply a direction of time, or have we supplied that direction in the meaning of exclusion and accumulation?
+>
+> 5. Does possibility returning follow from exclusion, or from subsequent evolution under rules already supplied?
+>
+> 6. What establishes a present of limited extent?
+>
+> For each of the eight, distinguish what follows from exclusion alone, what follows from exclusion together with existing rules, what is already contained in my premise, and what remains conjectural.
+>
+> Try to construct a world of entirely patterned possibility that accomplishes each thing without commitment. Where that fails, identify exactly why.
+>
+> Keep gravity's response to the whole pattern versus its individual parts open for now. Don't introduce another mechanism yet.
+
+**Decisions recorded:** the division of labour a working supposition in Allen's words (R91). Whether exclusion exhausts becoming actual kept open. Gravity whole-or-parts kept open.
+
+**Claude**
+
+- **GPT's challenge (result 432).** Right. Routes in step: each contributes half; the arrival is actual; neither route is. Contributing is not being required. What must be true given the arrival is only that the pattern was not the opposed one. Result 426 withdrawn.
+- **Separateness (result 433).** Possibility removes relationships too (B handed on to C: 0.5, 0, 0.5). Commitment supplies separation at a distance.
+- **Symmetry (result 434).** Kept exactly when pattern and rule both have it. Commitment supplies new particularity.
+- **Conditions (result 435).** Relative conditions exist without facts. Facts make a condition hold outright.
+- **Direction (result 436).** Supplied by us, in the words and the start. Pure possibility spreads relationship one way from an unrelated start (0, 0.095, 0.234, 0.439, 0.499) and retraces.
+- **Possibility returning (result 437).** From the rules for patterns.
+- **Bounded present (result 438).** Nothing establishes it. Withdrawn.
+- **Classification and the pure-possibility world (results 440–441).** Every failure is the same: the other parts are still there.
+- **What is left (result 442).** One thing: this part and not the others. Allen's wording passes; my list did not.
+
+**Asked of Allen:** whether there is a fact of which route; how particular the beginning is; where to go next.

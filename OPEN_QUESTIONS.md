@@ -15,9 +15,10 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Result 388.** Kept open at your direction: whether "history accumulates" requires permanent physical distinguishability.
 - **Result 385.** GPT's note did not reach this session. The construction is rebuilt from your description; please say if it differs.
 - **Result 406/420.** Accepted provisionally by Allen (exchange 68), as amended.
-- **Result 425.** Under the rules, excluding the alternatives that did not happen is all a fact does that a possibility cannot. Does that match your picture?
-- **Result 430.** Does gravity answer to the whole pattern at once, or part by part? It decides whether the parts ever act jointly.
-- **Result 428.** Take the division of labour (forms from possibility, particularity from commitment) as a working supposition?
+- **Kept open at your direction:** whether exclusion exhausts the meaning of becoming actual; whether gravity answers to the whole pattern or to its parts.
+- **Result 432.** Two routes contribute to an arrival and neither is settled. Is there, in your picture, any fact of which route?
+- **Result 434.** How particular is the beginning? It decides how much particularity commitment must supply.
+- **Result 443.** With structure on the side of possibility, return to the rules of patterned possibility next, or stay with "which, and when"?
 - **Held at your direction:** order from reachability.
 - **Kept open at your direction:** whether an event that was already certain can become actual.
 - **Result 372.** Pursue order independence from order as reachability, as the next consolidation step?
@@ -467,10 +468,20 @@ Result 418.
 Result 430. If not, exclusion shows only in recovery tests. Gravity is the candidate.
 
 **Q158. Can the eight things exclusion makes possible be tested against anything?**
+*Exchange 70 (results 433–442): challenged. They reduce to one: this part and not the others.*
 Results 427, 429.
 
 **Q159. Is a pattern whose components differ in readiness ever memoryless?**
 Result 423. No, unless something removes the re-weighting.
+
+**Q160. Is there a fact of which route, when both contributed to an actual arrival?**
+Result 432. Under the rules, none. Retroactive actuality is open (Q14).
+
+**Q161. Is new particularity distinguishable from unevenness hidden in the start?**
+Results 434, 444.
+
+**Q162. What, besides exclusion, might becoming actual mean?**
+Allen, exchange 70. Open.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -785,6 +796,10 @@ Full entries are under "Retired and superseded" in RULES.md.
 | Irreversibility by reversible change as depending on a complete response (results 375, 384) | Two different answers leave distinguishable patterns with or without a responder. And commitment is not to be defined through irreversibility (Allen). |
 | "Settled has no sign under the rules" (result 418) | Recovery of the original pattern is 1.0000 with nothing committed and 0.5200 with a commitment of unknown answer. (GPT.) The sign exists; when it occurs, and telling it from an unexamined relationship, are what is missing. |
 | "No memory = what has responded does not return" (result 414) | With no return, two alternatives of unequal readiness give 0.60, 0.40, 0.288 against a memoryless 0.60, 0.36, 0.216. (GPT.) The re-weighting of the survivors is the memory. |
+| "A possibility cannot have an actual consequence and remain a possibility" (result 426) | Two routes in step make an arrival certain, each contributing half, and neither becomes actual. (GPT.) A fact settles what it requires, not what contributed. |
+| "Commitment supplies separateness" (result 427, item 1) | Reversible change removes relationships too: A–B linked, B hands it to C, B has a pattern of its own (0, with A and C at 0.5). Commitment supplies separation at a distance. |
+| "Only what has happened can serve as a condition" (results 378, 427) | Conditional patterns exist within uncommitted ones (0.667 : 0.333 given no response). Facts supply conditions that are not relative. |
+| Direction of time, possibility returning, a bounded present, as consequences of exclusion (result 427) | Direction was put in by the meaning of the words and the start. Returning follows from the rules for patterns. Nothing establishes a bounded present. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |
