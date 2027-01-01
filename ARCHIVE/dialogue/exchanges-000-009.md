@@ -1,0 +1,209 @@
+> **Historical archive.** State of this document before the reorganisation of 1 January 2027 (commit `7ce8c7f`). It may contain superseded conclusions; corrections are marked where they were made. Current position: [STATUS.md](../../STATUS.md). Links inside are as originally written, relative to the repository root.
+
+# DIALOGUE
+
+Chronological record of the exchanges between Allen Proxmire and Claude, so that another reader or AI can follow how the thinking developed. Appended to, not rewritten.
+
+Allen's words are quoted exactly where he states an idea, corrects Claude or makes a decision. Claude's replies are summarized. Rule and result numbers refer to [RULES.md](RULES.md) and [RESULTS.md](RESULTS.md).
+
+Exchanges 0 to 19 took place on 30 December 2026 (US Eastern time). Later dates are marked at the exchange.
+
+---
+
+## 0. Starting document
+
+Allen supplied [START_HERE.md](START_HERE.md) and had it added to the repository. It is the starting document and is not to be changed without his approval. Its central question:
+
+> Given that reality begins with possibility and becomes actual through commitment, how much of the observed structure of the universe can we account for without independently specifying that structure?
+
+Its three return questions: "What did we start with? What did we have to add? What can we now explain that we didn't put in ourselves?"
+
+---
+
+## 1. Opening: what is being asked, and a first question
+
+**Allen** asked for what START_HERE requests of a first conversation: a statement in Claude's own words of what he is trying to find out, and one small starting question.
+
+**Claude**
+
+- Restated the aim: start with open possibility and things actually happening; find how much physics follows and how much must be added by hand. The test is economy, not proof that nature had to start this way. Familiar physics counts as success if we are honest about what was supplied.
+- Proposed the first question: *Can opening a second route to a spot make arrival there less likely?*
+  - If possibility is **only an amount**, chances add and a second route can never hurt.
+  - If it **also has relationships**, routes can undercut each other.
+- Reasons: nature has answered (two-slit dark spots); it tests Allen's lead about patterns with the same odds; it bears on commitment.
+- Flagged what was being taken for granted: source, routes, screen, repeatable odds, and that opening one route does not change the other's contribution.
+- Flagged that the experiment is being used to choose the rule, so it earns no credit as a prediction.
+- Offered a trial idea, marked as Claude's own: "Perhaps commitment is what ends the relationship between routes." *(Later withdrawn: see 4.)*
+
+**Decision.** Allen: "yes, go ahead and explore that"
+
+---
+
+## 2. What a pattern must carry for cancellation
+
+**Claude**
+
+- Cancellation needs an opposite: something signed, added first and turned into odds afterwards. "Add first" was called "a large assumption, and I'm borrowing it."
+- A sign is not enough. A delay slides the odds smoothly from high to zero. Half the reversing delay, twice, must reverse, and no plus or minus can do that. An angle can. So: size and direction, as in complex numbers.
+- Answered Allen's lead: two patterns can match in each route's odds and differ only in the angle between routes.
+- Size to odds: if total odds stay fixed while alternatives mix gradually, then among power rules only the square works (borrowed from Aaronson).
+- Two consequences not put in:
+  - pairs fix the triple (pairs 2, 2, 0 force all-three = 1);
+  - two pairs limit the third (AB = 2 and BC = 2 force AC = 0 or 4).
+- Experiments: the first is tested to about 1% (Sinha et al. 2010). The second is the Peres test; open.
+- Accounting: this is standard quantum mechanics by a known kind of route. "Possibility" motivated the steps but did not force them.
+- Proposed next: does "add first" follow from "until something commits, no route is singled out"?
+
+**Decision and correction.** Allen:
+
+> Yes, go ahead. Also check whether you've assumed linearity in getting the square, and whether you've established that one angle is sufficient or that one angle is necessary.
+
+---
+
+## 3. Corrections on linearity and one angle; grouping
+
+**Claude** — both suspicions were right.
+
+- **Linearity was assumed.** The borrowed theorem covers only linear mixing, and that was hidden inside "mix gradually." Without linearity any power can be conserved (stretch, rotate, stretch back). Linearity follows if "add first" holds at every stage and small changes have small effects. *(Refined in 4.)*
+- **One angle was shown sufficient, not necessary.** A sign fails. One angle works. Directions in a larger space work too. Claude said plainly that it had overclaimed.
+  - "Pairs fix the triple" needs only adding and the square.
+  - "AC must be 0 or 4" needs exactly one angle, which had been slipped in.
+  - Counterexample with polarization: A horizontal, B vertical, C horizontal with a quarter-turn delay. Every pair gives 2.
+- **"Add first" from "no route is singled out"?** Not from that alone. It gives order, but adding also needs grouping not to matter. Counterexample: x + y + xy(x + y).
+- Strengthened principle, proposed by Claude: **until something commits, neither a route nor a grouping of routes is singled out.** With smoothness, a "nothing," opposites and no wrap-around, combining is addition after relabeling.
+- Still supplied by observation: opposites. Still open: why one angle; what counts as a commitment.
+- Warned of circularity if "commitment" just means "whatever stops routes from adding."
+- Proposed next: test the principle on a faint, partial record.
+
+**Decision and question.** Allen:
+
+> Yes, take grouping on trial and investigate the faint record. One clarification first. Yes, I'd accept the grouping clause on trial and proceed with the faint record. Does grouping actually establish linearity, or does linearity require an additional assumption about how combined contributions behave when they pass through something?
+
+---
+
+## 4. Linearity needs its own assumption; the faint record
+
+**Claude**
+
+- **Grouping does not establish linearity.** Grouping is about combining at one place. Linearity is about what a device does on the way. Counterexample: contributions add, the device cubes. Two routes of 1 give 8 or 2.
+- The missing assumption, Claude's: **a device can't tell a merged bundle of routes from one route carrying the same total** (the bundle clause, R15). With smoothness it gives linearity, but only over ordinary numbers. A device could still mirror-flip the angle. *(Wrong as stated: corrected in 6.)*
+- **The faint record.** Each route nudges a marker. Take "same outcome" to mean same in everything, marker included (R17). Part of route B ends in the same total outcome as A and can cancel. The rest just adds its odds. Nothing partly commits. What varies smoothly is how alike the two marker conditions are.
+- What comes out: fading; the fringe/record trade-off; erasure. Agreement with Dürr–Nonn–Rempe 1998 and Walborn et al. 2002.
+- **What failed:** Claude's own idea from exchange 1 that a record is what commits. Had the marker committed, the sorted piles would show no cancellation. They do. Claude concluded that nothing became actual at the marker. *(Too strong: narrowed in 6.)*
+- Accounting: added "same in everything"; got the trade-off and erasure; standard quantum mechanics again. Commitment now means "what no later recombining can undo," with no rule for when. The experiment cannot locate it.
+- Put the fork to Allen: a physical trigger for commitment (a real prediction; above about 2,000 atoms), or records spreading beyond recall (a matter of degree).
+
+**Not yet decided by Allen:** the bundle clause, "same in everything," and the fork.
+
+---
+
+## 5. Repository structure
+
+**Allen** set the structure before more work accumulates. His instructions, which stand:
+
+- "Keep START_HERE.md as our starting document. Don't modify it without my approval."
+- Maintain living documents: RULES.md, RESULTS.md, OPEN_QUESTIONS.md, DIALOGUE.md, and a WORKSPACE/ folder for detailed work.
+- "Keep the main documents concise and current. Update existing documents instead of repeatedly creating new summaries. Preserve superseded assumptions and their reasons for retirement without leaving them among the active rules."
+- "Begin by recording everything we've established in this conversation so far, including your corrections concerning linearity and the necessity of one angle."
+- "Commit and push updates as we proceed."
+- "Do not consult any previous version of CO or any other repository of mine unless I specifically request it."
+- Earlier, on git: "dont make branches. just add to main and push"
+
+**Claude** created the documents and recorded exchanges 0–4. Items Allen has not ruled on are marked "Working (Claude)" or "Proposed" in RULES.md, so that nothing hardens into a rule by being written down.
+
+---
+
+## 6. A third question about commitment; the cubing check
+
+**Allen**, while the documents were being written:
+
+> Before choosing either, consider a third question. Can something definitely happen at the marker without settling which route was taken? Does a commitment necessarily settle everything about the pattern, or only the particular alternative that became actual?
+>
+> Also, your cubing counterexample appears to satisfy your new assumption about merged bundles. Check that.
+
+**Claude**
+
+- **The cubing check: Allen is right.** A device that cubes the total gives 8 for two routes of 1, and 8 for one route carrying 2. It cannot tell the bundle from the single route, so it satisfies the bundle clause as worded. The clause alone does not give linearity.
+  - Linearity needs two things together: devices see only the total (R15), and whole routes add (R19, each complete route has its own contribution and the spot's total is their sum).
+  - Cubing the total satisfies the first and breaks the second. Cubing each route does the reverse.
+  - R19 was implicit all along (it is independence of routes plus "add first," applied through devices). The error was naming R15 as the whole of what was missing.
+- **The third question: yes, and it is observed.** The eraser's blurred reading of the marker is a definite event that does not settle the route, and cancellation is complete in each sorted pile. A route-telling reading removes it.
+  - So a commitment settles only the alternative that became actual. Everything consistent with that alternative stays open, with its relationships intact (R20, result 16).
+  - This corrects Claude's "nothing became actual at the marker." Erasure shows only that nothing *telling the route* became actual there.
+  - Sharp commitment and smooth fading are therefore compatible.
+  - The fork in Q1 changes. The prior question is what fixes the set of alternatives a commitment picks from (Q12). Nothing in the picture says yet.
+
+**Not yet decided by Allen:** R15 with R19, R17, R20, and how to proceed on Q12 and Q1.
+
+---
+
+## 7. A clean session
+
+Claude had written "My first-session idea, that a record is what commits, is wrong."
+
+**Allen:**
+
+> by this: My first-session idea, that a record is what commits, is wrong. you mean you went into other repos or what? I was aiming for a clean session. I reset the memory.
+
+**Claude:** No. The phrase meant Claude's first reply in this conversation (exchange 1), where the idea was offered as a trial. No other repository and no earlier version of CO has been consulted. Sources are START_HERE.md, this conversation and the published papers in WORKSPACE/REFERENCES.md. The repository uses "exchange 1" throughout.
+
+---
+
+## 8. Decisions on trial rules; what fixes the alternatives; the meteor
+
+**Allen:**
+
+> Yes to all three on trial. For the third, a commitment settles what became actual and whatever necessarily follows from it. What remains possible stays open. Whether the remaining relationships stay intact is a separate question.
+>
+> Go ahead. What determines the alternatives a commitment picks from when there is no experimenter choosing? Remember that a meteor hitting the Moon is a fact.
+
+**Recorded decisions**
+
+- R15 and R19 (the two halves of linearity): on trial.
+- R17 (same in everything): on trial.
+- R20: on trial, **in Allen's wording**, which replaces Claude's. Claude's phrase "with its relationships intact" is removed from R20 and kept apart as R21, a separate open question (Q13).
+
+**Claude**
+
+- **Nothing chooses.** The alternatives are fixed by what the surroundings respond differently to. This is a reading of Allen's own description of a commitment as "a consequence that can itself have consequences": only a difference that makes a difference to something else can be what is settled (R22).
+- **The experimenter never chose them either.** In the eraser the experimenter chooses which device the marker meets. The device's response fixes the alternatives (result 17).
+- **The meteor.** Moon rock, dust and sunlight respond to where the meteor is (R23, borrowed). Each grain and each bit of scattered light is a marker of "where."
+  - Faint records multiply: 1,000 markers each 99% alike leave 0.004% of the cancellation (result 18).
+  - Erasing needs every marker. One unread marker caps what returns (result 19).
+  - Only "where" alternatives survive being recorded again, so only they gather many agreeing traces (result 20).
+  - So the alternatives are "hit here" against "hit there," and no one need know.
+- **What Allen's wording adds.** Traces of one event are strictly tied in the pattern of the whole arrangement. So one commitment anywhere among the meteor's consequences settles the impact (result 21). Claude flagged that this reads "necessarily follows" as "is strictly tied to," which reaches back in time (Q14).
+- **What is not delivered.** This is the standard account (decoherence) again. It fixes the set and makes undoing ever harder. It does not make one alternative actual or undoing impossible. Under the rules so far the impact is a fact only for all practical purposes, and Allen's premise says more (result 22).
+- **Next.** What makes one commitment happen somewhere in the web? Candidates: a count of records; a trace escaping beyond recall; size (Q1).
+
+---
+
+## 9. Escape beyond recall tested; capable against already had
+
+**Allen:**
+
+> Yes, try the second candidate first. Take the surroundings responding differently as a trial assumption.
+>
+> By "whatever necessarily follows," I mean whatever must be true given the fact that occurred. Whether that makes an earlier event actual retroactively is a separate question. Keep it open.
+>
+> Also distinguish between something capable of having consequences and something that must already have had consequences.
+>
+> Can a trace escaping beyond recall be determined by the physical conditions present when and where the commitment occurs?
+
+**Recorded decisions**
+
+- R22 is on trial.
+- "Necessarily follows" means "whatever must be true given the fact that occurred." Claude's reading ("strictly tied, earlier or later") is replaced. Retroactive actuality is open (Q14).
+- The distinction between capable of consequences and already had consequences is kept as R22a and R22b.
+
+**Claude**
+
+- **Answer to the question: no.** Whether a trace is ever brought back depends on what it meets later and far away. Two impacts alike in every local respect could differ only in whether a mirror sits far ahead. Nothing at the place and time fixes it.
+- A local form was tried: "nothing starting from here afterwards can catch it." It is refuted by delayed erasure, where the marker is already in flight and a device ahead of it still erases the record.
+- **The escape candidate is retired (X10)**, with what it predicted and what went wrong recorded. Not rescued.
+- **Allen's distinction cuts deeper.** Both record-based candidates define a fact by consequences it has already had. Allen's premise runs the other way: a commitment is "a consequence that can itself have consequences," and every trace might disappear while "it will still have happened." Claude's meteor account in exchange 8 had this backwards. The traces explain why cancellation is gone and which kind of alternative is in play, not why the impact is a fact (result 24).
+- R22 is recorded in the "capable" form. But capability alone cannot be the trigger: a marker's route difference is capable of consequences and still does not commit.
+- **What a rule must now satisfy (result 25):** fixed there and then; about what the alternatives could do, not traces already made; not triggered by a single response. What survives is a local measure of *how much* difference the alternatives are capable of making. Standard quantum mechanics has no such rule, so a definite version would be a prediction. A gravity-based proposal of this type, with no new number, has had its natural version ruled out underground.
+- Claude noted it had used "fixed when and where" as a requirement although Allen asked it as a question (G2), and asked whether he means it as one.
+- **Next proposed:** work backward from two anchor cases (a photon's polarization turned by a plate does not commit; a detector firing does) to find what local quantity separates them (Q17).
+

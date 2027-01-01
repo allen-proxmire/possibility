@@ -1,0 +1,485 @@
+> **Historical archive.** State of this document before the reorganisation of 1 January 2027 (commit `7ce8c7f`). It may contain superseded conclusions; corrections are marked where they were made. Current position: [STATUS.md](../../../STATUS.md). Links inside are as originally written, relative to the repository root.
+
+**63. Free against held is not the dividing line.** *(Deduction)*
+- Allen's picture (G8): free fall is natural passage, being held still is interference.
+- Test: throw a ball upward. At the top of its flight it is free, and for that moment it is at rest beside a thing held there. Clocks and rods depend on how a thing is moving, not on whether it is being pushed. So for that moment the free ball and the held thing have the same clock rate (0.89443 of the far rate, in the strong-field example) and the same rods.
+- So "free" does not mean "sees plain space." Free things at one place differ among themselves. What matters is how a thing moves relative to one particular family of free fallers.
+- Rests on: R30, R32.
+- Consequence: Allen's picture, as stated, does not select the fallers. It needs something that picks one family out of all the freely falling.
+
+**64. Among round families of free fallers, exactly one sees plain space, and it can be picked out far away.** *(Calculation)*
+- Take families of things falling straight toward a round mass, each family alike in all directions. For each, compare the distance between two rings around the mass with what their circumferences would imply in plain space:
+
+| family | near the mass | far away |
+|---|---|---|
+| at rest far away | 1.00000 | 1.00000 |
+| moving inward at 0.3 c far away | 0.95394 | 0.95394 |
+| moving inward at 0.6 c far away | 0.80000 | 0.80000 |
+| dropped from rest at a finite height | 1.02062 | never gets there |
+| held still (not falling) | 1.11803 | 1.00000 |
+
+- Only the family at rest far away gives 1 everywhere. The others are not plain **even far away**: things converging from all sides are not at rest with one another, so they do not share a plain space to begin with.
+- So the selection can be made without looking near the mass: *take the family that forms plain space far away.* That is the family at mutual rest there. (Its mirror image, moving outward, also qualifies.)
+- Rests on: the established description of a round, non-spinning mass. Standard physics (the Martel–Poisson family).
+
+**65. What Allen's picture supplies for the selection, and what it does not.** *(Deduction)*
+- **Supplies:** where to look. The standard of plain space is to be found among things in natural passage, not among things held. Combined with "plain far away" (result 64) this picks a unique family, and the criterion does not use the answer near the mass.
+- **Does not supply:**
+  - that natural passage *keeps* the space plain all the way in. That is the content of R38(b)/R40 and is still assumed;
+  - a standard when there is no far plain region, as in a uniform pull;
+  - a family at all for a spinning mass. In established physics a spinning mass admits no family of observers whose shared space is plain. So R40 cannot be exactly right in general. For the Sun the difference is far below anything discussed here.
+- **A pointer from our own results:** result 58 was derived, not assumed, and it is an identity about exactly this family. A held-still clock's slowing *relative to far away* equals motion-slowing at the speed of the faller *from rest far away*. So for clocks this family was not chosen. R38 asks rods to follow the same family.
+- Verdict on Allen's question: his picture, with one addition, gives a reason for *which* fallers. It does not give a reason *why* their space is plain.
+
+**66. Why the fall speed would be exactly Newton's.** *(Calculation + Experiment)*
+- Kept separate from results 63–65.
+- "The escape speed is exactly √(2GM ÷ r)" is the same statement as: **the inverse-square law holds exactly in the faller's own time**, with distance from the centre read from circumference.
+- The law could instead be exact in someone else's terms. Each choice gives a different exact form of the slowing, all agreeing for falling and for clocks:
+
+| the inverse-square law is exact for | form of slowing | Mercury, seconds of arc a century |
+|---|---|---|
+| a thing in free fall, in its own time | √(1 − 2u) | **42.98** |
+| a thing held still, reckoning stretched distance | 1 − u | 35.82 |
+| a thing held still, reckoning plain distance | exp(−u) | 28.65 |
+
+- Observed: 42.98.
+- So an independent requirement that would do it: *the mass's influence spreads evenly over spheres, with nothing gained or lost in empty space, and the reckoning in which that is exact is free fall's own.* The spreading idea is what the inverse-square law has always expressed. The new content is whose reckoning.
+- It is a different assumption from R40. One can hold either without the other.
+- Fits Allen's picture (G8): the law is plain for natural passage and distorted for things held.
+- Limits: still an assumption. In established physics it is a consequence of the field equations. Claude knew which row would win.
+- Rests on: R38, R41; result 61.
+
+**67. Whose clock.** *(Calculation)*
+- For R39. At the Sun's edge take two rings around the Sun whose circumferences differ by 2π km. How far apart are they?
+  - By light time on a clock **held still** there: 1 km plus 2.12 mm.
+  - By light time on a clock **falling past** (from rest far away): 1 km.
+  - By a **far-off clock** timing the same hop: no local distance; light appears to take longer by 4.25 parts in a million.
+- Three clocks, three descriptions of one situation: stretched space, plain space, slowed light.
+- Rests on: R38, R39.
+
+**68. What speed independence asserts.** *(Deduction)*
+- Allen's supposition (R42): two things falling straight in, with different speeds, feel the same radial acceleration at the same radius, when radius is read from circumference and each uses its own clock.
+- A point found on examining it: for *any* amounts of slowing and stretching, one can invent a radial label for which the pull is the same at every speed. So "there is a label for which the pull is speed-independent" asserts nothing.
+- What R42 asserts is that this label **is the circumference radius.** The rings supply a measure of "how far out" that owes nothing to radial rods or to anyone's clock, and the supposition ties the fall to that measure.
+- Rests on: R30, R32, R36, R37 in their general form (some slowing, some stretching, each depending only on radius).
+
+**69. Speed independence forces space to gain exactly what turning loses.** *(Deduction + Calculation)*
+- Write the slowing as a factor and the stretching as a factor, each an unknown function of radius. Work out the radial acceleration of a free faller in its own time. It has two parts: one the same for all fallers, and one proportional to the square of the faller's conserved energy, which is larger for faster fallers. The second part vanishes exactly when (slowing factor)² × (stretching factor)² = 1 at every radius.
+- So speed independence holds **if and only if** stretching is the exact reciprocal of slowing. Not only to first order.
+- Checked at one radius, pull in units where Newton's value is −0.010000:
+
+| space gains | from rest far away | arriving at 0.6 c | arriving at 0.9 c |
+|---|---|---|---|
+| half | −0.012578 | −0.016508 | −0.042368 |
+| equal | −0.010000 | −0.010000 | −0.010000 |
+| twice | −0.006000 | −0.000375 | +0.036632 |
+
+- Answers the question of exchange 17 ("What independently motivated assumption would exclude those possibilities?"): **this one would.** Twice and half both make the pull depend on speed.
+- Rests on: R42, and the general form in result 68.
+- Not used: the inverse-square law; plain falling space; "one cause."
+
+**70. Plain falling space, and "one cause," then follow.** *(Deduction + Calculation)*
+- Given result 69, build the space shared by the fallers from rest far away. It is plain, whatever the form of the slowing. Checked for four forms, including an arbitrary one: ring ratio 1.000000 near and far in each.
+- So the assumption that natural passage keeps space plain (R38(b), R40) is **unnecessary.** It is a consequence of R42.
+- Likewise part (b) of "one cause": held-still rods along the radius are shortened by the same factor that slows held-still clocks. Derived.
+- Answers Allen (exchange 19): "Does that make the assumption of plain falling space unnecessary?" **Yes.**
+- Rests on: result 69; R40 for *which* family.
+
+**71. What speed independence alone does not give.** *(Deduction)*
+- It does not give the strength of the pull. With "equal" in place, the pull is the same at all speeds for every form of slowing tried, but its size differs: −0.010000, −0.009000, −0.008187, −0.009750 for four forms.
+- So "derive anything from speed independence alone, before requiring the inverse-square law?": **yes**, the exact equality, plain falling space, and the rod half of one cause. **Not** the amount.
+- The amount needs R41. With R42 in place R41 is simpler: the pull is one function of radius for all fallers, and R41 says that function is the inverse square. Together they give the form that yields Mercury's 42.98.
+- The two assumptions remain separate, as Allen asked.
+
+**72. Trying to break it.** *(Calculation + Deduction)*
+- **The rocket, which broke "one cause" as a derivation.** In a uniform pull with no mass there are no rings whose circumference changes with height, so R42 cannot be stated. Reckoned with a held thing's own rods, the pull there does depend on speed (−0.083 at rest, −0.439 at 0.9 c). Reckoned with a suitably chosen label it does not (−0.100 at any speed). Nothing in the rocket says which label is right. So the rocket is **outside R42's scope.** It is not a counterexample, and it is not support either.
+- **Whose clock, which radius.** With a far-off clock in place of the faller's own, the pull depends on speed even in the correct case (−0.0032 from rest, +0.0124 at 0.9 c). With held-still rods in place of circumference, likewise. The supposition holds only as Allen worded it.
+- **Inside matter.** There it fails. In established physics the product of the two factors changes with depth wherever matter is present, and a faster faller is pulled harder: by about 3 parts in a million more at a thousandth of light speed, 3% more at a tenth. So R42 is a statement about **empty space around a mass**, not about gravity everywhere. ***Corrected in exchange 20 (result 74):*** *"empty space" is too narrow. It also holds around a charge, where a field's energy is present. It fails in ordinary matter.*
+- **A spinning mass.** Not round. Out of scope.
+- **Is it independent of what it explains?** Only partly. Light is the fastest faller there is, so the bending of light is itself a test of whether the pull depends on speed. R42 turns the bending from something fitted (R37) into something predicted, but the observation that supports R42 is the same one.
+- **Is it new?** No. That the two factors are reciprocal exactly when a certain speed-related condition holds is known; the usual statement is that the circumference radius then advances uniformly along radial light rays (Jacobson 2007).
+- Verdict: **not broken** within its scope. Its scope is narrower than "gravity."
+
+**73. Where the gravity rules now stand.** *(Deduction)*
+- Before exchange 19: a time quality fitted to falling (R36); a space quality fitted to the bending of light (R37); their equality fitted; "one cause" a postulate that fails as a derivation; plain falling space assumed.
+- With R42 and R41:
+  - R42 (speed independence) gives the equality exactly, plain falling space, and the rod half of one cause;
+  - R41 (inverse square, exact in a faller's own terms) gives the amount;
+  - the bending of light, the travel-time delay and Mercury's orbit then all follow.
+- Two assumptions in place of four, each stated in terms of natural passage. The bending is predicted, not fitted.
+- What it costs: R42 and R41 are assumptions; R42 holds only in empty space; both were proposed knowing the answers.
+- In established physics both are consequences of the field equations for empty space. A familiar result by our route.
+
+**74. The empty-space qualification, corrected.** *(Calculation)*
+- Claude's claim in result 72: speed independence "is a statement about empty space around a mass."
+- Allen's challenge (exchange 20): "A radial electric field contains energy, yet neutral falling objects still obey speed independence. Interestingly, the inverse-square law then fails."
+- Checked, around a mass carrying charge, for a neutral faller at one radius:
+  - pull from rest −0.006000; arriving at 0.6 c −0.006000; at 0.9 c −0.006000. **Speed-independent.**
+  - the inverse-square value would be −0.010000. **Not inverse-square.**
+- So Allen is right on both counts, and the qualification was wrong. Speed independence does not need emptiness. It holds wherever what fills the space pulls back along the radius as hard as it weighs. A radial electric field does. Ordinary matter does not (it pushes, or does nothing).
+- This shows the two assumptions are separate in nature, not only in logic: around a charge R42 holds and R41 fails.
+- Rests on: the established description of a charged round mass.
+
+**75. A tiny freely falling arrangement, tested at different falling speeds.** *(Calculation)*
+- Allen's question (exchange 20): could gravity in empty space redistribute the relationships of space "without producing a net initial expansion or compression of a tiny freely falling arrangement? Test that at different falling speeds."
+- Setup: a tiny ball of free fallers, at rest relative to one another, falling radially. Its initial rate of volume change, by its own clock, in units of one millionth; negative means it begins to shrink:
+
+| slowing and stretching | at rest | 0.6 c | 0.9 c |
+|---|---|---|---|
+| slowing 1 − u, no stretching | 0 | −1250 | −9474 |
+| space gains half | +70 | −559 | −4696 |
+| space gains twice | −100 | +800 | +6721 |
+| equal, slowing 1 − u | −100 | −100 | −100 |
+| equal, slowing exp(−u) | −164 | −164 | −164 |
+| **equal, slowing √(1 − 2u)** | **0** | **0** | **0** |
+| around a charge | −400 | −400 | −400 |
+
+- What follows:
+  1. **The test at rest alone settles little.** The first row passes it with no stretching at all.
+  2. **The volume change is the same at every speed exactly when space gains what turning loses.** That is R42.
+  3. **It is zero at every speed for one case only:** equal, with the inverse-square form. That is R41 as well.
+  4. Around a charge it is not zero, because the field's energy is there (−400 is exactly that energy's effect), but it is the same at every speed.
+- Rests on: the general form of result 68; R39 with the faller's clock for volume.
+
+**76. The volume rule accounts for both remaining assumptions.** *(Deduction)*
+- From result 75, for a round, unchanging situation:
+
+| statement about the tiny arrangement | equivalent to |
+|---|---|
+| its initial volume change does not depend on its radial falling speed | R42, speed independence of the pull |
+| and that change is zero | R41, the inverse-square law, exactly |
+
+- The inverse-square law is now **derived.** "No net volume change" forces the pull to fall off exactly as the inverse square of the circumference radius. The one number left free is the strength, which is the mass.
+- The shape still changes: the arrangement begins to stretch along the radius by twice what it is squeezed in each of the two directions across. The sum is zero.
+- So one statement replaces two, and through result 73 it yields the equality of slowing and stretching, plain falling space, the bending of light, the travel-time delay and Mercury's orbit.
+- Allen's remark about the charge is the same separation seen from here: there the first row of the table holds and the second does not.
+- Rests on: R43.
+
+**77. What Commitment Ontology would have to supply to justify it.** *(Deduction)*
+- Allen's picture: space consists of the relationships through which possibility passes, and gravity in empty space redistributes them. For R43 to follow from that, the picture would need:
+  1. **A count.** Something that says how much "room" a tiny region has, such that it is the volume reckoned by co-falling clocks and light. Why volume, and not length or area?
+  2. **A reason it is not changed in empty space.** Redistribution without creation or loss: the relationships near a mass are rearranged (shape) but none are added or removed (volume).
+  3. **A reason this holds at every falling speed.** This is where all the power is. At rest alone leaves the stretching of space completely free (result 75, first row). The picture must say there is no preferred state of passage.
+  4. **A reason for "initial."** The volume does change later (result 78). The statement is only about how the arrangement begins.
+  5. **What changes it where space is not empty.** Around a charge the arrangement begins to shrink. A rule is needed for how much, in terms of what is present, and it brings in a strength constant.
+  6. **The general budget rule.** A version of R30 whose qualities may differ from place to place and direction to direction, of which the round case is one instance.
+- A possible link, not examined: Allen's conservation of possibility ("becoming actual doesn't consume underlying possibility") is also a statement that something is not used up. Whether it bears on item 2 is open.
+- None of these is supplied yet.
+
+**78. Trying to break it.** *(Calculation + Deduction)*
+- **The rocket.** R43 needs no rings, so it can be stated in a uniform pull with no mass. There the volume change is zero at every speed and in every direction, and space is plain. Premise true, conclusion true. "One cause" gave a false answer there and R42 could not be stated. **R43 passes.**
+- **At rest only.** If the test is made only for arrangements released from rest, a rule with no stretching at all passes. That rule gives half the bending of light and 21 for Mercury. So the falling speeds are essential. Allen's instruction to test at different speeds is what gives the idea its force.
+- **"Initial" is essential.** Started at rest in the stretch-and-squeeze pattern, a ball's volume is 0.9999995 of its start after one unit of time, 0.9951 after ten, 0.929 after twenty. It does shrink, but it begins by not shrinking. A reading without "initial" is false.
+- **Where space is not empty.** Around a charge the arrangement shrinks from the start. Inside matter likewise. R43 is silent there, by its own wording.
+- **A spinning mass.** R43 needs no roundness. In established physics it holds outside a spinning mass too. So it reaches where R40 and R42 could not. *(From memory.)*
+- **Is the evidence independent?** No. It is the bending of light and Mercury again. And it was proposed knowing the answer.
+- **Is it new?** No. It is the established field equation for empty space, in the plain-language form given by Baez and Bunn: a small ball of freely falling particles, initially at rest with respect to one another, begins with no change of volume in empty space, and one must consider balls with every initial velocity to get the full content.
+- **What it stakes.** Because it is that equation, everything the equation says about empty space follows from it, including things not examined here. Any of them failing would break R43.
+- Verdict: **not broken.** It passes the case that broke "one cause," and applies where R42 could not be stated.
+
+**79. Where the gravity rules stand after exchange 20.** *(Deduction)*
+- One statement, R43, in place of R41 and R42, for empty space.
+- R42 keeps a wider reach than R43 in one direction: it holds around a charge, where R43 does not apply.
+- Chain of dependence now: R43 → R42 and R41 → equality of slowing and stretching (conditionally derived), plain falling space, "one cause," the exact form of the slowing → bending, delay, Mercury.
+- Still assumed, and stated in terms of natural passage: R43 itself. Still supplied: the strength (the mass and G). Still borrowed: the budget rule and its general form.
+- Status: this is general relativity in empty space, reached from Allen's question. The contribution of his picture is the form of the statement. The justification of it from possibility and commitment has not been given (result 77).
+
+**80. One cloud sent sideways through the charged example.** *(Calculation)*
+- Around a charge, clouds moving radially all gave the same answer (result 75). Allen (exchange 21): "Send one cloud sideways."
+- Initial volume change, units of one millionth:
+
+| around a charge | at rest | 0.6 c | 0.9 c |
+|---|---|---|---|
+| moving inward | −400 | −400 | −400 |
+| moving sideways | −400 | −850 | −3810 |
+
+- **The sideways cloud disagrees.** Around a charge the agreement was only among clouds moving along the line of the field.
+- Why: an electric field looks unchanged to anything moving along it, and changed to anything moving across it. At 0.6 c across the field, the field seen is 1.25 times as strong with a magnetic part of 0.75 added. So clouds moving along the field cannot tell their speeds apart by it. Clouds moving across it can.
+- The same sideways test also sinks the two "equal" forms with the wrong strength law that had agreed radially: −100, −212, −953 and −164, −354, −1609. In empty space with the inverse square: 0 in every case.
+- Rests on: the established description of a charged round mass; result 75.
+
+**81. If every arrangement agrees, the common answer cannot vary from place to place.** *(Deduction + Calculation)*
+- Allen's supposition (R44), with the requirement of zero dropped: at a given place every freely falling arrangement gives the same initial fractional volume acceleration, regardless of speed or direction. His question: "Can that common answer vary from place to place?"
+- **No.**
+  - Worked directly for the round case: agreement among radial clouds fixes one relation between the common answer and the slowing. Agreement with sideways clouds fixes a second. The two are compatible only if the common answer has no dependence on radius.
+  - In general it is a borrowed mathematical identity that any such geometry satisfies. *(From memory.)* The common answer cannot vary in time either.
+- Checked:
+  - a mass in a space with one universal number: every cloud, inward or sideways, at rest, 0.6 c or 0.9 c, at three different radii, gives 300;
+  - a trial built so that inward-moving clouds agree while their common answer rises with radius (360, 600, 1200): the sideways clouds then disagree at every radius (428, 713, 1425 at 0.6 c).
+- So agreement regardless of speed **and direction** leaves exactly one number free, the same everywhere.
+- Notable: nothing was assumed about places being alike. "No speed or direction is singled out at any place" forces "no place is singled out."
+- Rests on: R44; the general form of the budget rule.
+
+**82. What the distant boundary settles.** *(Deduction)*
+- Since the number is the same everywhere, knowing it anywhere fixes it. Far from all masses is where it can be read off.
+- If tiny arrangements far away keep their volume (R45), the number is **zero everywhere.** Then R43 is recovered whole, and its "zero" was never a separate requirement. It is agreement plus the boundary.
+- If instead distant arrangements all begin to change at one common rate, that rate holds everywhere, including near the mass.
+- So the logical order is now: R44 (agreement) → one number → R45 (boundary) → zero → R43 → R42 and R41.
+- Rests on: result 81, R45.
+
+**83. With a universal number present, the two gravitational assumptions separate again.** *(Calculation)*
+- A mass in a space whose common answer is not zero:
+  - pull on a faller at one radius: −0.009000 from rest, −0.009000 arriving at 0.9 c. **Speed independence holds exactly.**
+  - the inverse-square value would be −0.010000. **The inverse-square law is slightly off**, by a term that grows with distance.
+- So speed independence depends only on agreement. The inverse-square law depends also on the boundary.
+- Three situations now separate the two: around a charge (result 74), with a universal number (here), and, the other way, nowhere yet found.
+- For the real universe: astronomers report a very small universal rate. Near the Sun its effect on the pull is far below anything measurable. *(From memory; not computed from a checked value.)*
+
+**84. Does anything in the picture independently motivate the agreement?** *(Deduction)*
+- A candidate (G9): **where nothing is present, nothing is singled out.** Empty space holds nothing that could mark one falling speed or one direction as special.
+- It is the same kind of principle as R9, on trial since exchange 3: "until something commits, neither a route nor a grouping of routes is singled out." There it gave "add first." In both cases a distinction would need something to make it, and nothing has.
+- It was tested on cases with different things present:
+
+| what is present | what it singles out | predicted | found |
+|---|---|---|---|
+| nothing | nothing | all agree | all agree (zero) |
+| a universal number only | nothing | all agree | all agree (300) |
+| a radial electric field | the line of the field | agreement along the field, not across | −400 along; −850, −3810 across |
+| ordinary matter | a state of rest | faster clouds differ | faster clouds are pulled harder (result 72) |
+
+  Four for four. The charged case is the telling one: the principle says in advance *which* clouds should still agree.
+- What it does not do:
+  - **The mass's direction.** Near a mass, the direction toward the mass plainly matters to a falling cloud: it is stretched that way. Yet its volume change agrees for all clouds. So the principle applies to volume and not to shape. That needs volume to answer only to what is present *at the place*, with a distant mass able to rearrange but not to add or remove. This is the count, which Allen has asked to leave for later. The motivation is incomplete without it.
+  - **Its pedigree.** It is motivated at least as much by the budget rule, which has no preferred state of rest, as by possibility and commitment. And established physics uses this very argument: empty space looks the same to every freely moving observer.
+  - **Whether it is R9.** The resemblance is of form. R9 concerns routes within a pattern before a commitment. This concerns states of passage where nothing is. One principle or two is open.
+- Verdict: there is a motivation of the right kind, already in the picture's own style, and it survives a test it could have failed. It is not yet a derivation.
+
+**85. Trying to break the agreement rule.** *(Deduction)*
+- **Is direction really needed?** Yes. With zero required, radial speeds were enough (result 75). With zero dropped, radial agreement alone allows a common answer that changes from place to place. The charge is exactly such a case.
+- **Does the charge refute it?** No. The space around a charge is not empty, and R44 is about empty space. The sideways cloud shows the difference.
+- **No distant plain region.** Then the number stays open. It becomes one measured input for all of space.
+- **Is "zero" then false?** In our universe, very slightly, if the reported universal rate is right. R43 as worded would then be an excellent approximation and R44 the exact statement.
+- **Novelty.** None. Agreement is the statement that empty space looks the same to all freely moving observers; the constancy of the number is a standard consequence; the number is the cosmological constant.
+- Verdict: not broken. It is weaker than R43 in what it assumes and stronger in what it explains, since the zero comes out as a boundary fact.
+
+**86. Two clouds and a wave: what the existing rules say.** *(Deduction)*
+- Allen's setting (exchange 22): a gravitational wave and a light wave, each passing through a region. Both distinguish a direction. Neither needs to be caught there. Two freely falling clouds of neutral, transparent test particles, one moving with the wave and one against it. Do they agree about their initial fractional volume acceleration? The agreement rule R44 is set aside.
+- **What allows a difference:** the wave has a direction, and the two clouds move differently relative to it.
+- **What would require a difference:** the budget rule. A wave travelling at the limit speed has no state of rest. A cloud moving with it meets it weakly, a cloud moving against it meets it strongly: by the factors (1 − v) ÷ (1 + v) and (1 + v) ÷ (1 − v). At 0.6 c that is ¼ and 4. So **if the wave contributes anything at all to a cloud's volume change, the two clouds must disagree,** by those factors.
+- So for a wave at the limit speed it is all or nothing. The clouds agree only if the wave contributes nothing to volume. A common non-zero answer is impossible.
+- **Whether it contributes** is what the existing rules must supply. They say what a mass does (R36) and nothing about anything else.
+- *Corrected in exchange 23 (result 91).* This entry first said the rules "name one cause of gravity" and so predict zero for both waves. That overstated them. They are silent about light, not against it.
+- Rests on: R30, R33, R34, R36, R43.
+
+**87. Checked against established physics.** *(Calculation)*
+- Computed for each wave; units of one thousandth; negative means the cloud begins to shrink:
+
+| wave | cloud | volume | stretch across, one way | the other way |
+|---|---|---|---|---|
+| gravitational | at rest | 0 | +1.00 | −1.00 |
+| | with, 0.6 c | 0 | +0.25 | −0.25 |
+| | against, 0.6 c | 0 | +4.00 | −4.00 |
+| light | at rest | −2.0 | −1.00 | −1.00 |
+| | with, 0.6 c | −0.5 | −0.25 | −0.25 |
+| | against, 0.6 c | −8.0 | −4.00 | −4.00 |
+
+- **Gravitational wave:** the clouds agree about volume, at zero. They disagree sixteen-fold about shape, exactly by the factors of result 86.
+- **Light wave:** the clouds disagree about volume, sixteen-fold at 0.6 c, 361-fold at 0.9 c.
+- So the all-or-nothing reasoning of result 86 is right, and the existing rules, read as naming mass alone, would be right about the gravitational wave and **wrong about light.** (They are in fact silent: result 91.) Light does change a cloud's volume though it has no mass and is not caught.
+- What decides agreement, then: whether the wave contributes to volume at all. The direction decides nothing by itself.
+
+**88. The smallest assumption found, and what each wave is.** *(Deduction)*
+- Needed: a rule for which things change volume. The smallest found is R46: what is **located** at the place changes volume, in the amount the cloud itself reckons; a **rearrangement** of the relationships changes only shape.
+- The test for "located" does not mention volume, so the rule is not circular: *could a single thing at that point respond to it?*
+  - Light: yes. One absorbing grain at a point can catch it. That these clouds are transparent does not matter.
+  - A gravitational wave: no. One freely falling grain feels nothing. Only the relation between two grains shows it.
+- In Allen's terms, as he suggested looking: a light wave is possibility passing **through** the relationships of space. A gravitational wave is a pattern **of** those relationships. The first is something in space. The second is space rearranging.
+- The same line sorts the earlier cases: a charge's field (one test charge at a point responds: located; volume −400); the tide of a distant mass (one grain feels nothing: rearrangement; volume 0, shape changed).
+- With result 86, R46 gives the numbers of result 87: zero for both clouds in the gravitational wave; ¼ and 4 times the resting value for light.
+- Rests on: R46, R30.
+
+**89. Trying to break it.** *(Calculation + Deduction)*
+- **A gravitational wave carries energy.** It does: it can heat a detector, and orbiting stars lose energy to it. Should it not then count as located and change volume? No, and "initial" is why. A cloud left in the wave's stretch-and-squeeze keeps its volume to begin with and loses it later: 0.99999983 of the start after one unit of time, 0.9983 after ten, 0.973 after twenty. The wave's energy acts on volume through accumulated distortion, not at once. And once a detector catches some of it, that energy is located in the detector and counts like any other.
+- **The universal number.** No single grain can respond to it, so by the test it is a rearrangement, and yet it changes volume (result 81). A counterexample to the bare statement. It is the one exception already identified: a number belonging to no place, set by the boundary. R46 is worded to exclude it.
+- **Light never at rest.** There is no cloud for which a light wave is at rest. A cloud moving with it sees it weaken toward nothing as its speed approaches the limit (×0.053 at 0.9 c). So there is no preferred cloud, and none is needed.
+- **Whose reckoning.** The cloud's own, as in R41. With any other the factors of result 86 would not come out.
+- **"Not caught" still counts.** This is the uncomfortable part. R46 makes gravity answer to possibility that is present whether or not anything becomes actual there. For a bright light wave that is established physics. For a single thing whose pattern is in two places at once, whether gravity answers to the whole pattern or to one actual place is not known. Experiments have been proposed that look for entanglement produced by gravity alone between two such things. The picture's own distinction between possibility and commitment bears directly on this, and R46 as worded takes a side. Marked open (OPEN_QUESTIONS Q55).
+- **Is it new?** No. It is the established division between the part of gravity fixed at each place by what is there, and the free part that travels and makes tides.
+- Verdict: not broken, with one exception built into its wording and one open question it sharpens.
+
+**90. What this does to "nothing present, nothing singled out."** *(Deduction)*
+- A gravitational wave passing through a region singles out a direction. All clouds still agree about volume. So G9 cannot mean "nothing whatever going on." It must mean: nothing *located*.
+- This also closes the gap noted in result 84: near a mass, the direction toward the mass counts for a cloud's shape and not its volume, because the mass's tide is a rearrangement and the mass itself is located elsewhere.
+- What remains open is why volume is the thing that answers to located content. That is the count, on hold at Allen's direction.
+
+---
+
+## Conjectures
+
+None adopted. Candidate ideas are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
+
+## Withdrawn or narrowed claims
+
+- "One angle is needed" (exchange 2) → narrowed to "one angle is sufficient" (result 4).
+- "AC must be 0 or 4" as a general rule (exchange 2) → narrowed to result 11.
+- "Only the square conserves odds under gradual mixing" (exchange 2) → true only with linear mixing (result 9).
+- "Commitment is what ends the relationship between routes" (exchange 1) → withdrawn (result 13).
+- "The bundle clause is the missing assumption for linearity" (exchange 4) → needs R19 as well (result 8).
+- "Nothing became actual at the marker" (exchange 4) → narrowed to "nothing that tells the route" (results 13, 16).
+
+**91. Did the earlier rules exclude light as a cause of gravity?** *(Check of the record; a correction)*
+- Allen asked (exchange 23). Checked rule by rule.
+  - R36 says turning is slower nearer a mass. It does not say *only* a mass.
+  - R33 says a thing's mass is its rate of turning at rest. Light has none (R34).
+  - R37 to R43 concern the space round a mass, or empty space.
+- So the rules **had not addressed** light. Nothing in them excludes it. Claude's statement in exchange 22 that they "wrongly make light gravitationally inert" required reading "a mass does this" as "only a mass does this." That reading was Claude's.
+- One earlier case had already shown a cause other than mass: the field of a charge (result 77, volume −400). So the record itself contradicted the narrow reading.
+
+**92. Matter and two beams, from the picture first.** *(Deduction)*
+- Allen's setting: cold matter at rest, and two equal light beams passing in opposite directions. Same energy density. No net momentum. One freely falling cloud.
+- **R46 alone** says both change the cloud's volume. It does not say how much. If the amount is energy and nothing else, the two arrangements act alike.
+- **The budget separates them.** Cold matter spends its whole budget turning. Light spends its whole budget travelling. Nothing else distinguishes the two arrangements, so if the answers differ, this is what they differ by.
+- **The rules already contain a weight of this kind,** on the receiving side. A thing passing a mass is deflected by Newton's amount from the time quality, plus its travel share again from the space quality: weight 1 + v²/c². Slow matter, 1. Light, 2. That is the doubled bending of light (result 54).
+- **If acting matches responding** (G10, not a rule of ours), the same weight applies to what a thing does. Then: cold matter once, each beam twice, and the cloud among the beams begins to shrink **twice as fast.**
+- So the picture's answer is: equal, if energy is all that counts; twice, if mutuality holds. The picture as it stands does not choose.
+
+**93. Checked against established physics.** *(Calculation)*
+- Twice. In units where cold matter at rest gives −1:
+
+| cloud | cold matter | two beams |
+|---|---|---|
+| at rest | −1.00 | −2.00 |
+| 0.6 c along the beams | −2.125 | −4.25 |
+| 0.6 c across the beams | −2.125 | −3.125 |
+| 0.9 c along the beams | −9.53 | −19.05 |
+| 0.9 c across the beams | −9.53 | −10.53 |
+
+- Along the beams the ratio is exactly 2 at every speed. Across them it is 2 ÷ (1 + v²/c²).
+- So energy density and zero net momentum do not settle the answer. The mutuality answer of result 92 is the right one.
+
+**94. It is the budget.** *(Calculation)*
+- A gas of things all at one speed, equal in all directions, same energy density, cloud at rest:
+
+| speed | turning share | travel share | volume |
+|---|---|---|---|
+| 0 | 1.00 | 0.00 | −1.00 |
+| 0.5 c | 0.75 | 0.25 | −1.25 |
+| 0.8 c | 0.36 | 0.64 | −1.64 |
+| 0.95 c | 0.10 | 0.90 | −1.90 |
+| c | 0.00 | 1.00 | −2.00 |
+
+- The weight is 1 + the travel share, exactly. Energy spent turning counts once. Energy spent travelling counts twice.
+- General statement (R47): 2 × the energy the cloud reckons − the turning part. The turning part is the same for every cloud (2,000 random arrangements, three clouds each, error 9 × 10⁻¹⁶). It is the one thing about the content on which all clouds agree.
+- This is standard physics by another route: "energy density plus three times pressure." Pressure here is the travel share.
+
+**95. Trying to break it.** *(Deduction; partly from memory)*
+- **A mirrored box of light would weigh double.** It does not. Far from the box its pull is that of its total energy. The walls are under tension from holding the light, and tension counts negatively by the same rule, cancelling the extra. So "light counts twice" is a statement about a place, not about a closed thing. *From memory; not computed here.*
+- **Energy alone would be simpler.** It gives equal answers here, against the check. And it fails for a second reason: it is inconsistent with the content of space being neither created nor destroyed, unless the turning part is the same everywhere. That is the same borrowed identity as in result 81. *Deduction with borrowed mathematics; not computed here.*
+- **A cloud chasing one beam.** It reckons almost no energy, and the turning part of light is nil, so it is barely affected. Consistent with exchange 22 (×0.053 at 0.9 c).
+- **Direction.** Across the beams and along them give different answers. Content singles out a direction for volume. Consistent with G9 as sharpened: only where nothing is passing through is nothing singled out.
+- **Mutuality (G10)** is not shown by any of this. It gives the right weights. It rests on balance of momentum, which the picture has not stated.
+- Verdict: R47 not broken; it is borrowed. The picture-first route to it needs G10.
+
+**96. The box of light, walls included, weighting left open.** *(Calculation)*
+- Weighting left open as Allen directed: a cloud at rest responds to energy density + w × the three stresses added. w = 0 is energy alone; w = 1 is established physics.
+- Box: light inside a sphere, held by a wall. The wall's stresses are fixed by balance of forces alone.
+- Light's stresses add up to +12.566. The wall's add up to −12.566. Total: zero.
+- So the pull far outside, divided by total energy, is 1.00000 for w = 0, ½, 1 and 2.
+- **The box does not determine the weighting.** For any closed thing at rest, the stresses sum to nothing, whatever w is.
+- What it does show:
+  - a cloud **inside** would tell: it responds 1 + w times the light's energy;
+  - a closed thing at rest counts by its whole energy, which is R33 again: its mass is its rate of turning at rest, whatever travels inside it.
+- Assumed: weak pull; pulls add; the wall holds by balance of forces (local conservation of momentum, R48). Correction to result 95, which gave this from memory as support for "twice": it supports no particular weighting.
+
+**97. A lump of cold matter whose density varies.** *(Calculation)*
+- Density falling off from a centre. Weighting w open. Geometry: one slowing of clocks and one stretching of distances, to be found.
+- The cloud at rest fixes the slowing. Clouds moving in all directions, averaged, fix the stretching. Then a cloud moving toward the centre and one moving sideways are compared with what the content says they should find (0.6 c, units of the at-rest value):
+
+| w | radial cloud: geometry / content | sideways cloud: geometry / content |
+|---|---|---|
+| 0 | −1.716 / −1.563 | −1.486 / −1.563 |
+| ½ | −1.920 / −1.844 | −1.805 / −1.844 |
+| 1 | −2.125 / −2.125 | −2.125 / −2.125 |
+| 2 | −2.534 / −2.688 | −2.764 / −2.688 |
+
+- **Only w = 1 gives one geometry that every cloud agrees with.** For any other weighting no geometry exists.
+- With density the same everywhere the mismatch vanishes for every w (below 10⁻⁷). Uniform matter cannot tell. That is why the varying density was needed.
+- At w = 1 the stretching equals the slowing (ratio 1.0000; ¼ at w = 0; 1.75 at w = 2).
+
+**98. Conservation and consistent geometry determine the weighting.** *(Deduction, borrowed mathematics; supported by result 97)*
+- Given R48 (what passes through is locally conserved), R49 (volume answers only to content at the place, in proportion) and R50 (one geometry for every cloud): w = 1, unless the turning part is the same at all places and times, in which case the leftover acts exactly like the universal number of R44.
+- So R47 is conditionally derived. Mutuality was not used.
+- Turning counts once and travel twice because that is the only weighting under which every cloud's reckoning fits one geometry while content is conserved.
+- Not three independent successes. The equality of slowing and stretching has now come out of speed independence (result 70), the volume rule (result 76) and this. They are faces of one equation. Credit once.
+
+**99. What tension is. Can travel be negative?** *(Deduction; partly from memory)*
+- For free things, stress in a direction is energy × the share of the budget spent travelling that way. It cannot be negative.
+- A wall under tension has negative stress. In the box the sideways stress in the wall reaches −3.7 times the light's pressure.
+- What a wall is made of: things that move (their travel counts positively) and the fields that bind them. The negative part is the binding. Two patterns that attract have less energy together than apart, and that deficit carries stress in the same proportion that light does. Negative energy of binding, counted the way travel is counted, gives negative stress.
+- So **travel is not negative. Binding is.** Tension is where binding outweighs the motion of what is bound.
+- *Corrected in exchange 25 (results 101–103).* "The deficit carries stress as light does" is true only when binding energy goes inversely as separation. In general the stress of a relationship is set by how its energy changes with separation, not by how much energy it holds.
+- Then "pressure is the travel share" holds for free things only. Inside a bound thing the budget cannot be assigned piece by piece: the turning part there (energy less stresses) exceeds the energy.
+- The quantity that survives is the **turning part**, energy less the three stresses. For a closed thing at rest it adds up to the whole energy (result 96). A bound thing, taken whole, spends its budget turning.
+- Limit, *from memory*: in ordinary matter tension is far below energy density. The extreme is tension equal to energy density in every direction, and that is exactly how the universal number behaves: weight 1 − 3 = −2, so clouds grow.
+- Not shown here: the binding claim is standard (the virial theorem) and was not computed.
+
+**100. Assumptions identified, and attempts to break.** *(Deduction)*
+- Assumptions: R48, R49, R50; weak pull and adding of pulls in results 96–97; cold matter counted once (Newton, measured G).
+- **A further ingredient.** If something besides the relationships and the content carries part of gravity, other weightings become consistent, with stretching unequal to slowing. Breaks R49, not the argument. Measurement: the delay of light passing the Sun (result 56) holds stretching equal to slowing to a few parts in 100,000.
+- **Uniform matter.** Cannot tell (result 97). Real matter varies in place and time, so this escape is not available.
+- **Content not conserved.** Then energy alone (w = 0) is consistent. So R48 is doing the work.
+- **Energy carried by gravitational waves** is not in the tally of R48. That is R46 used again: only what passes through is counted. If that distinction fails, so does R48 as worded.
+- **The lump check** uses conservation only trivially (nothing flows at the first instant). The general statement rests on the borrowed identity, not on the computation.
+- **Strong pulls.** Results 96–97 are weak-field. The identity is not.
+- Verdict: not broken. The box fails as a test of the weighting. The lump succeeds.
+
+**101. The spring: binding energy is not sufficient.** *(Calculation; a correction)*
+- Allen's case (exchange 25): an ideal spring stretched and compressed by the same amount. Same stored energy, opposite stresses.
+- Computed: stored energy 0.0050 both ways; stress × length −0.110 stretched, +0.090 compressed.
+- So the amount of energy in a relationship cannot fix its stress. Result 99 said tension is the binding deficit. That fails here: the stored energy is positive in both arrangements.
+- What differs: what happens to the energy if the separation is increased a little further. Stretched: it rises, so the spring pulls in. Compressed: it falls, so the spring pushes out. **The slope, not the amount.**
+
+**102. One statement covers travel and binding.** *(Calculation)*
+- R51: stress is minus the change of energy per fractional stretch of the separations.
+- **Free things** (with R52, the wave count kept): this gives energy × travel share exactly, at every speed tried (0.2000, 0.8000, 0.9975, 1.0000 against v²/c²). So "pressure is the travel share" is this statement for free things. Why: stretching lengthens the wavelength, which lowers the travelling part of the energy and leaves the turning part alone.
+- **By how energy goes with separation:**
+
+| energy goes as | example | stresses summed ÷ energy |
+|---|---|---|
+| 1 ÷ separation | light | +1 |
+| 1 ÷ separation, negative | inverse-distance binding | +1 (so the stress is negative) |
+| no dependence | cold matter | 0 |
+| 1 ÷ separation² | a slow confined thing | +2 |
+| fixed per volume | the universal number | −3 |
+
+- The universal number's tension, noted as an oddity in result 99, is this: its energy per volume does not thin out when space is stretched, so stretching costs energy in proportion, in every direction.
+
+**103. Inside a bound thing.** *(Calculation)*
+- Model: a thing confined to a size, with motion forced by confinement (R52: less room, shorter wavelength, more travel), held by inverse-distance binding.
+
+| | size | energy | motion | binding | stress × size |
+|---|---|---|---|---|---|
+| relaxed | 1.000 | −0.5000 | 0.500 | −1.000 | 0 |
+| compressed | 0.900 | −0.4938 | 0.617 | −1.111 | +0.123 |
+| stretched | 1.125 | −0.4938 | 0.395 | −0.889 | −0.099 |
+
+- Same energy stretched and compressed. Compressed: more motion, stronger binding, motion wins, it pushes. Stretched: less motion, weaker binding, binding wins, it pulls.
+- Here stress = 2 × motion + binding, so result 99's "binding outweighs motion" holds. But only because this binding goes inversely as distance. With spring-like binding the same sum gives +1.88 and +1.42 where the true stresses are +0.92 and −0.92. The slope rule gives the right ones.
+- So the spring's two states differ in how the stored energy is divided between motion and binding, and that division is set by the separation.
+
+**104. Does it follow from what the picture already holds?** *(Deduction)*
+- Largely, given what is on trial:
+  - space as relationships through which possibility passes (Allen, G8): stress is then how a pattern's energy answers when those relationships are stretched;
+  - the budget rule (R30) with R52: a travelling pattern loses energy when stretched, a turning one does not. That gives pressure for free things;
+  - local conservation (R48): the energy lost is the work done, so this response *is* the stress that R47 counts.
+- New: R52 only, and it is borrowed.
+- Allen's inclination, "binding is a quality of the relationships between patterns," is what R51 says of every stress. No third budget category is needed. Stress is not a share of a budget at all. It is a response. For free things the response happens to equal the travel share.
+- The turning part (energy less the three stresses) becomes: the part of the energy that does not care how far apart things are. Light has none. A mass sets its own rate and so has it all. *Standard physics in other words; from memory.*
+
+**105. Trying to break it.** *(Deduction)*
+- **A rubber band.** Its energy barely changes when stretched, yet it pulls. That would break "slope of energy." It does not, because of the condition in R51: no heat in or out. Stretched that way, rubber warms, and its energy rises. With heat allowed to leak the rule fails as stated, so the condition is doing real work.
+- **Fast stretching.** The pattern is disturbed and R52 fails. The rule is for slow changes only.
+- **A commitment during the stretch.** Not covered. R51 assumes the pattern persists.
+- **The ideal spring has no insides.** Then there is no motion and no binding to divide the energy between, and result 103 says nothing. Result 101 still holds: the slope rule needs no insides. So the slope is the explanation, and the motion-and-binding account is one case of it.
+- **Is the gravitating stress the same as this mechanical one?** Only through R48. If content were not conserved the two could differ.
+- **Negative stress beyond the energy.** Nothing in R51 forbids it. Ordinary matter stays far below. *From memory.*
+- Verdict: not broken, within its stated conditions. Result 99's account is narrowed, not kept.
+
+**106. The charged plates: stresses from the energy response.** *(Calculation)*
+- Allen's case (exchange 26): two oppositely charged plates, disconnected, a still field between. Charge fixed.
+- Stretch **along** the field (plates further apart): the field is unchanged and there is more of it. Energy rises in proportion. Stress = −1 × the energy density. **A pull along the field.**
+- Stretch **across** the field (plates wider one way): the same charge is spread thinner, the field weakens. Energy falls in proportion. Stress = +1 × the energy density. **A push across the field,** in each of the two cross directions.
+- Check: the pull along is the attraction between the plates, 0.5000 against the textbook 0.5000.
+- Stresses summed: +1 × the energy. Turning part: 0. The same totals as light, though nothing here moves.
+- Rests on: R51, R53 (a), (b).
+

@@ -1,0 +1,487 @@
+> **Historical archive.** State of this document before the reorganisation of 1 January 2027 (commit `7ce8c7f`). It may contain superseded conclusions; corrections are marked where they were made. Current position: [STATUS.md](../../../STATUS.md). Links inside are as originally written, relative to the repository root.
+
+# RULES
+
+Living list of every assumption in play, including trial assumptions. Updated in place.
+Start with [START_HERE.md](START_HERE.md). Results that rest on these rules are in [RESULTS.md](RESULTS.md).
+
+**Kinds**
+
+- **Premise** — one of Allen's starting premises.
+- **Physical** — an assumption about how things behave.
+- **Math** — borrowed mathematics.
+- **Measured** — a measured number supplied by hand. *(R30 uses the speed of light, Planck's constant and each kind's mass. RESULTS 48 uses the muon's lifetime at rest. R36 and R37 use the constant of gravitation and the Sun's mass. R27 would need a rate, left open.)*
+- **Fit** — chosen because it reproduces an observation. Earns no credit for that observation.
+
+**Status words**
+
+- **Granted** — Allen's premise, granted for the investigation.
+- **Taken for granted** — used without justification, and flagged as such.
+- **On trial (Allen)** — Allen explicitly agreed to try it.
+- **Working (Claude)** — Claude introduced it during an investigation. Allen has not ruled on it.
+- **Proposed** — put forward, waiting for Allen's decision.
+
+Retired and superseded rules are at the bottom, with reasons.
+
+Numbers are permanent labels and are never reused. Order on the page is by topic, so a later number can sit among earlier ones.
+
+---
+
+## Active rules
+
+### A. Allen's starting premises
+
+**R1. Possibility and commitment are the two primitives.** *(Premise)*
+- Says: reality begins with possibility and becomes actual through commitment.
+- From: START_HERE.
+- Why: it is the premise under investigation.
+- Also explains: nothing yet by itself. "The words *pattern* and *commitment* by themselves give us neither a wave equation nor a rule for when an outcome occurs."
+- Replaceable: no. It is the starting point.
+- Status: Granted.
+
+**R2. Three ideas are kept distinct.** *(Premise)*
+- Says: absolute possibility (no form, relationships, space, time or becoming); patterned possibility (form, structure and relationships, outcomes still open); commitment (something actually happens and enters the causal history of the universe).
+- From: START_HERE.
+- Why: to say what a pattern is without assuming an outcome.
+- Also explains: lets "a pattern" have structure before anything is actual (used in R6, R12).
+- Replaceable: no.
+- Status: Granted.
+
+**R3. A commitment is a fact.** *(Premise)*
+- *Exchange 69 (RESULTS 424–430):* under the existing rules an uncommitted possibility is also a consequence that has consequences, within its own part of the pattern: it forms relationships, produces records, and can occasion commitments. What the rules leave to a fact alone is the exclusion of the alternatives that did not happen. ~~One sharpening that does follow: a possibility cannot have an actual consequence and remain a possibility.~~ *(Withdrawn in exchange 70, RESULT 432: two routes can contribute to an actual arrival and neither become actual. What a fact settles is what it logically requires, not what contributed to it.)*
+- **Allen, exchange 70:** "Exclusion may be the only physical distinction, but keep that open. Becoming actual is still part of my premise. I haven't decided that exclusion exhausts its meaning." Kept open.
+- Says: something happened, "whether anybody knows it or not." It is "a consequence that can itself have consequences." Every trace might disappear; "it will still have happened."
+- From: START_HERE.
+- Why: fixes what "actual" means.
+- Also explains: makes commitment all-or-nothing, which is what the faint-record test probed (RESULTS 12–14).
+- Replaceable: no.
+- Status: Granted. *Sharpness of commitment is now under pressure: see OPEN_QUESTIONS Q1.*
+- Allen, exchange 14: "Becoming is possibility becoming actual." So becoming means commitment and nothing else. In particular, "I don't yet equate turning with becoming" (see G4).
+
+### B. The stage (taken for granted)
+
+**R4. A source, distinct routes and a screen with spots, already in space and time.** *(Physical)*
+- Says: we study a pattern in an existing arrangement.
+- From: borrowed from the laboratory. Allen allows this: "We can study a pattern in space and time before we know where space and time come from. Just tell me when we're taking them for granted."
+- Why: needed to ask the first question at all.
+- Also explains: nothing. It is scaffolding.
+- Replaceable: must eventually be replaced if space and time are to be accounted for.
+- Status: Taken for granted.
+
+**R5. Repeatable odds.** *(Physical)*
+- Says: the same arrangement gives stable arrival frequencies at each spot.
+- From: observation and ordinary experimental practice.
+- Why: without it "odds" has no meaning.
+- Also explains: nothing extra.
+- Replaceable: possibly, by an account of what odds are in terms of possibility.
+- Status: Taken for granted.
+
+**R6. Routes are independent.** *(Physical)*
+- Says: opening one route does not change what another route contributes.
+- From: implicit in "chances add" and in every sum rule below. Made explicit in exchange 1.
+- Why: without it "only an amount" cannot be ruled out, and the three-route rule (RESULTS 10) is not well defined.
+- Also explains: nothing extra.
+- Replaceable: unknown. Real slits violate it slightly (see RESULTS 10, limitations).
+- Status: Taken for granted.
+
+### C. What a pattern carries
+
+**R7. Contributions have opposites.** *(Fit)*
+- Says: each route carries something that can cancel against another route's.
+- From: chosen because some spots get arrivals with either slit open and almost none with both.
+- Why: odds are never negative, so odds alone cannot cancel.
+- Also explains: nothing by itself.
+- Replaceable: not by R9. Ordinary amounts also ignore order and grouping, so R9 cannot tell the two cases apart (OPEN_QUESTIONS Q4).
+- **Exchange 88 (RESULTS 616–626):** examined as a possible requirement of how patterned possibility can change while remaining possibility, with observed interference set aside. Opposition follows **conditionally** from: genuine spreading from a pattern with nothing open; reversal by a device that is itself reversible; no alternatives beyond those named; each spread-over alternative being a permitted pattern by itself; and a spread pattern's behaviour being made up from its alternatives. Signed numbers that add need one thing more. Status left as it is until Allen decides.
+- **Recorded as conditionally derived, at Allen's direction (exchange 89),** "retaining the original experimental motivation and the exact assumptions required". Three levels, each with its own requirements (RESULTS 628–631):
+  1. *a difference beyond the odds survives:* needs only that distinct patterns stay distinct (G26) and that differences are carried in the present (G24d);
+  2. *opening another route can eliminate an otherwise possible outcome:* needs also a fixed process that returns each pattern (R97), that each route can be isolated with what it carries left as it was (R98), and that an isolated route does not tell which entrance was used (G25);
+  3. *contributions have mathematical opposites:* needs also composition (R99) and addition (R19, provisional).
+- Original motivation, kept: observed cancellation when two routes are open.
+- Status: Working (Claude). Supplied by observation. **Also conditionally derived (exchange 89), on R96–R99, G25, G26 and R19.**
+
+**R8. Delay comes in any fraction and leaves a lone route's odds unchanged.** *(Fit)*
+- Says: a delay can be applied in parts; half the reversing delay, twice, is the reversing delay; a delay does not change the odds of a route taken alone.
+- From: chosen because the odds at a spot slide smoothly from high to zero as a delay is increased, while each route alone is unchanged.
+- Why: it is what forces more than a plus or minus sign.
+- Also explains: with R12, the full smooth fringe.
+- Replaceable: possibly from a later account of travel.
+- Status: Working (Claude).
+
+**R9. Nothing is singled out before commitment.** *(Physical)*
+- Says: until something commits, neither a route nor a grouping of routes is singled out. So the order in which contributions are combined does not matter, and neither does how they are grouped.
+- From: Claude's proposal. The order part was offered as a possible origin for "add first" (exchange 2). The grouping clause was added in exchange 3 after order alone was shown insufficient.
+- Why: to get "add first" from something closer to Allen's picture.
+- Also explains: with R10 and R11, addition (RESULTS 7). It then feeds linearity (with R15 and R19) and the square (RESULTS 9).
+- Replaceable: unknown.
+- Status: **On trial (Allen)**, exchange 3: "Yes, take grouping on trial."
+- Warning: it uses the word "commits." If commitment just means "whatever stops routes from adding," this rule is circular (OPEN_QUESTIONS Q1, Q7).
+
+**R10. Smoothness.** *(Physical / Math)*
+- Says: small changes in contributions have small effects.
+- From: borrowed, as a regularity condition.
+- Why: needed for the theorem behind RESULTS 7 and for linearity (RESULTS 8).
+- Also explains: rules out pathological combining rules.
+- Replaceable: unknown.
+- Status: Working (Claude).
+
+**R11. A closed route contributes nothing, and contributions do not wrap around.** *(Physical / Math)*
+- Says: there is a "nothing" contribution; contributions do not cycle back on themselves like a clock face.
+- From: the first part is natural. The second is excluded by hand.
+- Why: needed for RESULTS 7.
+- Also explains: nothing extra.
+- Replaceable: the by-hand exclusion needs a reason (OPEN_QUESTIONS Q6).
+- Status: Working (Claude).
+
+**R12. One angle.** *(Fit)*
+- Says: each contribution has a size and a single direction angle (complex numbers).
+- From: the simplest structure that satisfies R8.
+- Why: a sign cannot do it (RESULTS 3).
+- Also explains: the triangle rule (RESULTS 11), where it applies.
+- Replaceable: unknown. It is shown **sufficient, not necessary**. Directions in a larger space also satisfy R8.
+- **Exchange 30 (RESULTS 130–134).** With arrows in any number of dimensions granted: one angle is *necessary* for a preparation whose fringe against delay is one plain wave. It is not true of every pattern: a pattern holding several rates of turning sweeps more than a plane. What holds for every pattern is that it is a sum of single-rate parts, each turning in its own plane, all in one sense.
+- **Reworded with Allen's agreement, exchange 31:** single-rate parts each turn in a plane. Allen: "Leave the common sense of turning open for now." Ordinary arrow addition for routes is kept provisionally; its derivation is deferred (Q72).
+- **Exchange 32, Allen:** the common sense of turning is "conditionally derived for independent patterns with definite positive energies" (RESULTS 141). Open otherwise.
+- Status: Working (Claude). Open (OPEN_QUESTIONS Q2).
+
+### D. From contributions to odds
+
+**R13. A spot's odds depend only on its own total.** *(Physical)*
+- Says: the odds of arrival at a spot are a function of the combined contribution at that spot alone.
+- From: assumed in exchange 2, made explicit in exchange 3.
+- Why: needed to talk about a rule from size to odds.
+- Also explains: nothing extra.
+- Replaceable: unknown.
+- Status: Working (Claude).
+
+**R14. Total odds are conserved while alternatives mix gradually.** *(Physical)*
+- Says: as a pattern changes continuously, the odds over all alternatives still add to the same total.
+- From: motivated by Allen's tentative remark, "I picture possibility as conserved." He adds: "I don't yet know what conservation could mean here, whether there is an amount to count." The specific form here is Claude's.
+- Why: to fix the rule from size to odds.
+- Also explains: with linearity, the square rule (RESULTS 9), and through it the three-route rule (RESULTS 10). **A second job, nothing adjusted (exchange 13):** with R20 and R29 it keeps an isolated electron's existence certain without any repeated commitment (RESULTS 39).
+- Replaceable: possibly, once "conserved possibility" has a meaning.
+- **Allen's distinction (exchange 14):** "distinguish conservation of total probability from conservation of possibility and persistence of a particular pattern. We haven't established that they're the same thing." Kept apart:
+  - **C1. Conservation of total probability.** This rule, R14, and only this.
+  - **C2. Conservation of possibility.** Allen's hunch, in his words: "I picture possibility as conserved." R14 was motivated by it. It has not been shown to be it.
+    - **Allen's meaning (exchange 15):** "By conservation I mean that becoming actual doesn't consume underlying possibility. Possibility returns. History accumulates. Whether there is a measurable quantity of possibility is open."
+    - So C2 is a statement about commitment: facts add up and possibility is not depleted by them. It is not a statement about a total staying fixed during mixing. **Recorded as Allen's premise-level picture. Not yet turned into a rule.**
+  - **C3. Persistence of a particular pattern.** That the pattern at detection is the one prepared. Rests on other rules (RESULTS 41).
+- Correction: in exchange 13 Claude wrote that "your conservation hunch does a second job." The second job belongs to C1. Whether C1 is C2 is open (OPEN_QUESTIONS Q30).
+- Status: Working (Claude). Allen's remark stays a *maybe*.
+
+**R15. Devices see only the total (bundle clause).** *(Physical)*
+- Says: a device (slit, mirror, delay) cannot tell a merged bundle of routes from one route carrying the same total. What comes out depends only on the total going in.
+- From: Claude's proposal, exchange 4, in answer to Allen's question about linearity.
+- Why: grouping alone does not give linearity (RESULTS 8).
+- Also explains: with R19 and R10, linear mixing over ordinary numbers. **Not by itself.**
+- Correction (exchange 6): Claude first said this clause supplies linearity. Allen pointed out that the cubing device satisfies it. He is right. A device that cubes the total sees only the total. Linearity needs R15 and R19 together.
+- Replaceable: possibly by an extended form of R9 (no *stage* singled out).
+- Status: **On trial (Allen)**, exchange 8.
+
+**R19. Whole routes add.** *(Physical)*
+- Says: each complete route, from source through any devices to the spot, has its own contribution, built up stage by stage from that route alone. The spot's total is the sum over complete routes.
+- From: R6 and R9 applied to complete routes. It was implicit from exchange 1 and made explicit in exchange 6.
+- Why: it is the other half of linearity. A device that cubes the total satisfies R15 and breaks this rule, because route A's share then depends on whether B is open. A device that cubes each route satisfies this rule and breaks R15.
+- Also explains: R15 + R19 say (device on the sum) = (sum of device on each). With R10 that is linear mixing over ordinary numbers.
+- Replaceable: it may already be contained in R6 and R9. Not settled (OPEN_QUESTIONS Q5).
+- Status: **On trial (Allen)**, exchange 8.
+
+**R16. Power-rule form.** *(Math)*
+- Says: odds = size raised to some fixed power.
+- From: the form of the borrowed theorem (Aaronson 2004).
+- Why: to make the square rule a one-number question.
+- Also explains: nothing.
+- Replaceable: yes for plus/minus contributions, where a sketch shows the square is the only smooth choice. Not yet for contributions with an angle (OPEN_QUESTIONS Q9).
+- Status: Working (Claude). Partly removed.
+
+### E. More than one thing
+
+**R17. Same in everything.** *(Fit)*
+- Says: routes add only when they end in the same complete outcome, including the condition of anything they affected along the way. A pattern belongs to the whole arrangement, not to each thing separately. The affected thing's own conditions can be partly alike.
+- From: chosen because cancellation fades smoothly as a route leaves a stronger record.
+- Why: separate patterns for separate things would leave cancellation untouched.
+- Also explains: the fringe/record trade-off and erasure, with nothing further adjusted (RESULTS 12).
+- Replaceable: unknown (OPEN_QUESTIONS Q8).
+- Status: **On trial (Allen)**, exchange 8.
+
+**R18. Working meaning of commitment.** *(Physical)*
+- **Allen, exchange 68:** "Do not define commitment through irreversibility." "Keep settled, complete response and irreversible response separate." So R18 is not a definition. At most it is a consequence to be shown (RESULTS 417: it follows, in a limited form, from the rule for what a commitment leaves).
+- Says: a commitment is what no later recombining can undo.
+- From: Claude, exchange 4, after "a record is a commitment" failed.
+- Why: to give commitment a meaning that an experiment can test.
+- Also explains: rules out fringe revival past a commitment.
+- Replaceable: must be. It does not say *when* a commitment happens, or among which alternatives.
+- Status: Working (Claude). Circularity not yet removed (OPEN_QUESTIONS Q7).
+
+**R20. What a commitment settles.** *(Premise, refined by Allen)*
+- Says, in Allen's words (exchange 8): "a commitment settles what became actual and whatever necessarily follows from it. What remains possible stays open."
+- From: Allen's question in exchange 6 ("Does a commitment necessarily settle everything about the pattern, or only the particular alternative that became actual?"), Claude's answer, and Allen's rewording in exchange 8. Allen's wording replaces Claude's.
+- Why: the erasure experiments. A blurred reading of the marker is a definite event, and the route stays open.
+- Also explains: sharp commitments and smooth fading can coexist. With R17, one commitment anywhere among strictly tied traces settles all of them (RESULTS 21).
+- Replaceable: unknown.
+- **Exchange 33 (RESULTS 150–152):** worked through for a related pair. What "necessarily follows" for the other member is a definite pattern, with a certain prediction for one question and open odds for another. Nothing has become actual at the other member.
+- **Allen, exchange 34,** on the other member of a related pair: "B remains patterned possibility with a settled form. A fact has occurred at A. Nothing has necessarily happened at B. A certain prediction isn't an actual event." (His inclination.)
+- **Exchange 34 (RESULTS 157–162):** for a commitment that leaves several alternatives open, "what remains possible stays open" is made definite: the surviving alternatives keep their relative sizes and their relationship, once the device's own action is accounted for separately.
+- Status: **On trial (Allen)**, exchange 8.
+- **Allen's qualification, exchange 68:** "What remains possible given the commitment stays open. I have not yet stipulated precisely what must be preserved about those possibilities." The fifth statement of the premise is to be read so: *what remains possible given the commitment* stays open, and what is preserved about it is not stipulated.
+- Not included, by Allen's ruling: "Whether the remaining relationships stay intact is a separate question." See R21.
+- Allen's clarification (exchange 9): "By 'whatever necessarily follows,' I mean whatever must be true given the fact that occurred. Whether that makes an earlier event actual retroactively is a separate question. Keep it open." Claude's earlier reading ("strictly tied to it in the pattern") is replaced by this. Retroactive actuality is open (OPEN_QUESTIONS Q14).
+
+**R21. Relationships among what remains stay intact.** *(Fit)*
+- *Consolidation, exchange 64 (RESULTS 370):* no longer a fit. Follows from R61, R64, R65 and R66 (results 163–174).
+- Says: after a commitment, the alternatives still open keep the same relationships to one another that they had before.
+- From: Claude, exchange 6, as part of the first wording of R20. Allen separated it in exchange 8.
+- Why: in the erasure experiments, cancellation in each sorted pile is complete, not reduced.
+- Also explains: nothing further yet.
+- Replaceable: unknown.
+- **Exchange 33 (RESULTS 153–154):** conditionally answered. Given that joint odds come from joint totals whichever commitment is counted first (R61), and that a pattern is fixed by its odds for every device, the surviving part keeps its relationships exactly as they were. Rules that scramble them, settle more, or leave the rest untouched each fail a stated test.
+- Status: Working (Claude). **Kept apart as a separate question at Allen's direction** (OPEN_QUESTIONS Q13). Supported in the one case tested; not established in general.
+
+**R22. The alternatives are those the surroundings would respond to differently.** *(Physical)*
+- Says: the alternatives a commitment chooses among are the ones that the surroundings are **capable** of responding to differently. A difference that could make no difference to anything else is not something that can be settled.
+- From: Claude's reading of Allen's description of a commitment as "a consequence that can itself have consequences" (R3). Exchange 8.
+- Why: to say what fixes the alternatives when no experimenter is choosing.
+- Also explains: why an experimenter's "choice of reading" is really a choice of which device the marker meets next (RESULTS 17); which alternatives can gather agreeing traces (RESULTS 20).
+- Replaceable: it may already be contained in R3.
+- **Allen, exchange 39:** "Yes to internal relationships counting as responders, when something physically distinguishes the alternatives." So a thing's own insides can be the "surroundings" of its location.
+- **Exchange 39 (RESULTS 194):** the test of the chance candidate favours the *capable* reading. A chance tied to what the responder is capable of (the interaction) survives; a chance tied to whether it has in fact responded differently (a record) permits signalling.
+- **Exchange 99 (RESULTS 740–741):** this is the one thing in the rules that says which distinctions nature can settle, without choosing a description or a scale: a distinction to which something in the arrangement itself responds differently. It is necessary and not sufficient, since a response can be undone.
+- **Exchange 102 (RESULT 784), a limit on what this rule says:** it concerns differences that could be settled among alternatives. It is silent on whether something with no alternative to it, such as a thing's certain existence, can be actual.
+- Status: **On trial (Allen)**, exchange 9: "Take the surroundings responding differently as a trial assumption."
+- Allen's distinction (exchange 9): "distinguish between something capable of having consequences and something that must already have had consequences." Two forms, kept apart:
+  - **R22a, capable.** The surroundings *would* respond differently, whether or not anything has yet. This is the form on trial. It matches R3: every trace "might eventually disappear," and "it will still have happened."
+  - **R22b, already had.** Something *has* responded differently; records exist. Claude's account of the meteor in exchange 8 leaned on this form. It explains why cancellation is gone. It is **not** what makes something a fact.
+- Allen's qualification (exchange 10): "something being capable of consequences doesn't necessarily exclude previous interactions contributing to its commitment." So R22a does not rule out earlier interactions playing a part. What it rules out is making a fact wait on what comes after it.
+- Limit: R22a fixes the *kind* of alternative. It cannot be the trigger. A marker's route difference is capable of consequences, has had one, and is still not a commitment to the route (RESULTS 13).
+
+**R23. Things respond to where other things are.** *(Physical, borrowed)*
+- Says: how one thing nudges another depends on their positions.
+- From: borrowed from known physics. Exchange 8.
+- Why: needed to get from R22 to "the meteor hit *here*" as the kind of alternative that is settled.
+- Also explains: why facts in the everyday world are facts about where and when (RESULTS 20).
+- Replaceable: it must be, if space is to be accounted for. It may connect to Allen's lead that the relationships letting possibility pass from here to there are what we call space (OPEN_QUESTIONS Q15).
+- Status: Working (Claude). Borrowed and flagged.
+
+**R24. Locality: a commitment is determined entirely by local conditions.** *(Physical)*
+- Says: whether something commits is fixed by the physical conditions present when and where it occurs.
+- From: Allen's question in exchange 9, used by Claude as a test (formerly G2). Allen, exchange 10: "Take locality on trial."
+- Why: it eliminated the escape candidate (X10) and shapes any replacement.
+- Also explains: nothing further yet.
+- Replaceable: unknown.
+- Status: **On trial (Allen)**, exchange 10.
+- Allen's distinction (exchange 10): "I want to distinguish between a fact being irreversible, a fact being independent of future events, and a fact being determined entirely by local conditions. Those are three separate propositions." Kept apart:
+  - **F1. Irreversible.** Once a fact, it cannot be undone. *Not adopted as a rule.* R18 is a working form of it.
+  - **F2. Independent of future events.** Whether it is a fact does not depend on what happens later. *Now R26, a working requirement (exchange 11).*
+  - **F3. Determined entirely by local conditions.** *This is R24, on trial.*
+- How they relate (RESULTS 26): F3 implies F2. F2 does not imply F3. F1 follows from neither and implies neither.
+- Tension to watch: if previous interactions contribute to a commitment (Allen's qualification under R22) and the things they affected have since moved away, the commitment is not determined *entirely* locally (OPEN_QUESTIONS Q18).
+
+**R25. Multiplicity, with a threshold.** *(Fit)*
+- Says: count the separate carriers present there and then, each of which alone would tell the alternatives apart. Call this the multiplicity. An alternative commits when the multiplicity passes some threshold.
+- From: Claude, exchange 10. Chosen to separate two anchor cases: a plate turning a photon's polarization (multiplicity 1, no commitment) and a detector firing (multiplicity in the millions, commitment).
+- Why: Allen asked what physically distinguishes the photon's capacity for consequences at the plate from its capacity at the detector, and asked for a quantity to hold fixed and test.
+- Also explains: nothing yet. Tested against a third case, it was not refuted, but only because its threshold is free (RESULTS 28). **No credit earned.**
+- Introduces: an unknown number, the threshold. Experiment puts it above about 120.
+- Replaceable: "multiplication that keeps going" was tried as a rival and failed (X12, X13).
+- Status: **Retired as stated, exchange 12 (see X14).** It had been kept as a competing candidate at Allen's direction (exchange 11). His three-alternative test showed the sharp pairwise form is mathematically inconsistent. Two consistent descendants are R27 and R28.
+- Limit found in exchange 11: the cat-state experiments rule out a threshold below about 120 that commits *every time*. They do not rule out a rule that commits with some chance (OPEN_QUESTIONS Q21).
+
+**R26. A fact is independent of future events.** *(Physical)*
+- Says: whether something is a fact does not depend on what happens later.
+- From: Allen's three propositions in exchange 10 (this is F2). Allen, exchange 11: "Take independence from the future as a working requirement. Keep entirely local determination on trial separately."
+- Why: it is the weaker and safer of the two conditions. It does not exclude previous interactions contributing.
+- Also explains: it excludes any rule phrased in the future tense, including "the multiplying will keep going" (X13) and escape beyond recall (X10).
+- Replaceable: implied by R24 if R24 survives.
+- Status: **Working requirement (Allen)**, exchange 11. R24 stays on trial separately.
+- Allen's caution (exchange 12): "independence from the future doesn't necessarily imply a threshold or a chance based on some present amount. Keep other possibilities open." Claude had concluded exactly that (RESULTS 32, since corrected). R26 excludes rules that look to the future. It does not select a kind of rule.
+
+**R27. Commitment carrier by carrier, by chance.** *(Physical)*
+- *Audit, exchange 67 (RESULTS 402):* that every commitment requires an interaction (R27b) is adopted from the cases examined and from a reading of the premise (R22a). It is not established. A commitment with no interaction is not excluded by any rule; it is bounded by observation and by conservation.
+- Says: a commitment happens to one carrier at a time and settles that carrier's own condition, and with it whatever must be true given that (R20). It happens by chance. Two whole alternatives are separated to the extent that carriers telling them apart have committed. The count is then the number of chances, not a threshold.
+- From: Claude, exchange 12. It is what is left of the count after the three-alternative test.
+- Why: the sharp pairwise count is inconsistent for three alternatives (X14). This form is consistent for any number.
+- Also explains: nothing yet. It passed a consistency test, not an experimental one.
+- Introduces: an unknown rate. **Left open at Allen's direction** (exchange 12, "Leave the number open"; exchange 13, "Leave the carrier-by-carrier candidate open without choosing a rate").
+- Found in exchange 13: for an *isolated* thing this rule sits awkwardly with R22. If the alternatives must be ones the surroundings would respond to, an isolated carrier has none to settle. If instead an isolated carrier can commit to a location by itself, long-lived interference bounds how often (RESULTS 36).
+- Replaceable: unknown. It resembles known "spontaneous collapse" proposals.
+- **Tested in exchange 39 at Allen's direction (RESULTS 190–195), probability left unspecified.** Split in two:
+  - **R27a, chance tied to a record:** the chance of commitment depends on whether, or how far, the carrier holds a record of the alternatives. **Fails for every chance above zero:** a distant partner linked to the carrier can choose whether a record forms, and so can signal. Retired: X16.
+  - **R27b, chance tied to the interaction:** the chance is supplied by the physical interaction between the alternatives and the carrier, the same whatever the carrier's pattern and whether or not a record results. **Survives** the signalling test. Its cost: commitments occur in interactions that leave no record at all, so every such interaction must degrade interference a little. Observation limits how much. *From memory.*
+- Status: R27a retired (X16). **R27b on trial (Allen)**, exchange 40: "Put the interaction supplying an opportunity on trial. Keep its actual probability open." What the chance may depend on: R68.
+
+**R28. Commitment between blocks.** *(Physical)*
+- Says: group the alternatives so that two are in the same block if they are joined by a chain of alternatives, each within the threshold of the next. A commitment picks one block. Alternatives inside a block stay open.
+- From: Claude, exchange 12. The other consistent repair of the count.
+- Why: it keeps a sharp threshold and is consistent for any number of alternatives and any threshold.
+- Also explains: nothing yet.
+- Cost: an in-between alternative, however unlikely, holds two well-separated alternatives in one block. With a continuous range of in-between alternatives nothing would ever commit.
+- Note: it depends on the *structure* of the alternatives, not on an amount. It is an example of the "other possibilities" Allen asked to keep open.
+- Status: Working (Claude). Allen has not ruled.
+
+**R29. A stable thing's existence is closed under gradual mixing.** *(Physical, borrowed)*
+- Says: for a stable isolated thing such as an electron, the pattern's gradual mixing never connects "it exists" with "it does not." Mixing only moves possibility among the ways it could exist.
+- From: borrowed from known physics (conservation of electric charge and of kind). Exchange 13.
+- Why: R14 conserves the total over *all* alternatives. To get persistence of the electron in particular, "no electron" must not be among the alternatives its pattern can mix into.
+- Also explains: why existence stops being closed for unstable things, where settling "still there?" is a real act (RESULTS 40).
+- Replaceable: it must be, eventually. Why there are kinds at all, and why some are stable, is untouched (OPEN_QUESTIONS Q29).
+- Status: Working (Claude). Borrowed and flagged.
+
+### E2. Time and the shared budget
+
+**R30. The budget rule for turning.** *(Fit, borrowed; uses measured inputs)*
+- Says: between two facts, the angle a pattern turns along a route equals a constant for its kind times √((time elapsed)² − (distance travelled ÷ c)²). The constant is mass × c² ÷ ħ. More travel in a given time means less turning. Light, with no mass, does not turn along its own route at all.
+- From: borrowed from known physics (relativity and de Broglie). Chosen in exchange 14 from two observations: moving clocks run slow, and a thing with mass has a pattern that turns even at rest.
+- Why: to give Allen's shared-budget picture a definite physical meaning that can be tested.
+- Also explains, with nothing adjusted: the wavelength of matter. For an electron given 54 volts it gives 1.67 ångström against 1.65 measured (RESULTS 45). That case was not used to choose the rule.
+- Measured inputs: the speed of light c, Planck's constant ħ, and each kind's mass. **These are the first measured numbers used in the investigation.**
+- Replaceable: it must be, if space and time are to be accounted for. It takes both for granted (R4).
+- Status: **On trial (Allen)**, exchange 15: "Yes, take the turning rule on trial."
+- **It is a rule about turning, not about becoming.** Allen does not equate the two (G4). But it turns out to govern the *odds of when* something can become actual (RESULTS 48, 50).
+- A second test passed in exchange 15, not used to choose it: how an unstable particle's lifetime changes with speed (RESULTS 48).
+
+**R31. Steady mixing is the same as components each turning at its own rate.** *(Math, borrowed)*
+- Says: any gradual linear mixing that conserves totals and goes on in the same way from moment to moment can be rewritten exactly as a set of components, each of which only turns, at its own steady rate. Mixing between alternatives and unequal turning of components are two descriptions of one thing.
+- From: borrowed mathematics (the spectral theorem). Exchange 15. *From memory.*
+- Why: to connect "the pattern changes" with the turning rule.
+- Also explains: all change without becoming is unequal turning (RESULTS 46). A thing whose pattern has a single turning rate cannot change at all.
+- Needs: the mixing to be steady. Not shown for mixing that itself varies.
+- Status: **On trial (Allen)**, exchange 16.
+
+**R32. Components share the route, and turning adds up along it.** *(Physical)*
+- Says: when a thing's pattern has components with different turning constants, R30 applies to each with its own constant along the *same* route between the same two facts. Along a route that bends, the turning is the sum over short straight pieces.
+- From: Claude, exchange 15.
+- Why: needed to apply R30 to an unstable particle, and to muons kept circling in a ring.
+- Also explains: nothing extra.
+- Alternative not taken: give every component the same push instead of the same route. That changes the answer only by an amount far too small to measure (RESULTS 49).
+- **Exchange 31 (RESULTS 137–139):** applied to a pair of independent patterns, this rule is what excludes arrangements in which the members' quarter turns disagree.
+- Status: **On trial (Allen)**, exchange 16.
+
+**R33. The mass constant of a component is its rate of turning at rest.** *(Physical, borrowed)*
+- Says: what R30 calls a kind's mass constant is nothing but how fast its pattern turns when it goes nowhere. A component that turns faster at rest has more mass.
+- From: borrowed (it is the content of E = mc² read through de Broglie). Exchange 15.
+- Why: so that R30 applies to every component of a pattern, not only to named particles.
+- Status: **On trial (Allen)**, exchange 16.
+
+**Three things kept explicit, at Allen's direction (exchange 16).** "Keep the distinction between changing, decaying and becoming actual explicit. Unequal turning alone can also produce a stable oscillating pattern."
+- **Changing.** A pattern's relationships alter because its components turn at different rates. It may come and go for ever.
+- **Decaying.** Change that falls away and does not come back. It needs a *continuous* spread of rates. Two rates only oscillate.
+- **Becoming actual.** A commitment. Neither changing nor decaying is one. A decay becomes a fact only when something commits.
+
+### E3. Gravity and light
+
+**R34. Light carries its source's angle and counts only along routes covered at the local light speed.** *(Physical, borrowed)*
+- Says: light does not turn along its own route (R30 with no mass). What it delivers is the angle its source had when it set out. Only routes covered at the local speed c contribute.
+- From: borrowed (wave optics). Exchange 16.
+- Why: R30 is silent for light. With no mass it gives zero turning along *every* route, so it cannot pick one.
+- Also explains: with adding (RESULTS 7), light takes the route whose travel time does not change from one neighbouring route to the next (RESULTS 52).
+- Status: **On trial (Allen)**, exchange 17.
+
+**R36. The time quality: turning is slower nearer a mass.** *(Fit; uses measured inputs)*
+- Says: the rate at which a pattern at rest turns depends on where it is. Nearer a mass M, at distance r, it is slower by the fraction GM ÷ (r c²).
+- From: chosen so that the route of stationary turning reproduces ordinary falling (Newton's gravity). Exchange 16.
+- Why: to bring gravity under the turning rule.
+- Also explains, not used to choose it: a clock raised 33 cm runs measurably faster (RESULTS 53). And **half** of the bending of light.
+- Measured inputs: the constant of gravitation G and the mass.
+- Replaceable: unknown. Why a mass does this, and why as 1 ÷ r, is not touched.
+- **Silent about light (exchanges 22, 23; RESULTS 86 as corrected, 91).** It says what a mass does. It never said that only a mass does it. In exchange 22 Claude read it as excluding light as a cause; Allen asked for that to be checked, and it does not hold. The rule had not addressed light. R46 and R47 address it.
+- Status: **On trial (Allen)**, exchange 17.
+
+**R37. The space quality: there is more distance nearer a mass.** *(Fit)*
+- Says: near a mass, the distance to be covered is greater than a far-off measure would say, by the same fraction GM ÷ (r c²).
+- From: chosen because the observed bending of light is twice what R36 alone gives. Exchange 16.
+- Why: slow matter cannot feel this; only something moving at light speed does. So falling could not have fixed it.
+- Also explains, with nothing adjusted: the extra travel time of light passing a mass (RESULTS 55).
+- Replaceable: unknown.
+- Status: **On trial (Allen)**, exchange 17.
+- **Unexplained:** that R37 has exactly the same size as R36 (G6).
+
+*(R35 is not used.)*
+
+**R38. One cause: being held still near a mass is a kind of motion.** *(Physical)*
+- Says: a thing held still near a mass behaves in every respect like a thing moving, at the local fall speed, relative to the freely falling. So the budget of motion (R30) supplies both gravity's qualities at once: its clocks are slowed, and its rods along the direction of fall are shortened, by the same factor. Three parts:
+  - **(a) Derived.** A held-still clock is slowed by exactly the factor of a clock moving at the local fall speed. This follows from stationary turning for *any* time quality (RESULTS 58).
+  - **(b) Assumed.** The same holds for rods. And the things that fall freely from rest far from all masses see plain space.
+  - **(c) Assumed.** The fall speed is exactly Newton's escape speed, √(2GM ÷ r).
+- From: Claude, exchange 17, at Allen's direction to pursue the budget idea and to ask "whether the relationship between travel and turning in motion and the relationship between distance and turning in gravity could have the same underlying cause."
+- Why: to turn the two fitted qualities R36 and R37 into one, and to exclude space gaining twice or half what turning loses.
+- Also explains, not used to choose it: the slow turning of Mercury's orbit, 42.98 seconds of arc a century predicted against 42.98 observed (RESULTS 61).
+- **Broken as a derivation (RESULTS 60).** Applied to a uniform pull with no mass, the same reasoning would give stretched space where there is none. It works only with the clause in (b) singling out the fallers that start at rest far from all masses. That clause is an assumption, and it needs a far-off plain region to refer to.
+- Status: **On trial (Allen), as a postulate**, exchange 18: "Yes, keep one cause on trial." It is not a derivation.
+- It is the Lenz–Schiff argument of established physics, which has this known counterexample.
+- Parts (b) and (c) are examined separately, at Allen's direction, as R40 and R41.
+
+**R39. Distance is light time, by a stated clock.** *(Physical)*
+- Says: the distance of a short hop from here to there is the time light takes to go there and back, counted in turns of a clock at the near end, halved. Longer distances are sums of short hops. **The clock must be named.** Different clocks give different distances:
+  - **A clock held still** at the near end. Light moves at c by it. Near a mass the distances so built are stretched.
+  - **A clock in free fall** passing the near end, of the family that started at rest far away. Light moves at c by it. By R38 the distances so built are plain.
+  - **A far-off clock** timing the hop from a distance. This is not a local distance. It is what shows light as "slowed" and gives the travel-time delay.
+- From: Claude, exchange 17 (as G7). Allen, exchange 18: "Take distance as light time on trial, being explicit about whose clock is used."
+- Why: in the rules, distance was constituted by nothing.
+- Also explains: gives "more distance near a mass" a meaning on the spot. At the Sun's edge, two rings whose circumferences differ by 2π km are 1 km plus 2.1 mm apart by a held-still clock, and 1 km apart by a falling one (RESULTS 67).
+- Replaceable: unknown. It presupposes places.
+- Status: **On trial (Allen)**, exchange 18.
+
+**R40. Which fallers see plain space.** *(Physical)*
+- Says: the freely falling things that see plain space are the family that is at mutual rest far from the mass, where plain space is not in question, followed inward along their free fall.
+- From: Claude, exchange 18. It restates part (b) of R38 so that the selection is made far away and not near the mass.
+- Why: Allen asked whether his picture of free fall as natural passage supplies a reason to select these fallers.
+- Also explains: nothing new. What it adds is a criterion that does not mention the answer near the mass (RESULTS 64).
+- Still assumed: that free fall *keeps* the space plain all the way in. Not derived. In established physics it holds for a round mass that does not spin, and no such family exists for one that does (RESULTS 65).
+- Status: **On trial (Allen)**, exchange 19.
+
+**R41. The fall law is exact in the faller's own terms.** *(Physical)*
+- Says: for a thing in free fall, the inverse-square law holds exactly when reckoned in its own time and with distance from the centre read from circumference.
+- From: Claude, exchange 18. It restates part (c) of R38.
+- Why: Allen asked what could independently require the fall speed to be exactly Newton's, and to keep that question apart from R40.
+- Also explains: it is equivalent to the escape speed being exactly √(2GM ÷ r), and so to the form of slowing that gives Mercury's 42.98 (RESULTS 66).
+- Motivation offered: the mass's influence spreads evenly over spheres with nothing gained or lost in empty space, and the reckoning that is exact is that of free fall, not that of things held still.
+- Tested against the alternative: if the law were exact in a *held-still* thing's terms, Mercury would give 35.82 or 28.65.
+- Simplified by R42 (exchange 19): if the pull is the same for every radial faller, the law need only be stated once, for any faller.
+- Status: **On trial (Allen)**, exchange 19.
+
+**R42. Speed independence of the pull.** *(Physical)*
+- Says, in Allen's words (exchange 19): "Suppose the mass's influence on natural passage is independent of how fast a pattern was already travelling. Require the radial acceleration, using circumference radius and each faller's own clock, to be the same at the same radius for both fallers."
+- From: Allen, exchange 19. Offered as a supposition to investigate.
+- Why: to see whether it makes the assumption of plain falling space unnecessary, before requiring the inverse-square law.
+- Also explains, **with nothing else assumed about the size of the pull** (RESULTS 69–71):
+  - space gains *exactly* what turning loses, at every depth. Twice and half are excluded;
+  - the fallers from rest far away see plain space. This is derived, so the "stays plain" assumption in R38(b) and R40 is no longer needed;
+  - held-still rods are shortened by the same factor that slows held-still clocks, which is part (b) of "one cause."
+- Does not explain: how strong the pull is at each radius. That still needs R41.
+- What gives it content: the radius must be the *circumference* radius and the clock the faller's *own*. A radial label for which the pull is speed-independent can always be invented. The assumption is that this label is the one read from circumference (RESULTS 68).
+- Limits found by trying to break it (RESULTS 72): it fails inside ordinary matter; it applies to a round, non-spinning mass; it cannot be stated for a uniform pull, where there are no rings.
+- **Corrected in exchange 20.** Claude had written that it "holds only in empty space." Allen: "A radial electric field contains energy, yet neutral falling objects still obey speed independence. Interestingly, the inverse-square law then fails." Checked and right (RESULTS 74). The condition is not emptiness. It holds wherever what fills the space pulls back along the radius as hard as it weighs. Empty space qualifies trivially. A radial electric field qualifies. Ordinary matter does not.
+- Replaceable: unknown. Why a mass's influence should not depend on the passer's speed is not explained.
+- Status: **On trial (Allen)**, exchange 20: "Put speed independence on trial, with the precise definition involving circumference radius and the faller's own clock."
+- The precise definition on trial: *for things falling straight toward a round mass, the radial acceleration at a given circumference radius, reckoned by each faller's own clock, is the same whatever the faller's speed.*
+- History: supposed by Allen for investigation in exchange 19; on trial from exchange 20.
+
+**R43. The volume rule for empty space.** *(Physical)*
+- Says: in empty space, take a tiny arrangement of freely falling things that are at rest relative to one another. Whatever its falling speed, it begins with no net expansion or compression. Its shape may begin to change. Its volume does not.
+- From: Allen's question, exchange 20: "If space consists of relationships through which possibility passes, could gravity in empty space redistribute those relationships without producing a net initial expansion or compression of a tiny freely falling arrangement? Test that at different falling speeds." He asked it as a question.
+- Why: to see whether one statement can account for both remaining gravitational assumptions, R42 and R41.
+- Also explains (RESULTS 75, 76): **it accounts for both.**
+  - "The volume change is the same at every radial falling speed" is equivalent to R42.
+  - "And it is zero" then gives R41, the inverse-square law exactly. The inverse square is derived, not assumed.
+  - It can be stated where there are no rings, so it applies to the rocket, and passes there with plain space.
+- Scope: empty space only. Around a charge, where a field's energy is present, the arrangement begins to shrink.
+- Volume is reckoned by the arrangement's own clock and light time (R39 with the faller's clock).
+- Needs: the budget rule in a general form, with qualities that may differ from place to place and direction to direction. Our rules so far state only the round, unchanging case.
+- Replaceable: by an account from possibility and commitment of why it should hold (RESULTS 77).
+- Status: **On trial (Allen)**, exchange 21: "Yes, put the volume rule on trial."
+- It is the established field equation for empty space, in a known plain-language form.
+- Found in exchange 21: its "zero" need not be a separate requirement. It follows from R44 and R45. See below.
+
+**R44. Agreement: in empty space every freely falling arrangement gives the same answer.** *(Physical)*
+- Says, in Allen's words (exchange 21): "Suppose in empty space every freely falling arrangement gives the same initial fractional volume acceleration at a given place, regardless of speed or direction." The answer is not required to be zero.
+- From: Allen, exchange 21. A supposition, made in order to drop the requirement of zero from R43.
+- Why: to take up the third of the six things the picture must supply, why the volume rule holds at every falling speed.
+- Also explains (RESULTS 81, 82):
+  - the common answer **cannot vary from place to place.** It is one number for all of space, and for all time. Derived, not assumed;
+  - with R45 that number is zero, which gives R43 complete;
+  - speed independence of the pull (R42) follows from agreement alone, whatever the number.
+- Direction matters. Agreement among arrangements moving radially, at any speeds, is not enough. It allows a common answer that changes from place to place, as around a charge. One arrangement sent sideways is what rules that out (RESULTS 80).
+- Replaceable: by a reason from the picture. A candidate is G9.
+- Status: **On trial (Allen)**, exchange 24. (Supposed for investigation in exchange 21.)
+- In established physics: empty space looks the same to every freely moving observer, which is the usual argument for a universal constant.
+

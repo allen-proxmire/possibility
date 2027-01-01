@@ -1,0 +1,504 @@
+> **Historical archive.** State of this document before the reorganisation of 1 January 2027 (commit `7ce8c7f`). It may contain superseded conclusions; corrections are marked where they were made. Current position: [STATUS.md](../../../STATUS.md). Links inside are as originally written, relative to the repository root.
+
+# RESULTS
+
+What we have established, what each result rests on, its limits and what it rules out. Updated in place.
+Rule numbers (R…, X…) refer to [RULES.md](RULES.md). Details and checks are in [WORKSPACE/](WORKSPACE/README.md).
+
+**Kinds**
+
+- **Deduction** — follows from the listed rules by argument.
+- **Calculation** — worked or checked numerically.
+- **Experiment** — agreement with a published measurement.
+- **Conjecture** — believed, not shown.
+
+**Overall status so far.** Everything below is standard quantum mechanics, reached by routes that are already known in the literature. "Possibility" and "commitment" motivated the steps. They have not yet forced any of them. No new prediction. No measured constants used.
+
+---
+
+## Established
+
+**1. Simple adding of odds fails.** *(Experiment)*
+- Says: opening a second route can lower the odds of arrival at a spot.
+- Rests on: R4, R5, R6.
+- Limits: the experiment was used to choose the rules, so it earns no credit as a prediction.
+- Rules out: X1, "only an amount."
+
+**2. Cancellation needs an opposite.** *(Deduction)*
+- Says: odds are never negative, so whatever cancels is not odds. Contributions must be combined first and turned into odds afterwards.
+- Rests on: R5, R7.
+- Rules out: any picture in which a route carries only a chance.
+
+**3. A sign is not enough.** *(Deduction)*
+- Says: a plus-or-minus contribution cannot satisfy R8. Holds with or without linearity.
+- Why: a step that keeps size can only keep or flip a signed number, and no such step done twice is a reversal. Without the size condition, a smooth step on a line done twice can never reverse the line either. A random flip, done twice, is not a certain reversal.
+- Rests on: R8.
+- Rules out: X2.
+
+**4. One angle is sufficient for the two-route delay.** *(Deduction)*
+- Says: size plus one direction angle satisfies R8. A quarter turn, twice, is a reversal.
+- Rests on: R8, R12.
+- Limits: **not shown necessary.** Directions in a larger space also work. Claude overclaimed this in exchange 2 and corrected it in exchange 3 at Allen's prompting.
+
+**5. Same odds, different pattern.** *(Deduction)*
+- Says: two patterns can give the same odds for each route alone and differ only in the angle between routes. They then give different odds when both routes are open.
+- Rests on: R12, result 7.
+- Answers Allen's lead: "Could two patterns give the same odds at every place and still differ in the relationships among the possibilities?" Within this model, yes.
+- Limits: shown for routes. Not yet stated for "every place" in a full pattern.
+
+**6. Order alone does not give adding.** *(Calculation)*
+- Says: the rule x + y + xy(x + y) ignores order, has a "nothing," and has opposites, yet 1, 1, −1 gives −9 or 1 depending on grouping.
+- Rules out: X4.
+
+**7. "Add first" follows from order and grouping.** *(Deduction, using borrowed mathematics)*
+- Says: if combining ignores order and grouping, is smooth, has a "nothing," has opposites and does not wrap around, then after relabeling the contributions it is ordinary addition.
+- Rests on: R7, R9, R10, R11.
+- Limits: conditional on R9, which is on trial. The theorem is quoted from memory and not yet checked against a source (WORKSPACE/REFERENCES.md). Opposites are still supplied by observation.
+- Supersedes: X3.
+
+**8. Grouping does not give linearity. Two further assumptions together do, over ordinary numbers.** *(Deduction + Calculation)*
+- Says: let contributions add but let a device cube what passes. Grouping holds at every spot; linearity fails. Linearity needs both of:
+  - **R15**, devices see only the total;
+  - **R19**, whole routes add.
+  Together they say (device on the sum) = (sum of device on each). With R10 the device must then act linearly.
+- The cubing device against each:
+  - cube the **total**: two routes of 1 give 8. Satisfies R15 (a single route carrying 2 also gives 8). Breaks R19 (each route alone gives 1, and 1 + 1 is not 8).
+  - cube **each route**: gives 2. Satisfies R19. Breaks R15.
+- Rests on: result 7, R10, R15 and R19 (both on trial).
+- Limits: gives linearity over ordinary numbers only. A device could still mirror-flip the angle (G1).
+- Corrects: X5. **Itself corrected in exchange 6 (X7):** Claude first claimed R15 alone was the missing assumption. Allen checked and found the cubing device satisfies it.
+
+**9. Odds = size squared.** *(Deduction, using borrowed mathematics)*
+- Says: with linear mixing, conserved total odds and gradual mixing, the only power rule is the square. Every other power allows only reshuffles and sign or angle changes.
+- Rests on: result 8, R13, R14, R16.
+- Limits: linearity is essential. Without it any power can be conserved: stretch the weights, rotate, stretch back (checked). For plus/minus contributions the power-rule restriction can be dropped, by a sketch that is not yet a proof. For contributions with an angle it has not been dropped.
+- History: stated in exchange 2 without the linearity condition. Corrected in exchange 3.
+
+**10. Pairs fix the triple.** *(Deduction + Experiment)*
+- Says: with three routes, all-three = (sum of the three pairs) − (sum of the three singles). Example: singles 1 each, pairs 2, 2 and 0, so all three must give 1. Simple adding says 3.
+- Rests on: results 7 and 9, R6. **Does not need R12.**
+- Experiment: a 2010 three-slit photon experiment bounded any extra three-way effect to under 1% of the two-way effect (Sinha et al.).
+- Limits: R6 is not exact for real slits. A published analysis argues the three-way term is generally nonzero for realistic slit devices for that reason (De Raedt et al.). So a small measured deviation would not by itself break results 7 and 9.
+- Not put in: this rule was not used to choose anything.
+
+**11. Two pairs limit the third — only when a single angle is all that distinguishes the routes.** *(Deduction)*
+- Says: singles 1 each, pairs AB = 2 and BC = 2, then AC must be 0 or 4.
+- Rests on: R12 exactly, plus results 7 and 9.
+- Limits: fails when routes differ in something else. Counterexample with polarization: A horizontal, B vertical, C horizontal with a quarter-turn delay gives 2 for every pair, AC included.
+- Experiment: this is the idea of the Peres test (1979) for one angle against a richer three-part one. What the photon version rules out is disputed (Adler). **Open.**
+- History: stated too generally in exchange 2. Narrowed in exchange 3.
+
+**12. A faint record: fading, trade-off and erasure.** *(Calculation + Experiment)*
+- Says: let each route leave a marker in a condition, and let the two conditions be partly alike. Then
+  - cancellation fades in step with how alike the conditions are;
+  - (fringe strength)² + (how well the marker tells the route)² cannot exceed 1;
+  - reading the marker in a way that blurs the two routes, and sorting arrivals by the reading, gives piles that each show cancellation.
+- Rests on: results 7 and 9, R17.
+- Experiment: trade-off measured in an atom interferometer in 1998 (Dürr, Nonn, Rempe). Marking and erasing shown with a real double slit in 2002 (Walborn et al.).
+- Limits: R17 was chosen to reproduce the fading. The trade-off and erasure then follow with nothing adjusted.
+- Rules out: separate patterns for separate things. Rules out the need for "partial commitment."
+
+**13. A record of the route is not a commitment to the route.** *(Deduction from 12 and the erasure experiments)*
+- Says: if the marker had committed to a route-telling condition, the sorted piles would show no cancellation. They do. So a record that can still be erased is not a commitment to what it records.
+- Rests on: result 12, R18.
+- Rules out: X6.
+- Limits: narrowed in exchange 6 (X9). It does **not** show that nothing became actual at the marker. See result 16.
+- Bears on Allen's own question: "Where did I establish that nothing became actual along the way?" The erasure experiments show that nothing telling the route did, at the marker.
+
+**14. This experiment cannot locate commitment.** *(Deduction)*
+- Says: the odds at the spot, taken over all marker readings, are the same whether or not the marker committed, and whichever alternatives it committed among. Only recombining the marker's alternatives can tell.
+- Rests on: results 7, 9, 12.
+- Consequence: the faint record does not break R9, and it does not say when a commitment happens.
+
+**15. A lower bound, if commitment has a size trigger.** *(Experiment)*
+- Says: molecules of up to about 2,000 atoms (over 25,000 atomic mass units) still show cancellation (Fein et al. 2019). Any size trigger lies above that.
+- Rests on: option 1 of OPEN_QUESTIONS Q1, which has not been chosen.
+
+**16. Something can definitely happen at the marker without settling the route.** *(Calculation + Experiment)*
+- Says: read the marker in a way that blurs the two routes. The reading is a definite event. Cancellation is complete in each sorted pile. Read it in a way that tells the route, and cancellation is gone. So a commitment settles the alternative that became actual, and not everything about the pattern.
+- Rests on: results 7, 9, 12; that a detector reading is a commitment if anything is.
+- Experiment: the erasure experiments (Walborn et al. 2002).
+- Rules out: X8, "a commitment settles everything about the pattern."
+- Consequence: sharp commitment and smooth fading are compatible. A marker could even commit among alternatives that only partly tell the route; part of the cancellation would then be lost for good and the rest kept.
+- Limits: says nothing about what fixes the set of alternatives (OPEN_QUESTIONS Q12).
+- Origin: Allen's question in exchange 6.
+
+**17. The experimenter never chooses the alternatives directly.** *(Deduction)*
+- Says: in the eraser, the experimenter chooses which device the marker meets next. The device responds differently to some alternatives and not others, and that fixes what is settled. "No experimenter choosing" is the ordinary case.
+- Rests on: R22.
+- Limits: R22 is Claude's reading of R3 and has not been ruled on.
+
+**18. Faint records multiply.** *(Calculation + Experiment)*
+- Says: if a route nudges many markers, the overall likeness is the product of the individual ones. 1,000 markers each 99% alike leave 0.004% of the cancellation.
+- Rests on: result 12, R17.
+- Experiment: fullerene fringes fade progressively as background gas is added, in quantitative agreement with the theory (Hornberger et al. 2003).
+- Rules out: the idea that a record must be strong to matter.
+
+**19. Erasing needs every marker.** *(Calculation)*
+- Says: cancellation returns in sorted piles only if every marker is read in the blurred way. One unread marker caps what comes back at that marker's own likeness. One unread perfect marker leaves nothing.
+- Rests on: result 12, R17.
+
+**20. Only some alternatives survive being recorded again.** *(Deduction + Calculation)*
+- Says: let further things respond to "where." A "where" answer, read again after another record, is the same with certainty. A blurred answer is the same only half the time. So only "where" alternatives can pile up independent, agreeing traces.
+- Rests on: results 12 and 18, R22, R23.
+- For the meteor: the alternatives are "hit here" against "hit there," fixed by what Moon rock, dust and sunlight respond to. The impact is recorded in an enormous number of traces that agree. Any one could be consulted and none needs to be.
+- Status: this is the standard account of how definite alternatives are selected (decoherence; Zurek's pointer states and redundant records). Reached here from R22 and R23. Not new.
+- Limits: R23 is borrowed.
+
+**21. Given one fact, what must be true of the rest.** *(Deduction)*
+- Says: in a pattern of the whole arrangement, traces of the same event are strictly tied. By R20, once one of them is a fact, it must be true that the others agree with it. If the flash arrived from here, it must be true that the impact was here.
+- Rests on: R17, R20 in Allen's meaning ("whatever must be true given the fact that occurred").
+- Left open, by Allen's ruling in exchange 9: whether this makes the earlier event *actual* retroactively, or only fixes what is true of it (OPEN_QUESTIONS Q14).
+- History: stated in exchange 8 as "one commitment settles everything strictly tied to it," with the reduction "the impact is a fact as soon as any one of its consequences commits." That went further than Allen's meaning (X11).
+
+**22. What the rules still do not deliver.** *(Deduction)*
+- Says: results 18–20 fix the *set* of alternatives and make undoing ever harder. They do not make one alternative actual, and they never make undoing impossible. Under the rules so far, the meteor's impact is a fact only for all practical purposes. Allen's premise (R3) says more than that.
+- Rests on: results 14, 18, 19.
+- Consequence: something must still be added: a rule for when a commitment occurs (OPEN_QUESTIONS Q1).
+
+**23. Escape beyond recall is not fixed there and then.** *(Deduction + Experiment)*
+- Says: whether a trace is ever brought back depends on what it meets later, far away. Two impacts alike in every local respect could differ only in whether a mirror sits far ahead. So "escaped beyond recall" is not determined by the conditions present when and where a commitment would occur.
+- A local form fails too. "Nothing that starts from here afterwards can catch it" is fixed locally by the speed limit. But in delayed erasure the marker is already in flight, a device ahead of it erases the record, and cancellation returns in the sorted counts, even after the other particle has been registered (Kim et al. 2000).
+- Rests on: G2 used as a test; results 12, 19.
+- Rules out: X10.
+- Answers Allen's question in exchange 9: no.
+
+**24. Record-based rules put the fact after its consequences.** *(Deduction)*
+- Says: "a count of records" and "a trace has escaped" both define a commitment by consequences it has already had (R22b). Allen's premise has the order the other way: a commitment is "a consequence that can itself have consequences," and every trace might disappear while "it will still have happened."
+- Rests on: R3, Allen's distinction in exchange 9.
+- Correction: Claude's meteor account in exchange 8 had this backwards. The many traces explain why cancellation is gone and which kind of alternative is in play. They do not explain why the impact is a fact.
+- Consequence: results 18–20 stand as results about cancellation and about the set of alternatives. They are not an account of commitment.
+- Narrowed in exchange 10 by Allen: "something being capable of consequences doesn't necessarily exclude previous interactions contributing to its commitment." So what is excluded is a fact depending on what comes *after* it. Interactions before and at the commitment may contribute. A count of responses made up to that moment is not excluded by this result.
+
+**25. What a rule for commitment must now satisfy.** *(Deduction, conditional)*
+- Says: three conditions.
+  1. Fixed by conditions when and where it occurs (G2, if Allen adopts it).
+  2. Depends on what the alternatives are capable of, not on what happens afterwards (R22a). *Corrected in exchange 10:* first written as "not on traces already made," which was too strong. Previous interactions may contribute.
+  3. Not triggered by a single response, since one marker's response can be erased (result 13).
+- What survives: some local measure of *how much* difference the alternatives are capable of making, there and then. A meteor striking rock: enormous. One photon's polarization turned by a plate: tiny. The earlier "count" and "size" candidates merge into this.
+- Status: standard quantum mechanics contains no such rule. Any definite version would be a prediction that differs from it. Proposals of this type exist. One, tying the rule to gravity with no new number, has been tested underground, and its natural parameter-free version was ruled out (Donadi et al. 2021); whether that touches the underlying idea is disputed.
+- Limits: conditional on R24 (formerly G2), now on trial. No measure has been proposed from within the picture.
+
+**26. Irreversible, independent of the future, and entirely local are three different things.** *(Deduction)*
+- Says: Allen's three propositions (exchange 10) are logically separate.
+  - **Entirely local implies independent of the future**, since the future is not among the conditions present there and then.
+  - **Independent of the future does not imply entirely local.** A fact could depend on distant present conditions, or on earlier interactions whose effects are now elsewhere.
+  - **Irreversible is independent of both.** It is about what can be done afterwards, not about what fixed the fact.
+- Examples from this investigation:
+  - Escape beyond recall, strong form: irreversible by definition; not independent of the future; not local.
+  - Escape, local form: local and independent of the future; but the "facts" it names can be undone (delayed erasure).
+  - A threshold rule such as R25: local and independent of the future by construction; irreversible only by stipulation.
+  - Standard quantum mechanics with no commitment rule: nothing is strictly irreversible.
+- Rests on: definitions only.
+
+**27. What differs at the plate and at the detector.** *(Deduction)*
+- Says: not the photon's eventual consequences. A single photon could determine something enormous, and that is as true at the plate as at the detector if a detector lies ahead. That potential depends on what is downstream, so it is not local.
+- What differs locally:
+  - **Plate.** The plate comes out the same whichever alternative the photon carries. The difference stays in one carrier, the photon itself.
+  - **Detector.** The difference is copied into a very large number of charges, each of which alone tells the alternatives apart. Stored energy powers the copying, and earlier interactions put that energy there.
+- So the capacity for consequences is not the photon's alone. It belongs to the photon together with its immediate surroundings.
+- Rests on: R22a, R24; ordinary facts about wave plates and avalanche detectors (figures from memory).
+- Fits Allen's qualification: previous interactions (the charging of the detector) contribute.
+
+**28. The multiplicity rule tested against a third case.** *(Experiment)*
+- The rule (R25), held fixed: commitment when the number of separate carriers, each alone telling the alternatives apart, passes a threshold.
+- Third case, not used to choose it: "cat" states in a quantum processor, where the alternatives are "every qubit 0" and "every qubit 1." Every qubit alone tells them apart. A state of 120 qubits has been prepared and its coherence certified (Javadi-Abhari et al. 2025; earlier, 14 ions, Monz et al. 2011).
+- Outcome: multiplicity of about 120 does not commit. Cancellation between the alternatives is still there when all carriers are brought together.
+- What this is worth:
+  - **A bound.** The threshold is above about 120.
+  - **No credit.** With a free threshold the rule could have absorbed either outcome.
+  - **Not refuted.** A threshold of a few would have been. Nothing forces a finite threshold at all: every experiment so far is consistent with no commitment rule.
+- What it shows about the quantity: count alone may be the wrong thing. In a detector each carrier makes more.
+- Rests on: R25, R24, result 19.
+- **Corrected in exchange 11**, after Allen asked how the state was prepared. Claude had written that in the processor "the carriers are held isolated and stay 120." Checked against the paper:
+  - One root qubit is put in superposition. Gates then pass the distinction outward along the chip's couplings, breadth-first, through 18 layers. So the distinction **was multiplying during preparation.** Each step is an outside gate.
+  - The root qubit was disentangled early and re-entangled only in the final layer. Carriers can be taken out and put back.
+  - Runs flagged by error checks were discarded; 28% were kept. The checks do not detect the kind of error a commitment would be.
+  - Fidelity 0.56 means the relationship between the alternatives survived in part, not in full.
+- So the bound is narrower than first stated: a rule that commits **every time** below about 120 carriers is ruled out. A rule that commits with some chance is not (OPEN_QUESTIONS Q21).
+
+**29. Multiplying, even while under way, did not commit.** *(Experiment)*
+- Says: in the 120-qubit preparation the distinction passed from 1 carrier to 120 over 18 layers and the relationship between the alternatives was still demonstrable afterwards.
+- Rests on: the paper's description of the preparation (Javadi-Abhari et al. 2025).
+- Limits: every step was an outside gate. Says nothing about multiplying by the carriers' own interactions. See 30 and 31.
+
+**30. A distinction that multiplies through a system's own interactions need not commit.** *(Calculation)*
+- Says: take a seed and N other carriers with one fixed interaction that is never switched: if the seed is "on," each other carrier turns. At time T all N carry the distinction and each alone tells the alternatives apart. At 2T the same interaction has undone it and cancellation on the seed is complete again. Holds for any N (checked to 120).
+- A nearest-neighbour chain behaves less cleanly but the same way: with 4 sites the seed's cancellation falls to zero and later returns to 93% with nothing done from outside; with 8 sites, to 44% within the time examined. A finite closed system keeps coming back.
+- Rests on: results 7–9 (adding, linear mixing, the square) applied to the whole system as one arrangement (R17).
+- Answers Allen's question in exchange 11 ("Would that necessarily commit?"): **no.** Nothing in the rules so far makes it commit. A rule that says it does is an addition, and it would predict that the return at 2T fails.
+- Limits: calculation only. The clean case is a star, not a chain.
+
+**31. Fourth-case test of "commits once it is multiplying by its own interactions."** *(Experiment)*
+- Candidate (X12), fixed first: a distinction commits once it is being multiplied by the carriers' own interactions, whatever the count.
+- Case, fixed by its structure before checking the paper: many separate carriers whose mutual interactions create the two alternatives, then a check of the relationship between them.
+- Predictions: the candidate says the relationship is gone. The plain count (threshold above 120) says it is intact. So does standard quantum mechanics.
+- Outcome: 20 atoms in a Rydberg array. The alternatives "0101…" and "1010…" arise through the atoms' own blockade interaction under a uniform laser pulse, and parity oscillations demonstrate the relationship (Omran et al. 2019).
+- Verdict: **the candidate fails.**
+- Caveats:
+  - A uniform outside drive acted throughout, and addressing beams were used on particular sites. It is not a case with no outside influence at all. No laboratory case found is.
+  - Claude knew this experiment existed. "In advance" means only that the candidate's wording and prediction were fixed before the paper was checked.
+  - 20 is below the count's bound, so the plain count is not tested by this case.
+
+**32. What kind of rule is left.** *(Deduction)*
+- Says: with R26, a rule for commitment cannot look to the future. "Is multiplying" has failed (31).
+- **Corrected in exchange 12.** Claude first concluded that what remains is "a threshold, or a chance, on some present amount." Allen: "independence from the future doesn't necessarily imply a threshold or a chance based on some present amount. Keep other possibilities open." He is right. R26 excludes one thing and selects nothing. Rules it leaves open include ones that depend on:
+  - earlier interactions and how they accumulate;
+  - present conditions elsewhere (if R24 fails);
+  - the *structure* of the alternatives and not any amount (R28 is an example);
+  - the kind of interaction and not how much of it;
+  - many small commitments, each settling little (R27 is an example).
+- Cost of the candidates so far: each needs a number that nothing in the picture supplies. Left open at Allen's direction.
+- Rests on: R26, results 28–31.
+
+**33. When a sharp rule for several alternatives is consistent.** *(Deduction, using borrowed mathematics)*
+- Says: suppose a rule keeps some pairs' relationships in full and cuts the others. The whole pattern stays consistent, meaning no way of reading the arrangement gets negative odds, exactly when "kept" is transitive: if A–C is kept and C–B is kept, A–B must be kept. Then the alternatives fall into blocks.
+- A test that needs no threshold value: the rule is consistent at **every** threshold exactly when the counts are tree-like, meaning that among any three alternatives the two largest counts are equal.
+- Rests on: results 7 and 9; the Schur product theorem (from memory).
+- Checked: agreement in all 22,230 random cases tried; all 1,014 tree-like arrangements consistent at every threshold.
+
+**34. The sharp pairwise count fails for three alternatives.** *(Calculation)*
+- Arrangement: two detectors, each responding weakly with n carriers. A: left fired. B: right fired. C: neither fired.
+- Counts: A–B differ in 2n carriers. A–C and B–C differ in n each. Not tree-like.
+- For any threshold above n and up to 2n, the rule cuts A–B and keeps A–C and B–C. Starting from equal odds with every relationship intact, one way of reading the arrangement (C against A and B together) then has odds of −14%.
+- For every threshold of 2 or more there is such an arrangement. So the failure does not depend on the threshold's value.
+- Answers Allen's questions in exchange 12: different pairs **do** reach the threshold independently; the whole pattern is then **not** consistent; and this **can** be tested without knowing the threshold.
+- Rules out: X14 (R25 as stated).
+
+**35. What survives the three-alternative test.** *(Calculation)*
+- **Gradual, carrier by carrier.** If each telling carrier reduces a pair's relationship by a fixed factor, the whole pattern is consistent for any number of alternatives (4,000 random arrangements, never a negative value). This is how ordinary records behave (result 18). Turned into a commitment rule it becomes R27: commitment one carrier at a time, by chance.
+- **Blocks.** Committing only between blocks (R28) is consistent at any threshold. In the two-detector case it gives either three separate blocks or one block, never the inconsistent in-between. Cost: an unlikely in-between alternative holds everything together.
+- **Rejected repair.** Removing one of a pair that passes, and leaving the third, changes the third's odds from 1/3 to 1/2.
+- Limits: consistency only. Neither survivor has been tested against experiment.
+
+**36. An isolated thing is not repeatedly committing to a location.** *(Experiment)*
+- Says: if location were settled at a steady rate while two routes are held apart, cancellation would fall off as the expected number of settlings grows: one settling leaves 37%, three leave 5%. Cancellation is seen after long flights with widely separated routes.
+- Experiment: atoms with wave packets separated by up to 54 cm for about a second still interfered, with 28% contrast (Kovachy et al. 2015). Electrons arriving one at a time build up two-slit fringes *(from memory)*.
+- Limits: the reading of the half-metre experiment as a superposition has been challenged in print and defended by its authors. The bound is on location settled finely enough to tell the routes apart. Coarser settlings are not excluded.
+- Rules out: persistence as frequent recommitment to location.
+
+**37. Under R22 an isolated pattern has nothing available to settle.** *(Deduction)*
+- Says: R22 takes the alternatives of a commitment to be those the surroundings would respond to differently. An isolated electron has no surroundings responding. So between preparation and detection there is no alternative on offer. Its persistence cannot consist of commitments.
+- Rests on: R22 (on trial).
+- Tension: R27 (carrier by carrier, by chance) would have to act without surroundings, or not act on isolated things at all.
+
+**38. Existence can be settled without location.** *(Deduction)*
+- Says: the preparation is a fact, for example that the source fired. By R20, whatever must be true given that fact is settled. That there is one electron of this kind must be true. That it is at any particular place need not be. So existence is settled once, at preparation, with location left open.
+- Committing to "it exists" again later, where "it exists" has no rival, settles nothing and changes nothing: the odds at every spot are exactly as before (checked). Such commitments are allowed, idle and undetectable.
+- Rests on: R20 in Allen's wording, R29, result 16.
+- Bears on G3, which Allen asked to keep open: supported.
+
+**39. What persists is the pattern and its conserved total.** *(Deduction)*
+- Says: between preparation and detection,
+  - what is **settled** is the preparation fact and what must be true given it: one electron, of this kind;
+  - what is **open** is the pattern: where it could be found and the relationships among those possibilities, mixing gradually;
+  - what is **conserved** is the total: one electron's worth of possibility, neither more nor less.
+- Rests on: R14, R20, R29; results 7–9.
+- Credit: R14 was brought in to fix the square rule. Here it does a second job with nothing adjusted. One assumption, two jobs.
+- **Corrected in exchange 14.** The credit is R14's, conservation of total probability. Claude had called it "your conservation hunch." Allen: conservation of total probability, conservation of possibility and persistence of a particular pattern have not been shown to be the same. See result 41. Also, "what persists is the pattern" ran together two things: that the electron's existence stays certain (R14 with R29) and that it is the same pattern throughout (which rests on other rules).
+- Status: this is standard physics (the conservation that goes by the name unitarity does both jobs there too). A familiar result by our route, not a new one.
+- Limits: R29 is borrowed. "Between" uses laboratory time (R4); see OPEN_QUESTIONS Q27.
+
+**40. Where existence is open, settling it is a real act.** *(Calculation + Experiment)*
+- A third case, not used above: something whose continued existence in a condition *is* open, because it can change or decay.
+- Calculation: settle "has it changed yet?" N times, evenly, during a change that would otherwise complete. The chance that it never changed is 0% for N = 1, 53% for 4, 86% for 16, 96% for 64. Settled without pause, it would never change.
+- Experiment: frequent checking held back a driven transition in trapped beryllium ions, in good agreement with calculation (Itano et al. 1990). In a truly unstable system, repeated checking during the brief early period either suppressed or enhanced the decay, depending on how often (Fischer et al. 2001).
+- So: settling existence has consequences when existence is open, and nature is not doing it without pause, or nothing would decay.
+- Limits: for ordinary spontaneous decay the early period is extremely short, so re-settling at any slower pace would leave no mark. The experiment excludes only continual re-settling.
+- Rules out: persistence as continual recommitment to existence.
+
+**41. Three things that are not the same.** *(Deduction + Calculation)*
+- Allen's three (exchange 14), and what each rests on:
+  - **Conservation of total probability (C1).** The odds over all alternatives add to the same total. This is R14.
+  - **Conservation of possibility (C2).** Allen's hunch. Not defined. Nothing below is claimed to be it.
+  - **Persistence of a particular pattern (C3).** The pattern at detection is the one prepared.
+- How C1 and C3 differ:
+  - A pattern does not stay the same in flight. Its relationships change (result 42). So C3 cannot mean "unchanged." It can mean that the pattern remains one pattern, traceable step by step to the one prepared. That needs gradual linear mixing (R15, R19) and isolation, not just C1.
+  - A commitment keeps C1 (the odds still total 1 afterwards) and breaks C3 (the pattern is narrowed to what became actual).
+- A deduction linking them part-way: if a gradual *linear* mixing conserves the total for **every** pattern, it also conserves the likeness between any two patterns. Different patterns stay exactly as different as they were. Checked: 2,000 such mixings changed no likeness. A mixing that conserves only one pattern's total need not.
+- At a commitment that fails: two patterns of likeness 0.05 both committed to the same alternative end up identical. Two possibilities have become one.
+- So three candidate meanings for "possibility is conserved," **none adopted**:
+  1. the total of the odds stays fixed (C1): holds in mixing, and trivially across a commitment;
+  2. distinctness is conserved, nothing merges or splits: holds in mixing, fails at a commitment;
+  3. something that would remain if all becoming ceased, as Allen pictures: not formulated.
+- Rests on: R14, R15, R19; results 7–9.
+
+**42. A pattern can change without anything becoming actual.** *(Experiment, already in hand)*
+- Says: yes. Increase a delay in one route and the odds at the spot slide smoothly from high to zero, with nothing committing along the way. That observation is what R8 was built on.
+- What changes: only relationships among the pattern's possibilities, and with them where a later commitment is likely. If the whole pattern turns together, no odds change at all (checked: 0.115 before and after). Unequal turning changes them (0.115 to 0.040).
+- What does not happen: nothing becomes actual. In Allen's terms there is change without becoming.
+- Rests on: R8, R12.
+
+**43. What "change" can mean for a pattern with no time of its own.** *(Deduction + Calculation)*
+- Three readings. All give the same odds for everything. They differ in what they say is going on.
+  1. **Borrowed time.** The pattern is described as a function of laboratory time (R4). The time is supplied from outside.
+  2. **A relation between two facts.** The pattern does not change. It is one standing relation from the preparation fact to possible later facts, and the odds of a later fact depend on how it is separated from the earlier one. "It changes" is shorthand for "a commitment further off has different odds."
+  3. **A relationship inside a larger pattern that does not change.** Tie the electron to a clock in one pattern of the whole arrangement (R17). Calculation: the whole pattern is exactly unchanged by "clock advances and electron steps together," yet the odds of finding the electron as it started, given the clock reads 0, 1, 2, 3, 4, are 100%, 85%, 50%, 15%, 0%.
+- Readings 2 and 3 need no time for the isolated pattern. In both, a time is fixed only when something becomes actual: the later fact in 2, the clock's reading in 3. That agrees with Allen's hunch that time comes from becoming, without equating turning with becoming.
+- Status: reading 3 is a known proposal (Page and Wootters), illustrated in the laboratory with two photons, one used as the clock (Moreva et al. 2014).
+- Limits: observation cannot choose among the three. No reading has been adopted.
+
+**44. The budget in known physics is between travel and turning.** *(Deduction)*
+- Says: in established physics, what shares a budget with travel is the turning of a pattern's angle along its route, not becoming. At rest all of the budget goes to turning. At the speed of light none does.
+- Allen does not equate turning with becoming, so his picture, "travel and becoming as sharing a budget," is not yet this.
+- Where becoming does follow the budget: in a clock. Each tick of a real clock is a fact, and the ticks are paced by turning. A moving clock turns less and so ticks less. For an isolated electron there is turning and no becoming.
+- So what can be said so far: turning shares a budget with travel; becoming inherits that budget only where commitments are happening and are paced by turning.
+- Rests on: R30; known behaviour of clocks.
+
+**45. The budget rule tested on a case not used to choose it.** *(Calculation + Experiment)*
+- The rule (R30), held fixed: turning along a route = (mass × c² ÷ ħ) × √(time² − distance² ÷ c²).
+- Chosen from: moving clocks run slow by the factor √(1 − v²/c²); a thing with mass turns even at rest.
+- Test case: the wavelength of matter. Compare the turning along neighbouring routes; the distance over which it differs by a full turn is the wavelength.
+- Prediction for an electron given 54 volts: 1.67 ångström.
+- Experiment: Davisson and Germer (1927), nickel crystal, spacing 2.15 ångström, strongest reflection at 50°: 1.65 ångström.
+- Also follows: light, having no mass, does not turn along its own route.
+- Credit and its limits: the wavelength was not put in. But this is de Broglie's own argument of 1924, the rule is borrowed whole from relativity, and it uses three measured numbers. A familiar result by a known route. One rule, three jobs (clocks, mass, matter waves).
+- Limits: says nothing about becoming. Takes space and time for granted.
+
+**46. All change without becoming is unequal turning.** *(Deduction, using borrowed mathematics)*
+- Says: by R31, any steady mixing of a pattern is the same as its components each turning at its own rate. If all components turn at one rate, the whole pattern turns together and nothing observable changes (result 42). So whenever a pattern changes with nothing becoming actual, the cause is that its components turn at different rates.
+- Rests on: R31; results 7–9, 42.
+- Consequence: a thing that can change by itself must have more than one turning rate. A thing with a single rate cannot change at all.
+
+**47. An unstable thing is a pattern with a spread of turning rates.** *(Deduction + Calculation)*
+- Says: a stable thing has one turning rate, and its survival stays at 100% however long one waits (checked). An unstable thing's pattern has a spread. Its components drift out of step, and the odds of finding it as it was fall away. With the natural bell-like spread the fall is the familiar steady decay, with lifetime = 1 ÷ spread (checked: 50.2 against 50.0).
+- Rests on: result 46, the square rule (result 9).
+- Not derived: *why* a given thing has a spread, or how wide. The lifetime at rest is a measured input.
+- **Corrected in exchange 16.** Allen: "Unequal turning alone can also produce a stable oscillating pattern." Right. "A spread of turning rates" was too loose. Two rates give an oscillation that never ends. Decay needs a *continuous* spread. See result 51.
+
+**48. Lifetime against speed, from the turning rule alone.** *(Calculation + Experiment)*
+- The question (Allen, exchange 15): "Can we account for its changing lifetime without independently specifying that its decay follows proper time?"
+- **Yes.** Nothing was specified about decay and speed. What was used:
+  - decay is components drifting out of step (result 47);
+  - each component turns according to R30, with its own constant (R33), along the same route (R32).
+  Then every component's turning is slowed by the same factor √(1 − v²/c²), so they drift out of step more slowly by that factor, and the lifetime is longer by 1 ÷ √(1 − v²/c²).
+- Calculation: lifetime relative to rest at 0.3, 0.6, 0.9, 0.99 and 0.9994 of light speed comes out 1.048, 1.250, 2.294, 7.089, 28.87. Identical to 1 ÷ √(1 − v²/c²) in each case.
+- Experiment, not used to choose R30: muons circling in a storage ring at 0.9994 of light speed. Predicted 2.197 × 29.33 = 64.44 microseconds. Measured 64.419 ± 0.058 for positive muons. The dilation factor agrees to about two parts in a thousand (Bailey et al. 1977).
+- Credit: R30 was fixed from clocks and mass and had already passed the matter-wavelength test. This is a second case it was not chosen from, and it concerns the timing of an actual event.
+- Rests on: R30, R31, R32, R33; result 47. Measured input: the muon's lifetime at rest.
+
+**49. Limits of result 48.** *(Deduction + Calculation)*
+- **Is it circular?** R30 was chosen from "moving clocks run slow." If decaying particles were counted among those clocks, the test would be circular. The clock evidence meant is clocks that count turning directly, such as atomic clocks. Decay is a different kind of thing: an actual event. Stated so the dependence is visible.
+- **Same route or same push?** If the components are given the same momentum instead of the same route, the lifetime differs slightly from the exact factor. With the spread exaggerated to 2% of the mass the difference is about 0.3%. For the muon the spread is 3 × 10⁻¹⁸ of the mass, so the difference is far beyond measurement. The choice does not matter in practice. It was a choice.
+- **The ring.** The muons circled. Applying R30 needed "turning adds up along the route" (R32). The measured lifetime in the ring matches, which supports that addition.
+- **Not explained:** the lifetime at rest; why muons are unstable; the moment of any single decay, which is a matter of chance.
+- **Status:** this is how established physics accounts for it too. A familiar result by our route.
+
+**50. The timing of what can become actual follows the budget.** *(Deduction)*
+- Says: becoming is not turning (G4). But the *odds of when* a change can become actual are set by components drifting out of step (results 46, 47), and that drift obeys the budget rule. So the timing of actual events inherits the budget, not only in clocks but wherever a pattern changes by itself.
+- On Allen's "perhaps" (G5): supported in this form. Unequal turning sets how soon a commitment to "it has changed" becomes likely. Not every turn is a commitment. Turning that is equal across a pattern never leads to one.
+- The extreme case: something with no mass does not turn along its own route. Nothing about it can change in flight, so nothing about it can become actual in flight. In Allen's terms: all travel, no becoming.
+- A known consequence of the same kind: neutrinos change type in flight, and that is taken as showing they have mass (Nobel Prize 2015). Under results 46 and R30 it has to be so.
+- What remains outside the budget: the commitment itself. The rule gives the odds of when. That one alternative then becomes actual, and exactly when, is not given.
+- Rests on: R30–R33; results 46–48.
+
+**51. Changing, decaying and becoming actual are three things.** *(Calculation)*
+- **Changing.** Two components with different turning rates: the odds of finding the pattern as it started go 100%, 54%, 1%, 39%, 98%, 67%, … and never settle. A stable oscillating pattern.
+- **Decaying.** A continuous spread of rates: 100%, 38%, 14%, 5%, 2%, 1%, 0. It falls away and does not return.
+- **Becoming actual.** Neither. Both of the above are changes in a pattern. A decay is a fact only once something commits.
+- Rests on: results 9, 46.
+- Corrects: result 47.
+
+**52. What fixes light's route.** *(Deduction)*
+- The difficulty: R30 gives light zero turning along every route. It cannot choose among them.
+- What does: light carries its source's angle unchanged (R34). Two routes with different travel times deliver the source's angle from different moments, and the source turns in between. Contributions from neighbouring routes add (result 7). They agree, and reinforce, only where the travel time does not change from one route to the next. Elsewhere they cancel.
+- So light takes the route of **stationary travel time.**
+- Rests on: R34; results 7, 9; that the source turns steadily.
+- Status: this is Fermat's principle, reached from "add first." Familiar.
+
+**53. Matter's route, and falling, from slowed turning.** *(Calculation + Experiment)*
+- By the same reasoning, matter takes the route along which the turning does not change from one neighbouring route to the next: stationary turning.
+- With R36, a thing thrown up and caught two seconds later has its greatest turning on the route with acceleration 9.81 m/s². That is free fall. (R36 was chosen to give this. No credit.)
+- Not used to choose R36: a clock raised 33 cm should run faster by 3.6 parts in 10¹⁷. Clocks less than a metre apart in height have been seen to differ (Chou et al. 2010).
+- Rests on: R30, R36.
+
+**54. Working backward from the bending of light.** *(Calculation + Experiment)*
+- Observed: starlight grazing the Sun is bent by 1.75 seconds of arc.
+- For the route of stationary travel time to bend that much, light near a mass must be slowed, as judged from far off, by the fraction 2GM ÷ (r c²).
+- R36 alone, slower turning near the mass, supplies GM ÷ (r c²). **Exactly half: 0.875 seconds of arc.** This is the value Einstein obtained in 1911 before doubling it in 1915.
+- So space must supply the other half: more distance near the mass, by the same fraction (R37). Either quality alone gives 0.876; both give 1.751.
+- **Qualities needed:** (1) turning slower nearer a mass; (2) more distance nearer a mass; (3) the two equal in size.
+- Credit: none for the bending. It was used to choose R37.
+- Rests on: R34, R36, R37; result 52.
+
+**55. The extra travel time of light passing a mass.** *(Calculation + Experiment)*
+- The rule held fixed: R36 and R37 as chosen.
+- Prediction: a radio signal from Earth to a craft 8.43 times as far from the Sun, passing at 1.6 solar radii, takes 262 microseconds longer there and back than it would with no Sun. With R36 alone it would be 131.
+- Experiment: radio links with the Cassini craft in 2002 agree with the full value to about 2 parts in 100,000 (Bertotti et al. 2003).
+- Credit and its limits: the delay was not adjusted. But the bending and the delay both read off the same slowing of light. In the standard description both are proportional to one number. So this is one rule confirmed in a second way, not two independent successes.
+- Rests on: R34, R36, R37.
+
+**56. Difficulties met with clocks, space and gravity.** *(Deduction)*
+- Recorded because Allen asked whether a fresh attempt meets them.
+  1. **The turning rule is silent for light.** A new rule was needed (R34).
+  2. **Slower turning alone gives exactly half the bending.** The whole of ordinary falling, and the whole of the clock effect, come from the time quality. Half of light's bending does not.
+  3. **The space quality cannot be felt by slow matter.** Only light fixes it. So it had to be chosen from the very observation we wanted to explain.
+  4. **Nothing makes the two qualities equal.** In established physics the equality belongs to general relativity and fails in rival theories. In our rules it is a coincidence.
+  5. **"Slower near a mass" needs a far-off standard.** Measured on the spot, light always moves at c and clocks tick normally. The slowing appears only when near and far are compared. If time comes from becoming, it is unclear whose time the comparison uses.
+  6. **Why a mass does this, and why as 1 ÷ r, is untouched.** G and the mass are supplied.
+  7. **Only the first step.** The rules are fixed to first order in GM ÷ (r c²). The slow turning of Mercury's orbit needs the next order, which nothing here supplies.
+- Claude cannot compare these with difficulties met in earlier work, which it has not seen.
+
+**57. The earlier rules allow space to gain twice, or half, what turning loses.** *(Calculation)*
+- Allen's question (exchange 17): "Could the earlier rules accommodate space gaining twice what turning loses, or half as much?"
+- **Yes.** Nothing in R30–R36 ties the space quality to the time quality. Falling and clock rates depend on the time quality only, so they are the same in every case. Only fast things tell the cases apart:
+
+| space gains | bending at the Sun's edge | Cassini delay, there and back |
+|---|---|---|
+| none of it | 0.876″ | 131 μs |
+| half of it | 1.313″ | 196 μs |
+| all of it | 1.751″ | 262 μs |
+| twice it | 2.627″ | 393 μs |
+
+- Observation picks "all of it," to 2 parts in 100,000. The rules do not.
+- Rests on: R30–R37.
+
+**58. A held-still clock is slowed exactly as a clock moving at the fall speed.** *(Deduction + Calculation)*
+- Says: let a thing fall freely from rest far away, along the route of stationary turning. When it passes a clock held still at some depth, compare two factors: how much the held-still clock is slowed relative to far off, and how much the motion budget would slow a clock moving at the speed with which the faller goes by. They are equal.
+- This holds for any form of the time quality. Checked for three forms: 0.895322 against 0.895322; 0.900898 against 0.900898; 0.905739 against 0.905739.
+- Why: along a route of stationary turning one quantity is conserved, and the equality is that conservation written out.
+- Significance: **this was not put in.** The slowing chosen to give falling (R36) turns out to be exactly the slowing of motion at the speed the falling produces. In that sense the budget of motion and the time quality of gravity already have one cause.
+- Rests on: R30, R32, R36.
+
+**59. What "one cause" would give.** *(Deduction)*
+- If a held-still thing is like a moving thing in every respect (R38), its rods along the direction of fall are shortened by the same factor that slows its clocks. Shortened rods mean more of them fit, so there is more distance, by exactly as much as turning is slowed.
+- The equality would then come from the budget of motion itself, where travel and turning share one total and rods and clocks change by one factor. Twice or half would be excluded.
+- This answers Allen's question in the affirmative **if** R38 is granted: the relation between travel and turning in motion, and between distance and turning in gravity, would be the same relation.
+- Rests on: R38, result 58.
+
+**60. Breaking it.** *(Deduction)*
+- **As a derivation, it breaks.** Take a uniform pull with no mass, as in a rocket under steady thrust. Clocks at different heights run at different rates there, and result 58 holds. The one-cause reasoning would then give shortened rods and stretched space. But in that case space is not stretched. Same premises, wrong conclusion.
+- So the equality does **not** follow from the budget of motion plus falling. It needs a further clause: the frames that see plain space are those falling from rest *far from all masses.* Near a single mass there is such a family. In a uniform pull there is not.
+- That clause is an assumption. It also leans on a far-off plain region, the same dependence as difficulty 5 in result 56.
+- This is known. The idea is the Lenz–Schiff argument, and the uniform field is Rindler's 1968 counterexample to it. There are also consistent rival theories in which freely falling things behave normally and space gains a different amount.
+- **Verdict:** R38 excludes "twice" and "half" only by assuming something equivalent to "space is plain for the fallers." It is a postulate that packages the two qualities as one. It is not an independently forced exclusion. The equality stays marked as fitted to observation.
+
+**61. A test of the one-cause form that was not used to choose it.** *(Calculation + Experiment)*
+- R38 fixes more than the equality. It fixes the exact form of the slowing: the motion-budget factor at the escape speed, √(1 − 2u), where u = GM ÷ (r c²). The first-order rules could not tell this from other forms that agree for falling and for clocks.
+- The slow turning of Mercury's orbit depends on that form. Calculated, in seconds of arc a century:
+
+| turning slowed by | space gains none | half | equal | twice |
+|---|---|---|---|---|
+| motion budget at the fall speed, √(1 − 2u) | 28.65 | 35.82 | **42.98** | 57.31 |
+| the plain fraction, 1 − u | 21.49 | 28.65 | 35.82 | 50.14 |
+| exponentially, exp(−u) | 14.33 | 21.49 | 28.65 | 42.98 |
+
+- Observed excess: 42.98, known to about a tenth of one percent.
+- The one-cause entry is the bold one. The other entry that reaches 42.98 (exponential with twice) is excluded by the bending of light.
+- Credit: the form was fixed by "motion at the escape speed" before Mercury was computed. Mercury was not used to choose it.
+- Limits: it needs part (c), that the fall speed is exactly Newton's. Claude knew that established physics gives 43 and that this form reproduces it, so "not used" means only that the rule's wording was fixed first.
+- So R38 is broken as a derivation (result 60) and yet, taken as a postulate, passes a test it was not chosen from.
+
+**62. What constitutes distance.** *(Deduction)*
+- In the rules so far: **nothing does.** Distance was taken for granted with the laboratory (R4) and then used in the budget rule (R30).
+- The one thing the rules can offer (G7, not adopted): light travels without turning, so it can serve as the standard of pure travel. Then the distance from here to there is the time light takes there and back, counted in turns of a clock kept here, halved. Distance becomes a count of turning, in the same currency as time.
+- What that would do:
+  - The budget rule becomes a statement in one currency: turning along a route = √((time)² − (light-time distance)²).
+  - Rods agree with it, because the sizes of atoms are set by turning rates. *(Borrowed.)*
+  - "More distance near a mass" gets a meaning that needs no far-off ruler: the distance between two rings around the mass is more than their circumferences would imply.
+- What it does not do: it presupposes that "here" and "there" are already different places. It says how far apart, not why there are places, directions or three dimensions.
+- In Allen's terms, offered and not adopted: distance is how much must turn here before possibility that set out comes back from there.
+- Status: this is how the metre is defined in practice. Not new.
+
+*Results 63–65 concern which fallers see plain space. Result 66 concerns why the fall speed is exactly Newton's. Allen asked that the two be kept separate.*
+

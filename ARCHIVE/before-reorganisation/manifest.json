@@ -1,0 +1,73 @@
+{
+ "commit": "7ce8c7f6598fa2a0b9516c5719c1c50e60f15432",
+ "files": {
+  "RESULTS.md": {
+   "sha256": "eb91c38eb8587a893a76394bd0db9f1b5f4fc94aa11c39ba71381260a22b6760",
+   "words": 147091,
+   "parts": [
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-01-results-001-062.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-02-results-063-106.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-03-results-107-157.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-04-results-158-206.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-05-results-207-257.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-06-results-258-300.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-07-results-301-348.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-08-results-349-398.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-09-results-399-441.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-10-results-442-486.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-11-results-487-535.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-12-results-536-579.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-13-results-580-630.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-14-results-631-677.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-15-results-678-727.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-16-results-728-780.md",
+    "ARCHIVE/before-reorganisation/RESULTS/RESULTS-part-17-results-781-790.md"
+   ]
+  },
+  "RULES.md": {
+   "sha256": "3386801076fc87284a8bfb8c82f55c9d7c34b5abea334aecc4a5f837539ae0d8",
+   "words": 25853,
+   "parts": [
+    "ARCHIVE/before-reorganisation/RULES/RULES-part-01.md",
+    "ARCHIVE/before-reorganisation/RULES/RULES-part-02.md",
+    "ARCHIVE/before-reorganisation/RULES/RULES-part-03.md",
+    "ARCHIVE/before-reorganisation/RULES/RULES-part-04.md"
+   ]
+  },
+  "OPEN_QUESTIONS.md": {
+   "sha256": "5e0102d75537bd680387cc536488e7631bd91126bcd83ecd4e99e31726f41b44",
+   "words": 21896,
+   "parts": [
+    "ARCHIVE/before-reorganisation/OPEN_QUESTIONS/OPEN_QUESTIONS-1-waiting-for-allen.md",
+    "ARCHIVE/before-reorganisation/OPEN_QUESTIONS/OPEN_QUESTIONS-2-active-questions-first-half.md",
+    "ARCHIVE/before-reorganisation/OPEN_QUESTIONS/OPEN_QUESTIONS-3-active-questions-second-half.md",
+    "ARCHIVE/before-reorganisation/OPEN_QUESTIONS/OPEN_QUESTIONS-4-leads-and-promising-ideas.md",
+    "ARCHIVE/before-reorganisation/OPEN_QUESTIONS/OPEN_QUESTIONS-5-abandoned-approaches.md"
+   ]
+  },
+  "WORKSPACE/README.md": {
+   "sha256": "2b8f324712d49820f15a6642bab52eb5d07f1c478b9773433116dcac991bf57d",
+   "words": 4218,
+   "parts": [
+    "ARCHIVE/before-reorganisation/WORKSPACE-README-part-01.md"
+   ]
+  },
+  "DIALOGUE.md": {
+   "sha256": "6e3b80e4a1983f4df274cda0a570ff1a4f4b28c0df9c3ef23602fd1bb6282df2",
+   "words": 51687,
+   "parts": [
+    "ARCHIVE/dialogue/exchanges-000-009.md",
+    "ARCHIVE/dialogue/exchanges-010-019.md",
+    "ARCHIVE/dialogue/exchanges-020-029.md",
+    "ARCHIVE/dialogue/exchanges-030-039.md",
+    "ARCHIVE/dialogue/exchanges-040-049.md",
+    "ARCHIVE/dialogue/exchanges-050-059.md",
+    "ARCHIVE/dialogue/exchanges-060-069.md",
+    "ARCHIVE/dialogue/exchanges-070-079.md",
+    "ARCHIVE/dialogue/exchanges-080-089.md",
+    "ARCHIVE/dialogue/exchanges-090-099.md",
+    "ARCHIVE/dialogue/exchanges-100-102.md"
+   ]
+  }
+ }
+}
