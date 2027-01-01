@@ -3475,3 +3475,110 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **What we have been conserving (result 586).** Total odds; what passes locally; the number of distinctions. None is possibility itself. "Conserved" may mean not the kind of thing that is used up.
 
 **Asked of Allen:** whether the two-level reading is his distinction; which sense of "conserved" he means.
+
+---
+
+## 86. Possibility, differentiation, constraint and actuality
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> I want to challenge the conclusion that my statements
+> necessarily conflict if possibility means one thing
+> throughout.
+>
+> Something can be conserved, drawn upon, returned,
+> occupied and required for an ongoing activity without
+> being consumed. Those statements aren't inherently
+> contradictory.
+>
+> Distinguish what exists, how it is organised, and how
+> it is presently available.
+>
+> Keep open whether absolute possibility and patterned
+> possibility are two conditions of the same underlying
+> thing.
+>
+> Consider three readings:
+>
+> 1. All possibility is patterned, but its underlying
+>    nature remains possibility.
+>
+> 2. Some possibility is patterned while some remains
+>    undifferentiated and available.
+>
+> 3. Patterning doesn't divide possibility into portions.
+>    It describes how possibility relates to itself.
+>
+> Do my original statements favour any of these?
+> What would distinguish them physically or logically?
+>
+> Regarding conservation, distinguish:
+>
+> - Possibility cannot be extinguished.
+> - Possibility cannot be consumed by actualization.
+> - A measurable amount of possibility is conserved.
+>
+> Keep the third as a stronger conjecture. Don't assume
+> the absence of an identified quantity excludes it.
+>
+> Regarding capacity, consider whether possibility itself
+> could be inexhaustible while the ability to organise
+> and sustain it in a particular arrangement is limited.
+> That may bear on my earlier December intuition.
+>
+> Then examine a more fundamental question.
+>
+> Is patterning possibility itself already a form of
+> constraint?
+>
+> Absolute possibility has no differentiation. A pattern
+> has differentiation and relationships. Does the existence
+> of a pattern necessarily mean some possibilities have
+> been excluded, restricted or made conditional upon
+> others?
+>
+> If so, distinguish the constraint involved in:
+>
+> - Differentiation.
+> - Establishing a relationship.
+> - Binding.
+> - Confinement.
+> - Becoming increasingly determinate through accumulated
+>   relationships.
+> - Commitment.
+>
+> Does any common principle run through these?
+>
+> In particular, is commitment a fundamentally different
+> kind of occurrence from the constraint already present
+> in patterned possibility, or could it be a particular
+> kind of constraint?
+>
+> Remember that certainty isn't actuality. Reducing the
+> available alternatives to one doesn't establish that
+> an event has occurred.
+>
+> Don't assume a first pattern occurred in time.
+> Don't introduce a mechanism, threshold, calculation
+> or new formalisation.
+>
+> I want to investigate the relationship between
+> possibility, differentiation, constraint and actuality
+> at the level of the original ontology.
+
+**Decisions recorded:** the statements are not inherently contradictory under one meaning. Whether absolute and patterned possibility are two conditions of one thing kept open. Three strengths of conservation, the third a stronger conjecture not excluded by the absence of an identified quantity. (Annotated on R95.)
+
+**Claude**
+
+- **The conflict withdrawn (result 589).** I confused being there with being available.
+- **Three readings (results 590–592).** Allen's statements lean both ways. A reserve would allow new independent alternatives with no fact behind them. The rules fit the third reading most nearly, which is a fact about the rules.
+- **Conservation (result 593).** The second strength is required by his statements; the first suggested; the third open.
+- **Inexhaustible possibility, limited organisation (result 594).** Coherent, matches every limit found, and matches his 21 December sentence. A capacity is a feature of patterning.
+- **Patterning is constraint (result 595).** Conditional, not necessarily exclusion.
+- **Six kinds, one principle (results 596–597).** The first five are conditional restriction, on a scale ending at certainty. Certainty is not commitment.
+- **Commitment (result 598).** Involves the one unconditional constraint; not exhausted by it. The contrast is a restatement of the premise.
+- **A difficulty (result 599).** The particularity of the pattern present.
+
+**Asked of Allen:** whether there is a reserve; where a pattern's particular form comes from.

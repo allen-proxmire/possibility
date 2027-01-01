@@ -23,9 +23,10 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Answered by Allen, exchange 82:** he favours rules that depend on what is physically available at a place, including its existing relationships; not future facts or a global routing plan. A third reading of future places offered: a present arrangement having the capacity to support a future place or relationship.
 - **Answered by Allen, exchange 84:** upkeep on trial in its weakest form (R94), with no assumption of consumption; conservation of possibility a supposition distinct from conservation of odds (R95); history accumulating while possibility returns kept open.
 - **Paused at Allen's direction (exchange 85):** the search for places where more must go into less.
-- **Result 583.** "Possibility" has been used in at least four senses. Consistent on a two-level reading: possibility itself, and its patterning. Is that your distinction?
-- **Result 586.** Is "possibility is conserved" the claim that an amount stays the same, or that possibility is not the kind of thing that is used up?
-- **Result 587.** On 25 December, was "a place over capacity with possibility" about patterned possibility exceeding its room, or about possibility itself?
+- **Answered by Allen, exchange 86:** his statements do not conflict under one meaning (what exists, how organised, how available); three strengths of conservation, the third a stronger conjecture; absolute and patterned possibility as two conditions of one thing kept open.
+- **Result 591.** Three readings of possibility and patterning. Your statements lean both ways: organisation toward the first and third, drawing upon toward a reserve. Is there a reserve?
+- **Result 599.** Where does the particular form of a pattern come from, if commitment supplies particularity?
+- **Result 598.** Commitment involves the one unconditional constraint and is not exhausted by it. Does that match your picture?
 - **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
 - **Kept available, not constructed:** a further web under the third reading.
 - **Waiting at Allen's direction:** confinement (result 532).
@@ -641,6 +642,18 @@ Results 582, 588. The one item the patterned level does not account for.
 **Q203. How does absolute possibility become patterned, if not by change that can be run backward?**
 Result 581. Left open by Allen since exchange 45.
 
+**Q204. Is there undifferentiated possibility in reserve, alongside what is patterned?**
+Results 590–592. Would allow new independent alternatives with no fact behind them. The rules have none.
+
+**Q205. Is a capacity always a feature of how possibility is patterned?**
+Result 594. Possibility inexhaustible; the ability to organise it in an arrangement limited.
+
+**Q206. Is there a particularity that is not a commitment?**
+Result 599. The form of the pattern present.
+
+**Q207. Is commitment a particular kind of constraint, or an occurrence of a different kind?**
+Results 597–598. The scale of conditional constraint ends at certainty.
+
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
 
@@ -983,6 +996,7 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "A fixed store of energy limits how much activity can go on at once" (result 569) | No least energy per interaction, and interaction energies need not be positive. (GPT.) |
 | "Commitment is necessary where more must go into less" (result 575) | An irreversible loss of distinctions would be necessary. That one alternative becomes actual is a further claim. (GPT.) |
 | The number of alternatives, or the openness of the pattern, as the amount of possibility (results 571, 576) | Both are features of patterned possibility. Absolute possibility has no alternatives to count. |
+| "Allen's statements conflict if possibility means one thing throughout" (result 583) | Something can be conserved, drawn upon, returned, occupied and required without being consumed. I confused being there with being available. (Allen.) |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |
