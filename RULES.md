@@ -944,6 +944,7 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - The case it strains on (RESULT 702): an outcome already certain.
 - **Allen, exchange 97:** "I am reluctant to require uncertainty for commitment." Supported by the rules (RESULT 711): for two linked things, requiring uncertainty relative to the facts so far would make which of them committed depend on an order that R61 says has no physical significance.
 - **Allen, exchange 97, on what resets:** "Could what resets be what is GIVEN to subsequent possibility, rather than necessarily the alternatives, their odds or the amount of relationship? An outcome becomes a condition." Examined in RESULTS 716–720. On that reading "ends one question" is what it comes to when an answer was open, and "an outcome becomes a condition" covers the certain case too.
+- **Exchange 98 (RESULT 724), a loophole Allen raises:** if openness is judged against the facts in each occurrence's own causal past, two separated linked commitments both have open answers, and order independence is kept. So a requirement of uncertainty in that form is not excluded by R61. The question of inevitable commitments stays open.
 - Status: **Allen's working description.** Not a mechanism, and not a rule for when a commitment occurs.
 
 **R103. Possibility can return without history returning.** *(Allen's working statement, exchange 97)*
@@ -951,6 +952,12 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Says: after a commitment the same alternatives are open again as new instances; the answered question stays answered.
 - From: RESULT 704; R87; R95.
 - Status: **Allen's working statement.**
+
+**R104. An outcome becomes a condition.** *(Allen's working description of commitment, accepted exchange 98)*
+- Allen: "I accept 'an outcome becomes a condition' as a working description of commitment."
+- Holds for outcomes that were open and for outcomes that were certain (RESULTS 716–717). R102 is what it comes to when an answer was open.
+- What it cannot do alone (RESULT 729): pick out which stages of a completely determined continuous change are occurrences.
+- Status: **Allen's working description.** The two sentences of R91 remain the central premise.
 
 ### F. Identified but not adopted
 
@@ -1190,7 +1197,13 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - What it may join (RESULT 718): commitment ending a question; a fact supplying subsequent conditions; possibility returning; history accumulating; determinacy arising through accumulated history; a certain prediction against an actual occurrence.
 - Distinctions it needs (RESULT 719): the fact, which stays, against the arrangement it leaves, which can change; what is given by occurrences against what is given otherwise; given along lines of influence against given to the whole.
 - It articulates the premise. It is not derived from the rules (RESULT 720).
+- **Allen, exchange 98, on determinacy:** "my inclination is that it depends upon what persists of history in the present. History accumulates. The arrangement history leaves behind needn't become increasingly constrained. An explosion may destroy constraints."
+- **Allen, exchange 98, two things to keep apart:** the physical consequences of an occurrence; and any additional physical signature of its becoming actual, beyond those consequences. "I don't presently require the second."
 - Status: **Candidate, under exploration.**
+
+**G31. Possibility supplies the conditions for occurrence. Occurrence supplies the conditions for subsequent possibility. History accumulates through that succession.** *(Allen's candidate articulation of his picture, exchange 98)*
+- Against the rules: the first sentence agrees with an interaction supplying the opportunity (R27b) and with possibility supplying structure; the second with R93 and R104; the third with R87. "Succession" is an order along lines of conditioning, with no universal present (RESULT 706).
+- Status: **Candidate articulation.** The central premise remains Allen's original two sentences.
 
 ## Retired and superseded
 

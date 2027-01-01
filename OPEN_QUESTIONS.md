@@ -34,9 +34,10 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Answered by Allen, exchange 94:** the wording of result 682 accepted as a candidate, with a reservation about examinations that can never be performed; third reading of space kept open; relationships may both constrain and enable.
 - **Still open from exchange 94:** whether R21 should be restated as a property of a kind of device (result 689); whether a question was settled in the one-pair case (result 697).
 - **Answered by Allen, exchange 97:** "Possibility can return without history returning" a working statement (R103); reluctant to require uncertainty for commitment; my slogan about capacity replaced by his candidate (G29); what resets may be what is given (G30).
-- **Result 713.** That an inevitable occurrence makes a difference by occurring is the premise; the rules show no difference in any odds. Is that acceptable, or do you want a physical mark sought?
-- **Result 719.** Facts accumulate; the arrangement they leave need not. Does determinacy come from the facts, or from what of them persists in the present?
-- **Result 718.** A candidate wording of the one principle. Do you want it recorded as yours, changed, or left?
+- **Answered by Allen, exchange 98:** "an outcome becomes a condition" accepted as working description (R104); his three-sentence articulation a candidate (G31); no signature of becoming actual required beyond consequences; determinacy depends on what persists of history in the present.
+- **Result 731.** Three places a new assumption could go: occurrences require openness; or something else picks out occurrences in determined change; or becoming is continuous. Which do you want examined?
+- **Result 726.** Is an inevitable collision a truth about many occurrences each of which was open? That keeps it inevitable without a certain-answer commitment.
+- **Result 727.** Is passing the slit screen, without being absorbed, an occurrence?
 - **Still open from exchange 87:** whether either kind of reserve (result 611) matches what you had in mind.
 - **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
 - **Kept available, not constructed:** a further web under the third reading.
@@ -783,6 +784,18 @@ Result 719.
 
 **Q245. Is there a general rule for how a commitment changes the amount of relationship, case by case?**
 Results 714–715. Not releasing in general; not rising on average.
+
+**Q246. What is a physical event?**
+Results 728–731. The commitment problem seen without uncertainty. Bounds only: not everywhere, not nowhere.
+
+**Q247. Are coarse facts truths about fine occurrences?**
+Result 726. Determination at one scale, openness at another.
+
+**Q248. Does a completely determined course contain any occurrence?**
+Results 729, 731. None the rules can find.
+
+**Q249. Is not being stopped an occurrence?**
+Results 727, 733. The slit screen.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?

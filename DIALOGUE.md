@@ -4820,3 +4820,139 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **What resets is what is given (results 716–720).** The one thing common to every commitment. Connects all six. Three distinctions needed. Articulates the premise; not derived.
 
 **Asked of Allen:** whether a physical mark of a certain occurrence should be sought; whether determinacy comes from facts or from what persists of them.
+
+---
+
+## 98. What constitutes an occurrence
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> I accept "an outcome becomes a condition" as a working
+> description of commitment.
+>
+> Record the following as a candidate articulation of
+> my picture:
+>
+> Possibility supplies the conditions for occurrence.
+> Occurrence supplies the conditions for subsequent
+> possibility.
+> History accumulates through that succession.
+>
+> Keep my original two sentences as the central premise.
+>
+> Regarding determination and certainty, GPT identifies
+> an important distinction.
+>
+> An ideal examination of an already-certain answer
+> needn't change the pattern. That does not establish
+> that an inevitable physical occurrence changes nothing.
+>
+> An inevitable meteor collision still excavates a
+> crater, releases energy and restructures subsequent
+> possibilities.
+>
+> Distinguish:
+>
+> 1. The physical consequences of an occurrence.
+> 2. Any additional physical signature of its becoming
+>    actual, beyond those consequences.
+>
+> I don't presently require the second.
+>
+> Regarding determinacy, my inclination is that it
+> depends upon what persists of history in the present.
+>
+> History accumulates. The arrangement history leaves
+> behind needn't become increasingly constrained.
+> An explosion may destroy constraints.
+>
+> Regarding the linked pair, examine another loophole.
+>
+> Suppose openness is evaluated against facts in each
+> occurrence's causal past. Neither of two separated
+> commitments lies in the other's causal past.
+>
+> Both can then have open answers, although either
+> answer becomes certain conditional on the other.
+>
+> Does this preserve order independence while allowing
+> a requirement of uncertainty? Keep the question of
+> inevitable commitments open.
+>
+> Then take up what may be the more fundamental question:
+>
+> What constitutes an occurrence?
+>
+> Consider a spacecraft approaching an asteroid on a
+> completely determined collision course.
+>
+> It passes a million kilometres from the asteroid.
+> It passes a thousand kilometres.
+> It passes one kilometre.
+> It makes first contact.
+> Molecular bonds break.
+> A shock wave develops.
+> A crater forms.
+>
+> Which of these are physical occurrences in the sense
+> required by my premise? Which are merely descriptions
+> of continuous change? What distinguishes them?
+>
+> Is the collision one commitment, many commitments,
+> or a description of an arrangement of commitments at
+> another scale?
+>
+> Apply the same questions to:
+>
+> - A freely propagating electron.
+> - An electron passing through a double slit.
+> - An electron arriving at a detector.
+> - A bound electron in a stationary pattern.
+> - A reversible interaction that is subsequently undone.
+> - A completely determined transfer of energy.
+> - The formation of a relationship without any
+>   commitment.
+>
+> Can the phrase "an outcome becomes a condition"
+> distinguish any of these without already knowing
+> which are occurrences?
+>
+> In particular, distinguish a condition changing
+> continuously from a new condition being established
+> through an occurrence.
+>
+> Examine whether we've been approaching the commitment
+> problem too exclusively through uncertainty and
+> the selection of alternatives.
+>
+> Perhaps the prior question is what constitutes a
+> physical event at all.
+>
+> Do not assume that every interaction, transfer of
+> energy, change of pattern or establishment of a
+> relationship is a commitment.
+>
+> Do not introduce a mechanism, threshold or new
+> constant yet.
+>
+> Try to establish what our existing principles require
+> and where a genuinely new assumption would be needed.
+>
+> Leave the README unchanged.
+
+**Decisions recorded:** R104 working description. G31 candidate articulation; the original two sentences remain the central premise. No signature beyond consequences required. Determinacy depends on what persists of history in the present (G30 annotated). README unchanged.
+
+**Claude**
+
+- **Correction (result 722).** R64 is about an ideal examination; an inevitable collision has all its consequences. What is absent is a further signature.
+- **The loophole (result 724).** Sound: openness judged against each occurrence's causal past keeps order independence. A requirement of uncertainty is not excluded in that form; nor supported.
+- **The collision (results 725–726).** Distances and first contact are descriptions of continuous change. Bond-breaking is the first stage where the rules can find occurrences. The collision is a description, at another scale, of an arrangement of commitments; "they have collided" is a truth about occurrences. It can be inevitable while each occurrence in it was open.
+- **The other cases (result 727).** Detector: yes. Slit: not as to which; possibly as to passing. The rest: none the rules can find.
+- **What the principles require (result 728).** Not everywhere; not nowhere; not the same as interaction, energy transfer, change of pattern or relationship.
+- **The phrase (result 729).** Picks out occurrences where alternatives were open; cannot in completely determined change.
+- **Too exclusively through uncertainty? (result 730).** Yes, because selection is all the rules can see. The prior question is what a physical event is.
+- **Where a new assumption would go (result 731).** Three alternatives.
+
+**Asked of Allen:** which of the three to examine.
