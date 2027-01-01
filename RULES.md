@@ -1212,6 +1212,8 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Goes back to Allen's lead of exchange 12: committing to existence need not mean committing to a particular location.
 - **Allen, exchange 100:** "Between physically distinguished and actual" is "a good provisional statement of the commitment problem". The reading is to be investigated further. "Do not infer that certainty constitutes actuality." Kept open: "whether identity, physical distinction and actuality are different levels of relational organisation or fundamentally different concepts."
 - **Exchange 100 (RESULTS 753–758):** a respect can be actual while others stay open exactly so far as what responds to it responds alike across the open alternatives. The reading survives the eraser, partial commitment, certain answers, history-independence and no signalling. It still adds an assumption: that something occurs where a respect is distinguished and certain.
+- **Allen, exchange 101:** the supposition that something occurs wherever a respect is distinguished and certain stays "a reading for now. Don't adopt it as a rule yet." Kept open: "whether blinking concerns the whole thing or particular relationships within it."
+- **Exchange 101 (RESULTS 770–773):** exact blindness and approximate blindness must be kept apart. Many faint distinctions add up. The reading holds without disturbance only for exact blindness.
 - Status: **Kept open.**
 
 **G33. Reality is relational and dynamic to the bones.** *(Allen's philosophical leads, exchange 100; "Treat these as philosophical leads only")*
@@ -1220,6 +1222,8 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - His intuition: "two identical things in a completely symmetrical relationship have a relatively poor relationship. Two different things, or three otherwise identical things, can have a richer relational structure." This was part of how he first came to the idea of blinking, on and off, as a possible source of contrast.
 - Where the existing rules touch these (RESULTS 746–751): a difference has physical significance only where something would respond to it differently (R22); two identical things can differ only in their relationships to others; a third thing can respond to the relationship between two without responding to either.
 - The numbers are not made fundamental. The old formalisation is not revived.
+- **Allen, exchange 101:** the expression stays "a philosophical lead only". "Do not assume that the number of physical objects is the relevant count. My interest is in the richness of relational structure, including relationships between relationships and identity through contrast."
+- **Exchange 101 (RESULTS 765–769):** a distinction can exist only for three members together, with every member and every pair described identically; and a "third" need not be a third object, since a thing's own further aspects can respond.
 - Status: **Philosophical leads.**
 
 ## Retired and superseded

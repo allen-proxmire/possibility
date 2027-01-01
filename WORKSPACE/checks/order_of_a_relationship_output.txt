@@ -1,0 +1,25 @@
+A. After C has responded to whether A and B agree; nothing committed  (members A, B, C)
+   pair   route agreement   exit agreement   correlation (borrowed measure)   entanglement test
+   A B    0.50              1.00             1.000                          -0.000
+   A C    0.50              1.00             1.000                          -0.000
+   B C    0.50              1.00             1.000                          -0.000
+   before C responded, A and B: route agreement 0.50, exit agreement 1.0 (both exits certain singly), correlation 0
+
+B. Two patterns of three members
+   greatest difference between the two in any one-member or two-member description: 0
+   odds of taking one complete pattern for the other: 0.0  (0 = perfectly told apart)
+   one member alone: [0.5 0.5] ; a pair: route agreement 0.5 , exit agreement 1.0
+   the question that tells them apart: is the number of members on route 1 even or odd (all three needed)
+   starting from three independent members each open evenly, that question answers even/odd with odds [0.5, 0.5]
+
+C. Larger arrangements: n members, 'even' against 'odd' number on route 1
+   n = 3: greatest difference in any description leaving one member out: 0.0e+00 ; complete patterns overlap 0.0e+00
+   n = 4: greatest difference in any description leaving one member out: 0.0e+00 ; complete patterns overlap 0.0e+00
+   n = 5: greatest difference in any description leaving one member out: 0.0e+00 ; complete patterns overlap 0.0e+00
+   n = 6: greatest difference in any description leaving one member out: 0.0e+00 ; complete patterns overlap 0.0e+00
+
+D. Many faint distinctions: N responders, each distinguishing two locations with strength d
+   relationship between the two locations left = cos(d*pi/2)^N
+   d = 0.01: N=        1: 1.000, N=      100: 0.988, N=   10,000: 0.291, N=1,000,000: 0.000
+   d = 0.001: N=        1: 1.000, N=      100: 1.000, N=   10,000: 0.988, N=1,000,000: 0.291
+   exactly blind (d = 0): 1.000 for any N

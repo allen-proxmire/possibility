@@ -5240,3 +5240,131 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **The larger question (results 759–760).** Four things the relational nature says about what can become actual. Identity and distinction are relational; actuality is not reduced to relationship by the rules.
 
 **Asked of Allen:** whether to take the added supposition on trial.
+
+---
+
+## 101. The order of a relationship; exact and approximate blindness
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> Keep the supposition that something occurs wherever
+> a respect is distinguished and certain as a reading
+> for now. Don't adopt it as a rule yet.
+>
+> GPT independently reproduced your calculation and
+> found an important correction.
+>
+> Your mixed-state test measures entanglement.
+> Zero entanglement does not establish independence
+> or the absence of a relationship.
+>
+> After C responds to whether A and B agree, before
+> anything commits, recombine the alternatives of
+> each pair.
+>
+> GPT obtains:
+>
+> A and B: route agreement 0.5, exit agreement 1.
+> A and C: route agreement 0.5, exit agreement 1.
+> B and C: route agreement 0.5, exit agreement 1.
+>
+> Every pair is already correlated, though no pair
+> individually has entanglement.
+>
+> Correct the record and distinguish correlation,
+> entanglement, independence and relationship.
+>
+> Then examine GPT's further example.
+>
+> Consider the equal, positive contributions over:
+>
+> Pattern 1: 000, 011, 101, 110.
+> Pattern 2: 001, 010, 100, 111.
+>
+> GPT finds that every individual description and every
+> complete two-member description is identical between
+> the two patterns, while the complete three-member
+> patterns can be perfectly distinguished.
+>
+> Check this independently.
+>
+> What does this establish about relationships that
+> cannot be reduced to relationships among pairs?
+>
+> Can two complete arrangements differ physically when
+> every constituent and every pairwise relationship is
+> the same?
+>
+> What would it mean for such a three-way distinction
+> to become actual without settling the individual
+> alternatives or any particular pairwise answer?
+>
+> Consider extending this conceptually to larger
+> arrangements. Does relational richness include the
+> order of a relationship: how many members must be
+> included before a particular distinction exists?
+>
+> Established physics calls the example a form of
+> GHZ state. You may consult Walck and Lyons,
+> arXiv:0707.4428, if useful.
+>
+> Regarding my expression:
+>
+> "One is none, two to do, three to be."
+>
+> Keep this as a philosophical lead only.
+>
+> What constitutes one thing? Can internal relationships
+> allow something considered one thing to respond to
+> its own conditions?
+>
+> Can two identical things respond to their relationship
+> through their joint energy or motion without a third
+> independent object?
+>
+> Do not assume that the number of physical objects
+> is the relevant count.
+>
+> My interest is in the richness of relational structure,
+> including relationships between relationships and
+> identity through contrast.
+>
+> Regarding existence without location:
+>
+> Distinguish exact blindness from approximate blindness.
+> Many faint distinctions can collectively matter.
+>
+> Can an arrangement respond differently to zero
+> electrons and one electron, while responding exactly
+> alike to every permitted location of the one electron
+> within the arrangement?
+>
+> Would an actual answer to that question preserve
+> complete interference between its locations?
+>
+> Distinguish an electron's existence being certain,
+> its existence being physically distinguished, and
+> its existence being actual.
+>
+> Keep open whether blinking concerns the whole thing
+> or particular relationships within it.
+>
+> No formulation of N, threshold, new commitment
+> mechanism or revival of the old formalisation.
+>
+> Do not change the README.
+
+**Decisions recorded:** the supposition stays a reading (G32 annotated). The expression stays a lead; the number of objects is not assumed the relevant count (G33 annotated). Blinking of the whole or of particular relationships kept open. README unchanged.
+
+**Claude**
+
+- **Correction (results 761–762).** Verified: every pair has route agreement 0.5 and exit agreement 1, each exit even singly. Correlated, not linked. My test measured the linked kind only. Four terms defined; earlier "no relationship" statements mean "no linked relationship".
+- **Two patterns of three (results 763–766).** Verified: every member and every pair identical; the complete patterns told apart perfectly, by whether the number on route 1 is even or odd. Two arrangements can differ with all parts and pairs the same. Such a distinction can become actual with nothing actual about any one or any two.
+- **Order (result 767).** A sixth dimension. Checked to six members. From Walck and Lyons: this exact feature is special among patterns.
+- **One thing (results 768–769).** No primitive thing in the rules. Internal relationships can respond. Two identical things can respond to their own relationship through their separation: a third aspect, not a third object.
+- **Blindness (results 770–772).** Many faint distinctions add up: 0.988 for one hundred at strength 0.01, 0.000 for a million. Exact blindness is logically permitted; physically I know it only for part of an arrangement. With exact blindness an actual answer to "none or one" leaves the locations' interference whole.
+- **Certain, distinguished, actual (result 773).** Three things.
+
+**Asked of Allen:** whether order is part of what he means; whether an electron alone has nothing actual about it.

@@ -37,9 +37,11 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Answered by Allen, exchange 98:** "an outcome becomes a condition" accepted as working description (R104); his three-sentence articulation a candidate (G31); no signature of becoming actual required beyond consequences; determinacy depends on what persists of history in the present.
 - **Answered by Allen, exchange 99:** README link corrected; commitment is comfortably a premise; continuous becoming, discrete occurrences and resolution of alternatives kept open as three things, with no third primitive (G32).
 - **Answered by Allen, exchange 100:** "between physically distinguished and actual" accepted as a provisional statement of the commitment problem; the three-things reading to be investigated; degrees of distinction relevant to his continuum of constraint; philosophical leads recorded (G33).
-- **Result 758.** The reading adds one supposition: that something occurs where a respect is distinguished and certain. Take it on trial, or leave it as a reading?
-- **Result 752.** Five dimensions of relational richness. Which, if any, is nearest to what you mean by becoming more real?
-- **Result 754.** Distant things respond to how much charge or mass there is and hardly to where. Is that the kind of thing you had in mind by commitment to existence without location?
+- **Answered by Allen, exchange 101:** the supposition stays a reading; the expression stays a lead; the number of objects is not assumed the relevant count; blinking of the whole or of particular relationships kept open.
+- **Result 767.** Order, how many members must be included before a distinction exists, as a sixth dimension of relational richness. Is that part of what you mean?
+- **Result 773.** Under R22 an electron alone in a world would have certain existence and nothing actual about it. Is that a consequence you accept, or a reason to doubt R22?
+- **Result 771.** I know of no arrangement exactly blind to location throughout. Does existence without location need exact blindness, in your picture?
+- **Result 762.** Earlier statements of "no relationship" from the borrowed measure mean "no linked relationship". Do you want them rechecked for correlation?
 - **Still open from exchange 87:** whether either kind of reserve (result 611) matches what you had in mind.
 - **Result 556.** Balance (as many ways on as in) kept separate from the third reading, as you directed.
 - **Kept available, not constructed:** a further web under the third reading.
@@ -824,6 +826,18 @@ Result 760. Identity and physical distinction can. Actuality, not under the rule
 **Q257. Is relational richness one quantity?**
 Result 752. At least five dimensions.
 
+**Q258. What responds to a distinction of high order?**
+Result 767. Something that stands to all the members at once.
+
+**Q259. Are distant things collectively blind to location?**
+Results 770–771. Not settled by each being nearly blind.
+
+**Q260. Is anything actual about a thing to which nothing could respond?**
+Result 773. R22 says no.
+
+**Q261. Which earlier "no relationship" statements hide a correlation?**
+Result 762. Results 690, 714, 749 used a measure of the linked kind only.
+
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
 
@@ -1190,6 +1204,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "Something happens at the screen" as required by our principles (result 728) | It is the premise, with an observation. The rules of possibility require no occurrence. (Allen.) |
 | "Requiring openness needs nothing new" (result 731) | It is an added restriction, and it needs physically fixed alternatives. (Allen.) |
 | "Relationships are lost at commitments and only at commitments" (result 728) | Only the relationships between the alternatives settled, in the whole, and only for an open answer. (GPT, Allen.) |
+| "After C responds no pair is related; the relationship is held by the three and by no pair" (result 749) | The test measured entanglement only. Every pair is correlated: recombined exits agree with certainty. (GPT.) |
+| "Distant things respond hardly to where, so charge and mass can be actual with location open" (result 754) | Hardly is not not at all; many faint distinctions add up. Holds undisturbed only for exact blindness. (Allen, GPT.) |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |
