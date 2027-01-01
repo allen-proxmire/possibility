@@ -40,3 +40,23 @@ If each contribution is a size and **one** angle, and all sizes are 1, the pair 
 **Experiment.** Peres (1979) proposed this relation as a test of one angle against the quaternion alternative. A photon version has been carried out, but Adler argues that within standard quaternionic theory the relevant quantities come out complex anyway, so the photon experiment does not test it. **Open.**
 
 **History.** Stated as a general consequence in exchange 2. Narrowed in exchange 3 when Allen asked whether one angle had been shown necessary.
+
+---
+
+## Full record: results 10–11
+
+*The numbered results of this investigation, moved here unchanged from RESULTS.md in the reorganisation of 1 January 2027 (only link paths adjusted). Corrections made in later exchanges are marked in place; where a statement has been corrected or withdrawn, the marked correction is the current position. Index of all results: [RESULTS.md](../../RESULTS.md).*
+
+**10. Pairs fix the triple.** *(Deduction + Experiment)*
+- Says: with three routes, all-three = (sum of the three pairs) − (sum of the three singles). Example: singles 1 each, pairs 2, 2 and 0, so all three must give 1. Simple adding says 3.
+- Rests on: results 7 and 9, R6. **Does not need R12.**
+- Experiment: a 2010 three-slit photon experiment bounded any extra three-way effect to under 1% of the two-way effect (Sinha et al.).
+- Limits: R6 is not exact for real slits. A published analysis argues the three-way term is generally nonzero for realistic slit devices for that reason (De Raedt et al.). So a small measured deviation would not by itself break results 7 and 9.
+- Not put in: this rule was not used to choose anything.
+
+**11. Two pairs limit the third — only when a single angle is all that distinguishes the routes.** *(Deduction)*
+- Says: singles 1 each, pairs AB = 2 and BC = 2, then AC must be 0 or 4.
+- Rests on: R12 exactly, plus results 7 and 9.
+- Limits: fails when routes differ in something else. Counterexample with polarization: A horizontal, B vertical, C horizontal with a quarter-turn delay gives 2 for every pair, AC included.
+- Experiment: this is the idea of the Peres test (1979) for one angle against a richer three-part one. What the photon version rules out is disputed (Adler). **Open.**
+- History: stated too generally in exchange 2. Narrowed in exchange 3.

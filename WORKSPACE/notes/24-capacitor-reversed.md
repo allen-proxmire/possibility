@@ -71,3 +71,65 @@ The number in front is not given. It is the measured strength of electric force.
 - **Gravity.** The argument does not transfer: masses are rates.
 - **R55** is close to the electromagnetic answer. Weakest link.
 - **Space** taken for granted. **Edges** ignored.
+
+---
+
+## Full record: results 111–116
+
+*The numbered results of this investigation, moved here unchanged from RESULTS.md in the reorganisation of 1 January 2027 (only link paths adjusted). Corrections made in later exchanges are marked in place; where a statement has been corrected or withdrawn, the marked correction is the current position. Index of all results: [RESULTS.md](../../RESULTS.md).*
+
+**111. The capacitor reversed: what agreement along the field requires.** *(Deduction + Calculation)*
+- Allen's reversal (exchange 27): the field's energy rule left completely open. Kept: the charge, the relationships, the geometry.
+- Clouds moving along the field agree at every speed **if and only if the pull along the field equals the energy density.** By R51 that means: the energy is proportional to the gap.
+- It requires nothing about how the energy depends on the charge. Rules with energy going as the charge to the power 1.5, 2 or 3 all pass.
+- One curiosity: energy simply proportional to charge gives a cloud at rest no volume change at all.
+
+**112. What the sideways cloud adds.** *(Calculation)*
+- The cloud crossing the field is sensitive to the push across the field, and through it to how energy depends on charge per area.
+- Its ratio to the resting cloud is 2.125 at 0.6 c and 9.526 at 0.9 c when, and only when, the push across equals the pull along.
+- Eight trial rules:
+
+| energy goes as | along test | sideways test |
+|---|---|---|
+| charge² × gap ÷ area | pass | pass |
+| charge³ × gap ÷ area² | pass | fail (1.844) |
+| charge^1.5 × gap ÷ √area | pass | fail (2.687) |
+| charge² × gap² ÷ area² | fail | pass |
+| charge² × √gap ÷ √area | fail | pass |
+| charge² ÷ gap | fail | fail |
+| charge² × gap³ ÷ area² | fail | fail |
+
+- **Yes: different rules pass one test and fail the other, in both directions.** The tests are independent. Together they leave one rule: charge² × gap ÷ area.
+- *Corrected in exchange 28 (result 118).* The last sentence holds only among rules of the tried form. The charge is fixed in every stretch, so no cloud test can see how energy depends on charge. Result 111's "the sideways cloud adds the dependence on charge" was true only with R55 assumed.
+
+**113. Stretching everything alike.** *(Deduction)*
+- If the field has no scale of its own (R54), stretching every separation by the same proportion, charge fixed, lowers the energy in that proportion.
+- By R51 the three stresses then sum to the whole energy. So the field counts in gravity exactly as light does, before anything else about it is known.
+- By itself this does not fix the rule: two of the failing rules in result 112 also have no scale.
+
+**114. Two requirements from the picture fix the energy rule.** *(Deduction + Calculation)*
+- R55 (every layer alike, set by charge per area): energy = area × gap × some function of charge per area. This alone gives the pull along the field equal to the energy, so agreement along the field is **derived**, not required.
+- R54 (no scale): with every separation doubled, the energy must halve. Trying powers of charge per area: power 1 doubles it, 1.5 leaves it, **2 halves it,** 2.5 quarters it, 3 gives an eighth.
+- So energy = a pure number × charge² × gap ÷ area. That is the electromagnetic answer. The known answer was not used, nor the earlier cloud numbers.
+- The pure number is not determined. It is the measured strength of electric force.
+- **Held fixed and tested** on the earlier results, which were not used: along −400.0 and −400.0; across −850.0 and −3810.5. Earlier: the same.
+- A side result: for two charges alone, no scale gives an energy going inversely as their separation, which is the inverse-square force. How it depends on the two charges is not given.
+
+**115. Assumptions, all of them.** *(Accounting)*
+1. R51 stress as energy response, with its five conditions.
+2. R47 the amount; R48 local conservation; R49 content only; R50 one geometry.
+3. R54 no scale, with its four parts: charge a pure count; the field without a rate of its own; the field's energy separable from the plates'; three directions of space.
+4. R55 every layer alike and set by charge per area.
+5. That the energy is located in the gap, where a cloud can feel it (R53 c, borrowed).
+6. Energy is a rate of turning for a field as for a thing (R30 extended beyond things with mass).
+7. The strength: measured.
+
+**116. Trying to break it.** *(Calculation + Deduction; partly from memory)*
+- **A rule with a built-in scale.** Energy as (charge per area)² × (1 + (charge per area ÷ some fixed amount)²). Doubling everything multiplies the energy by 0.5000 for weak fields, 0.4954, 0.2656 and 0.0781 as the field strengthens. It fails R54, as it should. Real electromagnetism has a small term of this kind at enormous field strengths, set by the electron. So R54 is an approximation, and where it fails the known physics departs in the way this predicts. *From memory.*
+- **A field with a rate of its own** (a carrier with mass). Has a scale; excluded by R54 (ii). Measurement allows none so far. *From memory.*
+- **Does the same argument give gravity's inverse-square law?** No. Masses are rates, so a scale is present. No-scale is sufficient for an inverse-distance energy, not necessary.
+- **Is charge a pure count?** In the picture's units, with the two constants of the budget rule, the strength of charge is a pure number near 1/137. That is a measured fact used as an assumption. Why charge comes in counts is untouched.
+- **Was the electromagnetic answer smuggled in?** R55 is close to it: it is the statement that the field between large plates does not depend on the gap. It is geometry plus "nothing begins or ends in the empty gap," and Allen allowed the geometry. Still, it is the place to look for circularity.
+- **Space.** Three directions were used in the counting. Taken for granted.
+- **Edges.** Ignored.
+- Verdict: not broken. The energy rule is conditionally derived, up to its strength. R55 is the weakest link.

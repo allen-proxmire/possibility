@@ -112,3 +112,43 @@ In terms of START_HERE's three questions:
 - **What did we start with?** Commitment as a sharp fact.
 - **What did we have to add?** A number saying how much is enough. This is the first addition that is not already in standard physics.
 - **What can we now explain that we didn't put in?** Nothing yet from this addition. It is unrefuted and uncredited.
+
+---
+
+## Full record: results 29–32
+
+*The numbered results of this investigation, moved here unchanged from RESULTS.md in the reorganisation of 1 January 2027 (only link paths adjusted). Corrections made in later exchanges are marked in place; where a statement has been corrected or withdrawn, the marked correction is the current position. Index of all results: [RESULTS.md](../../RESULTS.md).*
+
+**29. Multiplying, even while under way, did not commit.** *(Experiment)*
+- Says: in the 120-qubit preparation the distinction passed from 1 carrier to 120 over 18 layers and the relationship between the alternatives was still demonstrable afterwards.
+- Rests on: the paper's description of the preparation (Javadi-Abhari et al. 2025).
+- Limits: every step was an outside gate. Says nothing about multiplying by the carriers' own interactions. See 30 and 31.
+
+**30. A distinction that multiplies through a system's own interactions need not commit.** *(Calculation)*
+- Says: take a seed and N other carriers with one fixed interaction that is never switched: if the seed is "on," each other carrier turns. At time T all N carry the distinction and each alone tells the alternatives apart. At 2T the same interaction has undone it and cancellation on the seed is complete again. Holds for any N (checked to 120).
+- A nearest-neighbour chain behaves less cleanly but the same way: with 4 sites the seed's cancellation falls to zero and later returns to 93% with nothing done from outside; with 8 sites, to 44% within the time examined. A finite closed system keeps coming back.
+- Rests on: results 7–9 (adding, linear mixing, the square) applied to the whole system as one arrangement (R17).
+- Answers Allen's question in exchange 11 ("Would that necessarily commit?"): **no.** Nothing in the rules so far makes it commit. A rule that says it does is an addition, and it would predict that the return at 2T fails.
+- Limits: calculation only. The clean case is a star, not a chain.
+
+**31. Fourth-case test of "commits once it is multiplying by its own interactions."** *(Experiment)*
+- Candidate (X12), fixed first: a distinction commits once it is being multiplied by the carriers' own interactions, whatever the count.
+- Case, fixed by its structure before checking the paper: many separate carriers whose mutual interactions create the two alternatives, then a check of the relationship between them.
+- Predictions: the candidate says the relationship is gone. The plain count (threshold above 120) says it is intact. So does standard quantum mechanics.
+- Outcome: 20 atoms in a Rydberg array. The alternatives "0101…" and "1010…" arise through the atoms' own blockade interaction under a uniform laser pulse, and parity oscillations demonstrate the relationship (Omran et al. 2019).
+- Verdict: **the candidate fails.**
+- Caveats:
+  - A uniform outside drive acted throughout, and addressing beams were used on particular sites. It is not a case with no outside influence at all. No laboratory case found is.
+  - Claude knew this experiment existed. "In advance" means only that the candidate's wording and prediction were fixed before the paper was checked.
+  - 20 is below the count's bound, so the plain count is not tested by this case.
+
+**32. What kind of rule is left.** *(Deduction)*
+- Says: with R26, a rule for commitment cannot look to the future. "Is multiplying" has failed (31).
+- **Corrected in exchange 12.** Claude first concluded that what remains is "a threshold, or a chance, on some present amount." Allen: "independence from the future doesn't necessarily imply a threshold or a chance based on some present amount. Keep other possibilities open." He is right. R26 excludes one thing and selects nothing. Rules it leaves open include ones that depend on:
+  - earlier interactions and how they accumulate;
+  - present conditions elsewhere (if R24 fails);
+  - the *structure* of the alternatives and not any amount (R28 is an example);
+  - the kind of interaction and not how much of it;
+  - many small commitments, each settling little (R27 is an example).
+- Cost of the candidates so far: each needs a number that nothing in the picture supplies. Left open at Allen's direction.
+- Rests on: R26, results 28–31.

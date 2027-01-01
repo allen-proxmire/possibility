@@ -143,3 +143,56 @@ The budget says turning and travel share a fixed total. Near a mass, turning is 
 - It could be tested against Mercury's orbit only once the rules reach the next order.
 
 Recorded in OPEN_QUESTIONS Q36.
+
+---
+
+## Full record: results 51–56
+
+*The numbered results of this investigation, moved here unchanged from RESULTS.md in the reorganisation of 1 January 2027 (only link paths adjusted). Corrections made in later exchanges are marked in place; where a statement has been corrected or withdrawn, the marked correction is the current position. Index of all results: [RESULTS.md](../../RESULTS.md).*
+
+**51. Changing, decaying and becoming actual are three things.** *(Calculation)*
+- **Changing.** Two components with different turning rates: the odds of finding the pattern as it started go 100%, 54%, 1%, 39%, 98%, 67%, … and never settle. A stable oscillating pattern.
+- **Decaying.** A continuous spread of rates: 100%, 38%, 14%, 5%, 2%, 1%, 0. It falls away and does not return.
+- **Becoming actual.** Neither. Both of the above are changes in a pattern. A decay is a fact only once something commits.
+- Rests on: results 9, 46.
+- Corrects: result 47.
+
+**52. What fixes light's route.** *(Deduction)*
+- The difficulty: R30 gives light zero turning along every route. It cannot choose among them.
+- What does: light carries its source's angle unchanged (R34). Two routes with different travel times deliver the source's angle from different moments, and the source turns in between. Contributions from neighbouring routes add (result 7). They agree, and reinforce, only where the travel time does not change from one route to the next. Elsewhere they cancel.
+- So light takes the route of **stationary travel time.**
+- Rests on: R34; results 7, 9; that the source turns steadily.
+- Status: this is Fermat's principle, reached from "add first." Familiar.
+
+**53. Matter's route, and falling, from slowed turning.** *(Calculation + Experiment)*
+- By the same reasoning, matter takes the route along which the turning does not change from one neighbouring route to the next: stationary turning.
+- With R36, a thing thrown up and caught two seconds later has its greatest turning on the route with acceleration 9.81 m/s². That is free fall. (R36 was chosen to give this. No credit.)
+- Not used to choose R36: a clock raised 33 cm should run faster by 3.6 parts in 10¹⁷. Clocks less than a metre apart in height have been seen to differ (Chou et al. 2010).
+- Rests on: R30, R36.
+
+**54. Working backward from the bending of light.** *(Calculation + Experiment)*
+- Observed: starlight grazing the Sun is bent by 1.75 seconds of arc.
+- For the route of stationary travel time to bend that much, light near a mass must be slowed, as judged from far off, by the fraction 2GM ÷ (r c²).
+- R36 alone, slower turning near the mass, supplies GM ÷ (r c²). **Exactly half: 0.875 seconds of arc.** This is the value Einstein obtained in 1911 before doubling it in 1915.
+- So space must supply the other half: more distance near the mass, by the same fraction (R37). Either quality alone gives 0.876; both give 1.751.
+- **Qualities needed:** (1) turning slower nearer a mass; (2) more distance nearer a mass; (3) the two equal in size.
+- Credit: none for the bending. It was used to choose R37.
+- Rests on: R34, R36, R37; result 52.
+
+**55. The extra travel time of light passing a mass.** *(Calculation + Experiment)*
+- The rule held fixed: R36 and R37 as chosen.
+- Prediction: a radio signal from Earth to a craft 8.43 times as far from the Sun, passing at 1.6 solar radii, takes 262 microseconds longer there and back than it would with no Sun. With R36 alone it would be 131.
+- Experiment: radio links with the Cassini craft in 2002 agree with the full value to about 2 parts in 100,000 (Bertotti et al. 2003).
+- Credit and its limits: the delay was not adjusted. But the bending and the delay both read off the same slowing of light. In the standard description both are proportional to one number. So this is one rule confirmed in a second way, not two independent successes.
+- Rests on: R34, R36, R37.
+
+**56. Difficulties met with clocks, space and gravity.** *(Deduction)*
+- Recorded because Allen asked whether a fresh attempt meets them.
+  1. **The turning rule is silent for light.** A new rule was needed (R34).
+  2. **Slower turning alone gives exactly half the bending.** The whole of ordinary falling, and the whole of the clock effect, come from the time quality. Half of light's bending does not.
+  3. **The space quality cannot be felt by slow matter.** Only light fixes it. So it had to be chosen from the very observation we wanted to explain.
+  4. **Nothing makes the two qualities equal.** In established physics the equality belongs to general relativity and fails in rival theories. In our rules it is a coincidence.
+  5. **"Slower near a mass" needs a far-off standard.** Measured on the spot, light always moves at c and clocks tick normally. The slowing appears only when near and far are compared. If time comes from becoming, it is unclear whose time the comparison uses.
+  6. **Why a mass does this, and why as 1 ÷ r, is untouched.** G and the mass are supplied.
+  7. **Only the first step.** The rules are fixed to first order in GM ÷ (r c²). The slow turning of Mercury's orbit needs the next order, which nothing here supplies.
+- Claude cannot compare these with difficulties met in earlier work, which it has not seen.

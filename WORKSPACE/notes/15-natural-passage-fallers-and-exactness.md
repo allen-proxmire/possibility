@@ -155,3 +155,66 @@ The two parts are separate assumptions. They lean the same way:
 - **Part 2:** the exact law belongs to free fall's own reckoning.
 
 In both, things are simple for natural passage and distorted for what is held. That is Allen's picture. It organizes the two results. It derives neither. It also could not have been confirmed by the first test tried (the ball at the top of its flight), which shows the picture needs the further specification of *which* natural passage.
+
+---
+
+## Full record: results 63–67
+
+*The numbered results of this investigation, moved here unchanged from RESULTS.md in the reorganisation of 1 January 2027 (only link paths adjusted). Corrections made in later exchanges are marked in place; where a statement has been corrected or withdrawn, the marked correction is the current position. Index of all results: [RESULTS.md](../../RESULTS.md).*
+
+**63. Free against held is not the dividing line.** *(Deduction)*
+- Allen's picture (G8): free fall is natural passage, being held still is interference.
+- Test: throw a ball upward. At the top of its flight it is free, and for that moment it is at rest beside a thing held there. Clocks and rods depend on how a thing is moving, not on whether it is being pushed. So for that moment the free ball and the held thing have the same clock rate (0.89443 of the far rate, in the strong-field example) and the same rods.
+- So "free" does not mean "sees plain space." Free things at one place differ among themselves. What matters is how a thing moves relative to one particular family of free fallers.
+- Rests on: R30, R32.
+- Consequence: Allen's picture, as stated, does not select the fallers. It needs something that picks one family out of all the freely falling.
+
+**64. Among round families of free fallers, exactly one sees plain space, and it can be picked out far away.** *(Calculation)*
+- Take families of things falling straight toward a round mass, each family alike in all directions. For each, compare the distance between two rings around the mass with what their circumferences would imply in plain space:
+
+| family | near the mass | far away |
+|---|---|---|
+| at rest far away | 1.00000 | 1.00000 |
+| moving inward at 0.3 c far away | 0.95394 | 0.95394 |
+| moving inward at 0.6 c far away | 0.80000 | 0.80000 |
+| dropped from rest at a finite height | 1.02062 | never gets there |
+| held still (not falling) | 1.11803 | 1.00000 |
+
+- Only the family at rest far away gives 1 everywhere. The others are not plain **even far away**: things converging from all sides are not at rest with one another, so they do not share a plain space to begin with.
+- So the selection can be made without looking near the mass: *take the family that forms plain space far away.* That is the family at mutual rest there. (Its mirror image, moving outward, also qualifies.)
+- Rests on: the established description of a round, non-spinning mass. Standard physics (the Martel–Poisson family).
+
+**65. What Allen's picture supplies for the selection, and what it does not.** *(Deduction)*
+- **Supplies:** where to look. The standard of plain space is to be found among things in natural passage, not among things held. Combined with "plain far away" (result 64) this picks a unique family, and the criterion does not use the answer near the mass.
+- **Does not supply:**
+  - that natural passage *keeps* the space plain all the way in. That is the content of R38(b)/R40 and is still assumed;
+  - a standard when there is no far plain region, as in a uniform pull;
+  - a family at all for a spinning mass. In established physics a spinning mass admits no family of observers whose shared space is plain. So R40 cannot be exactly right in general. For the Sun the difference is far below anything discussed here.
+- **A pointer from our own results:** result 58 was derived, not assumed, and it is an identity about exactly this family. A held-still clock's slowing *relative to far away* equals motion-slowing at the speed of the faller *from rest far away*. So for clocks this family was not chosen. R38 asks rods to follow the same family.
+- Verdict on Allen's question: his picture, with one addition, gives a reason for *which* fallers. It does not give a reason *why* their space is plain.
+
+**66. Why the fall speed would be exactly Newton's.** *(Calculation + Experiment)*
+- Kept separate from results 63–65.
+- "The escape speed is exactly √(2GM ÷ r)" is the same statement as: **the inverse-square law holds exactly in the faller's own time**, with distance from the centre read from circumference.
+- The law could instead be exact in someone else's terms. Each choice gives a different exact form of the slowing, all agreeing for falling and for clocks:
+
+| the inverse-square law is exact for | form of slowing | Mercury, seconds of arc a century |
+|---|---|---|
+| a thing in free fall, in its own time | √(1 − 2u) | **42.98** |
+| a thing held still, reckoning stretched distance | 1 − u | 35.82 |
+| a thing held still, reckoning plain distance | exp(−u) | 28.65 |
+
+- Observed: 42.98.
+- So an independent requirement that would do it: *the mass's influence spreads evenly over spheres, with nothing gained or lost in empty space, and the reckoning in which that is exact is free fall's own.* The spreading idea is what the inverse-square law has always expressed. The new content is whose reckoning.
+- It is a different assumption from R40. One can hold either without the other.
+- Fits Allen's picture (G8): the law is plain for natural passage and distorted for things held.
+- Limits: still an assumption. In established physics it is a consequence of the field equations. Claude knew which row would win.
+- Rests on: R38, R41; result 61.
+
+**67. Whose clock.** *(Calculation)*
+- For R39. At the Sun's edge take two rings around the Sun whose circumferences differ by 2π km. How far apart are they?
+  - By light time on a clock **held still** there: 1 km plus 2.12 mm.
+  - By light time on a clock **falling past** (from rest far away): 1 km.
+  - By a **far-off clock** timing the same hop: no local distance; light appears to take longer by 4.25 parts in a million.
+- Three clocks, three descriptions of one situation: stretched space, plain space, slowed light.
+- Rests on: R38, R39.

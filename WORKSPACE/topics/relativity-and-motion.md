@@ -1,0 +1,80 @@
+# Relativity and motion
+
+*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction or withdrawal, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
+
+## [11 · Change without becoming, three conservations, the shared budget](../notes/11-time-and-the-shared-budget.md)
+
+Change without becoming; three conservations kept apart; what "change" means with no time of its own; the budget rule and its test. Results 41–45.
+
+Checks: [time_and_budget.py](../checks/time_and_budget.py)
+
+Results 41–45:
+
+- **41** Three things that are not the same.
+- **42** A pattern can change without anything becoming actual.
+- **43** What "change" can mean for a pattern with no time of its own.
+- **44** The budget in known physics is between travel and turning.
+- **45** The budget rule tested on a case not used to choose it.
+
+## [12 · An unstable particle at different speeds](../notes/12-lifetime-and-speed.md)
+
+An unstable particle at different speeds: its longer life from the turning rule alone; what that says about turning and becoming. Results 46–50.
+
+Checks: [lifetime_and_speed.py](../checks/lifetime_and_speed.py)
+
+Results 46–50:
+
+- **46** All change without becoming is unequal turning.
+- **47** An unstable thing is a pattern with a spread of turning rates. ⚠
+- **48** Lifetime against speed, from the turning rule alone.
+- **49** Limits of result 48.
+- **50** The timing of what can become actual follows the budget.
+
+## [45 · The budget for composites](../notes/45-budget-for-composites.md)
+
+Whether an interaction can reveal absolute motion when composites obey the budget; not assuming the composite's rest energy. Results 255–260.
+
+Checks: [budget_for_composites.py](../checks/budget_for_composites.py)
+
+Results 255–260:
+
+- **255** Does the budget, as it stood, exclude a preferred state of motion? No.
+- **256** Apply the budget to the pair as one pattern.
+- **257** Can an interaction reveal absolute motion while every pattern obeys the same budget?
+- **258** Was the answer assumed in specifying the composite's rest energy?
+- **259** A dependence on motion that changes no energy.
+- **260** What this does and does not establish; attempts to break.
+
+## [46 · Passage, motion and commitment](../notes/46-passage-motion-and-commitment.md)
+
+Identical turning rates with opposite passage; the conditional proof and its condition; whether commitment frequency could reveal absolute motion. Results 261–267.
+
+Checks: [passage_and_motion.py](../checks/passage_and_motion.py)
+
+Results 261–267:
+
+- **261** Identical turning rates, opposite passage.
+- **262** What separately adjustable energies can and cannot detect.
+- **263** Continuous change cannot alter passage odds.
+- **264** Can our existing rules justify the condition?
+- **265** Commitment: a separate question.
+- **266** The two questions kept apart.
+- **267** Trying to break it.
+
+## [47 · Closing off, and what motion is relative to](../notes/47-closing-off-and-rest.md)
+
+The shorter proof by closing off; its kinship with what commitment preserves; three constructions of a preferred state of motion from relationships. Results 268–275.
+
+Checks: [closing_off_and_rest.py](../checks/closing_off_and_rest.py)
+
+Results 268–275:
+
+- **268** The shorter proof: closing off alternatives.
+- **269** Does closing off follow from what is on trial?
+- **270** What it has in common with what commitment preserves.
+- **271** What would absolute motion be relative to?
+- **272** Construction 1: a web with a grain.
+- **273** Construction 2: the totality of other patterns.
+- **274** Construction 3: from becoming.
+- **275** Summary, and attempts to break.
+

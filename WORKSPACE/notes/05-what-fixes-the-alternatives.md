@@ -87,3 +87,42 @@ By section 5 the addition can be small: a rule that produces **one** commitment 
 - **Size or mass.** Bounded below by molecules of about 2,000 atoms that still cancel. Those molecules are large but well isolated, which fits "records, not size" as far as it goes.
 
 What would distinguish them: a large thing kept isolated (few records) against a small thing that leaves many records. The record and escape candidates say the first still cancels; the size candidate says eventually it does not.
+
+---
+
+## Full record: results 17–22
+
+*The numbered results of this investigation, moved here unchanged from RESULTS.md in the reorganisation of 1 January 2027 (only link paths adjusted). Corrections made in later exchanges are marked in place; where a statement has been corrected or withdrawn, the marked correction is the current position. Index of all results: [RESULTS.md](../../RESULTS.md).*
+
+**17. The experimenter never chooses the alternatives directly.** *(Deduction)*
+- Says: in the eraser, the experimenter chooses which device the marker meets next. The device responds differently to some alternatives and not others, and that fixes what is settled. "No experimenter choosing" is the ordinary case.
+- Rests on: R22.
+- Limits: R22 is Claude's reading of R3 and has not been ruled on.
+
+**18. Faint records multiply.** *(Calculation + Experiment)*
+- Says: if a route nudges many markers, the overall likeness is the product of the individual ones. 1,000 markers each 99% alike leave 0.004% of the cancellation.
+- Rests on: result 12, R17.
+- Experiment: fullerene fringes fade progressively as background gas is added, in quantitative agreement with the theory (Hornberger et al. 2003).
+- Rules out: the idea that a record must be strong to matter.
+
+**19. Erasing needs every marker.** *(Calculation)*
+- Says: cancellation returns in sorted piles only if every marker is read in the blurred way. One unread marker caps what comes back at that marker's own likeness. One unread perfect marker leaves nothing.
+- Rests on: result 12, R17.
+
+**20. Only some alternatives survive being recorded again.** *(Deduction + Calculation)*
+- Says: let further things respond to "where." A "where" answer, read again after another record, is the same with certainty. A blurred answer is the same only half the time. So only "where" alternatives can pile up independent, agreeing traces.
+- Rests on: results 12 and 18, R22, R23.
+- For the meteor: the alternatives are "hit here" against "hit there," fixed by what Moon rock, dust and sunlight respond to. The impact is recorded in an enormous number of traces that agree. Any one could be consulted and none needs to be.
+- Status: this is the standard account of how definite alternatives are selected (decoherence; Zurek's pointer states and redundant records). Reached here from R22 and R23. Not new.
+- Limits: R23 is borrowed.
+
+**21. Given one fact, what must be true of the rest.** *(Deduction)*
+- Says: in a pattern of the whole arrangement, traces of the same event are strictly tied. By R20, once one of them is a fact, it must be true that the others agree with it. If the flash arrived from here, it must be true that the impact was here.
+- Rests on: R17, R20 in Allen's meaning ("whatever must be true given the fact that occurred").
+- Left open, by Allen's ruling in exchange 9: whether this makes the earlier event *actual* retroactively, or only fixes what is true of it (OPEN_QUESTIONS Q14).
+- History: stated in exchange 8 as "one commitment settles everything strictly tied to it," with the reduction "the impact is a fact as soon as any one of its consequences commits." That went further than Allen's meaning (X11).
+
+**22. What the rules still do not deliver.** *(Deduction)*
+- Says: results 18–20 fix the *set* of alternatives and make undoing ever harder. They do not make one alternative actual, and they never make undoing impossible. Under the rules so far, the meteor's impact is a fact only for all practical purposes. Allen's premise (R3) says more than that.
+- Rests on: results 14, 18, 19.
+- Consequence: something must still be added: a rule for when a commitment occurs (OPEN_QUESTIONS Q1).

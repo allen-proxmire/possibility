@@ -86,3 +86,32 @@ The earlier "count" and "size" candidates merge into this once they are read as 
 ## Not done
 
 No measure has been proposed from inside the picture. That is OPEN_QUESTIONS Q17.
+
+---
+
+## Full record: results 23–25
+
+*The numbered results of this investigation, moved here unchanged from RESULTS.md in the reorganisation of 1 January 2027 (only link paths adjusted). Corrections made in later exchanges are marked in place; where a statement has been corrected or withdrawn, the marked correction is the current position. Index of all results: [RESULTS.md](../../RESULTS.md).*
+
+**23. Escape beyond recall is not fixed there and then.** *(Deduction + Experiment)*
+- Says: whether a trace is ever brought back depends on what it meets later, far away. Two impacts alike in every local respect could differ only in whether a mirror sits far ahead. So "escaped beyond recall" is not determined by the conditions present when and where a commitment would occur.
+- A local form fails too. "Nothing that starts from here afterwards can catch it" is fixed locally by the speed limit. But in delayed erasure the marker is already in flight, a device ahead of it erases the record, and cancellation returns in the sorted counts, even after the other particle has been registered (Kim et al. 2000).
+- Rests on: G2 used as a test; results 12, 19.
+- Rules out: X10.
+- Answers Allen's question in exchange 9: no.
+
+**24. Record-based rules put the fact after its consequences.** *(Deduction)*
+- Says: "a count of records" and "a trace has escaped" both define a commitment by consequences it has already had (R22b). Allen's premise has the order the other way: a commitment is "a consequence that can itself have consequences," and every trace might disappear while "it will still have happened."
+- Rests on: R3, Allen's distinction in exchange 9.
+- Correction: Claude's meteor account in exchange 8 had this backwards. The many traces explain why cancellation is gone and which kind of alternative is in play. They do not explain why the impact is a fact.
+- Consequence: results 18–20 stand as results about cancellation and about the set of alternatives. They are not an account of commitment.
+- Narrowed in exchange 10 by Allen: "something being capable of consequences doesn't necessarily exclude previous interactions contributing to its commitment." So what is excluded is a fact depending on what comes *after* it. Interactions before and at the commitment may contribute. A count of responses made up to that moment is not excluded by this result.
+
+**25. What a rule for commitment must now satisfy.** *(Deduction, conditional)*
+- Says: three conditions.
+  1. Fixed by conditions when and where it occurs (G2, if Allen adopts it).
+  2. Depends on what the alternatives are capable of, not on what happens afterwards (R22a). *Corrected in exchange 10:* first written as "not on traces already made," which was too strong. Previous interactions may contribute.
+  3. Not triggered by a single response, since one marker's response can be erased (result 13).
+- What survives: some local measure of *how much* difference the alternatives are capable of making, there and then. A meteor striking rock: enormous. One photon's polarization turned by a plate: tiny. The earlier "count" and "size" candidates merge into this.
+- Status: standard quantum mechanics contains no such rule. Any definite version would be a prediction that differs from it. Proposals of this type exist. One, tying the rule to gravity with no new number, has been tested underground, and its natural parameter-free version was ruled out (Donadi et al. 2021); whether that touches the underlying idea is disputed.
+- Limits: conditional on R24 (formerly G2), now on trial. No measure has been proposed from within the picture.

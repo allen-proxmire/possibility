@@ -1,0 +1,82 @@
+# Checks
+
+*Every script, its saved output, and the investigation it belongs to. Run from this folder with `python3 -I name.py`. Scripts need NumPy unless noted; a few read another script in this folder by name, so file names here must not change.*
+
+| Script | Output | Investigation |
+|---|---|---|
+| [agreement.py](agreement.py) | [agreement_output.txt](agreement_output.txt) | [18](../notes/18-agreement-and-the-distant-boundary.md) |
+| [all_destinations.py](all_destinations.py) | [all_destinations_output.txt](all_destinations_output.txt) | [50](../notes/50-all-destinations.md) |
+| [arrival_channels.py](arrival_channels.py) | [arrival_channels_output.txt](arrival_channels_output.txt) | [51](../notes/51-arrival-channels-and-threads.md) |
+| [arrows_for_routes.py](arrows_for_routes.py) | [arrows_for_routes_output.txt](arrows_for_routes_output.txt) | [27](../notes/27-arrows-for-routes.md) |
+| [audit_record_dependence.py](audit_record_dependence.py) | [audit_record_dependence_output.txt](audit_record_dependence_output.txt) | [64](../notes/64-audit-of-the-specification.md) |
+| [availability.py](availability.py) | [availability_output.txt](availability_output.txt) | [86](../notes/86-remaining-available.md) |
+| [binding.py](binding.py) | [binding_output.txt](binding_output.txt) | [34](../notes/34-binding.md) |
+| [borrowed_rule_and_interference.py](borrowed_rule_and_interference.py) | [borrowed_rule_and_interference_output.txt](borrowed_rule_and_interference_output.txt) | [58](../notes/58-borrowed-rule-and-interference.md) |
+| [bottleneck_web9.py](bottleneck_web9.py) | [bottleneck_web9_output.txt](bottleneck_web9_output.txt) | [76](../notes/76-a-bottleneck-and-what-the-count-shows.md) |
+| [box_and_weighting.py](box_and_weighting.py) | [box_and_weighting_output.txt](box_and_weighting_output.txt) | [21](../notes/21-why-travel-counts-twice.md) |
+| [budget_for_composites.py](budget_for_composites.py) | [budget_for_composites_output.txt](budget_for_composites_output.txt) | [45](../notes/45-budget-for-composites.md) |
+| [challenging_the_eight.py](challenging_the_eight.py) | [challenging_the_eight_output.txt](challenging_the_eight_output.txt) | [67](../notes/67-the-eight-challenged.md) |
+| [chance_and_signalling.py](chance_and_signalling.py) | [chance_and_signalling_output.txt](chance_and_signalling_output.txt) | [36](../notes/36-chance-and-signalling.md) |
+| [charged_plates.py](charged_plates.py) | [charged_plates_output.txt](charged_plates_output.txt) | [23](../notes/23-charged-plates.md) |
+| [checks.py](checks.py) | [output.txt](output.txt) | early investigations, notes 01–09 (standard library only) |
+| [chessboard.py](chessboard.py) | [chessboard_output.txt](chessboard_output.txt) | [43](../notes/43-passage-and-interaction.md) |
+| [closing_off_and_rest.py](closing_off_and_rest.py) | [closing_off_and_rest_output.txt](closing_off_and_rest_output.txt) | [47](../notes/47-closing-off-and-rest.md) |
+| [coarse_commitment.py](coarse_commitment.py) | [coarse_commitment_output.txt](coarse_commitment_output.txt) | [93](../notes/93-which-distinctions-can-become-actual.md) |
+| [commitment_concentrates.py](commitment_concentrates.py) | [commitment_concentrates_output.txt](commitment_concentrates_output.txt) | [91](../notes/91-determination-occurrence-and-the-given.md) |
+| [commitment_in_pairs.py](commitment_in_pairs.py) | [commitment_in_pairs_output.txt](commitment_in_pairs_output.txt) | [30](../notes/30-commitment-in-pairs.md) |
+| [commitment_restructures.py](commitment_restructures.py) | [commitment_restructures_output.txt](commitment_restructures_output.txt) | [68](../notes/68-commitment-restructures.md) |
+| [distant_links.py](distant_links.py) | [distant_links_output.txt](distant_links_output.txt) | [48](../notes/48-distant-links.md) |
+| [energy_and_commitment.py](energy_and_commitment.py) | [energy_and_commitment_output.txt](energy_and_commitment_output.txt) | [39](../notes/39-energy-and-commitment.md) |
+| [exclusive_alternatives.py](exclusive_alternatives.py) | [exclusive_alternatives_output.txt](exclusive_alternatives_output.txt) | [55](../notes/55-alternatives-and-counting.md) |
+| [fact_and_possibility.py](fact_and_possibility.py) | [fact_and_possibility_output.txt](fact_and_possibility_output.txt) | [66](../notes/66-fact-and-possibility.md) |
+| [fallers_and_exactness.py](fallers_and_exactness.py) | [fallers_and_exactness_output.txt](fallers_and_exactness_output.txt) | [15](../notes/15-natural-passage-fallers-and-exactness.md) |
+| [four_linked_patterns.py](four_linked_patterns.py) | [four_linked_patterns_output.txt](four_linked_patterns_output.txt) | [88](../notes/88-four-linked-patterns.md) |
+| [gravity_and_light.py](gravity_and_light.py) | [gravity_and_light_output.txt](gravity_and_light_output.txt) | [13](../notes/13-light-bending-and-travel-time.md) |
+| [grouping_for_charges.py](grouping_for_charges.py) | [grouping_for_charges_output.txt](grouping_for_charges_output.txt) | [26](../notes/26-grouping-for-charges.md) |
+| [keeping_distinctions.py](keeping_distinctions.py) | [keeping_distinctions_output.txt](keeping_distinctions_output.txt) | [85](../notes/85-the-stronger-principle-and-the-eraser.md) |
+| [law_of_passage.py](law_of_passage.py) | [law_of_passage_output.txt](law_of_passage_output.txt) | [77](../notes/77-routing-rule-law-preparation.md) |
+| [lifetime_and_speed.py](lifetime_and_speed.py) | [lifetime_and_speed_output.txt](lifetime_and_speed_output.txt) | [12](../notes/12-lifetime-and-speed.md) |
+| [many_relationships.py](many_relationships.py) | [many_relationships_output.txt](many_relationships_output.txt) | [49](../notes/49-many-relationships-and-light.md) |
+| [matter_and_beams.py](matter_and_beams.py) | [matter_and_beams_output.txt](matter_and_beams_output.txt) | [20](../notes/20-matter-and-two-beams.md) |
+| [midpassage_capacity.py](midpassage_capacity.py) | [midpassage_capacity_output.txt](midpassage_capacity_output.txt) | [75](../notes/75-local-and-global-shortage.md) |
+| [occurrence_and_boundaries.py](occurrence_and_boundaries.py) | [occurrence_and_boundaries_output.txt](occurrence_and_boundaries_output.txt) | [62](../notes/62-occurrence-and-the-core.md) |
+| [one_cause.py](one_cause.py) | [one_cause_output.txt](one_cause_output.txt) | [14](../notes/14-one-cause-and-distance.md) |
+| [open_energy_rule.py](open_energy_rule.py) | [open_energy_rule_output.txt](open_energy_rule_output.txt) | [24](../notes/24-capacitor-reversed.md) |
+| [opportunity_and_turning.py](opportunity_and_turning.py) | [opportunity_and_turning_output.txt](opportunity_and_turning_output.txt) | [37](../notes/37-opportunity-and-turning.md) |
+| [opposition_from_reversal.py](opposition_from_reversal.py) | [opposition_from_reversal_output.txt](opposition_from_reversal_output.txt) | [83](../notes/83-cancellation.md), [84](../notes/84-levels-of-opposition-and-keeping-distinctions.md) |
+| [order_and_number.py](order_and_number.py) | [order_and_number_output.txt](order_and_number_output.txt) | [54](../notes/54-stepping-back.md) |
+| [order_and_stages.py](order_and_stages.py) | [order_and_stages_output.txt](order_and_stages_output.txt) | [32](../notes/32-order-and-stages.md) |
+| [order_of_a_relationship.py](order_of_a_relationship.py) | [order_of_a_relationship_output.txt](order_of_a_relationship_output.txt) | [95](../notes/95-the-order-of-a-relationship.md) |
+| [pairs.py](pairs.py) | [pairs_output.txt](pairs_output.txt) | [28](../notes/28-pairs.md) |
+| [pairs_with_routes.py](pairs_with_routes.py) | [pairs_with_routes_output.txt](pairs_with_routes_output.txt) | [29](../notes/29-pairs-with-routes.md) |
+| [partial_commitment.py](partial_commitment.py) | [partial_commitment_output.txt](partial_commitment_output.txt) | [31](../notes/31-partial-commitment.md) |
+| [passage_and_motion.py](passage_and_motion.py) | [passage_and_motion_output.txt](passage_and_motion_output.txt) | [46](../notes/46-passage-motion-and-commitment.md) |
+| [places_from_relationships.py](places_from_relationships.py) | [places_from_relationships_output.txt](places_from_relationships_output.txt) | [42](../notes/42-places-and-internal-states.md) |
+| [refinement_and_all_successions.py](refinement_and_all_successions.py) | [refinement_and_all_successions_output.txt](refinement_and_all_successions_output.txt) | [57](../notes/57-refinement-and-all-successions.md) |
+| [relationship_becomes_actual.py](relationship_becomes_actual.py) | [relationship_becomes_actual_output.txt](relationship_becomes_actual_output.txt) | [94](../notes/94-relationship-identity-and-the-actual.md) |
+| [removing_distinctions.py](removing_distinctions.py) | [removing_distinctions_output.txt](removing_distinctions_output.txt) | [63](../notes/63-commitment-specification.md) |
+| [routes_from_order_and_number.py](routes_from_order_and_number.py) | [routes_from_order_and_number_output.txt](routes_from_order_and_number_output.txt) | [56](../notes/56-routes-from-order-and-number.md) |
+| [self_multiplying.py](self_multiplying.py) | [self_multiplying_output.txt](self_multiplying_output.txt) | [08](../notes/08-multiplying-and-the-fourth-case.md) |
+| [shared_pairs_as_means.py](shared_pairs_as_means.py) | [shared_pairs_as_means_output.txt](shared_pairs_as_means_output.txt) | [89](../notes/89-shared-relationships-as-means.md) |
+| [smallest_whole.py](smallest_whole.py) | [smallest_whole_output.txt](smallest_whole_output.txt) | [72](../notes/72-the-recovery-whole.md) |
+| [speed_independence.py](speed_independence.py) | [speed_independence_output.txt](speed_independence_output.txt) | [16](../notes/16-speed-independence.md) |
+| [spreading_law_counterexample.py](spreading_law_counterexample.py) | [spreading_law_counterexample_output.txt](spreading_law_counterexample_output.txt) | [78](../notes/78-confinement.md) |
+| [spring_and_binding.py](spring_and_binding.py) | [spring_and_binding_output.txt](spring_and_binding_output.txt) | [22](../notes/22-binding-and-tension.md) |
+| [steering_and_history.py](steering_and_history.py) | [steering_and_history_output.txt](steering_and_history_output.txt) | [33](../notes/33-preparation-at-a-distance.md) |
+| [successive_responder.py](successive_responder.py) | [successive_responder_output.txt](successive_responder_output.txt) | [96](../notes/96-successive-response-and-minimum-structures.md) |
+| [thread_web_motion.py](thread_web_motion.py) | [thread_web_motion_output.txt](thread_web_motion_output.txt) | [52](../notes/52-observer-in-the-web.md) |
+| [three_alternatives.py](three_alternatives.py) | [three_alternatives_output.txt](three_alternatives_output.txt) | [09](../notes/09-three-alternatives.md) |
+| [three_into_two.py](three_into_two.py) | [three_into_two_output.txt](three_into_two_output.txt) | [74](../notes/74-room-and-commitment.md) |
+| [three_level_responder.py](three_level_responder.py) | [three_level_responder_output.txt](three_level_responder_output.txt) | [40](../notes/40-three-level-responder.md) |
+| [time_and_budget.py](time_and_budget.py) | [time_and_budget_output.txt](time_and_budget_output.txt) | [11](../notes/11-time-and-the-shared-budget.md) |
+| [time_history_and_core.py](time_history_and_core.py) | [time_history_and_core_output.txt](time_history_and_core_output.txt) | [61](../notes/61-commitment-history-time.md) |
+| [turning_only_interaction.py](turning_only_interaction.py) | [turning_only_interaction_output.txt](turning_only_interaction_output.txt) | [44](../notes/44-turning-only-interaction.md) |
+| [two_additions.py](two_additions.py) | [two_additions_output.txt](two_additions_output.txt) | [25](../notes/25-two-additions.md) |
+| [two_places.py](two_places.py) | [two_places_output.txt](two_places_output.txt) | [38](../notes/38-two-connected-places.md) |
+| [two_waves.py](two_waves.py) | [two_waves_output.txt](two_waves_output.txt) | [19](../notes/19-two-waves.md) |
+| [unused_opportunity.py](unused_opportunity.py) | [unused_opportunity_output.txt](unused_opportunity_output.txt) | [65](../notes/65-unused-opportunity.md) |
+| [valley_and_location.py](valley_and_location.py) | [valley_and_location_output.txt](valley_and_location_output.txt) | [35](../notes/35-valley-and-location.md) |
+| [value_and_rate.py](value_and_rate.py) | [value_and_rate_output.txt](value_and_rate_output.txt) | [59](../notes/59-value-and-rate.md) |
+| [volume_rule.py](volume_rule.py) | [volume_rule_output.txt](volume_rule_output.txt) | [17](../notes/17-the-volume-rule.md) |
+| [web_instruments.py](web_instruments.py) | [web_instruments_output.txt](web_instruments_output.txt) | [53](../notes/53-instruments-inside-the-web.md) |
+| [where_and_when.py](where_and_when.py) | [where_and_when_output.txt](where_and_when_output.txt) | [41](../notes/41-where-and-when.md) |

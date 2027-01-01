@@ -104,3 +104,47 @@ A candidate refinement: what matters is whether the local conditions let the mul
 - What happened: not refuted; threshold pushed above about 120; no credit, because the threshold is free.
 
 If the refinement is tried, it needs its own third case chosen in advance (OPEN_QUESTIONS Q19).
+
+---
+
+## Full record: results 26–28
+
+*The numbered results of this investigation, moved here unchanged from RESULTS.md in the reorganisation of 1 January 2027 (only link paths adjusted). Corrections made in later exchanges are marked in place; where a statement has been corrected or withdrawn, the marked correction is the current position. Index of all results: [RESULTS.md](../../RESULTS.md).*
+
+**26. Irreversible, independent of the future, and entirely local are three different things.** *(Deduction)*
+- Says: Allen's three propositions (exchange 10) are logically separate.
+  - **Entirely local implies independent of the future**, since the future is not among the conditions present there and then.
+  - **Independent of the future does not imply entirely local.** A fact could depend on distant present conditions, or on earlier interactions whose effects are now elsewhere.
+  - **Irreversible is independent of both.** It is about what can be done afterwards, not about what fixed the fact.
+- Examples from this investigation:
+  - Escape beyond recall, strong form: irreversible by definition; not independent of the future; not local.
+  - Escape, local form: local and independent of the future; but the "facts" it names can be undone (delayed erasure).
+  - A threshold rule such as R25: local and independent of the future by construction; irreversible only by stipulation.
+  - Standard quantum mechanics with no commitment rule: nothing is strictly irreversible.
+- Rests on: definitions only.
+
+**27. What differs at the plate and at the detector.** *(Deduction)*
+- Says: not the photon's eventual consequences. A single photon could determine something enormous, and that is as true at the plate as at the detector if a detector lies ahead. That potential depends on what is downstream, so it is not local.
+- What differs locally:
+  - **Plate.** The plate comes out the same whichever alternative the photon carries. The difference stays in one carrier, the photon itself.
+  - **Detector.** The difference is copied into a very large number of charges, each of which alone tells the alternatives apart. Stored energy powers the copying, and earlier interactions put that energy there.
+- So the capacity for consequences is not the photon's alone. It belongs to the photon together with its immediate surroundings.
+- Rests on: R22a, R24; ordinary facts about wave plates and avalanche detectors (figures from memory).
+- Fits Allen's qualification: previous interactions (the charging of the detector) contribute.
+
+**28. The multiplicity rule tested against a third case.** *(Experiment)*
+- The rule (R25), held fixed: commitment when the number of separate carriers, each alone telling the alternatives apart, passes a threshold.
+- Third case, not used to choose it: "cat" states in a quantum processor, where the alternatives are "every qubit 0" and "every qubit 1." Every qubit alone tells them apart. A state of 120 qubits has been prepared and its coherence certified (Javadi-Abhari et al. 2025; earlier, 14 ions, Monz et al. 2011).
+- Outcome: multiplicity of about 120 does not commit. Cancellation between the alternatives is still there when all carriers are brought together.
+- What this is worth:
+  - **A bound.** The threshold is above about 120.
+  - **No credit.** With a free threshold the rule could have absorbed either outcome.
+  - **Not refuted.** A threshold of a few would have been. Nothing forces a finite threshold at all: every experiment so far is consistent with no commitment rule.
+- What it shows about the quantity: count alone may be the wrong thing. In a detector each carrier makes more.
+- Rests on: R25, R24, result 19.
+- **Corrected in exchange 11**, after Allen asked how the state was prepared. Claude had written that in the processor "the carriers are held isolated and stay 120." Checked against the paper:
+  - One root qubit is put in superposition. Gates then pass the distinction outward along the chip's couplings, breadth-first, through 18 layers. So the distinction **was multiplying during preparation.** Each step is an outside gate.
+  - The root qubit was disentangled early and re-entangled only in the final layer. Carriers can be taken out and put back.
+  - Runs flagged by error checks were discarded; 28% were kept. The checks do not detect the kind of error a commitment would be.
+  - Fidelity 0.56 means the relationship between the alternatives survived in part, not in full.
+- So the bound is narrower than first stated: a rule that commits **every time** below about 120 carriers is ruled out. A rule that commits with some chance is not (OPEN_QUESTIONS Q21).

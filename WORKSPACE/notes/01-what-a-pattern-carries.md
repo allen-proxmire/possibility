@@ -49,3 +49,37 @@ Let a contribution also carry a polarization, written as a pair (horizontal part
 - A with C: |1 + i|² = 2.
 
 With one angle only, AB = 2 and BC = 2 would force AC to be 0 or 4. Here it is 2. So that rule holds only when a single angle is all that tells the routes apart.
+
+---
+
+## Full record: results 1–5
+
+*The numbered results of this investigation, moved here unchanged from RESULTS.md in the reorganisation of 1 January 2027 (only link paths adjusted). Corrections made in later exchanges are marked in place; where a statement has been corrected or withdrawn, the marked correction is the current position. Index of all results: [RESULTS.md](../../RESULTS.md).*
+
+**1. Simple adding of odds fails.** *(Experiment)*
+- Says: opening a second route can lower the odds of arrival at a spot.
+- Rests on: R4, R5, R6.
+- Limits: the experiment was used to choose the rules, so it earns no credit as a prediction.
+- Rules out: X1, "only an amount."
+
+**2. Cancellation needs an opposite.** *(Deduction)*
+- Says: odds are never negative, so whatever cancels is not odds. Contributions must be combined first and turned into odds afterwards.
+- Rests on: R5, R7.
+- Rules out: any picture in which a route carries only a chance.
+
+**3. A sign is not enough.** *(Deduction)*
+- Says: a plus-or-minus contribution cannot satisfy R8. Holds with or without linearity.
+- Why: a step that keeps size can only keep or flip a signed number, and no such step done twice is a reversal. Without the size condition, a smooth step on a line done twice can never reverse the line either. A random flip, done twice, is not a certain reversal.
+- Rests on: R8.
+- Rules out: X2.
+
+**4. One angle is sufficient for the two-route delay.** *(Deduction)*
+- Says: size plus one direction angle satisfies R8. A quarter turn, twice, is a reversal.
+- Rests on: R8, R12.
+- Limits: **not shown necessary.** Directions in a larger space also work. Claude overclaimed this in exchange 2 and corrected it in exchange 3 at Allen's prompting.
+
+**5. Same odds, different pattern.** *(Deduction)*
+- Says: two patterns can give the same odds for each route alone and differ only in the angle between routes. They then give different odds when both routes are open.
+- Rests on: R12, result 7.
+- Answers Allen's lead: "Could two patterns give the same odds at every place and still differ in the relationships among the possibilities?" Within this model, yes.
+- Limits: shown for routes. Not yet stated for "every place" in a full pattern.

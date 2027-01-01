@@ -65,3 +65,69 @@ Sizes multiply, so odds of independent things multiply. A check, not an input.
 6. One rate per member.
 
 Breaks: bound things (cross term in the energy); a negative energy would flip the conclusion; identical things not considered.
+
+---
+
+## Full record: results 136–141
+
+*The numbered results of this investigation, moved here unchanged from RESULTS.md in the reorganisation of 1 January 2027 (only link paths adjusted). Corrections made in later exchanges are marked in place; where a statement has been corrected or withdrawn, the marked correction is the current position. Index of all results: [RESULTS.md](../../RESULTS.md).*
+
+**136. Two independent patterns of equal energy: the pair makes a half turn.** *(Deduction)*
+- Allen's case (exchange 31): two completely independent patterns of equal definite energy. Energies add. Each turns a quarter turn in the same interval.
+- A rate of turning is an energy (R30), and turning adds (R32). The pair has twice the energy, so it turns twice as fast. In the interval in which each member makes a quarter turn, the pair makes a **half turn: it is reversed.** Set against an undelayed alternative, it cancels.
+- Standard physics by this route: a composite's wave is set by its total energy and mass.
+
+**137. Without assuming how things combine: the pair's space holds two parts.** *(Calculation)*
+- Each member's arrow lies in a plane. By R59 the pair's arrow is built from products of the members' arrows. With nothing further assumed, that gives four dimensions.
+- Turning member A a quarter turn (X) and turning member B a quarter turn (Y) each give reversal when done twice, and they can be done in either order. Then the four dimensions split in two:
+  - an **agree** part, two dimensions, where X and Y do the same thing;
+  - a **differ** part, two dimensions, where X does the opposite of Y.
+- Delaying the whole experiment turns the two parts at different rates:
+
+| member rates | agree part | differ part | energies adding requires |
+|---|---|---|---|
+| 1, 1 | 2 | 0 | 2 |
+| 1, 3 | 4 | 2 | 4 |
+| 2, 5 | 7 | 3 | 7 |
+
+- The agree part turns at the sum. The differ part turns at the difference. An ordinary product of two arrows lies half in each.
+
+**138. The energy-turning rule requires the members' quarter turns to act alike.** *(Deduction + Calculation)*
+- Allen asked whether the rule requires that turning either member a quarter turn has exactly the same effect on the pair. **Yes.**
+- The pair has one definite energy, the sum, so it is a single-rate pattern turning at the sum of the rates. Only the agree part does that. On it, turning A alone and turning B alone give the same result (likeness +1.0000). On the differ part they give opposite results (−1.0000).
+- Equal energies, each member a quarter turn, the pair against an undelayed alternative:
+
+| arrangement | likeness |
+|---|---|
+| agree part only | −1.0000 (reversed, as result 136 requires) |
+| differ part only | +1.0000 (unchanged) |
+| the whole four dimensions | 0.0000 (half of it reversed) |
+
+- With unequal energies the same holds: the rival turns at the difference, 2 against the required 4.
+
+**139. The rival, and what excludes it.** *(Deduction)*
+- **Rival 1, the differ part:** turning one member forward acts on the pair as turning the other backward. With equal energies the pair then does not turn at all; with unequal energies it turns at the difference.
+- **Rival 2, all four dimensions:** every pair pattern holds a sum-rate half and a difference-rate half. Its fringe against a common delay shows two rates (0.50 at rate 2 and 0.50 at rate 4, for member rates 1 and 3) where the agree part shows one (1.00 at rate 4).
+- **Excluded by rules already on trial:** R30 (a rate of turning is an energy) with R32 (turning adds for components sharing a route), given that the energies of independent things add. A pair with energy 4 cannot turn at rate 2.
+- Not excluded by: adding, grouping, reversal, smoothness, or the multiplying of odds for independent things. Both rivals respect all of those.
+
+**140. What comes out without having been put in.** *(Calculation)*
+- On the agree part the pair's arrow is, in coordinates, the product of the two members' arrows read as numbers with one angle each: (0.755989, −0.008248) both ways. On the differ part it is the same product with one member reflected.
+- So the usual multiplication of contributions for independent things was not assumed. It is what is left when the difference-rate part is excluded.
+- Check not used to choose it: the size of the pair's arrow squared is the product of the members' (0.571588 = 0.571588). Odds of independent things multiply.
+- Bears on Q71: one quarter-turn does serve a pair of independent things. Sums of such products (R17, things that are "the same in everything") lie in the agree part too.
+
+**141. Assumptions, and attempts to break.** *(Accounting + Deduction)*
+- Assumptions:
+  1. arrows for routes add in the ordinary way (provisional, at Allen's direction);
+  2. R59 (a), (b), (c);
+  3. energies of independent things add (given by Allen for this case);
+  4. a rate of turning is an energy, for a pair as for one thing (R30, R32);
+  5. both energies positive, so that "forward" means the same for each member. **This is where a common sense of turning enters.** Allen has left the common sense open in general. For two independent things with positive energies that add, it is forced.
+  6. each member has one rate. For several rates, apply part by part.
+- **Things that are bound.** Their energies do not simply add: there is a cross term (result 121). Then the pair has no single rate from the sum, and this argument does not apply as it stands. Not examined.
+- **If one member had negative energy** the conclusion would flip to the differ part. Excluded only by assumption 5.
+- **Is result 136 observed?** Composite things do show waves set by their total mass, and pairs of light quanta show fringes at half the spacing. *From memory; not checked.* A test of the sum rate, not used to choose anything here.
+- **Identical things.** Not considered.
+- **R59 (b)** is independence again, the same form as R6 and R57b, assumed a third time in a third place.
+- Verdict: not broken. The quarter turns must agree, conditionally on the list above.

@@ -125,3 +125,12 @@ Novelty is unchecked in every case. No literature search was made for this revie
 5. **Detecting rest from inside a web of light-like threads**: a count per length is what gives it away. A short note; possibly known.
 
 The first two seem to me the likeliest to stand alone.
+
+---
+
+## Full record: results 359
+
+*The numbered results of this investigation, moved here unchanged from RESULTS.md in the reorganisation of 1 January 2027 (only link paths adjusted). Corrections made in later exchanges are marked in place; where a statement has been corrected or withdrawn, the marked correction is the current position. Index of all results: [RESULTS.md](../../RESULTS.md).*
+
+**359. Correction of rule citations in results 322–358.** *(Correction, exchange 63)*
+- In several recent results and in R83, R85, R86 I cited early rules by wrong numbers (R2, R4, R5, R6, R9, R36 where R19, the square rule, R20, R17, R8, R34 were meant). Found while reviewing the programme. The citations are corrected in place. No conclusion depended on the numbers.

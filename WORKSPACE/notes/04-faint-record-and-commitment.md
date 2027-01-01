@@ -83,3 +83,44 @@ Summed over all marker readings, the odds at the spot are the same whether the m
 - **Which alternatives?** A commitment picks one out of a set. The same marker can be read in a route-telling way or a blurred way. What decides the set, when no experimenter is choosing? (OPEN_QUESTIONS Q12.)
 - **When?** (OPEN_QUESTIONS Q1.) If there is a physical trigger such as size, interference of molecules of about 2,000 atoms (Fein et al. 2019) puts it above that.
 - **Circularity.** R18 defines commitment as what no recombining can undo. That is testable but does not say when it happens (Q7).
+
+---
+
+## Full record: results 12–16
+
+*The numbered results of this investigation, moved here unchanged from RESULTS.md in the reorganisation of 1 January 2027 (only link paths adjusted). Corrections made in later exchanges are marked in place; where a statement has been corrected or withdrawn, the marked correction is the current position. Index of all results: [RESULTS.md](../../RESULTS.md).*
+
+**12. A faint record: fading, trade-off and erasure.** *(Calculation + Experiment)*
+- Says: let each route leave a marker in a condition, and let the two conditions be partly alike. Then
+  - cancellation fades in step with how alike the conditions are;
+  - (fringe strength)² + (how well the marker tells the route)² cannot exceed 1;
+  - reading the marker in a way that blurs the two routes, and sorting arrivals by the reading, gives piles that each show cancellation.
+- Rests on: results 7 and 9, R17.
+- Experiment: trade-off measured in an atom interferometer in 1998 (Dürr, Nonn, Rempe). Marking and erasing shown with a real double slit in 2002 (Walborn et al.).
+- Limits: R17 was chosen to reproduce the fading. The trade-off and erasure then follow with nothing adjusted.
+- Rules out: separate patterns for separate things. Rules out the need for "partial commitment."
+
+**13. A record of the route is not a commitment to the route.** *(Deduction from 12 and the erasure experiments)*
+- Says: if the marker had committed to a route-telling condition, the sorted piles would show no cancellation. They do. So a record that can still be erased is not a commitment to what it records.
+- Rests on: result 12, R18.
+- Rules out: X6.
+- Limits: narrowed in exchange 6 (X9). It does **not** show that nothing became actual at the marker. See result 16.
+- Bears on Allen's own question: "Where did I establish that nothing became actual along the way?" The erasure experiments show that nothing telling the route did, at the marker.
+
+**14. This experiment cannot locate commitment.** *(Deduction)*
+- Says: the odds at the spot, taken over all marker readings, are the same whether or not the marker committed, and whichever alternatives it committed among. Only recombining the marker's alternatives can tell.
+- Rests on: results 7, 9, 12.
+- Consequence: the faint record does not break R9, and it does not say when a commitment happens.
+
+**15. A lower bound, if commitment has a size trigger.** *(Experiment)*
+- Says: molecules of up to about 2,000 atoms (over 25,000 atomic mass units) still show cancellation (Fein et al. 2019). Any size trigger lies above that.
+- Rests on: option 1 of OPEN_QUESTIONS Q1, which has not been chosen.
+
+**16. Something can definitely happen at the marker without settling the route.** *(Calculation + Experiment)*
+- Says: read the marker in a way that blurs the two routes. The reading is a definite event. Cancellation is complete in each sorted pile. Read it in a way that tells the route, and cancellation is gone. So a commitment settles the alternative that became actual, and not everything about the pattern.
+- Rests on: results 7, 9, 12; that a detector reading is a commitment if anything is.
+- Experiment: the erasure experiments (Walborn et al. 2002).
+- Rules out: X8, "a commitment settles everything about the pattern."
+- Consequence: sharp commitment and smooth fading are compatible. A marker could even commit among alternatives that only partly tell the route; part of the cancellation would then be lost for good and the rest kept.
+- Limits: says nothing about what fixes the set of alternatives (OPEN_QUESTIONS Q12).
+- Origin: Allen's question in exchange 6.

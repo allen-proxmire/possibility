@@ -65,3 +65,37 @@ Assume a spot's odds depend only on the size of its own total (R13), and try odd
 **Dropping the power-rule form, for plus/minus contributions — a sketch, not a proof.**
 Let odds = g(w) with g smooth, g(0) = 0, g > 0 otherwise. Suppose g(x) + g(y) is conserved along a gradual linear mixing of two alternatives. The curves g(x) + g(y) = constant are then the paths of a linear flow that stay bounded, and such paths are ellipses. So g(x) + g(y) is a function of a quadratic expression in x and y. Since the left side has no cross term and treats x and y alike, the expression is x² + y² up to scale, and g(w) = k·w².
 Gaps: that the flow's paths are closed curves; that "function of a quadratic" must be the quadratic itself. To be written out (OPEN_QUESTIONS Q9). Not attempted for contributions with an angle.
+
+---
+
+## Full record: results 6–9
+
+*The numbered results of this investigation, moved here unchanged from RESULTS.md in the reorganisation of 1 January 2027 (only link paths adjusted). Corrections made in later exchanges are marked in place; where a statement has been corrected or withdrawn, the marked correction is the current position. Index of all results: [RESULTS.md](../../RESULTS.md).*
+
+**6. Order alone does not give adding.** *(Calculation)*
+- Says: the rule x + y + xy(x + y) ignores order, has a "nothing," and has opposites, yet 1, 1, −1 gives −9 or 1 depending on grouping.
+- Rules out: X4.
+
+**7. "Add first" follows from order and grouping.** *(Deduction, using borrowed mathematics)*
+- Says: if combining ignores order and grouping, is smooth, has a "nothing," has opposites and does not wrap around, then after relabeling the contributions it is ordinary addition.
+- Rests on: R7, R9, R10, R11.
+- Limits: conditional on R9, which is on trial. The theorem is quoted from memory and not yet checked against a source (WORKSPACE/REFERENCES.md). Opposites are still supplied by observation.
+- Supersedes: X3.
+
+**8. Grouping does not give linearity. Two further assumptions together do, over ordinary numbers.** *(Deduction + Calculation)*
+- Says: let contributions add but let a device cube what passes. Grouping holds at every spot; linearity fails. Linearity needs both of:
+  - **R15**, devices see only the total;
+  - **R19**, whole routes add.
+  Together they say (device on the sum) = (sum of device on each). With R10 the device must then act linearly.
+- The cubing device against each:
+  - cube the **total**: two routes of 1 give 8. Satisfies R15 (a single route carrying 2 also gives 8). Breaks R19 (each route alone gives 1, and 1 + 1 is not 8).
+  - cube **each route**: gives 2. Satisfies R19. Breaks R15.
+- Rests on: result 7, R10, R15 and R19 (both on trial).
+- Limits: gives linearity over ordinary numbers only. A device could still mirror-flip the angle (G1).
+- Corrects: X5. **Itself corrected in exchange 6 (X7):** Claude first claimed R15 alone was the missing assumption. Allen checked and found the cubing device satisfies it.
+
+**9. Odds = size squared.** *(Deduction, using borrowed mathematics)*
+- Says: with linear mixing, conserved total odds and gradual mixing, the only power rule is the square. Every other power allows only reshuffles and sign or angle changes.
+- Rests on: result 8, R13, R14, R16.
+- Limits: linearity is essential. Without it any power can be conserved: stretch the weights, rotate, stretch back (checked). For plus/minus contributions the power-rule restriction can be dropped, by a sketch that is not yet a proof. For contributions with an angle it has not been dropped.
+- History: stated in exchange 2 without the linearity condition. Corrected in exchange 3.

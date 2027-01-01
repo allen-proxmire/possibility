@@ -113,3 +113,29 @@ Claude wrote in exchange 11 that with independence from the future, "what remain
 ## A question this raises
 
 Tree-like counts make any sharp threshold safe. Successive branching gives tree-like counts: each new carrier records only something earlier carriers already told apart. Side-by-side responses do not. Whether the alternatives that matter physically are tree-like is open (OPEN_QUESTIONS Q26).
+
+---
+
+## Full record: results 33–35
+
+*The numbered results of this investigation, moved here unchanged from RESULTS.md in the reorganisation of 1 January 2027 (only link paths adjusted). Corrections made in later exchanges are marked in place; where a statement has been corrected or withdrawn, the marked correction is the current position. Index of all results: [RESULTS.md](../../RESULTS.md).*
+
+**33. When a sharp rule for several alternatives is consistent.** *(Deduction, using borrowed mathematics)*
+- Says: suppose a rule keeps some pairs' relationships in full and cuts the others. The whole pattern stays consistent, meaning no way of reading the arrangement gets negative odds, exactly when "kept" is transitive: if A–C is kept and C–B is kept, A–B must be kept. Then the alternatives fall into blocks.
+- A test that needs no threshold value: the rule is consistent at **every** threshold exactly when the counts are tree-like, meaning that among any three alternatives the two largest counts are equal.
+- Rests on: results 7 and 9; the Schur product theorem (from memory).
+- Checked: agreement in all 22,230 random cases tried; all 1,014 tree-like arrangements consistent at every threshold.
+
+**34. The sharp pairwise count fails for three alternatives.** *(Calculation)*
+- Arrangement: two detectors, each responding weakly with n carriers. A: left fired. B: right fired. C: neither fired.
+- Counts: A–B differ in 2n carriers. A–C and B–C differ in n each. Not tree-like.
+- For any threshold above n and up to 2n, the rule cuts A–B and keeps A–C and B–C. Starting from equal odds with every relationship intact, one way of reading the arrangement (C against A and B together) then has odds of −14%.
+- For every threshold of 2 or more there is such an arrangement. So the failure does not depend on the threshold's value.
+- Answers Allen's questions in exchange 12: different pairs **do** reach the threshold independently; the whole pattern is then **not** consistent; and this **can** be tested without knowing the threshold.
+- Rules out: X14 (R25 as stated).
+
+**35. What survives the three-alternative test.** *(Calculation)*
+- **Gradual, carrier by carrier.** If each telling carrier reduces a pair's relationship by a fixed factor, the whole pattern is consistent for any number of alternatives (4,000 random arrangements, never a negative value). This is how ordinary records behave (result 18). Turned into a commitment rule it becomes R27: commitment one carrier at a time, by chance.
+- **Blocks.** Committing only between blocks (R28) is consistent at any threshold. In the two-detector case it gives either three separate blocks or one block, never the inconsistent in-between. Cost: an unlikely in-between alternative holds everything together.
+- **Rejected repair.** Removing one of a pair that passes, and leaving the third, changes the third's odds from 1/3 to 1/2.
+- Limits: consistency only. Neither survivor has been tested against experiment.
