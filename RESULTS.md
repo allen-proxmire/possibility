@@ -6609,7 +6609,7 @@ Check: `WORKSPACE/checks/shared_pairs_as_means.py`; no communication between the
 - 3 costs one pair more than 2. 4 is of another kind: no number of shared pairs gives it.
 
 **689. The device's own action and the bare commitment.** *(Deduction)*
-- Our earlier distinction (results 152–155, and the commitment specification, exchanges 67–68): a commitment settles which alternative became actual; what the device does to the thing besides is the device's own action.
+- Our earlier distinction (exchange 34, results 157–162, and the commitment specification, exchanges 67–68): a commitment settles which alternative became actual; what the device does to the thing besides is the device's own action.
 - **The two procedures separate them cleanly.** Both give the same odds for the same answers. So the odds belong to the commitment. They differ in what is left. So what is left belongs to the device.
 - And here the difference has a cost: **leaving the thing in the pattern the answer names takes one fully linked pair more.** Where the members are together that comes free, which is why we had not seen it as a separate thing.
 - So "relationships among what remains stay intact" (R21) and the update rule for linked pairs describe a commitment **by a device of a particular kind**. A commitment can occur with the right odds and leave no such pattern behind. That agrees with Allen's qualification of exchange 68: what must be preserved about the remaining possibilities was not stipulated.
