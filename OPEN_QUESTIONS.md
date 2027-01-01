@@ -18,7 +18,7 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Kept open at your direction:** whether exclusion exhausts the meaning of becoming actual; whether gravity answers to the whole pattern or to its parts.
 - **Answered by Allen, exchange 71:** no fact of which route is required; the form of the first patterned possibility is open (R92).
 - **Waiting at Allen's direction (exchange 75):** whether the laws fix the kind of structure that accumulates (result 454).
-- **Result 466.** Of what is N to be a measure: constraint, coherence, occurrence, or a link between them?
+- **Results 478–479.** Of what is N to be a measure: constraint, coherence, multiplicity, how much is settled, or a relation between two of them? Allen keeps this open (exchange 76). Nothing selected.
 - **Result 464.** Should relationships that are identical under both alternatives affect how readily something commits? The rules allow it through what is common to both, and do not require it.
 - **Result 452.** Treat the arrangements taken for granted since R4 as history, and say so in the rules?
 - **Held at your direction:** order from reachability.
@@ -508,6 +508,18 @@ Results 209, 464. Allowed; not required.
 **Q169. Does commitment admit degrees?**
 Allen's note, section 8. Open. The premise as stated says an occurrence happened or did not.
 
+**Q170. Is multiplicity the size of the smallest whole in which coherence is still intact?**
+Results 471–472, 480.
+
+**Q171. Is "how much is settled relative to how much could be" what "more real" means?**
+Results 474–477. Definable given the history; not readable from the present.
+
+**Q172. How much of an arrangement's determinacy is owed to facts and how much to constraint that needs none?**
+Results 460, 475, 479. Allen's note, section 2.
+
+**Q173. Does more multiplicity mean more opportunities for something to be settled?**
+Result 473. Implied by R27b with result 21. No threshold. Not a mechanism.
+
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
 
@@ -826,6 +838,8 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "Only what has happened can serve as a condition" (results 378, 427) | Conditional patterns exist within uncommitted ones (0.667 : 0.333 given no response). Facts supply conditions that are not relative. |
 | Direction of time, possibility returning, a bounded present, as consequences of exclusion (result 427) | Direction was put in by the meaning of the words and the start. Returning follows from the rules for patterns. Nothing establishes a bounded present. |
 | A count of relationships as deciding whether something has become actual (R25 as a trigger; X12–X14) | The counts measured loss of coherence, which is independent of occurrence (result 458). The inference from one to the other is what failed. Reconsidered as a ratio in Allen's note; nothing selected. |
+| "Constraint, coherence and occurrence are independent" (result 458) | Shown one way only. (GPT.) An occurrence among a set of alternatives changes the constraint on that set. Accurate form: constraint and coherence do not determine occurrence; occurrence determines constraint for the alternatives it selects among. |
+| "How a distinction is divided among carriers makes no difference to anything seen" (result 462) | True of the thing's own coherence only. One perfect record and a billion differ in what recovery takes, how available and robust the distinction is. (GPT.) |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

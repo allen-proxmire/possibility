@@ -2667,3 +2667,62 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **The question stated (result 466).** Of what is N a measure; of which alternatives; which relationships count.
 
 **Asked of Allen:** which of the three N was meant to measure.
+
+---
+
+## 76. Independence rechecked; multiplicity; how much is settled
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> I want to keep the original meaning of N open a little longer.
+>
+> GPT raises three issues.
+>
+> 1. Have you established independence in both directions?
+>
+> You showed that constraint and coherence can vary without commitment. But your third example, a commitment that leaves several alternatives open, appears to change the constraint by eliminating some alternatives.
+>
+> Can you demonstrate a difference in occurrence with both constraint and coherence held fixed, using the same set of alternatives and the same definition of each quantity throughout?
+>
+> Distinguish independent variation from demonstrating that one quantity is insufficient to determine another.
+>
+> 2. Consider one perfect route record against a billion independent perfect route records.
+>
+> The number of available routes, their odds, their local coherence and their distinguishability can all be identical.
+>
+> Yet the extent to which the distinction is incorporated into the surrounding world differs enormously.
+>
+> Is this a fourth quantity? What physical consequences does it have, independently of whether commitment occurs?
+>
+> We examined multiplicity as a trigger previously. Reconsider what it measures independently of its failure as a trigger.
+>
+> 3. Consider another possible meaning of "more real."
+>
+> Perhaps an arrangement is more real in the sense that more is actual about it.
+>
+> Every individual commitment could remain definite, while the extent of what is settled about an arrangement varies.
+>
+> Could N concern how much is settled about an arrangement relative to how much could be settled about it?
+>
+> Is that distinguishable from constraint, coherence, multiplicity and the occurrence of an individual commitment?
+>
+> What would prevent such a quantity from being well defined?
+>
+> In particular, consider whether present constraint can arise without previous commitments, and whether previous commitments can accumulate without increasing present constraint.
+>
+> Keep all of these as questions. I haven't selected a meaning for N yet.
+>
+> No new commitment mechanism, threshold or fitted numbers.
+
+**Decisions recorded:** the meaning of N stays open. All of this kept as questions. No mechanism, threshold or fitted numbers.
+
+**Claude**
+
+- **Independence (results 469–470).** GPT is right: I showed insufficiency, not independence both ways. An occurrence among a set of alternatives changes the constraint on that set. Occurrence differs with both held fixed only when it does not tell the alternatives apart, when the alternative was already certain, or over unsorted cases.
+- **Multiplicity (results 471–473).** A fourth quantity. With nothing actual it sets what recovery takes, how available and robust the distinction is, and how near "never recombined" is to "cannot". It belongs to a pair of alternatives, which is why a single sharp count failed.
+- **How much is settled (results 474–477).** Distinguishable from the other four. Present constraint arises without commitments; commitments accumulate without increasing present constraint. Definable as: of the most that could be jointly true, the share that must be true now given what has happened. Not readable from the present alone.
+- **Five quantities (result 478)**, and the candidates for N as questions (result 479).
+
+**Asked of Allen:** nothing to decide; questions offered.
