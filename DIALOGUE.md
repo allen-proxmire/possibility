@@ -2217,3 +2217,43 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - **Consolidation (results 369–372).** Five independent statements: R20, R61, R26, R65 for definite patterns, R66. No signalling follows from order independence with R26; locality in its true reading is no signalling; R21, R63 and the update rule follow. Possible further reduction: order independence from order as reachability.
 
 **Asked of Allen:** statuses; whether a certain answer is a commitment; which reading of "consequences"; whether to pursue result 372 next.
+
+---
+
+## 65. The occurrence of a commitment; boundary conditions; the core tested
+
+*(31 December 2026.)*
+
+**Allen:**
+
+> Don't change the rule statuses yet.
+>
+> GPT repeated your convergence experiment with a third case. Starting from the linked pattern (00 + 11)/√2, the crosswise answers agree 100% of the time without the earlier commitment, and 50% after commitment to either 00 or 11.
+>
+> So which answer became actual can cease to matter while whether something became actual continues to matter.
+>
+> This gives a third reading of continuing consequences, between mere descent and permanent distinguishability of the particular outcome.
+>
+> Can the physical consequences of the occurrence of commitment itself ever disappear completely, even when the consequences distinguishing its particular answers have disappeared?
+>
+> Investigate that first. Include all responders and distinguish restoring an earlier pattern from making the intervening event never have happened.
+>
+> Also reconsider result 361. A definite preparation can produce symmetric forward and reverse odds. Check whether your conclusion concerns the existence of prior facts or the particular boundary conditions.
+>
+> Keep open whether an event that was already certain can become actual. Certainty and actuality have always been distinct in my picture.
+>
+> Then return to consolidation. Before declaring the five principles independent, test each against the remaining four.
+
+**Decisions recorded:** statuses unchanged. Whether a certain event can become actual kept open.
+
+**Claude**
+
+- **GPT's case verified (result 373).** 1.00, 0.50, 0.50.
+- **No reversible change brings the histories together (result 375).** Overlaps 0, 0, 0 before and after any such change, responder included. Only a further commitment can: Allen's "a further event", obtained from the rules.
+- **With further commitments (result 376).** By chance yes: odds 0.333, 0.167, 0.167 of arriving at one identical present. With certainty no: the pair can always be restored, but the asker then holds an answer that was certain otherwise and is 0.50, 0.50 now. The settled question moves; it is not reliably removed.
+- **R88 (result 377).** Holds in the middle reading as what cannot be undone by design. Not a guarantee case by case.
+- **Result 361 (result 378).** GPT right: difference 0.0000 when the end conditions are exchanged with the order; 0.4174 was from keeping the definite pattern at both starts. The direction is in which end can carry a condition.
+- **The five tested (results 380–381).** A rival for each that keeps the other four. All independent. R61 without R26 does not give no signalling. R66 is an assumption about what exists.
+- **Meeting point (result 383).** Part of Allen's picture of history follows from the five.
+
+**Asked of Allen:** whether R88 is meant without exception; next consolidation step.

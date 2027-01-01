@@ -11,9 +11,9 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Result 354.** Put "the present pattern includes what is in passage (how it is changing)" on trial, as what R65 requires under the borrowed rule?
 - **Result 357.** Check whether R80 fixes the weighting between frequencies?
 - **Held at your direction:** deriving the weights; what stops possibility (Q137).
-- **Result 371.** Change statuses to match the reduced core? Proposed: R62 and R24 (true reading) → consequences; R21 → derived, no longer a fit; R64 → follows from R20.
-- **Result 366.** Is asking a question whose answer is already certain a commitment?
-- **Result 364.** "Consequences" as descent, or as lasting difference?
+- **Result 371/381.** Statuses unchanged at your direction. Proposal stands when you want it: R62 and R24 (true reading) → consequences; R21 → derived; R64 → follows from R20.
+- **Result 377.** Is R88 meant without exception, or as what cannot be undone by design?
+- **Kept open at your direction:** whether an event that was already certain can become actual.
 - **Result 372.** Pursue order independence from order as reachability, as the next consolidation step?
 - **Held at your direction:** new models of space; propagation weights; literature searches.
 - **Result 331.** Conservation over one outcome per succession: held briefly at your direction.
@@ -406,6 +406,7 @@ Result 357. Not conservation. Perhaps R80.
 Result 356. Bears on time coming from becoming.
 
 **Q141. What makes a commitment impossible to reverse, and not merely hard?**
+*Exchange 65 (results 375–376, 384): given that a responder responded completely, reversal by reversible means is impossible and erasure of the occurrence is never reliable. What remains open is what makes a response complete, and whether one ever is.*
 Result 362. The commitment problem from another side.
 
 **Q142. Do R26 and the orientation of R82 state one direction or two?**
@@ -419,6 +420,12 @@ Result 367. Gravity answering to uncommitted patterns suggests so.
 
 **Q145. Does order independence follow from order as reachability?**
 Result 372.
+
+**Q146. Is what accumulates "settledness by chance"?**
+Results 376, 384. A commitment with open answers leaves a settled question that reversible change neither makes nor removes. Is that the content of "History accumulates"?
+
+**Q147. Is only what has happened available as a condition, and is that the direction of time?**
+Result 378.
 
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
@@ -715,6 +722,9 @@ Full entries are under "Retired and superseded" in RULES.md.
 | The borrowed rule for adding over successions, as sufficient for interference | One component only. A lone delayed route's odds swing from 0.0375 to 0.0001; a quarter-turn delay gives 0.0331 where arrows give 0.0749. |
 | "A source that persists and turns is what supplies the second component" (result 350) | Sufficient, not necessary. One sharp emission gives a turning pair of constant length for every frequency once the rate of change is kept. (GPT's construction, verified.) |
 | "A single emission contains both senses of turning equally" (result 350) | The pair of value and rate turns one way for every frequency. |
+| "The direction comes from there being a fact on one side" (result 361, as worded) | A definite preparation gives symmetric odds when the end conditions are exchanged with the order (difference 0.0000). (GPT.) The asymmetry is in which end carries the condition. |
+| "R64 follows from R20 because nothing new becomes actual" (result 370) | Assumed a certain answer is not an event; Allen keeps that open. R64 follows from R20 either way. |
+| Consequences as either mere descent or lasting distinguishability of the answer (result 364) | A third reading: the occurrence. (GPT's case; Allen.) Agreement of crosswise answers 1.00 without the commitment, 0.50 with it, whichever answer. |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

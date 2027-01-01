@@ -1,0 +1,26 @@
+A1. Crosswise answers of the two members agree with odds:
+    linked pattern, no earlier commitment: 1.00;   after commitment to 00: 0.50;   after commitment to 11: 0.50
+
+A2. Three systems: the pair, and the responder R0 that took part in the commitment (ready state r; 'saw 0', 'saw 1').
+    overlaps now:  no-commitment with 'committed 00': 0.00;  with 'committed 11': 0.00;  00 with 11: 0.00
+    Any change that can be run backward keeps these overlaps (it keeps every overlap). So no such change brings any two of the three together.
+    check with an arbitrary reversible change: overlaps after = 0.00, 0.00, 0.00
+
+A3. Further commitments. Ask R0 'are you in the pattern f = (r + saw0 + saw1)/sqrt3?' and ask the pair 'are you the linked pattern?'
+    no earlier commitment : odds that both say yes = 0.3333;  resulting pattern equals (linked, f): True
+    committed 00          : odds that both say yes = 0.1667;  resulting pattern equals (linked, f): True
+    committed 11          : odds that both say yes = 0.1667;  resulting pattern equals (linked, f): True
+    When both say yes the whole present (pair, R0, and the two askers each holding 'yes') is the same in all three histories.
+    Asking the pair alone: odds of 'yes, linked' are 1.00 with no earlier commitment, 0.50 after 00, 0.50 after 11.
+
+A4. Restoring the linked pattern with certainty, using the asker's answer.
+    no earlier commitment : asker's answer 'plus' 1.00, 'minus' 0.00;  after a half turn on one member when 'minus', the pair is linked: True
+    committed 00          : asker's answer 'plus' 0.50, 'minus' 0.50;  after a half turn on one member when 'minus', the pair is linked: True
+    committed 11          : asker's answer 'plus' 0.50, 'minus' 0.50;  after a half turn on one member when 'minus', the pair is linked: True
+    The pair is restored every time. The asker now holds an answer that was certain without the earlier commitment and is 50/50 with it.
+
+B. Forward and reverse odds, with the conditions at the two ends stated.
+    forward: definite pattern at the start, nothing required at the end.
+    reverse with the same definite pattern again at ITS start:                    greatest difference 0.4174
+    reverse with nothing settled at its start and the definite pattern REQUIRED at its end: greatest difference 0.0000
+    simplest case: prepare a, change, ask b: 0.3180;   prepare b, undo the change, ask a: 0.3180

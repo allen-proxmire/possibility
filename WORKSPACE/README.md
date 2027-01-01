@@ -73,6 +73,8 @@ Detailed investigations, arguments, code, checks and references. The main docume
 | [notes/60-review-of-the-programme.md](notes/60-review-of-the-programme.md) | Review of the whole programme at Allen's request (exchange 63): what explained more than its job, what constrains CO, what was borrowed, reasons to doubt, priorities, possible papers. |
 | [notes/61-commitment-history-time.md](notes/61-commitment-history-time.md) | Allen's clarified picture of commitment, history and time, tested against the rules; first consolidation of the principles about commitment in pairs. Results 360–372. |
 | [checks/time_history_and_core.py](checks/time_history_and_core.py) | Results 361, 363, 365, 366, 370. Needs numpy. Output in time_history_and_core_output.txt. |
+| [notes/62-occurrence-and-the-core.md](notes/62-occurrence-and-the-core.md) | Whether the occurrence of a commitment can leave no trace; end conditions in forward and reverse odds; each of the five core principles tested against the other four. Results 373–384. |
+| [checks/occurrence_and_boundaries.py](checks/occurrence_and_boundaries.py) | Results 373, 375, 376, 378. Needs numpy. Output in occurrence_and_boundaries_output.txt. |
 | [checks/thread_web_motion.py](checks/thread_web_motion.py) | Results 303, 304. Needs numpy. Output in thread_web_motion_output.txt. |
 | [checks/arrival_channels.py](checks/arrival_channels.py) | Results 296–300. Needs numpy. Output in arrival_channels_output.txt. |
 | [checks/all_destinations.py](checks/all_destinations.py) | Results 290, 291, 293, 294. Needs numpy. Output in all_destinations_output.txt. |

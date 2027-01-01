@@ -814,11 +814,14 @@ Numbers are permanent labels and are never reused. Order on the page is by topic
 - Allen: "A commitment is something that actually happened. It cannot be undone in the sense of making it never have happened. Even a perfect physical reversal of an event would itself be a further event, with its own consequences."
 - Relation to existing rules: sharpens R3 (a commitment is a fact) and R26.
 - RESULTS 362: consistent with the rules only if what can be completely reversed was never a commitment. That makes irreversibility part of what "commitment" means, and leaves open what physically makes it so.
+- **Exchange 65 (RESULT 375):** "a perfect physical reversal … would itself be a further event" now follows from the rules, for bringing the histories together: no change that can be run backward does it; only a further commitment can.
+- **Allen, exchange 65:** "Keep open whether an event that was already certain can become actual. Certainty and actuality have always been distinct in my picture." Kept open.
 - Status: **Allen's supposition.**
 
 **R88. Every commitment continues to have consequences for as long as becoming continues.** *(Allen's supposition, exchange 64; held with uncertainty)*
 - Allen: "I suspect every commitment continues to have consequences for as long as becoming continues. Those consequences needn't constitute recognizable or recoverable records."
 - RESULTS 363–364: the existing rules allow two different histories to arrive at the same present, after which nothing distinguishes them. So R88 holds under the rules only if "consequences" means what descends from a commitment, not a lasting difference. Read as a lasting difference it would be a new rule.
+- **Exchange 65 (RESULTS 373–377):** a third reading, from GPT's case and Allen: *which* answer became actual can cease to matter while *whether* something became actual still matters. Under the rules: the occurrence leaves one settled question that can be passed from carrier to carrier and cannot be removed with certainty. In an individual case it can happen to vanish, only by way of further commitments.
 - Status: **Allen's supposition.** Not implied by the rules; not contradicted in its weaker reading.
 
 **R89. Time belongs to patterned possibility; its direction comes from commitments.** *(Allen's supposition, exchange 64; a reconsideration, held with uncertainty)*
