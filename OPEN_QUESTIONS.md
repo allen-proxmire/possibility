@@ -19,8 +19,9 @@ Rule numbers refer to [RULES.md](RULES.md); result numbers to [RESULTS.md](RESUL
 - **Answered by Allen, exchange 71:** no fact of which route is required; the form of the first patterned possibility is open (R92).
 - **Waiting at Allen's direction (exchange 75):** whether the laws fix the kind of structure that accumulates (result 454).
 - **Results 478–479, 487, 493.** Of what is N to be a measure? Still open (Allen, exchange 77). Candidates now: constraint, coherence, multiplicity, the reading set, the recovery whole, how much is settled, a ratio of capacities. Nothing selected.
-- **Result 483.** If N is how much is settled, which of the three resolutions do you prefer: N is a property of the present; every fact leaves a present mark; or N is inert?
-- **Result 486.** In your earlier thought, what was it that exceeded a capacity?
+- **Answered by Allen, exchange 78:** he leans toward whatever continues to have physical consequences being represented in the present, without requiring permanent marks. What exceeded capacity, in his earlier words: a place "over capacity with possibility". Supplied as philosophical leads only.
+- **Result 500.** Can reversible continuation ever be impossible for want of room? The intuition "over capacity, it commits" depends on that.
+- **Result 501.** Pursue whether the capacity of a place and the capacity in measurement are one limitation? It reopens the paused question of what a place is.
 - **Result 464.** Should relationships that are identical under both alternatives affect how readily something commits? The rules allow it through what is common to both, and do not require it.
 - **Result 452.** Treat the arrangements taken for granted since R4 as history, and say so in the rules?
 - **Held at your direction:** order from reachability.
@@ -534,6 +535,25 @@ Result 491. One definite candidate. Belongs to a pair of alternatives; can shrin
 **Q177. Is there a general law behind "easy to read, hard to undo"?**
 Result 489. Shown in two mirror cases only.
 
+**Allen's earlier wording, supplied in exchange 78 as philosophical leads only** (the old rules and their mathematics are not imported; the earlier repository was not consulted):
+- "if a place is over capacity with possibility it commits"
+- a pattern meeting a particle "achieves some limit of capacity and the pattern commits too."
+- "maintaining a relationship is itself an ongoing physical activity requiring possibility"
+- "The universe could lose its ability to maintain relationships before it actually runs out of possibility."
+- Two separate quantities in the earlier formalisation: a capacity of a place, and a stopping number associated with measurement.
+
+**Q178. Is there ever nowhere to put what arrives?**
+Results 499–500. If redistribution, restructuring and undoing are always available, no capacity is ever exceeded.
+
+**Q179. Are the capacity of a place and the capacity involved in measurement one limitation?**
+Result 501. Five conditions.
+
+**Q180. Is "possibility returns" the freeing of what a thing held in relationship?**
+Result 503. A second reading, beside result 365's.
+
+**Q181. Is maintaining a relationship an activity?**
+Result 496. Not for a link; yes for a binding, which is an interaction that goes on.
+
 **Q120. Can relationships continue through places without being countable threads?**
 Result 305. The preferred rest came from threads being a fixed family that keep their identity. Is there a web in which what arrives at a place is passed on with nothing lost, and there is no family whose density a moving observer would see thinned or thickened?
 
@@ -856,6 +876,7 @@ Full entries are under "Retired and superseded" in RULES.md.
 | "How a distinction is divided among carriers makes no difference to anything seen" (result 462) | True of the thing's own coherence only. One perfect record and a billion differ in what recovery takes, how available and robust the distinction is. (GPT.) |
 | "Multiplicity may be better put as the size of the smallest whole in which coherence is still intact" (result 480) | Not equivalent. Five faint records: multiplicity nil, recovery needs all five. One record held jointly by five: multiplicity nil, readable only from all five, recovery needs one. |
 | N as "how much is settled" influencing commitment | Not readable from the present, so by history-independence it cannot influence later odds (GPT). And a chance that follows how definite a pattern is permits signalling (result 198). Excluded twice as a cause; stands as a description. |
+| "Relational size" as the extent of the recovery whole alone (result 491) | Extent counts heads. A billion extremely faint carriers are large in extent and negligible in effect. Strength and occupancy weigh them; only occupancy is a share of a capacity. (Allen, exchange 78.) |
 | A fixed family of light-like threads, as a web with exact conservation and no preferred rest | An observer made of the same threads finds earliest arrivals of 0.034 to the right and 0.255 to the left when moving relative to the web. Its clock rate does not change, so nothing compensates. Against R80. (GPT's finding.) |
 | The whole-web rule as an exactly conserving re-weighting of the web (result 291) | It puts 16% to 30% of its weight on pairs of places that are not linked. It opens routes the web does not have. (GPT's finding.) |
 | Exact conservation with one possibility per place and permitted links only | In the 400-place web, 30 to 72 earlier places have no destination of their own. |

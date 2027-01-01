@@ -2794,3 +2794,81 @@ The review is in [WORKSPACE/notes/60-review-of-the-programme.md](WORKSPACE/notes
 - For commitment: nothing directly. Indirectly, the recovery whole is the scale on which a commitment's one sign becomes unobservable.
 
 **Asked of Allen:** which resolution of the tension he prefers; what it was that exceeded a capacity.
+
+---
+
+## 78. Capacity for unresolved possibility
+
+*(1 January 2027.)*
+
+**Allen:**
+
+> GPT went back through my older conversations and the earlier CO repository.
+>
+> My actual wording from December 25 was:
+>
+> "if a place is over capacity with possibility it commits"
+>
+> And concerning a pattern encountering a particle:
+>
+> "achieves some limit of capacity and the pattern commits too."
+>
+> On December 21 I said:
+>
+> "maintaining a relationship is itself an ongoing physical activity requiring possibility"
+>
+> And:
+>
+> "The universe could lose its ability to maintain relationships before it actually runs out of possibility."
+>
+> The earlier formalization of CO had two separate quantities, P_max, the capacity of a place, and N, a stopping number associated with measurement.
+>
+> Do not import the old rules or their mathematical implementation into this investigation. I am supplying the original intuition.
+>
+> I think we've been approaching capacity from a different direction recently.
+>
+> We have been asking how much can be settled.
+>
+> My original question was closer to how much unresolved possibility an arrangement can sustain before something must become actual.
+>
+> Keep both readings available, but distinguish them.
+>
+> Regarding your three ways out of the history-independence tension, I lean toward whatever continues to have physical consequences being represented in the present. That doesn't require every fact to leave a permanent distinguishable mark. Keep history-independence unchanged.
+>
+> Now consider the following conceptually.
+>
+> 1. Under our existing rules, does sustaining an unresolved relationship require anything physically?
+>
+> 2. Is there any sense in which a pattern, place, interaction or arrangement has a finite capacity for sustaining unresolved possibilities or relationships?
+>
+> 3. What happens when that capacity is reached? Does anything prevent further relationships from being established? Can the arrangement simply redistribute them, cease interacting, or change its structure without committing?
+>
+> 4. Could the capacity of a place and the capacity involved in measurement conceivably concern the same underlying limitation? What would have to be true for that to work?
+>
+> 5. Distinguish the extent of the recovery whole from the strength of the relationships it contains. Perfect recovery might require a billion extremely faint carriers even when almost all interference remains available without them.
+>
+> 6. Is there any meaningful distinction between how much possibility an arrangement contains and how much possibility is required to maintain its relationships?
+>
+> Keep open whether possibility is conserved, expended, returned, or whether those words describe it adequately at all.
+>
+> Do not assume that exceeding capacity forces commitment. That was my earlier intuition and is precisely what needs investigating.
+>
+> Don't introduce a mechanism, threshold, fitted constant or new mathematical model yet.
+>
+> I want to understand whether the existing rules already contain anything that could give physical meaning to capacity.
+>
+> The current work is independent of the old repository. Treat my earlier statements as philosophical leads only.
+
+**Decisions recorded:** Allen's earlier wording kept as leads only; nothing imported; the earlier repository not consulted. Both readings of capacity kept and distinguished. His lean on the tension recorded; R65 unchanged. Not assumed that exceeding capacity forces commitment. Conserved, expended, returned: kept open.
+
+**Claude**
+
+- **Sustaining (result 496).** Nothing is expended. Required: a partner; a share of each party's own capacity; that nothing else tell the alternatives apart. A link needs no activity; a binding is one.
+- **Finite capacities (results 497–498).** Yes, for a thing, a carrier, a responder, a place and an interaction. All counts of independent alternatives, and all from one fact: reversible change keeps every distinction. A capacity is shared out among relationships.
+- **When reached (result 499).** Nothing is forced: redistribute, cease, restructure or undo.
+- **What makes the intuition coherent (result 500).** If none of those is open, no reversible change is possible, and commitment is the one change in our rules that makes room. Whether that ever happens the rules do not say.
+- **One limitation? (result 501)** Conceivable, on five conditions.
+- **Extent, strength, occupancy (result 502).** Only occupancy is a share of a capacity.
+- **Contains against required (result 503).** Capacity against occupancy. The two readings of capacity are one capacity seen from two sides, for a single thing. A commitment elsewhere frees what a thing held in relationship: a second reading of "possibility returns".
+
+**Asked of Allen:** whether there is ever nowhere to put what arrives; whether to take up the capacity of a place.
