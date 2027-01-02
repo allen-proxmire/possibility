@@ -73,5 +73,12 @@ Results 776–791:
 - **788** Minimum relational structure for identity, physical distinction, and actualization.
 - **789** The aspects of relational richness, as they now stand.
 - **790** Attempts to break.
-- **791** What a change needs in order to make a difference.
+- **791** What a change needs in order to make a difference. ⚠
 
+## [97 · A pattern as its own reference: the angle](../notes/97-a-pattern-as-its-own-reference.md)
+
+Conceptual: what a law supplies as reference; related, not independent, aspects; what the angle needs, and the world with two signs that shows the four principles alone do not give it.
+
+Results 792:
+
+- **792** What the angle needs.

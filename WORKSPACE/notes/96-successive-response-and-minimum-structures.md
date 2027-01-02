@@ -1,6 +1,6 @@
 # 96 · Successive response; a distinction made and undone; minimum structures
 
-> **Later corrections.** The account directly below says that contrast through succession needs a keeper in the form of a second aspect. That was narrowed in exchange 106: what is needed is a second independently variable quantity in the present, and a pattern's own rate of change can be it. See result 791 at the foot of this note. Marked in place at result 787.
+> **Later corrections.** The account directly below says that contrast through succession needs a keeper in the form of a second aspect. That was narrowed in exchange 106: what is needed is a second independently variable quantity in the present, and a pattern's own rate of change can be it. See result 791 at the foot of this note, itself narrowed by [result 792](97-a-pattern-as-its-own-reference.md). Marked in place at results 787 and 791.
 
 Supports RESULTS 776–791. Check: `checks/successive_responder.py`.
 
@@ -241,6 +241,8 @@ Order is included as an aspect of relational richness, at Allen's direction. Che
 Allen takes up identity through contrast, succession and the keeper. "One is none, two to do, three to be" stays a lead, and the numbers are not made to work. GPT's challenge: if something alternates between on and off by a fixed reversible rule, being on already implies it was off a step earlier. Does the present not keep its past itself? Conceptual; no calculation. No mechanism, threshold, N, web or earlier formalisation.
 
 **791. What a change needs in order to make a difference.** *(Deduction; narrows result 787)*
+
+*(Too strong in one respect. Exchange 107, [result 792](97-a-pattern-as-its-own-reference.md), on two cases of GPT's: the second quantity need not be independently variable. One variable suffices where the law treats its conditions differently, and the two components of a turning point are given by one angle. What is needed is two aspects that are related and neither independent nor redundant. A fixed rate of turning also does not fix the rate of change of one component, against the first weak point below.)*
 
 **GPT is right about retention.** Under a fixed reversible rule the present and the rule fix the earlier condition. Nothing extra is needed to keep it. My statement that something must "hold what was" put the need in the wrong place.
 

@@ -156,3 +156,11 @@ Allen resumed from note 96, on identity through contrast, succession and the kee
 GPT's challenge, relayed: under a fixed reversible rule, being on already implies it was off one step earlier.
 
 Outcome: the keeper as first stated is narrowed. See [note 96, result 791](WORKSPACE/notes/96-successive-response-and-minimum-structures.md).
+
+### 107. The angle and a pattern being its own reference (1 January 2027)
+
+Allen asked that the connection be examined: "I am interested in whether relationship can supply identity without an external reference, and whether this connects with the mathematical structure we previously found necessary for patterned possibility." His intuition: "two aspects of one thing can supply contrast precisely because they are related, and that requiring their independence may be too strong."
+
+GPT's two challenges, relayed: a world of one variable with values −1, 0, +1 under exchange of the opposites; and a point turning round a circle, whose two coordinates are given by one angle.
+
+Outcome: his intuition is borne out, and "independently variable" was too strong. See [note 97, result 792](WORKSPACE/notes/97-a-pattern-as-its-own-reference.md).
