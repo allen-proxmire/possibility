@@ -113,4 +113,4 @@ GPT's ring of four: examining the direction, relating a responder to it, driving
 
 Results 796:
 
-- **796** The direction of a circulation is the relative sign of neighbours, and is physical; a turning pattern's components are inaccessible for want of a reference.
+- **796** The direction of a circulation is the relative sign of neighbours, and is physical; a turning pattern's components are inaccessible for want of a reference. ⚠

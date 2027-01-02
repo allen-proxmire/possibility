@@ -1,5 +1,7 @@
 # 101 · The direction of a circulation, and the absent reference
 
+> **Later corrections.** Exchange 112, GPT: the absent reference does not by itself give the angle. Marked in place under "Turning, and the absent reference". Not yet investigated.
+
 Continues [note 100](100-circulation-and-balance.md). Result 796. Exchange 111.
 Check: [four_ring_direction.py](../checks/four_ring_direction.py), [output](../checks/four_ring_direction_output.txt).
 Rules used: R7, R19, R22, R105, G34, G36. No rule is changed.
@@ -61,6 +63,8 @@ These are not equivalent. The fourth gives the second and the third. The first d
 **Does inaccessibility follow from the absence of a reference?** Yes, and no prohibition is needed. By R22 an alternative is a respect the surroundings would respond to differently. Two alternatives in passage are alternatives because something responds to one and not the other: that something is a reference for the pair. Take the reference away, so that nothing anywhere responds to one direction in the pair as against another, and the same two components in the same passage are no longer alternatives. What remains examinable is their orientation relative to another pattern of the same kind. That is the angle.
 
 So the difference between "two alternatives in passage" and "one alternative turning" is not in the law. It is whether anything stands outside the pair to refer it to.
+
+*(Challenged. Exchange 112, GPT, through Allen; accepted as a limitation and not yet investigated. "That is the angle", above, claims too much. The absence of an absolute reference explains why only relative orientation is physically significant. It does not explain why relative orientation changes: two patterns could keep a fixed relative orientation for ever. And sameness under turning everything together does not guarantee that relative orientation can be examined: that needs suitable interactions. Three questions are to be kept distinct: why there is no absolute reference; why relative orientation can have physical consequences; why relative orientation changes.)*
 
 **What this assumes.** Stated as a symmetry: *no law and no responder distinguishes one orientation of the pair from another, for every contribution of everything, and the pair is the same pair for all of them* (or relative orientation between different things would mean nothing). This is G34 in a fifth wording. It is weaker in flavour than a prohibition, and fits "relational to the bones" (G33): every reference is another pattern, itself turning. It is not derived. Standard physics has it as the insignificance of overall phase.
 

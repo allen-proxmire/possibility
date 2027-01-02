@@ -324,3 +324,10 @@
 - **Allen, exchange 111:** "keep both simultaneous balance and continuous internal turning available. Don't choose between them yet." "Also keep open whether passage constitutes physical activity without being a commitment."
 - **Exchange 111 (RESULT 796):** on a ring of four the direction of circulation is physical and is the relative sign of neighbours together with the law; that something passes adds nothing obtainable. The components of a turning contribution are inaccessible for want of an independent reference, not by prohibition.
 - Status: **Philosophical lead.**
+
+<a id="G37"></a>
+**G37. A pair in passage has no independent reference; only its orientation relative to another pattern is physically significant.** *(Candidate interpretation; Allen, exchange 112: "I think the absence of an independent reference is close to what I mean by reality being relational to the bones. Keep it as a candidate interpretation.")*
+- From RESULT 796. Related to G33 and G34.
+- GPT's limitation, exchange 112: it explains why only relative orientation is significant. It does not explain why relative orientation changes, nor that it can be examined.
+- Allen, exchange 112, on the ring of four: "I am reluctant to distinguish activity from relationship prematurely. A relationship might itself constitute an activity. Keep both readings available, along with the drain-and-pump intuition."
+- Status: **Candidate interpretation.**

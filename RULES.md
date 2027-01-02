@@ -21,7 +21,7 @@ R27 is shown as its two halves, R27a and R27b, which share one full entry.
 | Fit or measured input | chosen to reproduce an observation, or uses a measured number; earns no credit for that observation | 9 |
 | Allen's supposition | held by Allen with stated uncertainty | 6 |
 | Speculation | Allen's, kept apart from his working suppositions; nothing depends on it | 1 |
-| Lead or candidate | identified, not adopted | 32 |
+| Lead or candidate | identified, not adopted | 33 |
 | Moved | a candidate since taken up under a rule number | 4 |
 | Partially superseded | part remains in use; see its status | 1 |
 | Retired as stated | withdrawn in its stated form; see its entry | 2 |
@@ -65,6 +65,7 @@ Retired rules: [RULES/retired.md](RULES/retired.md). Standing instructions on wh
 | [G34](RULES/candidates-and-leads.md#G34) | Two alternatives can drift in how they combine, while neither's own odds change and nothing passes between them | Lead or candidate | Candidate |
 | [G35](RULES/candidates-and-leads.md#G35) | What endures takes part in change | Lead or candidate | Candidate |
 | [G36](RULES/candidates-and-leads.md#G36) | A drain and a pump operating at equal rates | Lead or candidate | Philosophical lead |
+| [G37](RULES/candidates-and-leads.md#G37) | A pair in passage has no independent reference; only its orientation relative to another pattern is physically significant | Lead or candidate | Candidate interpretation |
 
 ## The stage, what a pattern carries, and opposition
 

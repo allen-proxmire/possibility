@@ -202,3 +202,13 @@ GPT, relayed: on a ring of four under one fixed law, (+1,+1,+1,+1)/2 and (+1,−
 Allen asked that three things be kept apart: "the physical significance of the direction, the existence of a mathematical current, and the claim that something literally passes." On turning: "Could the inaccessibility of the individual components follow from the absence of an independent reference, rather than from a prohibition on examining them?" On the drain and pump: "keep both simultaneous balance and continuous internal turning available. Don't choose between them yet." And: "Our distinction between patterned possibility and actuality should not silently make all physical activity a commitment."
 
 Outcome: the direction is physical and is the relative sign of neighbours; his suggestion about the absent reference is right. See [note 101, result 796](WORKSPACE/notes/101-direction-of-circulation-and-the-absent-reference.md).
+
+### 112. Decisions, and where to resume (1 January 2027)
+
+Allen: "I think the absence of an independent reference is close to what I mean by reality being relational to the bones. Keep it as a candidate interpretation" (G37). On the ring of four: "I am reluctant to distinguish activity from relationship prematurely. A relationship might itself constitute an activity. Keep both readings available, along with the drain-and-pump intuition."
+
+GPT, relayed: the absence of an absolute reference "does not by itself explain why relative orientation changes", and invariance under turning everything together "does not by itself guarantee that relative orientation can be examined."
+
+Allen's three questions, to be kept distinct: "1. Why is there no absolute reference? 2. Why can relative orientation have physical consequences? 3. Why does relative orientation change?" "This is where I want to resume tomorrow. Do not begin the investigation yet."
+
+No investigation. The limitation is marked in place at [result 796](WORKSPACE/notes/101-direction-of-circulation-and-the-absent-reference.md).
