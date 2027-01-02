@@ -14,14 +14,14 @@ Sub-questions in play:
 
 - Can something be actual in some respects while remaining patterned possibility in others? Existence without location. (Notes 94–96.)
 - What are the aspects of relational richness, and does any of them bear on what becomes actual? Seven identified; N is not formulated.
-- Does contrast through succession need a keeper: a second aspect that holds what was? (Note 96.)
+- What a change needs in order to make a difference: a second independently variable quantity in the present, which a pattern's own rate of change can be (note 96, result 791). Whether the angle is the least structure by which a pattern is its own reference.
 - Continuous becoming, discrete occurrences and the resolution of alternatives as three things, with no third primitive: a reading, not adopted.
 
 ## Decisions awaiting Allen
 
 From the end of exchange 102:
 
-1. Does the need for a keeper fit what he means by blinking and identity by contrast?
+1. Does "a contrast is a difference that could have been otherwise" fit what he means by blinking and identity by contrast? Is an independent aspect rightly stated as a quantity of the present that can differ while the rest stays the same?
 2. Does "blindness is needed only in what is left behind, unless becoming is continual" bear on whether he wants continuous becoming?
 3. Does he expect one underlying minimum relational structure for identity, physical distinction and actualization, or is it acceptable that they differ?
 

@@ -1,6 +1,8 @@
 # 96 · Successive response; a distinction made and undone; minimum structures
 
-Supports RESULTS 776–790. Check: `checks/successive_responder.py`.
+> **Later corrections.** The account directly below says that contrast through succession needs a keeper in the form of a second aspect. That was narrowed in exchange 106: what is needed is a second independently variable quantity in the present, and a pattern's own rate of change can be it. See result 791 at the foot of this note. Marked in place at result 787.
+
+Supports RESULTS 776–791. Check: `checks/successive_responder.py`.
 
 ## 1. Audit
 
@@ -193,6 +195,7 @@ Order is included as an aspect of relational richness, at Allen's direction. Che
 - **With one aspect:** its later condition depends on its earlier one. Different earlier conditions give different later ones, since change in possibility keeps every difference. But that is the same distinction carried forward. Nothing has come to depend on it that was not it already. Under R22 that is not a response.
 
 **787. Can a succession of conditions provide contrast that would otherwise need another object?** *(Deduction)*
+- *(Narrowed. Exchange 106, result 791, on GPT's challenge: under a fixed reversible rule the present already fixes the earlier condition, so nothing need "keep" it. What a change needs in order to matter is a second independently variable quantity in the present. That need not be a separate aspect holding what was: a pattern's own rate of change can serve.)*
 - **It can stand in for another object. It cannot stand in for another aspect.**
 - For a condition now to have physical significance **relative to** an earlier one, the earlier must be present now in some form. By the first principle the present carries whatever of the past can still matter. So something now must hold what was, alongside what is.
 - If the thing has one aspect, what was has become what is. There is nothing beside it to compare with. On and off in succession, with nothing that keeps "was on", is no contrast: a whole turn of a pattern relative to itself makes no difference to anything (R8).
@@ -230,3 +233,69 @@ Order is included as an aspect of relational richness, at Allen's direction. Che
 - **Is a one-aspect thing's own turning a keeper?** A pattern carries its value and its rate of change (results 352–358). That is two components. But both belong to the one aspect and turn together. It has not been shown that either can hold the other's earlier condition.
 - **Does result 787 bring in time?** It uses succession along a course, which Allen has supposed belongs to patterned possibility (R89). Nothing more.
 - **The audit.** Only two cases needed calculation. The rest I judged by whether the pattern was definite. A definite pattern that is a product is independent, so I am confident of those.
+
+---
+
+## Continued: does the present keep its own past? (exchange 106)
+
+Allen takes up identity through contrast, succession and the keeper. "One is none, two to do, three to be" stays a lead, and the numbers are not made to work. GPT's challenge: if something alternates between on and off by a fixed reversible rule, being on already implies it was off a step earlier. Does the present not keep its past itself? Conceptual; no calculation. No mechanism, threshold, N, web or earlier formalisation.
+
+**791. What a change needs in order to make a difference.** *(Deduction; narrows result 787)*
+
+**GPT is right about retention.** Under a fixed reversible rule the present and the rule fix the earlier condition. Nothing extra is needed to keep it. My statement that something must "hold what was" put the need in the wrong place.
+
+**Five things, and what each needs.**
+
+| | needs a further independently variable quantity? |
+|---|---|
+| 1. the earlier condition is recoverable from the present and the law | **no.** Any change that keeps every difference gives it |
+| 2. the earlier condition is independently represented in the present | **yes**, and only where the present condition does not already fix it |
+| 3. a physical comparison between earlier and present | **yes.** A comparison must be able to come out more than one way. If "changed" is the only possibility, there is nothing to compare |
+| 4. something responds differently because a change occurred | **yes:** the something, whose own alternatives come to depend on it |
+| 5. a fact that a change occurred | an occurrence: the premise. For it to be settled among alternatives, the fourth is needed (R22). For a change that was certain, the rules do not say |
+
+So the first is free, and it is all that the on-and-off alternation has. **What it lacks is not memory. It lacks an alternative.** "On now, off before" contrasts with nothing, because "on now, on before" cannot occur under the rule. A contrast is a difference that could have been otherwise.
+
+**Four cases.**
+
+- **A single alternating condition.** Two conditions, each the other's successor. The present fixes the past. Exchanging the names on and off changes nothing: the two stand to each other exactly alike, as two identical things do (result 747). The alternation is also its own reverse. A difference exists. It has no consequence for anything, cannot be demonstrated, and leaves nothing to be settled.
+- **A reversible cycle of several conditions.** Still the present fixes the past. But there is more structure: each condition is the one after a certain other, and the cycle has a sense, which a two-condition alternation has not. So a pattern can supply internal structure of this kind by succession alone. What it cannot supply is a reference for **where in the cycle** it is: turning the whole cycle on by one changes nothing.
+- **A continuously turning pattern.** A turn of the whole relative to itself makes no difference (R8). But a pattern open between two alternatives that turn at different rates has a relative angle that moves on. One alternative is then the reference for the other. That is a pattern being its own reference in the one sense that means anything: **one part of it referred to another part.** The relative angle varies independently of the relative sizes, so such a pattern already has two independently variable quantities.
+- **The value-and-rate pattern** (results 352–358, [note 59](59-value-and-rate.md)). Two patterns can have the same present values everywhere and go on differently, and history-independence then requires the present to include how it is changing. Value and rate are independently variable. And the rate **is** the comparison of the third row: how the condition now stands to the condition just before. So here the present carries its own contrast across succession, with no second object and no separate part holding what was.
+
+**Two histories reaching the same present condition, one by changing and one by staying.** The old picture is the arrow in flight against the arrow at rest: at one instant, in one place, alike. For the difference to matter, by history-independence the present must differ, and the condition alone does not. So the present must contain something besides the condition that differs between them: for continuous change, the rate. If it contains nothing of the kind, the two histories are one present and the difference cannot matter to anything.
+
+**What survives of the keeper.** Not the keeper as I stated it. What survives is this: **for a change to make a difference, the present must contain at least two independently variable quantities, the condition and something that varies with whether or how it has changed.** That second quantity may be another thing, another part of the same thing, or the pattern's own rate of change.
+
+**Can something be its own reference?** Yes and no.
+
+- *No:* a quantity referred only to itself has no physical meaning. The absolute stage of a cycle, the absolute angle of a turning pattern, on as against off with nothing else: none can make a difference to anything.
+- *Yes:* a pattern with internal structure refers its parts to one another, and its present to its own rate. So physical identity does need a relationship to something independently variable. It does not need that something to be a different object.
+
+**What "an independent aspect" means.** Allen's caution is right: in note 96 I counted aspects as if they came ready-made, one per set of alternatives. That assumed the distinction in question. A better statement, which assumes no objects: **an independent aspect is a quantity of the present that can differ while the rest stays the same, where the difference can have consequences.** On that statement one set of two alternatives is not "one aspect". It has its relative size and its relative angle, and if its rate is independent, that too. This is the second of the three counts of capacity kept apart in result 653 (how many numbers fix a pattern), which Allen has said is not necessarily physical capacity. So the minimum structures of result 788 should be read as counts of independently variable quantities, not of sets of alternatives, and not of objects.
+
+**A connection, noted and not claimed.** The two components that make a turning arrow were obtained in exchange 62 from the requirement that the present include how it is changing. On the reading above, that second component is what lets a pattern carry its own contrast through succession. So the angle, which entered as a fit (R12), may be the least structure by which a pattern can be its own reference. That rests on a borrowed rule (R85) and is a reading, not a derivation.
+
+**The four standings kept apart**, for the bare alternation:
+
+| | |
+|---|---|
+| existence of a difference | yes: on is not off |
+| physical consequences | only its own later conditions; nothing else depends on it |
+| demonstrability | none, with nothing to respond |
+| actualization | nothing open to settle. Whether a certain change is actual is the open question of notes 91–92 |
+
+**Attempts to break the need for a second quantity.**
+
+- *A fixed reversible rule.* Gives recoverability with nothing added. It breaks "something must keep what was". It does not give a contrast.
+- *A longer cycle.* Gives internal order and a sense. Still nothing by which its stage matters.
+- *Rate.* Shows the second quantity need not be a second part. It is still a second quantity.
+- *A rule that can vary.* If the thing might have been under a flipping rule or a staying rule, then what decides which is part of the present, and is the second quantity again.
+- I did not find a case where a change makes a difference with one variable quantity only.
+
+**Where it is weak.**
+
+- "Independently variable" needs it to be settled what can vary. For a pattern with a fixed energy the rate is not free; it is free only across a pattern open between several rates. So whether a given pattern has the second quantity depends on what it is open between.
+- The value-and-rate result rests on a borrowed rule.
+- This says what a change needs in order to matter. It does not say when anything becomes actual.
+

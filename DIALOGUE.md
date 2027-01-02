@@ -148,3 +148,11 @@ Allen accepted the housekeeping pass and decided the eight ambiguous classes. Hi
 - **R83:** partially superseded.
 
 Recorded in the register ([RULES.md](RULES.md)) and on each full entry. "Once complete, the reorganisation is finished."
+
+### 106. Identity through contrast; does the present keep its own past? (1 January 2027)
+
+Allen resumed from note 96, on identity through contrast, succession and the keeper. "One is none, two to do, three to be" stays a lead: "Do not try to make the numbers work." His deeper question: "Can a pattern supply its own contrast through its internal structure or succession? Can something be its own reference in any physically meaningful sense? Or does physical identity necessarily require a relationship to something independently variable?" And a caution: "We may be assuming the very distinction we're trying to explain by deciding beforehand how many aspects something contains."
+
+GPT's challenge, relayed: under a fixed reversible rule, being on already implies it was off one step earlier.
+
+Outcome: the keeper as first stated is narrowed. See [note 96, result 791](WORKSPACE/notes/96-successive-response-and-minimum-structures.md).

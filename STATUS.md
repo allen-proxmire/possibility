@@ -1,6 +1,6 @@
 # STATUS
 
-Where the investigation stands. Kept current by replacing what is out of date. Last updated after exchange 102 (1 January 2027); audited against the research in the housekeeping pass that followed the reorganisation.
+Where the investigation stands. Kept current by replacing what is out of date. Last updated after exchange 106 (1 January 2027); audited against the research in the housekeeping pass that followed the reorganisation.
 
 **How to read it.** Nearly every finding below is conditional on assumptions that are on trial, borrowed or fitted. "Follows" means follows from those. Allen's suppositions are his, held with the uncertainty he stated. Nothing here is established physics that was not established already.
 
@@ -84,4 +84,4 @@ Three questions were put to Allen at the end of exchange 102 and are unanswered.
 
 ## The next useful question
 
-Allen's, from exchange 99: **what makes a distinction one that can become actual, rather than one we can merely use to describe an arrangement.** The immediate form of it, from exchange 102: whether contrast through succession needs a keeper, and whether there is one least relational structure for identity, physical distinction and actualization or several.
+Allen's, from exchange 99: **what makes a distinction one that can become actual, rather than one we can merely use to describe an arrangement.** The immediate form of it: what a pattern needs in order to supply its own contrast. As of exchange 106, a change makes a difference only if the present holds a second independently variable quantity, which a pattern's own rate of change can be (note 96, result 791). Open: whether there is one least relational structure for identity, physical distinction and actualization, or several.

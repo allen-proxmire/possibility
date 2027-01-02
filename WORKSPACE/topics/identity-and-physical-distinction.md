@@ -56,7 +56,7 @@ Audit of "no relationship"; a responder that gathers an order-3 distinction in t
 
 Checks: [successive_responder.py](../checks/successive_responder.py)
 
-Results 776–790:
+Results 776–791:
 
 - **776** Audit: "no relationship" where only the absence of entanglement was shown.
 - **777** GPT's construction.
@@ -69,8 +69,9 @@ Results 776–790:
 - **784** My consequence overreached.
 - **785** One object; one independent aspect; something with no relationships at all.
 - **786** Can a single patterned thing respond to differences between its own conditions?
-- **787** Can a succession of conditions provide contrast that would otherwise need another object?
+- **787** Can a succession of conditions provide contrast that would otherwise need another object? ⚠
 - **788** Minimum relational structure for identity, physical distinction, and actualization.
 - **789** The aspects of relational richness, as they now stand.
 - **790** Attempts to break.
+- **791** What a change needs in order to make a difference.
 
