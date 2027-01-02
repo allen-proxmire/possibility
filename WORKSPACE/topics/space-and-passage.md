@@ -1,6 +1,6 @@
 # Space and passage
 
-*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction or withdrawal, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
+*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction, withdrawal or qualification, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
 
 ## [38 · Two connected places](../notes/38-two-connected-places.md)
 
@@ -59,9 +59,9 @@ Checks: [chessboard.py](../checks/chessboard.py)
 Results 242–248:
 
 - **242** The "limiting speed" corrected.
-- **243** Passage and interaction were separated artificially.
+- **243** Passage and interaction were separated artificially. ⚠
 - **244** Does the passage rule already constrain which things can interact?
-- **245** The chessboard.
+- **245** The chessboard. ⚠
 - **246** Do the earlier rules require one geometry?
 - **247** What is assumed, and what follows.
 - **248** Trying to break it.
@@ -107,7 +107,7 @@ Results 283–289:
 
 - **283** The number of relationships, and the total passing through them.
 - **284** Weighting by the pattern's own motion.
-- **285** Does such a rule keep adding, conserved odds, and the relation between two patterns?
+- **285** Does such a rule keep adding, conserved odds, and the relation between two patterns? ⚠
 - **286** Light. ⚠
 - **287** What could make light finite.
 - **288** Finite neighbours, questioned first.
@@ -140,7 +140,7 @@ Results 296–302:
 - **297** Arrival channels, one step.
 - **298** Through successive layers.
 - **299** When the relationships themselves supply the alternatives.
-- **300** Light, corrected.
+- **300** Light, corrected. ⚠
 - **301** What stands after the corrections.
 - **302** Assumptions, and attempts to break.
 
@@ -153,7 +153,7 @@ Checks: [thread_web_motion.py](../checks/thread_web_motion.py)
 Results 303–308:
 
 - **303** A web of light-like threads singles out a state of rest.
-- **304** Can an observer built from the same relationships detect it?
+- **304** Can an observer built from the same relationships detect it? ⚠
 - **305** What this does to the candidate.
 - **306** Exact conservation and no preferred rest, so far.
 - **307** Light at exactly zero interval.
@@ -182,8 +182,8 @@ Checks: [exclusive_alternatives.py](../checks/exclusive_alternatives.py)
 
 Results 321–328:
 
-- **321** "Finitely many carriers" withdrawn. ⚠
-- **322** Intermediate places are not mutually exclusive outcomes.
+- **321** "Finitely many carriers" withdrawn.
+- **322** Intermediate places are not mutually exclusive outcomes. ⚠
 - **323** What this does to the conservation argument. ⚠
 - **324** Reachability and odds.
 - **325** Counting possible events or actual commitments: the two readings.
@@ -201,7 +201,7 @@ Results 329–335:
 
 - **329** Completeness is relative to an origin.
 - **330** Mutually exclusive outcomes are not the same as mutually unreachable places.
-- **331** What this does to exact conservation.
+- **331** What this does to exact conservation. ⚠
 - **332** Which function of number adds.
 - **333** Two routes, recovered.
 - **334** How much of that was put in.
@@ -221,6 +221,6 @@ Results 336–343:
 - **339** Under greatest, saying more can only shorten.
 - **340** Adding over all successions, with every succession alike.
 - **341** Adding over all successions, with borrowed weights.
-- **342** What the two investigations say, kept apart.
+- **342** What the two investigations say, kept apart. ⚠
 - **343** Assumptions, and attempts to break.
 

@@ -1,5 +1,7 @@
 # 17 · A tiny freely falling arrangement: the volume rule
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 79 (exchange 20).
+
 Supports RESULTS 74–79. Rules used: R39, R41, R42, R43; the general form of note 16.
 
 Allen (exchange 20):

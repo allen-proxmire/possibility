@@ -1,6 +1,6 @@
 # Foundations and ontology
 
-*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction or withdrawal, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
+*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction, withdrawal or qualification, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
 
 ## [54 · Stepping back from the thread web](../notes/54-stepping-back.md)
 
@@ -11,7 +11,7 @@ Checks: [order_and_number.py](../checks/order_and_number.py)
 Results 315–320:
 
 - **315** What belonged only to the thread construction.
-- **316** What survives if the threads are discarded.
+- **316** What survives if the threads are discarded. ⚠
 - **317** The general lesson of the thread failure.
 - **318** Where that leaves the question. ⚠
 - **319** The smallest addition I can identify.
@@ -23,7 +23,7 @@ Review of the whole programme at Allen's request (exchange 63): what explained m
 
 Results 359:
 
-- **359** Correction of rule citations in results 322–358.
+- **359** Correction of rule citations in results 322–358. ⚠
 
 ## [80 · What is meant by possibility](../notes/80-what-is-meant-by-possibility.md)
 
@@ -60,7 +60,7 @@ Results 589–601:
 - **596** The six kinds.
 - **597** The common principle: conditional restriction.
 - **598** Is commitment a different kind of occurrence, or a particular kind of constraint? ⚠
-- **599** The particularity of a pattern.
+- **599** The particularity of a pattern. ⚠
 - **600** How the readings of result 590 look in this light.
 - **601** Attempts to break.
 
@@ -74,7 +74,7 @@ Results 602–613:
 - **603** Do the two need the same explanation? No, and they cannot have wholly the same one.
 - **604** The four headings.
 - **605** What we have established, under each.
-- **606** How much has moved from the second heading to the first.
+- **606** How much has moved from the second heading to the first. ⚠
 - **607** Which distinctions hold, and which overlap.
 - **608** What a claim of necessity would need.
 - **609** Differentiation is not constraint.

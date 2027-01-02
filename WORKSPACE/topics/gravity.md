@@ -1,6 +1,6 @@
 # Gravity
 
-*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction or withdrawal, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
+*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction, withdrawal or qualification, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
 
 ## [13 · Light bending worked backward, and the extra travel time](../notes/13-light-bending-and-travel-time.md)
 
@@ -74,7 +74,7 @@ Results 74–79:
 - **76** The volume rule accounts for both remaining assumptions.
 - **77** What Commitment Ontology would have to supply to justify it.
 - **78** Trying to break it.
-- **79** Where the gravity rules stand after exchange 20.
+- **79** Where the gravity rules stand after exchange 20. ⚠
 
 ## [18 · Agreement, and the distant boundary](../notes/18-agreement-and-the-distant-boundary.md)
 

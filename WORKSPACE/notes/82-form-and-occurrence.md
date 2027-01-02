@@ -1,5 +1,7 @@
 # 82 · Specificity of form and specificity of occurrence
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 606 → [result 614](83-cancellation.md).
+
 Supports RESULTS 602–613. Conceptual.
 
 ## 1. Two specificities

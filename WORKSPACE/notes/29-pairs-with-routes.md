@@ -1,5 +1,7 @@
 # 29 · Pairs with two routes each
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 143 → [result 149](30-commitment-in-pairs.md).
+
 Supports RESULTS 142–148. Rules used: R20, R24, R30, R31, R58, R59, R60.
 
 ## 1. One alternative reversed (results 142, 143)

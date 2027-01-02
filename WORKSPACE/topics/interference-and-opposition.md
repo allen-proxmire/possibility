@@ -1,6 +1,6 @@
 # Interference and opposition
 
-*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction or withdrawal, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
+*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction, withdrawal or qualification, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
 
 ## [01 · What a pattern must carry](../notes/01-what-a-pattern-carries.md)
 
@@ -23,7 +23,7 @@ Results 6–9:
 - **6** Order alone does not give adding.
 - **7** "Add first" follows from order and grouping.
 - **8** Grouping does not give linearity. Two further assumptions together do, over ordinary numbers.
-- **9** Odds = size squared. ⚠
+- **9** Odds = size squared.
 
 ## [03 · Three routes](../notes/03-three-routes.md)
 
@@ -97,7 +97,7 @@ Results 614–626:
 - **617** Reversibility does not follow from nothing becoming actual.
 - **618** Ordinary positive contributions fail.
 - **619** Each exit alone must lead back to both entrances.
-- **620** That is opposition, in the sense that matters.
+- **620** That is opposition, in the sense that matters. ⚠
 - **621** From opposition to numbers that add.
 - **622** The rivals, and exactly what excludes each.
 - **623** The weakest conditions I can justify without observed interference.
@@ -113,7 +113,7 @@ Checks: [opposition_from_reversal.py](../checks/opposition_from_reversal.py)
 
 Results 627–636:
 
-- **627** The small check: 0.5, or only some wrong value?
+- **627** The small check: 0.5, or only some wrong value? ⚠
 - **628** Level 1: a difference beyond the odds must survive.
 - **629** Level 2: opening another route can eliminate an otherwise possible outcome.
 - **630** What isolation must preserve.
@@ -121,6 +121,6 @@ Results 627–636:
 - **632** Five things "a difference isn't lost" could mean. ⚠
 - **633** Can pure possibility keep every distinction without permitting reversal? Can it have a direction without commitments? ⚠
 - **634** Does G26 follow from the original picture?
-- **635** Could preservation of distinctions consolidate earlier results?
+- **635** Could preservation of distinctions consolidate earlier results? ⚠
 - **636** Attempts to break.
 

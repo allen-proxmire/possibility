@@ -1,5 +1,7 @@
 # 60 · Review of the programme so far
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 359 (exchange 63).
+
 Written at Allen's request in exchange 63. No new investigation. Based on the repository's records (RULES, RESULTS 1–358, DIALOGUE 0–62). Rule and result numbers refer to those files.
 
 Standard applied (Allen's): the philosophy need not be uniquely necessary, constants need not be derived, familiar physics need not be overturned. Circularity, flexibility and explanatory content are to be reported plainly.

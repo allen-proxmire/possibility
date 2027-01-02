@@ -1,5 +1,7 @@
 # 40 · The three-level responder, and unsuccessful opportunities
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 223 (exchange 45); result 225 (exchange 44).
+
 Supports RESULTS 220–227. Rules used: R14, R26, R31, R62, R72. The construction was rebuilt from the properties Allen reported; GPT's own was not seen.
 
 ## 1. Allen's correction (result 220)

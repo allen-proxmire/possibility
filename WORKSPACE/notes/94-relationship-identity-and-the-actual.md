@@ -1,5 +1,7 @@
 # 94 · Relationship, identity, and what becomes actual
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 749 → [result 761](95-the-order-of-a-relationship.md); result 750 → [result 761](95-the-order-of-a-relationship.md); result 754 → [result 770](95-the-order-of-a-relationship.md).
+
 Supports RESULTS 746–760. Leads G33; reading G32. Check: `checks/relationship_becomes_actual.py`.
 
 Allen's leads, as leads: reality is relational and dynamic to the bones; identity through contrast; "One is none, two to do, three to be." The numbers are not made fundamental.

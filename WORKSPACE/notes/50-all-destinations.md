@@ -1,5 +1,7 @@
 # 50 · All destinations; light with an origin
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 291 → [result 296](51-arrival-channels-and-threads.md); result 293 → [result 300](51-arrival-channels-and-threads.md).
+
 Supports RESULTS 290–295. Rules used: R14, R15, R19, R34, R65, R78.
 
 ## 1. One destination is not the question (result 290)

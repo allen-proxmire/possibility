@@ -1,6 +1,6 @@
 # Quantum structure: pairs and joint patterns
 
-*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction or withdrawal, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
+*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction, withdrawal or qualification, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
 
 ## [28 · Pairs](../notes/28-pairs.md)
 
@@ -26,7 +26,7 @@ Checks: [pairs_with_routes.py](../checks/pairs_with_routes.py)
 Results 142–148:
 
 - **142** A relationship neither member has separately.
-- **143** Recombining one member's routes.
+- **143** Recombining one member's routes. ⚠
 - **144** What excludes it for completely independent patterns.
 - **145** A weak interaction: which part creates the relationship.
 - **146** Without settling anything.
@@ -130,7 +130,7 @@ Results 685–697:
 - **687** An answer open beforehand.
 - **688** Five things.
 - **689** The device's own action and the bare commitment.
-- **690** How much relationship joins the parties, before and after.
+- **690** How much relationship joins the parties, before and after. ⚠
 - **691** "A shared relationship occupies some capacity of its members."
 - **692** "…while supplying the joint arrangement with capabilities it otherwise lacks."
 - **693** What is transferred, and what is spent.

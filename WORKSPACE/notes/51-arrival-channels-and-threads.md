@@ -1,5 +1,7 @@
 # 51 · Arrival channels, threads, and light corrected
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 300 → [result 307](52-observer-in-the-web.md).
+
 Supports RESULTS 296–302. Rules used: R14, R78. Candidate G20.
 
 ## 1. Too few permitted links (result 296)

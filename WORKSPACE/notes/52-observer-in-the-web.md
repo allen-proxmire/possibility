@@ -1,5 +1,7 @@
 # 52 · An observer in the web of threads
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 304 → [result 309](53-instruments-inside-the-web.md).
+
 Supports RESULTS 303–308. Rules used: R39, R75, R80. Candidate G20.
 
 ## 1. The web

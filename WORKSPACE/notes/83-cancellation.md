@@ -1,5 +1,7 @@
 # 83 · Cancellation
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 620 → [result 627](84-levels-of-opposition-and-keeping-distinctions.md).
+
 Supports RESULTS 614–626. Check: `checks/opposition_from_reversal.py`. Observed interference is not used. The earlier formalisation and the inertia paper were not consulted.
 
 ## 1. The arrangement

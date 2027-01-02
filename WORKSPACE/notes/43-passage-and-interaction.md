@@ -1,5 +1,7 @@
 # 43 · Passage and interaction
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 243 → [result 249](44-turning-only-interaction.md); result 245 → [result 253](44-turning-only-interaction.md).
+
 Supports RESULTS 242–248. Rules used: R30, R34, R46, R48, R61, R62. Candidates G11, G16.
 
 ## 1. Not a limiting speed (result 242)

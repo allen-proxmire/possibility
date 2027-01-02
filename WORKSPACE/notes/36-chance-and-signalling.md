@@ -1,5 +1,7 @@
 # 36 · The chance candidate tested
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 195 → [result 198](37-opportunity-and-turning.md); result 196 → [result 198](37-opportunity-and-turning.md).
+
 Supports RESULTS 190–196. Rules used: R18, R22, R27, R61, R62, R65, R66. The probability is left unspecified.
 
 ## 1. The arrangement (result 190)

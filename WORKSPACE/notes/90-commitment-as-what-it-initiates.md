@@ -1,5 +1,7 @@
 # 90 · Commitment as what it initiates
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 705 → [result 714](91-determination-occurrence-and-the-given.md).
+
 Supports RESULTS 698–710. Rule R102 (Allen's working description). Conceptual.
 
 > "A commitment ends one question and supplies the conditions for the next."

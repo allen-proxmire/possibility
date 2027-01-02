@@ -1,5 +1,7 @@
 # 42 · Places and internal states
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 236 → [result 242](43-passage-and-interaction.md).
+
 Supports RESULTS 235–241. Rules used: R23, R30, R39, R73. Candidates G8, G16.
 
 Allen (exchange 45): "Start by removing the assumption that the two alternatives are places. They might equally be internal states."

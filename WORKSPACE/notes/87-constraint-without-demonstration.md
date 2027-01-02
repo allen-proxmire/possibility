@@ -1,5 +1,7 @@
 # 87 · A relationship that constrains what becomes actual without being demonstrable
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 667 (exchange 93); result 669 → [result 672](88-four-linked-patterns.md).
+
 Supports RESULTS 663–671. Candidates G27, G28. Conceptual.
 
 ## 1. The case

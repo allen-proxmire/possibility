@@ -1,5 +1,7 @@
 # 57 · Describing a route more finely; adding over all successions
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 338 → [result 344](58-borrowed-rule-and-interference.md); result 342 (exchange 61).
+
 Supports RESULTS 336–343. Rules: R82, R84 (on trial). Candidates G22, G23. Even scatter: test arrangement.
 
 ## 1. GPT's break

@@ -1,5 +1,7 @@
 # 86 · What it means for possibility to remain available
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 658 → [result 663](87-constraint-without-demonstration.md); result 659 → [result 667](87-constraint-without-demonstration.md); result 660 → [result 669](87-constraint-without-demonstration.md); result 661 → [result 671](87-constraint-without-demonstration.md).
+
 Supports RESULTS 650–662. Rule R100 on trial; candidate G27. Check: `checks/availability.py`.
 
 ## 1. Three strengths
@@ -148,6 +150,7 @@ Allen takes "unsorted cases behave as their average" on trial, restricted to gen
 - *(The completion is withdrawn, exchange 92, result 669: it is satisfied automatically where there is nowhere to meet, and so leaves the question open.)* **For the second principle's wording:** "remains physically available" needs "somewhere in the future". Candidate completion, not adopted: *until something becomes actual, whatever the complete present makes available can still be brought out wherever influence from all that carries it can meet.*
 
 **661. What "remaining available" has come to mean.** *(Summary)*
+- *(Corrected later. Exchange 92, [result 671](87-constraint-without-demonstration.md): replaced in part: three things were run together under "available". This mark was added in the housekeeping pass after the reorganisation; the correction itself was made in exchange 92.)*
 1. Available is what can be done, not what is done.
 2. Available is to be judged by examinations with any number of answers, and if the pattern itself counts as available, by restoration.
 3. Available has a where: the common future of the carriers.

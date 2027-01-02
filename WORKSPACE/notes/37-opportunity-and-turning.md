@@ -1,5 +1,7 @@
 # 37 · An unsuccessful opportunity, and turning
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 201 → [result 209](38-two-connected-places.md).
+
 Supports RESULTS 197–204. Rules used: R10, R13, R14, R16, R22, R27b, R30, R33, R34, R61, R62, R65, R68–R71. Standard quantum theory is not assumed.
 
 ## 1. When nothing happens (result 197)

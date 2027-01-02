@@ -1,5 +1,7 @@
 # 65 · The unused opportunity; waiting; settled, complete, irreversible
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 414 → [result 423](66-fact-and-possibility.md); result 418 → [result 422](66-fact-and-possibility.md).
+
 Supports RESULTS 410–421. Amends the specification of note 64.
 
 ## 1. Nothing commits

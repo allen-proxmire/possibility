@@ -1,5 +1,7 @@
 # 79 · Upkeep in its weakest form
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 566 → [result 577](80-what-is-meant-by-possibility.md); result 569 → [result 578](80-what-is-meant-by-possibility.md); result 571 → [result 577](80-what-is-meant-by-possibility.md); result 575 → [result 579](80-what-is-meant-by-possibility.md).
+
 Supports RESULTS 565–576. Rules R94 (on trial), R95 (supposition). Conceptual. No assumption of consumption; no source chosen.
 
 ## 1. Four meanings

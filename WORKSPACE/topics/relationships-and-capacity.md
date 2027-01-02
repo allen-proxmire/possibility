@@ -1,6 +1,6 @@
 # Relationships, capacity and the preservation of distinctions
 
-*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction or withdrawal, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
+*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction, withdrawal or qualification, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
 
 ## [69 · Constraint, coherence and occurrence; what N could measure](../notes/69-constraint-coherence-occurrence.md)
 
@@ -13,7 +13,7 @@ Results 457–468:
 - **459** Three kinds of relationship, by what they do.
 - **460** The five arrangements.
 - **461** Physical size and relational size.
-- **462** What a count measured, and why the earlier ones failed. ⚠
+- **462** What a count measured, and why the earlier ones failed.
 - **463** If N is a ratio, what could it meaningfully measure?
 - **464** Thousands of internal relationships, identical under both alternatives.
 - **465** A continuum of constraint alongside a definite occurrence.
@@ -30,7 +30,7 @@ Results 469–480:
 - **469** Independent variation against insufficiency.
 - **470** Can occurrence differ with constraint and coherence both held fixed, same alternatives, same definitions?
 - **471** One perfect record against a billion: a fourth quantity.
-- **472** What multiplicity does, with nothing actual.
+- **472** What multiplicity does, with nothing actual. ⚠
 - **473** What multiplicity measured when it was tried as a trigger.
 - **474** "More real" as "more is actual about it".
 - **475** Can present constraint arise without previous commitments?
@@ -38,7 +38,7 @@ Results 469–480:
 - **477** What would prevent "how much is settled relative to how much could be" from being well defined?
 - **478** The five quantities together.
 - **479** What N might then be, kept as questions.
-- **480** Attempts to break.
+- **480** Attempts to break. ⚠
 
 ## [71 · Capacity, and whether N can matter without breaking history-independence](../notes/71-capacity-and-history-independence.md)
 
@@ -81,13 +81,13 @@ Results 495–506:
 - **497** Is there a finite capacity for sustaining unresolved possibilities or relationships?
 - **498** A capacity is shared out, not added to.
 - **499** What happens when a capacity is reached?
-- **500** But the rules do contain what makes that intuition coherent.
+- **500** But the rules do contain what makes that intuition coherent. ⚠
 - **501** Could the capacity of a place and the capacity involved in measurement be one limitation?
 - **502** The extent of the recovery whole against the strength of its relationships.
 - **503** How much possibility an arrangement contains, and how much is required to maintain its relationships.
 - **504** Allen's lean on history-independence, and capacity.
 - **505** What the existing rules do and do not contain.
-- **506** Attempts to break.
+- **506** Attempts to break. ⚠
 
 ## [74 · Does commitment solve a shortage of room? Accessible capacity; the capacity of a place](../notes/74-room-and-commitment.md)
 
@@ -124,11 +124,11 @@ Results 520–532:
 - **522** Compared with a reversible change confined to A.
 - **523** Local shortage and global shortage. ⚠
 - **524** What is counted.
-- **525** A few origins.
+- **525** A few origins. ⚠
 - **526** What patterns can actually arrive.
 - **527** A single place can be over-filled, and it does not matter. ⚠
 - **528** Where a shortfall does appear. ⚠
-- **529** Does any shortage persist under Allen's conditions?
+- **529** Does any shortage persist under Allen's conditions? ⚠
 - **530** Four capacities and their relationship.
 - **531** If a shortage were established: every available resolution.
 - **532** Attempts to break.
@@ -163,11 +163,11 @@ Results 543–553:
 - **543** My "place-by-place rules lose about half" was too broad.
 - **544** The meeting at 1109, with one variation per origin.
 - **545** Why the count of 33 out of 33 did not see it.
-- **546** Four different requirements.
+- **546** Four different requirements. ⚠
 - **547** Is it the future edge again?
 - **548** Three readings of a future place.
 - **549** Does the third reading make sense under our existing rules?
-- **550** Does it provide anything beyond a restatement?
+- **550** Does it provide anything beyond a restatement? ⚠
 - **551** Every explanation of the shortage at 1109, kept side by side.
 - **552** The ratio, as a candidate only.
 - **553** Attempts to break.
@@ -186,10 +186,10 @@ Results 554–564:
 - **557** The five cases, and whether any needs increasing capacity.
 - **558** Sustaining a relationship against establishing another.
 - **559** The means of confinement, included.
-- **560** The central fact: reversible change neither makes nor destroys distinctions.
+- **560** The central fact: reversible change neither makes nor destroys distinctions. ⚠
 - **561** The three shortages, under confinement.
 - **562** Where, then, does a need for more room come from?
-- **563** Does confinement bring us closer to a physical meaning of capacity relevant to commitment?
+- **563** Does confinement bring us closer to a physical meaning of capacity relevant to commitment? ⚠
 - **564** Attempts to break.
 
 ## [79 · Upkeep in its weakest form](../notes/79-upkeep-in-its-weakest-form.md)
@@ -223,7 +223,7 @@ Results 637–649:
 - **638** Which existing principles exclude it?
 - **639** Capacity: my error.
 - **640** Three rates 0, 1 and √2; and whether the properties form a ladder.
-- **641** Telling patterns apart, defined without the rules we are trying to obtain.
+- **641** Telling patterns apart, defined without the rules we are trying to obtain. ⚠
 - **642** What the stronger principle adds to the weaker. ⚠
 - **643** Does the stronger principle constrain the form of reversible change?
 - **644** The angle, the square rule, addition.
@@ -250,9 +250,9 @@ Results 650–662:
 - **656** Not yet met; could meet but never do; could meet only after an arbitrarily long time.
 - **657** The simplest arrangement.
 - **658** No future place where their influences can ever meet. ⚠
-- **659** How it fits the picture of space.
+- **659** How it fits the picture of space. ⚠
 - **660** Is there a geographic or causal requirement on availability? ⚠
-- **661** What "remaining available" has come to mean.
+- **661** What "remaining available" has come to mean. ⚠
 - **662** Attempts to break.
 
 ## [87 · A relationship that constrains what becomes actual without being demonstrable](../notes/87-constraint-without-demonstration.md)
@@ -265,7 +265,7 @@ Results 663–671:
 - **664** Under the existing joint commitment rule, must the answers still respect the relationship? Yes.
 - **665** The point of logic.
 - **666** Should the distinction between a fact and the ability to establish it apply to relationships in possibility?
-- **667** Four things that are not equivalent.
+- **667** Four things that are not equivalent. ⚠
 - **668** Is it compatible with the existing rules?
 - **669** The second principle in this light. ⚠
 - **670** Attempts to break.

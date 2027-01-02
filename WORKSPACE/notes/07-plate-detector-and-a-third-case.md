@@ -1,5 +1,7 @@
 # 07 · Plate, detector and a third case
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 28 (exchange 11).
+
 Supports RESULTS 26–28. Rules used: R22a, R24, R25; result 19.
 
 Allen (exchange 10):

@@ -1,5 +1,7 @@
 # 64 · Audit of the commitment specification
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 399 → [result 410](65-unused-opportunity.md); result 400 → [result 415](65-unused-opportunity.md).
+
 Supports RESULTS 397–409. Audits note 63.
 
 Grounds: **P** premise · **T** rule on trial · **C** particular calculation · **I** imposed requirement.

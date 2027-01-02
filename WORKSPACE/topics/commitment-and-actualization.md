@@ -1,6 +1,6 @@
 # Commitment and actualization
 
-*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction or withdrawal, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
+*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction, withdrawal or qualification, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
 
 ## [04 · The faint record, erasure, and what a commitment settles](../notes/04-faint-record-and-commitment.md)
 
@@ -35,7 +35,7 @@ Results 23–25:
 
 - **23** Escape beyond recall is not fixed there and then.
 - **24** Record-based rules put the fact after its consequences.
-- **25** What a rule for commitment must now satisfy. ⚠
+- **25** What a rule for commitment must now satisfy.
 
 ## [07 · Plate, detector and a third case](../notes/07-plate-detector-and-a-third-case.md)
 
@@ -98,7 +98,7 @@ Results 190–196:
 - **193** Two kinds of opportunity.
 - **194** The surviving version and its cost.
 - **195** Assumptions, and attempts to break. ⚠
-- **196** Where this leaves the commitment question.
+- **196** Where this leaves the commitment question. ⚠
 
 ## [37 · An unsuccessful opportunity, and turning](../notes/37-opportunity-and-turning.md)
 
@@ -144,10 +144,10 @@ Results 220–227:
 
 - **220** The lowest-pattern result needs only conservation on average.
 - **221** The three-level responder.
-- **222** Where it can be broken: uncertainty of energy is not relation between energies. ⚠
-- **223** What remains unbroken, and what is owed.
+- **222** Where it can be broken: uncertainty of energy is not relation between energies.
+- **223** What remains unbroken, and what is owed. ⚠
 - **224** Is an unsuccessful opportunity a commitment?
-- **225** Success and failure stand or fall together.
+- **225** Success and failure stand or fall together. ⚠
 - **226** From existing rules, and what is added.
 - **227** Trying to break the conclusions.
 
@@ -168,7 +168,7 @@ Results 385–396:
 - **391** The corrected dependency table.
 - **392** What a commitment must accomplish.
 - **393** What a commitment may accomplish.
-- **394** What a commitment cannot accomplish. ⚠
+- **394** What a commitment cannot accomplish.
 - **395** What the specification leaves unspecified.
 - **396** What the specification shows.
 
@@ -183,7 +183,7 @@ Results 397–409:
 - **397** What the premise alone gives.
 - **398** Does "what remains possible stays open" preserve relative sizes and relationships? Did we strengthen the wording?
 - **399** An unused opportunity, an actual failure, and an interaction that never offered one. ⚠
-- **400** Does the record-dependent signalling result exclude every such mechanism?
+- **400** Does the record-dependent signalling result exclude every such mechanism? ⚠
 - **401** Is conservation of each total-energy part derived or imposed?
 - **402** Does every commitment require an interaction?
 - **403** Are the four principles independent, including both clauses of R66?
@@ -228,8 +228,8 @@ Results 422–431:
 - **424** How far does the influence of an uncommitted possibility go?
 - **425** Is there anything a fact can accomplish that a possibility cannot?
 - **426** One sharpening of Allen's definition that does follow. ⚠
-- **427** What the exclusion of alternatives itself makes possible.
-- **428** A division of labour this suggests.
+- **427** What the exclusion of alternatives itself makes possible. ⚠
+- **428** A division of labour this suggests. ⚠
 - **429** The original objective, in this light.
 - **430** The strongest objection.
 - **431** Attempts to break.
@@ -243,7 +243,7 @@ Checks: [challenging_the_eight.py](../checks/challenging_the_eight.py)
 Results 432–444:
 
 - **432** Contributing to a fact against being required by it.
-- **433** Challenge 1: does commitment supply separateness?
+- **433** Challenge 1: does commitment supply separateness? ⚠
 - **434** Challenge 2: exactly when does possibility keep a symmetry?
 - **435** Challenge 3: why can only facts serve as conditions?
 - **436** Challenge 4: does exclusion supply a direction of time?
@@ -252,7 +252,7 @@ Results 432–444:
 - **439** The remaining two.
 - **440** Each of the eight, classified.
 - **441** A world of entirely patterned possibility, item by item.
-- **442** What is left of result 427, and of the supposition.
+- **442** What is left of result 427, and of the supposition. ⚠
 - **443** The original objective, again.
 - **444** Attempts to break.
 
@@ -309,7 +309,7 @@ Results 711–721:
 - **712** Will collide, are colliding, have collided.
 - **713** Can an occurrence be inevitable, time included, and still supply a new physical condition? ⚠
 - **714** A commitment can concentrate a relationship.
-- **715** "Interaction occupies, commitment releases and records": withdrawn. ⚠
+- **715** "Interaction occupies, commitment releases and records": withdrawn.
 - **716** What resets: what is given.
 - **717** "Ends one question", revised.
 - **718** Does it connect Allen's six?

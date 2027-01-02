@@ -1,5 +1,7 @@
 # 77 · A routing, a local rule, a law, and every preparation
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 546 → [result 554](78-confinement.md); result 550 → [result 556](78-confinement.md).
+
 Supports RESULTS 543–553. Corrects part of note 76. Confinement is not pursued.
 
 ## 1. Four requirements

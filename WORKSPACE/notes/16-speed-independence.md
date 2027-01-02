@@ -1,5 +1,7 @@
 # 16 · Speed independence of the pull
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 72 → [result 74](17-the-volume-rule.md).
+
 Supports RESULTS 68–73. Rules used: R30, R32, R36, R37 (general form), R40, R41, R42.
 
 Allen (exchange 19):

@@ -1,5 +1,7 @@
 # 91 · Determination, occurrence, and what is given
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 713 → [result 722](92-what-constitutes-an-occurrence.md).
+
 Supports RESULTS 711–721. R103 (working statement); candidates G29, G30. Check: `checks/commitment_concentrates.py`.
 
 ## 1. Uncertainty is not required

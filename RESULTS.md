@@ -4,7 +4,7 @@ An index to what has been found. The full text of every numbered result, with wh
 
 **How to use it.** Find a subject below and open its topic index, which lists every investigation and every result by number and title. Or look a result number up in the table at the foot of this page.
 
-**Reading a result.** Each is marked as a deduction, a calculation, an agreement with experiment, or a conjecture. Corrections are made in place and dated by exchange; where a statement has been corrected or withdrawn, the marked correction is the current position. 67 of the 790 results carry such a mark and are flagged ⚠ in the topic indexes (the flag was set mechanically).
+**Reading a result.** Each is marked as a deduction, a calculation, an agreement with experiment, or a conjecture. Corrections are made in place and dated by exchange; where a statement has been corrected or withdrawn, the marked correction is the current position. 109 of the 790 results carry a dated correction, withdrawal or qualification and are flagged ⚠ in the topic indexes.
 
 **Overall.** Nearly everything recovered is established physics reached by another route, and much of it was borrowed before it was recovered. Most results are conditional: if these assumptions hold, this follows. The current position is summarised in [STATUS.md](STATUS.md); a critical review is in [note 60](WORKSPACE/notes/60-review-of-the-programme.md).
 

@@ -1,5 +1,7 @@
 # 26 · Grouping for charges
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 126 → [result 129](27-arrows-for-routes.md).
+
 Supports RESULTS 123–128. Rules used: R48, R54, R55a, R56, R57. Candidate G11.
 
 ## 1. The shape-factor rule (result 123)

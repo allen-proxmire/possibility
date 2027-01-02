@@ -1,5 +1,7 @@
 # 67 · The eight challenged
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 433 → result 440 (below); result 442 → [result 445](68-commitment-restructures.md).
+
 Supports RESULTS 432–444. Working supposition R91 (Allen): possibility supplies the structure of what can happen; commitment supplies the particularity of what does happen.
 
 ## 1. Contributing against being required
@@ -65,6 +67,7 @@ Allen takes the division of labour as a working supposition (R91). Whether exclu
 - What stands of result 426: where a fact does require an earlier alternative, that alternative is settled with it (result 21). What falls: that this marks a general difference between facts and possibilities.
 
 **433. Challenge 1: does commitment supply separateness?** *(Calculation)*
+- *(Corrected later. Exchange 70, result 440: narrowed: "commitment supplies separateness" in general is withdrawn; separation at a distance stands. This mark was added in the housekeeping pass after the reorganisation; the correction itself was made in exchange 70.)*
 - "Distance from a pattern of its own": 0 when a thing has one, 0.5 when it is wholly bound up in a relationship.
 
 | | A | B | C |

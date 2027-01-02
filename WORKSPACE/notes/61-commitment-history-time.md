@@ -1,5 +1,7 @@
 # 61 · Commitment, history and time; first consolidation
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 361 → [result 378](62-occurrence-and-the-core.md); result 364 → [result 373](62-occurrence-and-the-core.md); result 370 → [result 380](62-occurrence-and-the-core.md).
+
 Supports RESULTS 360–372. Allen's suppositions: R87–R89; speculation R90.
 
 ## 1. Four things called time

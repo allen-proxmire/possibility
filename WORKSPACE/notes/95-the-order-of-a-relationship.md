@@ -1,5 +1,7 @@
 # 95 · The order of a relationship; exact and approximate blindness
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 762 → [result 776](96-successive-response-and-minimum-structures.md); result 767 → [result 777](96-successive-response-and-minimum-structures.md); result 771 → [result 782](96-successive-response-and-minimum-structures.md); result 773 → [result 784](96-successive-response-and-minimum-structures.md).
+
 Supports RESULTS 761–775. Check: `checks/order_of_a_relationship.py`.
 
 Literature consulted at Allen's direction: Walck, Lyons, "Only n-Qubit Greenberger-Horne-Zeilinger States are Undetermined by their Reduced Density Matrices", Phys. Rev. Lett. 100, 050501 (2008); arXiv:0707.4428.
@@ -151,6 +153,7 @@ Check: `WORKSPACE/checks/order_of_a_relationship.py`. Literature consulted at Al
 - This is multiplicity again (results 471–474), now with the strength of each distinction in it: two of the six dimensions acting together.
 
 **771. Can an arrangement respond to none against one electron, and exactly alike to every location of the one?** *(Deduction)*
+- *(Corrected later. Exchange 102, [result 782](96-successive-response-and-minimum-structures.md): exact blindness need not hold throughout, only in what is left behind when something becomes actual. This mark was added in the housekeeping pass after the reorganisation; the correction itself was made in exchange 102.)*
 - **Logically, under our rules: yes.** It is the coarse question of result 734 with one class, "present, at any of its locations", and another, "absent". Nothing in the rules forbids a responder that answers alike across a class.
 - **Physically: only as an idealisation, so far as I can say.** From memory of classical physics: for a charge inside a closed conducting shell, what is outside the shell is affected by how much charge is inside and not by where it sits. So things outside such a shell would be exactly blind to location and not to presence. But the shell itself is not blind: the charges on its inner surface arrange themselves according to where the electron is. The arrangement taken whole, shell included, responds to location.
 - So exact blindness is available to **part** of an arrangement, by courtesy of another part that is not blind. Whether the part that is not blind disturbs the interference depends on whether its response is undone when the locations are brought together again. (From memory: real conductors do disturb it, and this has been measured. Not looked up.)

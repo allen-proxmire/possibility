@@ -1,5 +1,7 @@
 # 92 · What constitutes an occurrence
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 728 → [result 735](93-which-distinctions-can-become-actual.md); result 731 → [result 737](93-which-distinctions-can-become-actual.md).
+
 Supports RESULTS 722–733. R104 (working description); candidate G31. Conceptual.
 
 > An outcome becomes a condition.

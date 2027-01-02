@@ -1,6 +1,6 @@
 # Relativity and motion
 
-*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction or withdrawal, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
+*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction, withdrawal or qualification, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
 
 ## [11 · Change without becoming, three conservations, the shared budget](../notes/11-time-and-the-shared-budget.md)
 
@@ -42,7 +42,7 @@ Results 255–260:
 - **256** Apply the budget to the pair as one pattern.
 - **257** Can an interaction reveal absolute motion while every pattern obeys the same budget?
 - **258** Was the answer assumed in specifying the composite's rest energy?
-- **259** A dependence on motion that changes no energy.
+- **259** A dependence on motion that changes no energy. ⚠
 - **260** What this does and does not establish; attempts to break.
 
 ## [46 · Passage, motion and commitment](../notes/46-passage-motion-and-commitment.md)

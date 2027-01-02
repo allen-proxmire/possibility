@@ -1,5 +1,7 @@
 # 56 · Completeness, and two routes from order and number
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 331 (exchange 60); result 335 → [result 336](57-refinement-and-all-successions.md).
+
 Supports RESULTS 329–335. Rules: R82 (on trial), R83 (identified). Candidate G22, read as possible events.
 
 ## 1. Completeness is relative to an origin

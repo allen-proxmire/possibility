@@ -1,5 +1,7 @@
 # 73 · Capacity for unresolved possibility
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 500 → [result 507](74-room-and-commitment.md); result 506 → [result 513](74-room-and-commitment.md).
+
 Supports RESULTS 495–506. Conceptual, from existing results. Allen's earlier wording is used as philosophical leads only; nothing is imported from the earlier formalisation. It is not assumed that exceeding a capacity forces commitment.
 
 ## 1. Two readings
@@ -184,6 +186,7 @@ Conceptual, from existing results. No mechanism, threshold, constant or new mode
 | one capacity for places and for measurement | **not stated**; conceivable on five conditions |
 
 **506. Attempts to break.** *(Deduction)*
+- *(Corrected later. Exchange 79, [result 513](74-room-and-commitment.md): the remark that an unlimited surrounding world "always offers somewhere to redistribute" was too quick: room at hand is bounded. This mark was added in the housekeeping pass after the reorganisation; the correction itself was made in exchange 79.)*
 - **Is "capacity" here more than the number of alternatives under another name?** No, and that is the point: the rules give it that meaning and no other. Whether that meaning is rich enough for Allen's intuition is open.
 - **Is result 500 an argument that commitment must occur?** No. It is conditional on reversible continuation being impossible, and the rules never make it so. An unlimited surrounding world always offers somewhere to redistribute.
 - **Does that make the intuition empty?** It makes it depend on whether the room is finite: on a place having a definite number of ways onward and nowhere else to put what arrives. That is a claim about what space is, which we paused.

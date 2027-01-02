@@ -1,5 +1,7 @@
 # 39 · The interaction and the energy
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 215 → [result 221](40-three-level-responder.md); result 219 → [result 220](40-three-level-responder.md).
+
 Supports RESULTS 212–219. Rules used: R27b, R48, R68, R69, R72. Allen's question G13 is tested, not adopted.
 
 ## 1. Two energies (result 212)

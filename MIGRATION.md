@@ -67,6 +67,10 @@ In the moved text only link paths were adjusted, so that links still resolve fro
 7. **Some files exceed the length target:** `RULES.md` (3,284 words, a register), `RULES/candidates-and-leads.md` (6,279), three other rule files over 4,000, and two topic indexes just over 2,000.
 8. **`STATUS.md` and the subject summaries in `RESULTS.md` are new text** written for navigation. They state no new conclusion, but Allen has not reviewed their wording.
 
+## After the report: housekeeping pass
+
+At Allen's request, after he accepted the reorganisation. Items 4 and 5 above were addressed: the earlier questions were reviewed and the substantive unresolved ones recovered into `OPEN_QUESTIONS.md`; the correction flags were redone from every dated mark and now stand at 109; five rule classes were corrected. `STATUS.md` was audited against the research. Fifty-seven notes now open with a notice of later corrections, so the head of those notes is no longer identical to the original, and `verify_migration.py` will report them; the original text follows the notice unchanged.
+
 ## Flagged for later, not resolved here
 
 - The critical review (note 60) is as of exchange 63 and does not cover the later work.

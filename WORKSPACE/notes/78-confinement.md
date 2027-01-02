@@ -1,5 +1,7 @@
 # 78 · Confinement, and whether sustaining possibility could make commitment necessary
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 560 → [result 640](85-the-stronger-principle-and-the-eraser.md); result 563 → [result 565](79-upkeep-in-its-weakest-form.md).
+
 Supports RESULTS 554–564. No web constructed. Not assumed: that confinement bears on commitment.
 
 ## 1. Two corrections
@@ -122,6 +124,7 @@ The third reading of a future place is kept available; no further web is constru
 - That is one more place where our rules give capacity a definite meaning: **the number of independent alternatives available to a confined arrangement at its energy.**
 
 **560. The central fact: reversible change neither makes nor destroys distinctions.** *(Deduction)*
+- *(Corrected later. Exchange 90, [result 640](85-the-stronger-principle-and-the-eraser.md): "a closed confined arrangement returns" should read: returns as nearly as you please, not exactly. This mark was added in the housekeeping pass after the reorganisation; the correction itself was made in exchange 90.)*
 - Change that can be run backward keeps every distinction (result 375). So it keeps their number. The independent patterns an arrangement might be in are as many afterwards as before.
 - So under possibility alone the demand for room **never grows**. Whatever room sufficed once suffices for ever.
 - In a closed confined arrangement (case 5) the alternatives are finite and fixed, and reversible change only rearranges the pattern among them. It can always continue. It never runs short. What it does, given long enough, is return: relationships that formed unform (result 413's responder with one "responded" state "swings back").

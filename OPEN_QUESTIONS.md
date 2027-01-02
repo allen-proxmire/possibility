@@ -2,7 +2,7 @@
 
 What is open now. Answered questions are not listed: their answers are in the research notes, and every earlier numbered question (Q1–Q264) is indexed in [ARCHIVE/question-index.md](ARCHIVE/question-index.md). Abandoned approaches are in [ARCHIVE/abandoned-approaches.md](ARCHIVE/abandoned-approaches.md).
 
-Last reviewed after exchange 102.
+Last reviewed after exchange 102, with a pass through the earlier numbered questions.
 
 ## Current investigation
 
@@ -48,6 +48,20 @@ Older, still undecided:
 - **Why does a fact condition only one side of itself?** Where the direction of time lies. (Q241.)
 - **Whether "history accumulates" requires permanent physical distinguishability.** Kept open by Allen.
 - **Whether gravity answers to the whole pattern or to its parts.** Kept open by Allen.
+
+## Recovered from the earlier record
+
+Substantive questions from Q1–Q264 that are still unresolved and were not listed above. Grouped by subject; each Q number leads to its full text through [ARCHIVE/question-index.md](ARCHIVE/question-index.md).
+
+- **Pattern and odds.** Why no wrap-around (Q6). Where "same in everything" comes from (Q8). Whether adding and conserved odds are exact or hold only on average (Q114). Whether hidden alternatives can be excluded by anything but stipulation (Q213).
+- **Commitment.** What fixes the moment of a single actual event (Q34, Q88). What makes a response complete (Q149). Whether commitment admits degrees (Q169). Whether a commitment can occur with no interaction (Q153). Whether a self-undoing system can be told from a committed one (Q23). What, besides exclusion, becoming actual might mean (Q162). Whether energy is conserved run by run when a commitment picks a component (Q91, Q152). Whether a fact of location lasts (Q94). Whether distinctions can be lost for good with nothing becoming actual (Q201, Q218).
+- **Possibility itself.** How absolute possibility becomes patterned (Q203). Whether there is undifferentiated possibility in reserve (Q204). Whether the ability to become actual belongs to possibility itself (Q202). Whether patterned possibility has a direction of its own (Q222).
+- **History and time.** Whether there is an underlying order of becoming (Q113). Where the one sense of turning comes from, and whether there is one direction or two (Q140, Q142, Q143). How much of what is taken for law is inherited arrangement (Q163, Q164, Q210). Whether facts or their persisting consequences make the world determinate (Q172, Q244).
+- **Space and passage.** Why there are places, and whether there is a first relationship (Q42, Q99, Q100). Why one nearness is respected by everything (Q101). Where a strict limiting speed comes from (Q102). Whether a web of relationships has a grain or a preferred rest (Q109, Q110, Q119, Q121, Q193). Whether order and number can be obtained from the premise and not added (Q125).
+- **Time and motion.** Where the budget rule comes from (Q32, Q51). Whether "no state of motion is singled out" is a rule of ours or a consequence (Q105).
+- **Gravity.** What the two qualities are in terms of possibility, and why a mass does this (Q37, Q38). What the content of space does (Q50). What happens to stress when something commits (Q61). Whether a gravitational wave can be caught (Q56).
+- **Charge and matter.** Why charge is a count and what sets the strength of electric force (Q64, Q65). Why there are kinds of thing and why some persist (Q29). What distinguishes an arrangement from its mirror (Q108).
+- **Capacity.** Whether anything is limited at a place, and whether a region's capacity is bounded whatever enters it (Q184, Q196).
 
 ## Deferred at Allen's direction
 

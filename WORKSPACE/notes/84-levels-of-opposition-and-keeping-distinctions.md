@@ -1,5 +1,7 @@
 # 84 · Three levels of opposition; keeping distinctions
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 627 (exchange 88); result 632 → [result 640](85-the-stronger-principle-and-the-eraser.md); result 633 → [result 637](85-the-stronger-principle-and-the-eraser.md); result 635 → [result 647](85-the-stronger-principle-and-the-eraser.md).
+
 Supports RESULTS 627–636. Rules R96–R99 on trial; candidates G25, G26. Check: `checks/opposition_from_reversal.py`, parts F–H.
 
 ## 1. Three levels
@@ -123,6 +125,7 @@ Allen takes conditions A, B, D and E on trial (R96–R99), keeps F provisional (
 - So G26 is a natural partner of G24d. That one says every difference capable of consequences is in the present. This one says it stays there unless something happens. Together: the present carries everything and drops nothing by itself. It expresses the picture. It is not a consequence of the premise.
 
 **635. Could preservation of distinctions consolidate earlier results?** *(Assessment, by re-reading the record; no new calculation)*
+- *(Corrected later. Exchange 90, [result 647](85-the-stronger-principle-and-the-eraser.md): the eraser row was too generous: the principle supplies only where the distinction went and that it can return. This mark was added in the housekeeping pass after the reorganisation; the correction itself was made in exchange 90.)*
 
 | earlier result | reached before through | under G26 |
 |---|---|---|

@@ -1,5 +1,7 @@
 # 55 · Alternatives, and what is counted
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 322 → [result 330](56-routes-from-order-and-number.md); result 323 → [result 330](56-routes-from-order-and-number.md); result 326 (exchange 59).
+
 Supports RESULTS 321–328. Rules: R82 (on trial). Candidate G22.
 
 ## 1. Are intermediate places outcomes?
@@ -50,6 +52,7 @@ Both checks use a space and time laid down beforehand.
 - What is left of result 318: the pull is between **normalised odds** and **an empty web with no direction of its own**, and it is eased if the pattern supplies the direction. It is not between finite and infinite.
 
 **322. Intermediate places are not mutually exclusive outcomes.** *(Deduction from rules held since exchanges 1–9)*
+- *(Corrected later. Exchange 59, [result 330](56-routes-from-order-and-number.md): corrected: mutually exclusive outcomes are not the same as mutually unreachable places. This mark was added in the housekeeping pass after the reorganisation; the correction itself was made in exchange 59.)*
 - Contributions by different routes are added before squaring (R19, with the square rule of exchanges 2–4). An intermediate place is something a route goes by way of. It is an outcome only if something there settles it (R20: commitment settles what became actual; R27b: an interaction supplies the opportunity).
 - **Exclusive** means: if one is found, the others are not. A place and a later place reachable from it are not exclusive. The pattern can be at one and then the other.
 - So odds must total one only over a set that is (a) mutually exclusive: none reachable from another; and (b) complete: every way of going on passes through exactly one.
@@ -58,6 +61,7 @@ Both checks use a space and time laid down beforehand.
 - **This is standard physics by another route:** odds are conserved from one complete set of alternatives to another, not at points in between.
 
 **323. What this does to the conservation argument.** *(Deduction; qualifies results 290–297, 316)*
+- *(Corrected later. Exchange 59, [result 330](56-routes-from-order-and-number.md): corrected together with result 322. This mark was added in the housekeeping pass after the reorganisation; the correction itself was made in exchange 59.)*
 - The argument "as many ways out of a place as in" treated successive layers of the web as complete exclusive sets. In a regular web they are. In a scattered one the layers were my construction.
 - *Check.* Scattered places; take the last places before a dividing moment (no member can reach another). Of the direct relationships from before to after, the share that **jump over** this set without passing through it: 0.63, 0.76, 0.81 at densities 100, 267, 533. It grows with density.
 - So in a scattered web a set of mutually unreachable places is exclusive but **not complete**: most routes miss it. No set of places is a complete set of alternatives.

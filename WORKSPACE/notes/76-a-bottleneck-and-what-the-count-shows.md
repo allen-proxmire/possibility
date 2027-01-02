@@ -1,5 +1,7 @@
 # 76 · A bottleneck found; what the count does and does not establish
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 538 → [result 543](77-routing-rule-law-preparation.md); result 541 → [result 543](77-routing-rule-law-preparation.md).
+
 Supports RESULTS 533–542. Corrects parts of notes 74 and 75. Confinement is not pursued here.
 
 ## 1. GPT's counterexample, reproduced

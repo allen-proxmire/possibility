@@ -1,5 +1,7 @@
 # 54 · Stepping back from the thread web
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 316 → [result 321](55-alternatives-and-counting.md); result 318 → [result 321](55-alternatives-and-counting.md).
+
 Supports RESULTS 315–320. Candidates G20 (paused), G21, G22.
 
 ## The model and the picture

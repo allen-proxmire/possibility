@@ -1,5 +1,7 @@
 # 58 · What independence of description excludes; what the borrowed rule supplies
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 350 → [result 352](59-value-and-rate.md).
+
 Supports RESULTS 344–351. Rules: R84 (on trial), R85 (borrowed, examined).
 
 ## 1. The mean, corrected

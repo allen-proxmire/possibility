@@ -1,5 +1,7 @@
 # 81 · Possibility, differentiation, constraint and actuality
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 595 → [result 609](82-form-and-occurrence.md); result 598 → [result 610](82-form-and-occurrence.md); result 599 → [result 602](82-form-and-occurrence.md).
+
 Supports RESULTS 589–601. Conceptual. No first pattern in time is assumed.
 
 ## 1. One meaning, three aspects

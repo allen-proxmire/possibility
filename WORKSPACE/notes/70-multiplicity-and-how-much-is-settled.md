@@ -1,5 +1,7 @@
 # 70 · Independence rechecked; multiplicity; how much is settled
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 472 → [result 490](72-the-recovery-whole.md); result 480 → [result 488](72-the-recovery-whole.md).
+
 Supports RESULTS 469–480. Continues note 69. Conceptual; everything kept as questions. No mechanism, threshold or fitted number.
 
 ## 1. What was and was not shown

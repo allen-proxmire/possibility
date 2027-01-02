@@ -1,5 +1,7 @@
 # 85 · The stronger principle and the eraser
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 641 → [result 650](86-remaining-available.md); result 642 → [result 653](86-remaining-available.md).
+
 Supports RESULTS 637–649. Check: `checks/keeping_distinctions.py`.
 
 ## 1. Two counterexamples (GPT's)
@@ -116,6 +118,7 @@ Check: `WORKSPACE/checks/keeping_distinctions.py`. No web, capacity mechanism or
 - So there are two branches, through degree and through an available inverse, which meet only under further conditions.
 
 **641. Telling patterns apart, defined without the rules we are trying to obtain.** *(Definition and deduction)*
+- *(Corrected later. Exchange 91, [result 650](86-remaining-available.md): this definition was stated for pairs and permits a loss in three-way examinations; examinations with any number of answers must be kept. This mark was added in the housekeeping pass after the reorganisation; the correction itself was made in exchange 91.)*
 - How well two patterns can be told apart: the best odds of saying correctly which of the two is present, over every procedure that is permitted, a procedure being any devices followed by a question.
 - This uses only that procedures have repeatable odds (R5). No square rule, no adding, no angle.
 - Two consequences of the definition alone:

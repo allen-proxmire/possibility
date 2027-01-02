@@ -1,5 +1,7 @@
 # 75 · Local and global shortage; independent distinctions in mid-passage
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 523 → [result 540](76-a-bottleneck-and-what-the-count-shows.md); result 525 → [result 534](76-a-bottleneck-and-what-the-count-shows.md); result 527 → [result 538](76-a-bottleneck-and-what-the-count-shows.md); result 528 → [result 533](76-a-bottleneck-and-what-the-count-shows.md); result 529 → [result 534](76-a-bottleneck-and-what-the-count-shows.md).
+
 Supports RESULTS 520–532. Corrects part of note 74. Commitment is not assumed to be the answer to any shortage.
 
 ## 1. GPT's counterexample
@@ -118,6 +120,7 @@ Not assumed: that commitment is the solution to any shortage. Kept separate thro
 - Allen: "One origin spreading through a thousand routes need not supply a thousand independent incoming patterns." These two counts are how that shows.
 
 **525. A few origins.** *(Calculation)*
+- *(Corrected later. Exchange 81, [result 534](76-a-bottleneck-and-what-the-count-shows.md): the missing one was put down to two origins being related without checking. This mark was added in the housekeeping pass after the reorganisation; the correction itself was made in exchange 81.)*
 - Six origins close together, in webs of 1,300 scattered places:
 
 | moment | routes available | independent distinctions that can be carried that far, if each origin can vary in as many ways as it has ways on | in one way each | in one way each, and a place holds one condition |
@@ -158,6 +161,7 @@ Not assumed: that commitment is the solution to any shortage. Kept separate thro
 - So the one shortfall found is not a shortage of room in the web. It is a place's capacity being **shared between what originates there and what passes through.** That is result 498's sharing, at a place.
 
 **529. Does any shortage persist under Allen's conditions?** *(Summary)*
+- *(Corrected later. Exchange 81, [result 534](76-a-bottleneck-and-what-the-count-shows.md): "no shortage persists for origins independent of one another" is withdrawn in that form. This mark was added in the housekeeping pass after the reorganisation; the correction itself was made in exchange 81.)*
 - Counting independent distinctions and not routes; with only the variations physically available; requiring the whole family to be preserved when the pattern is linked outside: **no shortage persists** for origins independent of one another.
 - A shortfall appears only when independent distinctions originate densely enough along the way to compete with those passing through.
 - It is **not established that reversible continuation ever becomes impossible** in such a web. In this test it does not, except by that competition.

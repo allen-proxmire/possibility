@@ -1,5 +1,7 @@
 # 10 · Persistence of an isolated electron
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 39 → [result 41](11-time-and-the-shared-budget.md).
+
 Supports RESULTS 36–40. Rules used: R14, R20, R22, R29; results 7–9, 16.
 
 Allen (exchange 13):

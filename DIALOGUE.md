@@ -125,3 +125,11 @@ Allen asked for a comprehensive reorganisation before the research continues, an
 His reasons: at exchange 102 the main documents ran to about 250,000 words; every exchange was updating RESULTS, DIALOGUE, OPEN_QUESTIONS, the workspace index and a note, and usually RULES; "The same material is being recorded in multiple places, the documents are becoming difficult to read, and corrections risk leaving inconsistent accounts elsewhere." The instruction "supersedes the earlier recording conventions wherever they conflict, including the repository structure instructions in exchange 5."
 
 Done: see [MIGRATION.md](MIGRATION.md). The new conventions are in [CLAUDE.md](CLAUDE.md). No physics was investigated. The three questions put to Allen at the end of exchange 102 remain open and are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
+
+### 104. The reorganisation accepted; a housekeeping pass (1 January 2027)
+
+Allen, after GPT checked the reorganisation independently: "I accept the new repository structure and recording conventions."
+
+He asked for one housekeeping pass before physics resumes, and gave two examples of STATUS.md overstating the position: it attributed addition, the square rule and the pair rules to four principles, and it said "Uncertainty is not required for commitment", where "Whether it is required remains open." His caution: "future sessions will inherit this document."
+
+Done: STATUS.md corrected against the research; a correction notice placed at the head of each note whose results carry later corrections, and ten corrections that had been stated only in a later result now marked in place; substantive unresolved questions recovered into OPEN_QUESTIONS.md; five clear mistakes in the rule classes fixed. No research rewritten, no status changed, nothing in the archive altered. Ambiguous rule classes were put to Allen and not decided.

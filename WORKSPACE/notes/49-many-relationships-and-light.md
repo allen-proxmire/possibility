@@ -1,5 +1,7 @@
 # 49 · Many relationships, and light
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 285 → [result 290](50-all-destinations.md); result 286 → [result 293](50-all-destinations.md).
+
 Supports RESULTS 283–289. Rules used: R14, R15, R19, R34, R75, R78, R80. Candidate G16.
 
 With an exact budget and separate places, a place has no finite set of nearest neighbours (note 48). Finite neighbours is what is given up here.

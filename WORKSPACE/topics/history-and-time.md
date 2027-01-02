@@ -1,6 +1,6 @@
 # History and time
 
-*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction or withdrawal, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
+*Topic index. Each investigation below is one file holding its plain account and the full record of its numbered results. ⚠ marks a result whose text carries a later correction, withdrawal or qualification, marked in place. All topics: [WORKSPACE/README.md](../README.md). All results by number: [RESULTS.md](../../RESULTS.md).*
 
 ## [61 · Commitment, history and time; first consolidation](../notes/61-commitment-history-time.md)
 
@@ -11,16 +11,16 @@ Checks: [time_history_and_core.py](../checks/time_history_and_core.py)
 Results 360–372:
 
 - **360** Four things called time, and where each is found in our results.
-- **361** Does reversible possibility against accumulating commitments account for the direction of time?
+- **361** Does reversible possibility against accumulating commitments account for the direction of time? ⚠
 - **362** Can change be completely reversed while history stays irreversible?
 - **363** Can two histories arrive at the same present?
-- **364** What that means for "every commitment continues to have consequences".
+- **364** What that means for "every commitment continues to have consequences". ⚠
 - **365** "Possibility returns. History accumulates."
 - **366** Is history-independence compatible, and is a separate store of history needed?
 - **367** What we have already met that bears on this.
 - **368** Attempts to break it.
 - **369** The statements, in plain words.
-- **370** What implies what.
+- **370** What implies what. ⚠
 - **371** The reduced core.
 - **372** Two possible further reductions.
 
@@ -37,7 +37,7 @@ Results 373–384:
 - **375** No reversible change can do it.
 - **376** With further commitments: by chance, yes; with certainty, no. ⚠
 - **377** What this says about R88. ⚠
-- **378** Result 361 reconsidered: prior facts, or boundary conditions?
+- **378** Result 361 reconsidered: prior facts, or boundary conditions? ⚠
 - **379** Certainty and actuality.
 - **380** R20 and R64.
 - **381** The test: for each, a rule that keeps the other four and breaks it. ⚠

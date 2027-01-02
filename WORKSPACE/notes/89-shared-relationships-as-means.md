@@ -1,5 +1,7 @@
 # 89 · Shared relationships as means
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 690 → [result 776](96-successive-response-and-minimum-structures.md).
+
 Supports RESULTS 685–697. Check: `checks/shared_pairs_as_means.py`. No communication in any procedure.
 
 Literature consulted at Allen's direction: Dür, Cirac, "Non-local operations: purification, storage, compression, tomography, and probabilistic implementation", arXiv:quant-ph/0012148, section VIII (one fully linked pair for the outcome of a Bell measurement on separated members; two if the system is to be left in the corresponding state).

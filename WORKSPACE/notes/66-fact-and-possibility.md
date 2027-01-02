@@ -1,5 +1,7 @@
 # 66 · What a fact can do that a possibility cannot
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 426 → [result 432](67-the-eight-challenged.md); result 427 → [result 433](67-the-eight-challenged.md); result 428 (exchange 71).
+
 Supports RESULTS 422–431.
 
 ## 1. A sign of being settled

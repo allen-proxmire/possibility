@@ -1,5 +1,7 @@
 # 08 · Multiplying, a self-multiplying chain, and the fourth case
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 32 (exchange 12).
+
 Supports RESULTS 28 (corrected), 29–32. Rules used: R17, R25, R26; results 7–9, 19.
 
 Allen (exchange 11):

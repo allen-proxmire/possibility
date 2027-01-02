@@ -8,12 +8,13 @@ Identifiers are permanent and never reused. R35 and G21 are not in use (G21 beca
 |---|---|---|
 | Foundational premise | Allen's starting premises, granted for the investigation | 5 |
 | Accepted working principle | granted, taken for granted, or accepted by Allen as a working statement or requirement | 13 |
-| On trial | Allen explicitly agreed to try it | 44 |
+| On trial | Allen explicitly agreed to try it | 43 |
 | Working assumption, not ruled on | introduced by Claude in an investigation; Allen has not ruled | 10 |
 | Borrowed physics or mathematics | taken from established physics or mathematics, and flagged | 12 |
 | Fit or measured input | chosen to reproduce an observation, or uses a measured number; earns no credit for that observation | 10 |
 | Allen's supposition | held by Allen with stated uncertainty | 7 |
-| Lead or candidate | identified, not adopted | 32 |
+| Lead or candidate | identified, not adopted | 29 |
+| Moved | a candidate since taken up under a rule number | 4 |
 | Retired as stated | withdrawn in its stated form; see its entry | 2 |
 | Retired | withdrawn; reasons in the retired register | 16 |
 
@@ -101,11 +102,11 @@ Retired rules: [RULES/retired.md](RULES/retired.md). Standing instructions on wh
 | [R68](RULES/R057-R080-pairs-commitment-places.md#R68) | A chance of commitment may depend on the pattern only as odds do | Working assumption, not ruled on | Working (Claude) |
 | [R69](RULES/R057-R080-pairs-commitment-places.md#R69) | An unsuccessful opportunity changes the pattern | Working assumption, not ruled on | Working (Claude) |
 | [R70](RULES/R057-R080-pairs-commitment-places.md#R70) | Dividing an opportunity changes nothing | On trial | On trial (Allen) |
-| [R71](RULES/R057-R080-pairs-commitment-places.md#R71) | Allen's supposition: the chance is proportional to turning | On trial | A candidate (Allen) |
+| [R71](RULES/R057-R080-pairs-commitment-places.md#R71) | Allen's supposition: the chance is proportional to turning | Lead or candidate | A candidate (Allen) |
 | [R72](RULES/R057-R080-pairs-commitment-places.md#R72) | Energy is conserved in every run | On trial | On trial (Allen) |
 | [R76](RULES/R057-R080-pairs-commitment-places.md#R76) | Alternatives can be closed off, leaving the survivors as they were | Accepted working principle | Accepted as a conditional result (Allen) |
 | [R77](RULES/R057-R080-pairs-commitment-places.md#R77) | Sufficiently frequent ideal commitments are available | Working assumption, not ruled on | Working |
-| [G2](RULES/candidates-and-leads.md#G2) | A commitment is fixed by the physical conditions present when and where it occurs | Lead or candidate | moved |
+| [G2](RULES/candidates-and-leads.md#G2) | A commitment is fixed by the physical conditions present when and where it occurs | Moved (now R24) | moved |
 | [G13](RULES/candidates-and-leads.md#G13) | An interaction supplies the opportunity; the availability of energy determines whether it can be used | Lead or candidate | — |
 | [G14](RULES/candidates-and-leads.md#G14) | A responder must hold a definite relationship between its different energies | Lead or candidate | — |
 | [G19](RULES/candidates-and-leads.md#G19) | The frequency of commitment is reckoned in the own turning of what is involved | Lead or candidate | — |
@@ -123,8 +124,8 @@ Retired rules: [RULES/retired.md](RULES/retired.md). Standing instructions on wh
 | [R67](RULES/R057-R080-pairs-commitment-places.md#R67) | What binding means | Accepted working principle | Accepted (Allen) |
 | [R73](RULES/R057-R080-pairs-commitment-places.md#R73) | Location is a relationship | On trial | On trial (Allen) |
 | [R74](RULES/R057-R080-pairs-commitment-places.md#R74) | A direct influence is a link | On trial | On trial (Allen) |
-| [G15](RULES/candidates-and-leads.md#G15) | Location is a relationship | Lead or candidate | — |
-| [G18](RULES/candidates-and-leads.md#G18) | A direct influence is a link, by definition | Lead or candidate | — |
+| [G15](RULES/candidates-and-leads.md#G15) | Location is a relationship | Moved (on trial as R73) | — |
+| [G18](RULES/candidates-and-leads.md#G18) | A direct influence is a link, by definition | Moved (on trial as R74) | — |
 | [G28](RULES/candidates-and-leads.md#G28) | Two kinds of relationship | Lead or candidate | Candidate distinction |
 
 ## Time, motion and relativity
@@ -151,7 +152,7 @@ Retired rules: [RULES/retired.md](RULES/retired.md). Standing instructions on wh
 | [R83](RULES/R081-R104-order-history-possibility.md#R83) | What was needed to get a route's duration from order and number | Working assumption, not ruled on | superseded in part by R84 and G23 |
 | [R85](RULES/R081-R104-order-history-possibility.md#R85) | The borrowed rule for adding over successions, and what had to be added to it | Borrowed physics or mathematics | borrowed |
 | [R86](RULES/R081-R104-order-history-possibility.md#R86) | What was needed to make a turning arrow from value and rate of change | On trial | Working |
-| [G7](RULES/candidates-and-leads.md#G7) | Distance is light time | Lead or candidate | moved |
+| [G7](RULES/candidates-and-leads.md#G7) | Distance is light time | Moved (now R39) | moved |
 | [G8](RULES/candidates-and-leads.md#G8) | Space as the relationships through which possibility passes; free fall as natural passage | Lead or candidate | Allen's picture |
 | [G16](RULES/candidates-and-leads.md#G16) | What makes a relationship spatial | Lead or candidate | — |
 | [G17](RULES/candidates-and-leads.md#G17) | Every contribution to turning belongs to a place or to an adjoining relationship | Lead or candidate | — |

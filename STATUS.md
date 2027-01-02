@@ -1,6 +1,8 @@
 # STATUS
 
-Where the investigation stands. Kept current by replacing what is out of date. Last updated after exchange 102 (1 January 2027), at the reorganisation of the repository.
+Where the investigation stands. Kept current by replacing what is out of date. Last updated after exchange 102 (1 January 2027); audited against the research in the housekeeping pass that followed the reorganisation.
+
+**How to read it.** Nearly every finding below is conditional on assumptions that are on trial, borrowed or fitted. "Follows" means follows from those. Allen's suppositions are his, held with the uncertainty he stated. Nothing here is established physics that was not established already.
 
 ## The premise
 
@@ -15,22 +17,27 @@ Allen's working description of commitment is **"An outcome becomes a condition"*
 
 ## Most important current findings
 
-Most are conditional, and nearly all recover established physics.
+All are conditional, and nearly all recover established physics.
 
-1. **The form of how possibilities combine** (adding before squaring, the square rule, how pairs combine, what a commitment does to a linked pair) follows from a small core: order independence, a certain answer changes nothing, no signalling and history-independence. [Interference and opposition](WORKSPACE/topics/interference-and-opposition.md), [quantum structure](WORKSPACE/topics/quantum-structure.md).
-2. **Opposition is conditionally derived** without using observed interference, in three levels. It is what a world needs for an open alternative to differ from a settled fact nobody knows. [Note 83](WORKSPACE/notes/83-cancellation.md), [note 84](WORKSPACE/notes/84-levels-of-opposition-and-keeping-distinctions.md).
-3. **Two principles about the present work together.** Everything the past can still influence is carried by the present (R65). Until something becomes actual, every difference between patterns of the whole is kept (candidate, G26/G27). Histories can merge only where something happens. [Notes 85–88](WORKSPACE/topics/relationships-and-capacity.md).
-4. **A relationship can constrain what becomes actual without being demonstrable from any one place.** There can be truths about the whole that no part can establish (R101). What can be settled depends on the pattern, on what can pass, and on other relationships held, which are spent in use. [Notes 87–89](WORKSPACE/topics/quantum-structure.md).
-5. **The commitment problem, restated:** the gap between a distinction being *physically distinguished* (something would respond to it differently) and being *actual*. Uncertainty is not required for commitment. Determination narrows what can happen; commitment is its happening. [Notes 90–93](WORKSPACE/topics/commitment-and-actualization.md).
-6. **Relational structure.** A relationship can become actual with neither member definite. Some distinctions exist only for several members taken together. A distinction can be gathered by one carrier meeting the members in turn, if nothing is settled on the way. [Notes 94–96](WORKSPACE/topics/identity-and-physical-distinction.md).
-7. **Gravity, time and motion.** A shared budget between travel and turning; two equal qualities near a mass giving light bending and the extra travel time; a volume rule and an amount rule; stress as how energy answers to stretching. Largely borrowed and then recovered. [Gravity](WORKSPACE/topics/gravity.md), [relativity and motion](WORKSPACE/topics/relativity-and-motion.md).
+1. **The form of how possibilities combine is conditional on several separate groups of assumptions.**
+   - *Adding before squaring, and the square rule:* from opposites (R7, first a fit), nothing singled out and the grouping clauses (R9, R15, R19), smoothness and no wrap-around (R10, R11), a spot's odds depending on its own total (R13), conservation of total odds under gradual mixing (R14), and a borrowed power-rule form (R16). Linear mixing had to be assumed separately. One angle was a fit (R12).
+   - *How pairs combine:* from those, the turning rules (R30, R32, R33), a device acting the same whenever used (R58), and a pair's contributions being built from its members' (R59).
+   - *What a commitment does to a linked pair:* from order independence (R61), no signalling (R62), a certain answer changing nothing (R64) and history-independence (R65), with two supporting assumptions (R66) and the rules above.
+   
+   The four principles named in the third group are the core of the commitment results only. They do not give addition or the square rule. [Interference and opposition](WORKSPACE/topics/interference-and-opposition.md), [quantum structure](WORKSPACE/topics/quantum-structure.md).
+2. **Opposition is conditionally derived** without using observed interference, in three levels, each with its own requirements: spreading and its reversal (R96, R97, on trial), isolation and composition (R98, R99, on trial), an isolated route not telling the entrance (G25, a candidate), and for signed numbers that contributions add (R19). Reversibility does not follow from nothing being actual. In the rivals examined that avoid opposition, an open alternative cannot be told from a settled fact nobody knows; that is an observation about those rivals, not a proof. [Note 83](WORKSPACE/notes/83-cancellation.md), [note 84](WORKSPACE/notes/84-levels-of-opposition-and-keeping-distinctions.md).
+3. **Two principles about the present may work together.** Everything the past can still influence is carried by the present (R65, on trial). Until something becomes actual, every difference between patterns of the whole is kept (a candidate only, G26/G27, with Allen's reservation about examinations that can never be performed). If both hold, histories can merge only where something happens. Read back over earlier results, the second connects several of them qualitatively; it supplies no amounts. [Notes 85–88](WORKSPACE/topics/relationships-and-capacity.md).
+4. **Under the joint commitment rule, a relationship constrains what becomes actual without being demonstrable from any one place.** That rests on R61 (on trial) with Allen's premise that a fact needs no one to know it, and commits the picture to truths about the whole that no part can establish (R101, provisionally accepted by Allen). It cannot be tested in the case that shows it. In the cases calculated, what can be settled depends on the pattern, on what can pass, and on other relationships held, which are spent in use. [Notes 87–89](WORKSPACE/topics/quantum-structure.md).
+5. **The commitment problem, provisionally restated (Allen accepts the wording as provisional):** the gap between a distinction being *physically distinguished* (something would respond to it differently, R22, on trial) and being *actual*. **Whether a commitment requires an open outcome is undecided.** Requiring it relative to everything that has happened is excluded by order independence; requiring it relative to each occurrence's causal past is not excluded; Allen is reluctant to require it. A reading under examination: determination narrows what can happen, commitment is its happening. [Notes 90–93](WORKSPACE/topics/commitment-and-actualization.md).
+6. **Relational structure** (calculated under the pair rules, with R22). A relationship can become actual with neither member definite. Some distinctions exist only for several members taken together. Such a distinction can be gathered by one carrier meeting the members in turn, if nothing is settled on the way. Whether any of this bears on when something becomes actual is not shown. [Notes 94–96](WORKSPACE/topics/identity-and-physical-distinction.md).
+7. **Gravity, time and motion.** A budget between travel and turning (borrowed and fitted, then tested on a case it was not chosen from); two qualities near a mass, fitted to light bending and equal in size for an unexplained reason, after which the extra travel time follows; a volume rule and an amount rule on trial; stress as how energy answers to stretching. Largely borrowed and then recovered. [Gravity](WORKSPACE/topics/gravity.md), [relativity and motion](WORKSPACE/topics/relativity-and-motion.md).
 
 A critical assessment, including the strongest reasons for doubt, is [note 60](WORKSPACE/notes/60-review-of-the-programme.md).
 
 ## Major assumptions still on trial
 
 - That the alternatives are those the surroundings would respond to differently (R22).
-- Order independence (R61), no signalling (R62), a certain answer changes nothing (R64), history-independence (R65).
+- Order independence (R61), a certain answer changes nothing (R64), history-independence (R65). No signalling (R62) is held by Allen as a consistency requirement.
 - Spreading without anything becoming actual, and its reversal (R96, R97); isolation and composition (R98, R99); averaging for genuine mixtures (R100).
 - The budget for turning (R30, R75); exact conservation, separate places and the stronger relativity principle (R48, R78, R80).
 - The gravity rules (R36–R52), several fitted or borrowed.
@@ -42,7 +49,7 @@ The register is [RULES.md](RULES.md).
 
 - **What makes a commitment occur.** No rule. The rules say what a commitment does and leaves.
 - **What constitutes a physical event**, where nothing is selected.
-- **Space and time** are still largely taken for granted. No web of places has given exact conservation without a detectable rest.
+- **Space and time** are still largely taken for granted. None of the webs of places examined has given exact conservation without a detectable rest.
 - **What N measures**, and what physical capacity is. Nothing selected.
 - **Why contributions add**, and why an angle and not two signs.
 

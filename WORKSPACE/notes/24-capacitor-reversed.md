@@ -1,5 +1,7 @@
 # 24 · The capacitor reversed
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 112 → [result 118](25-two-additions.md).
+
 Supports RESULTS 111–116. Rules used: R30, R39, R47, R51, R54, R55.
 
 In note 23 the electromagnetic energy rule was borrowed and the stresses and cloud results came out. Here the rule is left open and the question is what forces it.

@@ -1,5 +1,7 @@
 # 12 · An unstable particle at different speeds
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 47 → [result 51](13-light-bending-and-travel-time.md).
+
 Supports RESULTS 46–50. Rules used: R30 (on trial), R31, R32, R33; results 9, 42.
 
 Allen (exchange 15):

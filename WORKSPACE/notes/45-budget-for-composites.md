@@ -1,5 +1,7 @@
 # 45 · The budget for composites
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 259 → [result 261](46-passage-motion-and-commitment.md).
+
 Supports RESULTS 255–260. Rules used: R26, R30, R32, R33, R74, R75.
 
 ## 1. What the budget said before (result 255)

@@ -1,5 +1,7 @@
 # 69 · Constraint, coherence and occurrence; what N could measure
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 458 → [result 469](70-multiplicity-and-how-much-is-settled.md).
+
 Supports RESULTS 457–468. Takes up sections 5, 6 and 8 of Allen's note of 1 January 2027. Conceptual: no calculation. No threshold assumed, nothing fitted, no mechanism.
 
 ## 1. Three things

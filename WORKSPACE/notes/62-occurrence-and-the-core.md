@@ -1,5 +1,7 @@
 # 62 · The occurrence of a commitment; end conditions; the core tested
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 376 → [result 385](63-commitment-specification.md); result 377 → [result 386](63-commitment-specification.md); result 378 → [result 435](67-the-eight-challenged.md); result 381 → [result 389](63-commitment-specification.md); result 383 → [result 388](63-commitment-specification.md); result 384 → [result 385](63-commitment-specification.md).
+
 Supports RESULTS 373–384. Allen's suppositions R87, R88.
 
 ## 1. Three readings of "continuing consequences"

@@ -1,5 +1,7 @@
 # 21 · Why travel counts twice
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 99 → [result 101](22-binding-and-tension.md).
+
 Supports RESULTS 96–100. Rules used: R33, R46, R47, R48, R49, R50. Mutuality (G10) is not used.
 
 The weighting is left open throughout: a cloud at rest responds to

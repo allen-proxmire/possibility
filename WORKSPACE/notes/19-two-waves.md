@@ -1,5 +1,7 @@
 # 19 · A gravitational wave and a light wave
 
+> **Later corrections.** Some statements in this note were corrected, withdrawn or qualified in later exchanges. The account directly below was written at the time and may still state them. Each is marked in place in the full record further down, and the marked correction is the current position. Affected: result 86 → [result 91](20-matter-and-two-beams.md).
+
 Supports RESULTS 86–90. Rules used: R30, R33, R34, R36, R43, R46. The agreement rule R44 is set aside, as Allen asked.
 
 Allen (exchange 22):
