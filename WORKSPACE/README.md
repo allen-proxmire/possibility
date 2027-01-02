@@ -11,7 +11,7 @@ The detailed research. Each investigation is one note in [notes/](notes/), holdi
 | [Quantum structure: pairs and joint patterns](topics/quantum-structure.md) | 8 (notes 28–33, 88–89) | 65 |
 | [Commitment and actualization](topics/commitment-and-actualization.md) | 21 (notes 4–10, 36–37, 39–40, 63–68, 90–93) | 180 |
 | [Relationships, capacity and the preservation of distinctions](topics/relationships-and-capacity.md) | 14 (notes 69–79, 85–87) | 155 |
-| [Identity and physical distinction](topics/identity-and-physical-distinction.md) | 7 (notes 94–100) | 50 |
+| [Identity and physical distinction](topics/identity-and-physical-distinction.md) | 8 (notes 94–101) | 51 |
 | [History and time](topics/history-and-time.md) | 2 (notes 61–62) | 25 |
 | [Relativity and motion](topics/relativity-and-motion.md) | 5 (notes 11–12, 45–47) | 31 |
 | [Space and passage](topics/space-and-passage.md) | 14 (notes 38, 41–44, 48–53, 55–57) | 96 |

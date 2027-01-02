@@ -194,3 +194,11 @@ On "what endures takes part in change": "keep … as a candidate, rather than ad
 GPT, relayed: under da/dt = k(c − b), db/dt = k(a − c), dc/dt = k(b − a) the equal pattern persists while each equation holds two opposing terms.
 
 Outcome: result 794 was overstated; the circulation is definite and is not distinguishable from balance under the existing rules; three is the least for steady circulation. See [note 100, result 795](WORKSPACE/notes/100-circulation-and-balance.md).
+
+### 111. The ring of four; the absent reference (1 January 2027)
+
+GPT, relayed: on a ring of four under one fixed law, (+1,+1,+1,+1)/2 and (+1,−1,+1,−1)/2 are both stationary with identical odds and opposite currents, so "detecting a difference cannot simply be detecting the handedness of the law."
+
+Allen asked that three things be kept apart: "the physical significance of the direction, the existence of a mathematical current, and the claim that something literally passes." On turning: "Could the inaccessibility of the individual components follow from the absence of an independent reference, rather than from a prohibition on examining them?" On the drain and pump: "keep both simultaneous balance and continuous internal turning available. Don't choose between them yet." And: "Our distinction between patterned possibility and actuality should not silently make all physical activity a commitment."
+
+Outcome: the direction is physical and is the relative sign of neighbours; his suggestion about the absent reference is right. See [note 101, result 796](WORKSPACE/notes/101-direction-of-circulation-and-the-absent-reference.md).

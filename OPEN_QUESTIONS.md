@@ -14,14 +14,14 @@ Sub-questions in play:
 
 - Can something be actual in some respects while remaining patterned possibility in others? Existence without location. (Notes 94–96.)
 - What are the aspects of relational richness, and does any of them bear on what becomes actual? Seven identified; N is not formulated.
-- Why two alternatives should drift in how they combine while neither's own odds change and nothing passes between them (candidates G34 and G35; notes 98 to 100, results 793 to 795). This is the one assumption the angle needs. Other wordings of it: what endures takes part in change; a whole's internal passage is beyond every question. Not derived. Is passage of possibility ever something that happens, short of an occurrence? The existing rules do not separate balanced traffic from balance. What excludes more than two components is left open.
+- Why two alternatives should drift in how they combine while neither's own odds change and nothing passes between them (candidates G34 and G35; notes 98 to 101, results 793 to 796). This is the one assumption the angle needs. Its latest wording: a pair in passage has no reference outside it, so only its orientation relative to another pattern can be examined. Why should there be none, when a pair of places has one? Not derived. Whether passage is physical activity without being a commitment is kept open. What excludes more than two components is left open.
 - Continuous becoming, discrete occurrences and the resolution of alternatives as three things, with no third primitive: a reading, not adopted.
 
 ## Decisions awaiting Allen
 
 From the end of exchange 102:
 
-1. Is the turning, read as internal passage that no question reaches, close to what he means by a drain and a pump, or does he mean simultaneous balanced passage (note 100)?
+1. Is "a pair in passage with no reference outside it" close to what he means by relational to the bones, and worth examining as the home for the assumption behind the angle (note 101)?
 2. Does "blindness is needed only in what is left behind, unless becoming is continual" bear on whether he wants continuous becoming?
 3. Does he expect one underlying minimum relational structure for identity, physical distinction and actualization, or is it acceptable that they differ?
 

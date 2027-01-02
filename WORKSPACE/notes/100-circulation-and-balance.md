@@ -1,5 +1,7 @@
 # 100 · Circulation and balance
 
+> **Later corrections.** Exchange 111, [result 796](101-direction-of-circulation-and-the-absent-reference.md): "is not an activity" went further than shown; and "no question asks which component" is true only of questions confined to the thing itself. Marked in place below.
+
 Continues [note 99](99-persistence-and-change.md). Result 795. Exchange 110.
 Check: [circulation_and_balance.py](../checks/circulation_and_balance.py), [output](../checks/circulation_and_balance_output.txt).
 Rules used: R7, R19, R22, R105, G34. Recorded at Allen's decision this exchange: G35 ("what endures takes part in change", candidate) and G36 (a drain and a pump at equal rates, philosophical lead). The earlier formalisation was not consulted.
@@ -19,6 +21,8 @@ under which a = b = c persists while each equation holds two opposing terms. All
 ## Result 795. What the circulation is, and is not
 
 **795. A balanced circulation is a fact about the law and the pattern together. Under the existing rules it is not an activity.** *(Deduction and calculation)*
+
+*(Qualified. Exchange 111, [result 796](101-direction-of-circulation-and-the-absent-reference.md). "Is not an activity" went further than shown. The existing rules do not make a balanced circulation an activity and do not exclude it. Allen: "Our distinction between patterned possibility and actuality should not silently make all physical activity a commitment." Kept open. On the ring of four the two directions are physically distinct, and what distinguishes them is the relative sign of neighbours.)*
 
 **Picture.** A bridge stands still. Every member carries a load, the loads balance, and cutting one member makes the bridge move at once. A fountain's pool also stands still, and water is passing through it. Both are in balance. Only in the fountain does something pass, and the way to tell is to mark a drop and find it elsewhere later. Possibility before anything becomes actual has no drops to mark.
 
@@ -71,6 +75,8 @@ Allen: "I want to distinguish an enduring thing remaining in one place from its 
 Two homes for that picture are now visible, and they differ.
 
 - **Balanced circulation among alternatives** (this note). Needs three. Its "activity" is not distinguishable from balance under the existing rules.
+*(Corrected. Exchange 111, Allen, [result 796](101-direction-of-circulation-and-the-absent-reference.md): "no question asks which component", below, holds only for questions confined to the thing itself. The components relative to another pattern can be examined. The inaccessibility follows from the absence of an independent reference, not from a prohibition.)*
+
 - **The turning itself.** Written as two real components, one turning contribution obeys da/dt = −wb, db/dt = wa. That is the law of passage between two alternatives (part 6): each component's square rises and falls, the sum stays 1. The only difference from two alternatives in passage is that no question asks which component. On this reading a lone alternative with the angle *is* a stationary whole constituted by continuing internal passage, and two suffice. It is not a drain and pump at equal rates: the components fill and empty in turn. What is steady is the rate of going round.
 
 This corrects note 99's narrowing (marked in place). With signs alone a thing can stay in one place while its internal relationships change: two alternatives in passage, taken together as one place, keep the odds of "here" at 1 for ever. What signs alone lack is only a whole whose internal passage no question can reach. Why some passage should be unreachable by any question is the assumption of G34 in a fourth wording. It is not explained.

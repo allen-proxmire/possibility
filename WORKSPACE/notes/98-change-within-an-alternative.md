@@ -1,6 +1,6 @@
 # 98 · Change within an alternative
 
-> **Later corrections.** Exchange 109, [result 794](99-persistence-and-change.md): the statement on complete cancellation was wrong; the step from grade 2 to grade 3 needs one more assumption and a wider grade 3; "some pattern persists" is not enough. Marked in place below.
+> **Later corrections.** Exchange 111, [result 796](101-direction-of-circulation-and-the-absent-reference.md): which questions can reach the components. Exchange 109, [result 794](99-persistence-and-change.md): the statement on complete cancellation was wrong; the step from grade 2 to grade 3 needs one more assumption and a wider grade 3; "some pattern persists" is not enough. Marked in place below.
 
 Continues [note 97](97-a-pattern-as-its-own-reference.md). Result 793. Exchange 108.
 Check: [change_within_an_alternative.py](../checks/change_within_an_alternative.py), [output](../checks/change_within_an_alternative_output.txt).
@@ -47,6 +47,8 @@ Allen's four grades:
 - a component the change leaves alone: the combination never falls below half (least odds 2.0 of 4).
 
 So grade 4 exactly is either a consequence of having only two components, or a separate observed fact that bears on how many there are. Higher-dimensional alternatives are left open at Allen's direction.
+
+*(Exchange 111, [result 796](101-direction-of-circulation-and-the-absent-reference.md): "No question asks which component", at the end of the next paragraph, holds only for questions confined to the thing itself.)*
 
 **Grade 2 must be read strictly.** A thing with an internal pair of ordinary alternatives that mix gives the same odds, a² + b² + 2ab cos θ, with no angle (check, part 5). It is excluded by grade 2 and by nothing else: there the internal question changes its odds, and at the quarter turn its answer would tell the route. The second component of a turning pattern is not a second alternative. No question asks which component.
 

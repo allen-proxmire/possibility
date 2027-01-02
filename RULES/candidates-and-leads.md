@@ -321,4 +321,6 @@
 **G36. A drain and a pump operating at equal rates.** *(Allen's philosophical lead, exchange 110; "Treat this as an independent philosophical lead." The earlier formalisation is not consulted.)*
 - Allen: "Do not assume that mathematical contributions represent physical traffic. That is precisely what I want examined."
 - Where the existing rules touch it (RESULT 795): a balanced circulation among three or more alternatives has definite terms and a counterfactual consequence, and is not distinguishable from balance without activity. The turning of one contribution is, written in two components, steady passage between them that no question reaches; its components fill and empty in turn.
+- **Allen, exchange 111:** "keep both simultaneous balance and continuous internal turning available. Don't choose between them yet." "Also keep open whether passage constitutes physical activity without being a commitment."
+- **Exchange 111 (RESULT 796):** on a ring of four the direction of circulation is physical and is the relative sign of neighbours together with the law; that something passes adds nothing obtainable. The components of a turning contribution are inaccessible for want of an independent reference, not by prohibition.
 - Status: **Philosophical lead.**

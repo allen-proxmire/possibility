@@ -105,4 +105,12 @@ Allen's drain and pump; GPT's three-alternative rule; whether a balanced circula
 
 Results 795:
 
-- **795** A balanced circulation is a fact about the law and the pattern together; under the existing rules it is not an activity.
+- **795** A balanced circulation is a fact about the law and the pattern together; under the existing rules it is not an activity. ⚠
+
+## [101 · The direction of a circulation, and the absent reference](../notes/101-direction-of-circulation-and-the-absent-reference.md)
+
+GPT's ring of four: examining the direction, relating a responder to it, driving another arrangement; direction as relative sign; a turning pattern's components and the absence of an outside reference.
+
+Results 796:
+
+- **796** The direction of a circulation is the relative sign of neighbours, and is physical; a turning pattern's components are inaccessible for want of a reference.
