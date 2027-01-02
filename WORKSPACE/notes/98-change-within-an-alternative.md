@@ -1,5 +1,7 @@
 # 98 · Change within an alternative
 
+> **Later corrections.** Exchange 109, [result 794](99-persistence-and-change.md): the statement on complete cancellation was wrong; the step from grade 2 to grade 3 needs one more assumption and a wider grade 3; "some pattern persists" is not enough. Marked in place below.
+
 Continues [note 97](97-a-pattern-as-its-own-reference.md). Result 793. Exchange 108.
 Check: [change_within_an_alternative.py](../checks/change_within_an_alternative.py), [output](../checks/change_within_an_alternative_output.txt).
 Rules used: R7, R8, R12, R19, R22, R30, R31, R33, R58, R96. No rule is changed.
@@ -31,11 +33,13 @@ Allen's four grades:
 | Step | Follows? | By what |
 |---|---|---|
 | 1 to 2 | No | This is the physical assumption. The two-sign world of note 97 is grade 1 and is consistent. |
-| 2 to 3 | Yes, on one condition | That a change which could never make any difference is no change (the weak reading of R22; no responder required). Grade 2 forbids a difference to the alternative's own odds, so the only place left is combination. |
+| 2 to 3 | Yes, on one condition *(and one more: exchange 109, result 794)* | That a change which could never make any difference is no change (the weak reading of R22; no responder required). Grade 2 forbids a difference to the alternative's own odds, so the only place left is combination. |
 | 3 to a turning angle | Yes | Adding (R19), the same change whenever it happens (R58), continuity, reversibility, the alternative's own odds kept. |
 | 3 to 4 | Only with two components, or one rate | See below. |
 
 **Reaching the opposite was more than necessary.** Grade 3 in its weakest form suffices: an arbitrarily small change, confined to one alternative, alters later combination and not its own odds. With one real component the only changes that keep its size are "leave alone" and "reverse". Neither is small. So there must be a second component, and a small size-keeping change repeated is a turning. With two components the turning reaches the exact opposite after a definite time (check: odds of the combination from 4 to 3.9999 after a small time, to 1.5e-32 at the half turn). Result 792's argument through zero is not needed.
+
+*(Corrected. Exchange 109, GPT, [result 794](99-persistence-and-change.md). "Only with two components, or one rate" is wrong, here and in the table above, and against part 3 of my own output. The exact opposite is reached when, and only when, every rate present is an odd multiple of one common rate and no part is left alone. Rates 1 and 3 reach it. Complete cancellation establishes neither two components nor one rate.)*
 
 **Complete cancellation is then a consequence only in the least case.** With more components:
 
@@ -61,6 +65,8 @@ Checked against the rules as recorded. None does.
 | Value and rate (note 59) | For a response that travels, the second component comes from passage between places. For one that goes nowhere, the turning is the mass term, put in. |
 | The present must contain how it is changing (results 791, 792) | Conditional on there being change. Gives the second component, not the change. |
 | Clocks and decay | Independent of interference, but what they show is change by unequal turning of several components. A single-rate thing cannot change at all (result 46). |
+
+*(Narrowed. Exchange 109, GPT, [result 794](99-persistence-and-change.md): "some pattern persists" is not enough. With three real contributions turning about the equal pattern, that pattern persists with signs alone. What is needed is a pattern that persists while how it combines with another persistent pattern changes.)*
 
 **One lead that is not circular, with its condition.** Under steady passage between two alternatives, the two-sign world has no pattern whose odds stay as they are: over every starting pattern the least swing is the full 1.000 (check, part 6). With the angle, two patterns keep every odd, and each turns as a whole, at rates that differ. The same passage, described by the patterns that persist under it, *is* each of them turning. So the assumption can be traded for another: **where passage goes on steadily, some pattern persists.** That is motivated by stable things, not by interference. If spreading cannot be switched off (R96, on trial), a two-sign world has no stable thing at all.
 

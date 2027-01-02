@@ -1,0 +1,47 @@
+1. GPT's case: three real contributions, steady turning about (1,1,1).
+   the equal pattern: greatest swing in any odds 4.4e-16   (it persists; GPT is right)
+   the first alternative alone: 1.000
+   equal pattern combined with another pattern: the combination's odds swing 1.000; with the equal part removed, the other swings 1.000
+   the equal pattern's own contribution to every combination stays exactly as it was: True
+
+2. Signs alone, in general: what persists is exactly what the law leaves wholly alone.
+   3 alternatives: left alone by the law: 1 ; swing of combinations of those 4.4e-15 ; least swing of 40 other patterns 0.276
+   4 alternatives: left alone by the law: 0 ; swing of combinations of those (none) ; least swing of 40 other patterns 0.996
+   5 alternatives: left alone by the law: 1 ; swing of combinations of those 8.0e-14 ; least swing of 40 other patterns 0.509
+   6 alternatives: left alone by the law: 2 ; swing of combinations of those 0.0e+00 ; least swing of 40 other patterns 0.419
+   7 alternatives: left alone by the law: 1 ; swing of combinations of those 1.1e-13 ; least swing of 40 other patterns 0.872
+   so persistent patterns never change in any relationship to one another, and nothing else persists.
+
+3. With the angle: every pattern is made of persistent ones, and all change is change between them.
+   2 alternatives: 2 persistent patterns, greatest swing 1.3e-15 ; two of them combined swing 1.000
+   3 alternatives: 3 persistent patterns, greatest swing 1.8e-15 ; two of them combined swing 0.968
+   5 alternatives: 5 persistent patterns, greatest swing 1.2e-15 ; two of them combined swing 0.776
+
+4. GPT's arrangement: device, steady passage, device reversed.  Device: the even split D (a real, signs-only device).
+   D is real and undoes itself: True
+   signs alone   : swing in a lone route's own odds 1.000 ; swing in the odds after the routes are recombined 1.000
+   with the angle: swing in a lone route's own odds 0.000 ; swing in the odds after the routes are recombined 1.000
+   with the angle the arrangement is: each route kept, turned at rates [-1.  1.] -> nothing passes between routes, and how they combine changes.
+   with signs alone the same arrangement simply passes possibility between the two routes.
+
+5. Complete cancellation with more than one rate (correcting result 793).
+   rates (1.0, 3.0): closest approach to the exact opposite 0.0000 at t = 3.1416   reached
+   rates (1.0, 3.0, 5.0): closest approach to the exact opposite 0.0000 at t = 3.1416   reached
+   rates (3.0, 5.0): closest approach to the exact opposite 0.0000 at t = 3.1416   reached
+   rates (1.0, 2.0): closest approach to the exact opposite 0.9355 at t = 1.8135
+   rates (1.0, 2.0, 3.0): closest approach to the exact opposite 1.0598 at t = 1.2849
+   rates (2.0, 6.0): closest approach to the exact opposite 0.0000 at t = 1.5708   reached
+   rates (1.0, 1.414): closest approach to the exact opposite 0.0912 at t = 15.5992
+   reached exactly when every rate present is an odd multiple of one common rate, and no part is left alone.
+
+6. Kinds of persistence.
+   an unsorted even collection of the two alternatives, signs alone, passage going on: odds of every question stay 1/2: True
+   with the angle, two alternatives with no passage and unequal rates: odds of each alternative swing 6.1e-16 ; odds of 'sum or difference' swing 1.000
+
+7. A break: signs alone, a ring of 5 places, a steady law that carries every pattern round whole.
+   the law's generator is real: True ; and only turns: True
+   a lump at time 0: [0.1054 0.7379 0.6325 0.2108 0.    ]
+   at time 1:        [-0.      0.1054  0.7379  0.6325  0.2108]
+   at time 2:        [ 0.2108 -0.      0.1054  0.7379  0.6325]
+   its form persists exactly at whole steps; its odds at a given place swing 0.669
+   so signs alone do allow a thing that keeps its form while its relationship to places changes: by passage.

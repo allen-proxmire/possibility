@@ -1,6 +1,6 @@
 # STATUS
 
-Where the investigation stands. Kept current by replacing what is out of date. Last updated after exchange 108 (1 January 2027); audited against the research in the housekeeping pass that followed the reorganisation.
+Where the investigation stands. Kept current by replacing what is out of date. Last updated after exchange 109 (1 January 2027); audited against the research in the housekeeping pass that followed the reorganisation.
 
 **How to read it.** Nearly every finding below is conditional on assumptions that are on trial, borrowed or fitted. "Follows" means follows from those. Allen's suppositions are his, held with the uncertainty he stated. Nothing here is established physics that was not established already.
 
@@ -84,4 +84,4 @@ Three questions were put to Allen at the end of exchange 102 and are unanswered.
 
 ## The next useful question
 
-Allen's, from exchange 99: **what makes a distinction one that can become actual, rather than one we can merely use to describe an arrangement.** The immediate form of it: what a pattern needs in order to supply its own contrast. As of exchange 108, the angle is a conditional consequence of opposites, continuity, preservation of distinctions, history-independence and one further assumption: that two alternatives can drift in how they combine while neither's own odds change and nothing passes between them (notes 97 and 98, results 792 and 793). No earlier result supplies that assumption without containing it. A lone alternative is not shown to be its own reference. Open: whether there is one least relational structure for identity, physical distinction and actualization, or several.
+Allen's, from exchange 99: **what makes a distinction one that can become actual, rather than one we can merely use to describe an arrangement.** The immediate form of it: what a pattern needs in order to supply its own contrast. As of exchange 109, the angle is a conditional consequence of opposites, continuity, preservation of distinctions, history-independence and one further assumption, kept as candidate G34: two alternatives can drift in how they combine while neither's own odds change and nothing passes between them (notes 97 to 99, results 792 to 794). No earlier result supplies it without containing it. The same assumption in other words: what endures takes part in change. With signs alone, what persists takes no part in change; but a form that moves also endures with signs alone, so persistence motivates the angle only if a thing must be able to endure without going anywhere. A lone alternative is not shown to be its own reference. Open: whether there is one least relational structure for identity, physical distinction and actualization, or several.

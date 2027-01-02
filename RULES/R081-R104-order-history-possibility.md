@@ -220,3 +220,11 @@
 - Status: **Allen's working description.** The two sentences of R91 remain the central premise.
 - **Classification (Allen, 1 January 2027, after exchange 102):** one of Allen's working descriptions and statements. "They express my understanding of the ontology. They are not additional physical laws or independent assumptions from which to claim further deductions." "R104 is the more general description."
 
+
+<a id="R105"></a>
+**R105. A change that could never make any difference is no change.** *(Allen, provisionally adopted as a criterion of physical significance, exchange 109)*
+- Allen: "adopt that provisionally as a criterion for physical significance. Do not adopt it as a general philosophical statement about existence."
+- Says: for the purposes of what counts physically, a change with no possible consequence for anything is not counted as a change. It requires no responder, and says nothing about what exists.
+- From: the step from "something changes within an alternative" to "it can affect combination" (RESULTS 793, 794). Related to R22, which concerns which alternatives can be settled; this is weaker and about significance only.
+- What it does not do alone (RESULT 794): the step also needs that everything a pattern can make a difference to is the odds of some occurrence, and that odds come from combined contributions.
+- Status: **Provisionally adopted (Allen), as a criterion of physical significance only.**

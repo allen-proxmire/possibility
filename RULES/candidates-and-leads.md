@@ -301,3 +301,11 @@
 - **Allen, exchange 102:** order is included as an aspect of relational richness. On the electron alone: "I am not ready to accept that it could have nothing actual about it." To be kept apart: one object; one independent aspect; something with no internal or external relationships. The expression remains a lead only.
 - **Exchange 102 (RESULTS 784–788):** my consequence of result 773 overreached. R22 is about which alternatives can be settled. It does not say that nothing can be actual about a thing to which nothing responds. A succession of conditions can stand in for a second object, and not for a second aspect: something must keep while something else changes.
 - Status: **Philosophical leads.**
+
+<a id="G34"></a>
+**G34. Two alternatives can drift in how they combine, while neither's own odds change and nothing passes between them.** *(Candidate; Allen, exchange 109: "The relational restatement is closer to my thinking. Keep it as a candidate.")*
+- Replaces, as a statement of the one assumption the angle needs, "something goes on in a lone alternative", which is not well defined for one alternative alone: a rate common to every alternative changes nothing (RESULT 793).
+- The same content in other words (RESULT 794): some pattern persists in every respect of its own while how it combines with another persistent pattern changes.
+- Not derived. The fits R8 and R12 are its present expression in the rules. With signs alone it is false.
+- Allen, exchange 108: "I don't think we have established that a lone alternative is its own reference."
+- Status: **Candidate.**

@@ -89,4 +89,12 @@ Why anything should go on in a lone alternative: four grades, which one is the a
 
 Results 793:
 
-- **793** Four grades of "something goes on", and which is the assumption.
+- **793** Four grades of "something goes on", and which is the assumption. ⚠
+
+## [99 · Persistence and change](../notes/99-persistence-and-change.md)
+
+Whether enduring things in a dynamic world motivate the angle: what persists with signs alone, GPT's device arrangement, five kinds of persistence, and a moving form as the break.
+
+Results 794:
+
+- **794** With signs alone, what persists takes no part in change.

@@ -12,7 +12,7 @@ R27 is shown as its two halves, R27a and R27b, which share one full entry.
 | Foundational premise, interpretation on trial | Allen's wording is a premise; its precise physical interpretation is on trial | 1 |
 | Allen's working description or statement | how Allen presently puts the ontology. Not additional physical laws, and not independent assumptions from which to claim further deductions | 3 |
 | Supplied starting assumption | the arrangement and the regularities taken for granted at the outset; each has its own physical content | 3 |
-| Accepted working principle | accepted by Allen as a definition, a requirement or a provisional principle | 6 |
+| Accepted working principle | accepted by Allen as a definition, a requirement or a provisional principle || 7 |
 | On trial | Allen explicitly agreed to try it | 43 |
 | Working assumption, not ruled on | introduced by Claude in an investigation; Allen has not ruled | 7 |
 | Conditional result | follows from other entries under stated conditions. Not an independent physical assumption; each keeps its own qualifications and acceptance status | 3 |
@@ -21,7 +21,7 @@ R27 is shown as its two halves, R27a and R27b, which share one full entry.
 | Fit or measured input | chosen to reproduce an observation, or uses a measured number; earns no credit for that observation | 9 |
 | Allen's supposition | held by Allen with stated uncertainty | 6 |
 | Speculation | Allen's, kept apart from his working suppositions; nothing depends on it | 1 |
-| Lead or candidate | identified, not adopted | 29 |
+| Lead or candidate | identified, not adopted || 30 |
 | Moved | a candidate since taken up under a rule number | 4 |
 | Partially superseded | part remains in use; see its status | 1 |
 | Retired as stated | withdrawn in its stated form; see its entry | 2 |
@@ -47,6 +47,7 @@ Retired rules: [RULES/retired.md](RULES/retired.md). Standing instructions on wh
 | [R94](RULES/R081-R104-order-history-possibility.md#R94) | Maintaining a relationship is an ongoing physical activity requiring possibility | On trial | On trial |
 | [R95](RULES/R081-R104-order-history-possibility.md#R95) | Possibility is conserved | Allen's supposition | Allen's supposition |
 | [R101](RULES/R081-R104-order-history-possibility.md#R101) | There can be truths about the whole that no part can establish | Accepted working principle | Provisionally accepted (Allen) |
+| [R105](RULES/R081-R104-order-history-possibility.md#R105) | A change that could never make any difference is no change | Accepted working principle | Provisionally adopted (Allen), as a criterion of physical significance only |
 | [R102](RULES/R081-R104-order-history-possibility.md#R102) | A commitment ends one question and supplies the conditions for the next | Allen's working description or statement | Allen's working description: what R104 comes to where the answer was open |
 | [R103](RULES/R081-R104-order-history-possibility.md#R103) | Possibility can return without history returning | Allen's working description or statement | Allen's working statement |
 | [R104](RULES/R081-R104-order-history-possibility.md#R104) | An outcome becomes a condition | Allen's working description or statement | Allen's working description; the more general one |
@@ -61,6 +62,7 @@ Retired rules: [RULES/retired.md](RULES/retired.md). Standing instructions on wh
 | [G31](RULES/candidates-and-leads.md#G31) | Possibility supplies the conditions for occurrence. Occurrence supplies the conditions for subsequent possibility. History accumulates through that succession | Lead or candidate | Candidate articulation |
 | [G32](RULES/candidates-and-leads.md#G32) | Continuous becoming, discrete occurrences, and the resolution of particular alternatives may be three different things | Lead or candidate | Kept open |
 | [G33](RULES/candidates-and-leads.md#G33) | Reality is relational and dynamic to the bones | Lead or candidate | Philosophical leads |
+| [G34](RULES/candidates-and-leads.md#G34) | Two alternatives can drift in how they combine, while neither's own odds change and nothing passes between them | Lead or candidate | Candidate |
 
 ## The stage, what a pattern carries, and opposition
 

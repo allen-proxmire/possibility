@@ -14,14 +14,14 @@ Sub-questions in play:
 
 - Can something be actual in some respects while remaining patterned possibility in others? Existence without location. (Notes 94–96.)
 - What are the aspects of relational richness, and does any of them bear on what becomes actual? Seven identified; N is not formulated.
-- Why two alternatives should drift in how they combine while neither's own odds change and nothing passes between them (note 98, result 793). This is the one assumption the angle needs beyond opposites, preservation of distinctions, history-independence and continuous reversible change. No earlier result supplies it without containing it. A lead: where passage goes on steadily, some pattern persists. What excludes more than two components is left open.
+- Why two alternatives should drift in how they combine while neither's own odds change and nothing passes between them (candidate G34; notes 98 and 99, results 793 and 794). This is the one assumption the angle needs. It is the same as: what endures takes part in change. With signs alone, what persists takes no part in change. Not derived. Does an enduring thing have to be able to endure without going anywhere? What excludes more than two components is left open.
 - Continuous becoming, discrete occurrences and the resolution of alternatives as three things, with no third primitive: a reading, not adopted.
 
 ## Decisions awaiting Allen
 
 From the end of exchange 102:
 
-1. Should "where passage goes on steadily, some pattern persists" be examined as the home for the assumption behind the angle (note 98)?
+1. Must an enduring thing be able to endure without going anywhere, with its relationships still changing? If so, persistence motivates the angle; if a moving form is enough, it does not (note 99).
 2. Does "blindness is needed only in what is left behind, unless becoming is continual" bear on whether he wants continuous becoming?
 3. Does he expect one underlying minimum relational structure for identity, physical distinction and actualization, or is it acceptable that they differ?
 

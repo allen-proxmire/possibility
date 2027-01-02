@@ -174,3 +174,13 @@ His correction: "If its stage has consequences only when compared with another a
 His four grades of what might go on, his question whether requiring that a contribution reach its opposite assumed more than necessary, and his request to keep open "whether duration is simply the measure of such change, rather than something through which the change occurs."
 
 Outcome: the correction stands; the weaker requirement suffices; earlier results give no independent reason. See [note 98, result 793](WORKSPACE/notes/98-change-within-an-alternative.md).
+
+### 109. Persistence and change (1 January 2027)
+
+Allen: "Yes, pursue persistence. I think this is potentially an important direction." On the relational restatement: "closer to my thinking. Keep it as a candidate" (G34). On a change that could never make any difference being no change: "adopt that provisionally as a criterion for physical significance. Do not adopt it as a general philosophical statement about existence" (R105).
+
+His larger question: "Could the requirement that patterned possibility support enduring things while remaining dynamic supply an independent physical motivation for the angle? I am interested in whether persistence and change are two aspects of the same underlying relational structure." To be kept open: "that what we call a thing is a pattern that persists through continuing change in its relationships."
+
+GPT, relayed: a persistent pattern with signs alone (three contributions turning about the equal pattern); exact cancellation with rates 1 and 3; and the arrangement of device, steady passage and device reversed.
+
+Outcome: both of GPT's points stand; its arrangement shows an equivalence, not a derivation; a moving form is the break. See [note 99, result 794](WORKSPACE/notes/99-persistence-and-change.md).
