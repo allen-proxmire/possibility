@@ -309,3 +309,16 @@
 - Not derived. The fits R8 and R12 are its present expression in the rules. With signs alone it is false.
 - Allen, exchange 108: "I don't think we have established that a lone alternative is its own reference."
 - Status: **Candidate.**
+
+<a id="G35"></a>
+**G35. What endures takes part in change.** *(Candidate; Allen, exchange 110: "I would keep 'what endures takes part in change' as a candidate, rather than adopt it as a premise yet.")*
+- The same content as G34 in terms of things (RESULT 794): some pattern persists in every respect of its own while how it combines with another persistent pattern changes.
+- Allen: "I want to distinguish an enduring thing remaining in one place from its constituent relationships remaining unchanged. A stationary whole might be constituted by continuing internal activity." To be kept open: "that what we call a thing is a pattern that persists through continuing change in its relationships."
+- With signs alone a thing can endure by being left alone, by moving whole, or by internal passage within one place. What is lacking there is a whole whose internal passage no question can reach (RESULT 795).
+- Status: **Candidate.**
+
+<a id="G36"></a>
+**G36. A drain and a pump operating at equal rates.** *(Allen's philosophical lead, exchange 110; "Treat this as an independent philosophical lead." The earlier formalisation is not consulted.)*
+- Allen: "Do not assume that mathematical contributions represent physical traffic. That is precisely what I want examined."
+- Where the existing rules touch it (RESULT 795): a balanced circulation among three or more alternatives has definite terms and a counterfactual consequence, and is not distinguishable from balance without activity. The turning of one contribution is, written in two components, steady passage between them that no question reaches; its components fill and empty in turn.
+- Status: **Philosophical lead.**

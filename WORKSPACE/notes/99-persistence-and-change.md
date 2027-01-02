@@ -1,5 +1,7 @@
 # 99 · Persistence and change
 
+> **Later corrections.** Exchange 110, [result 795](100-circulation-and-balance.md): "what endures does nothing" overstated result 794; and with signs alone a thing can stay in one place while its internal relationships change. Marked in place below.
+
 Continues [note 98](98-change-within-an-alternative.md). Result 794. Exchange 109.
 Check: [persistence_and_change.py](../checks/persistence_and_change.py), [output](../checks/persistence_and_change_output.txt).
 Rules used: R7, R14, R19, R22, R29, R30, R31, R33, R58, R105, G34. Recorded at Allen's decision this exchange: R105 (criterion of physical significance, provisional) and G34 (the relational restatement, candidate).
@@ -44,6 +46,8 @@ So the step needs one further assumption: **everything a pattern can make a diff
 
 Persistence and change are disjoint. What endures does nothing, and what does anything does not endure.
 
+*(Overstated. Exchange 110, GPT, [result 795](100-circulation-and-balance.md). Shown: a persistent pattern changes in nothing and does not alter how anything else changes. Not shown: that nothing goes on within it. In the three-alternative case each alternative's rate holds two balancing terms. Under the existing rules that balance is a fact about law and pattern, and is not distinguishable from activity or from its absence. A persistent pattern also enters the odds of any whole it is part of, as a fixed reference.)*
+
 **With the angle.** Every pattern is made of persistent patterns, each persistent in every respect of its own, and all change is change in how they combine (check, part 3; this is R31 and result 46).
 
 **What forces more than signs** is therefore not that something persists. It is that *some pattern persists in every respect of its own while how it combines with another persistent pattern changes*. That is G34, the relational restatement, in other words. In a closed arrangement of two alternatives with passage between them it is forced by a single persistent pattern, since there the law leaves nothing alone.
@@ -69,6 +73,8 @@ What had to be assumed is only the premise: that the passage admits two distinct
 The second is not a thing at all. It is a statistic. The fifth is closest to an enduring physical thing, and it is the one signs alone cannot supply.
 
 ## Attempts to break
+
+*(Narrowed again. Exchange 110, [result 795](100-circulation-and-balance.md): with signs alone a thing can also stay in one place while its internal relationships change, as two alternatives in passage taken together as one place. What signs alone lack is only a whole whose internal passage no question can reach. The "No" in the third row of the table above holds for each alternative's own odds, not for a place made of several.)*
 
 - **A form that moves.** With signs alone, a steady reversible law can carry every pattern round a ring whole (check, part 7). A lump keeps its form while its relationship to places changes. That fits "a pattern that persists through continuing change in its relationships". So enduring things in a dynamic world do not by themselves require the angle. What signs alone lack is narrower: a thing that stays as it is *without going anywhere* and still has its relationships change.
 - **Taking part by interruption.** With signs alone a persistent thing can take part if the law changes for a while and then returns it. It is not persistent meanwhile.

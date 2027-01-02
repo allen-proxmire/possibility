@@ -1,0 +1,41 @@
+1. The equal pattern of three.  Rate of change of each alternative's odds, term by term (in from behind, out ahead):
+   link terms a->b, b->c, c->a: [0.6667 0.6667 0.6667] ; net rate at each alternative: [0. 0. 0.]
+   every term is 2k/3; every sum is zero.
+   For any pattern, the sum of the link terms round the ring stays fixed, and equals k((a+b+c)^2 - total):
+      [-10.862241, -10.862241, -10.862241]  formula: -10.862241
+      [0.954, 0.954, 0.954]  formula: 0.954
+      [4.833779, 4.833779, 4.833779]  formula: 4.833779
+   so the circulation is fixed by the odds of one question (is it the equal pattern?) and the total. It is not a further quantity.
+
+2. A small local disturbance: add 0.01 at a, look shortly after (t = 0.1).
+   k = +1: change at a, b, c with the pattern present [ 0.0099  0.001  -0.0009] ; the same disturbance with no pattern present [ 0.0099  0.001  -0.0009]
+   k = -1: change at a, b, c with the pattern present [ 0.0099 -0.0009  0.001 ] ; the same disturbance with no pattern present [ 0.0099 -0.0009  0.001 ]
+   the response has a direction, it reverses with the law, and it is the same whether or not the persistent pattern is there.
+   change in the ODDS at b:  with the pattern 0.001208 ; without 1.09e-06  (the pattern makes the disturbance's sign show)
+
+3. Remove the link a-b, starting from the equal pattern: initial rate of change of the odds at a, b, c.
+   k = 1: [ 0.6667 -0.6667  0.    ]
+   k = 0: [0. 0. 0.]
+   with k = 0 (no capacity for passage) nothing starts. With k = 1 the balance was of two terms of 2/3, and one is now missing.
+
+4. Two, three and more alternatives in a ring (for 2: a single link).  Persistent patterns and their link terms.
+   2: patterns left alone by the law: 0 -> no pattern persists; the one link term 2k ab must vanish for the odds to stay
+   3: persistent patterns: a family of dimension 1 ; circulation (link term x N) ranges over [+2.000, +2.000]
+   4: persistent patterns: a family of dimension 2 ; circulation (link term x N) ranges over [-2.000, +2.000]
+   5: persistent patterns: a family of dimension 1 ; circulation (link term x N) ranges over [+2.000, +2.000]
+   6: persistent patterns: a family of dimension 2 ; circulation (link term x N) ranges over [-2.000, +2.000]
+   4: patterns [0.5 0.5 0.5 0.5] and [ 0.5 -0.5  0.5 -0.5] : same odds everywhere, link terms [0.5 0.5 0.5 0.5] and [-0.5 -0.5 -0.5 -0.5] ; overlap 0.0
+   3 in a line (no ring): the persistent pattern is [-0.7071  0.     -0.7071] with link terms [-0. -0.] -> persistence, no circulation
+
+5. With the angle, three in a ring, a law with no handedness (plain passage both ways).
+   equal                   : persists: True ; link current [0.0, 0.0, 0.0]
+   stage advancing round   : persists: True ; link current [0.5774, 0.5774, 0.5774]
+   stage retreating round  : persists: True ; link current [-0.5774, -0.5774, -0.5774]
+   here the direction of circulation belongs to the pattern, not to the law. With signs alone (part 2) it belonged to the law.
+   two alternatives, with the angle: link current in the two persistent patterns: [0.0, 0.0]
+
+6. The turning of one contribution, written as two real components: da/dt = -w b, db/dt = w a.
+   a^2      : [1.    0.292 0.173 0.98  0.427 0.08  0.922]
+   b^2      : [0.    0.708 0.827 0.02  0.573 0.92  0.078]
+   a^2 + b^2: [1. 1. 1. 1. 1. 1. 1.] ; term passing between the components 2w ab: [ 0.     0.909 -0.757 -0.279  0.989 -0.544 -0.537]
+   the same law as passage between two alternatives. The difference is only that no question asks which component.
