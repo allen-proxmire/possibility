@@ -58,6 +58,7 @@
 | [pairs_with_routes.py](pairs_with_routes.py) | [pairs_with_routes_output.txt](pairs_with_routes_output.txt) | [29](../notes/29-pairs-with-routes.md) |
 | [partial_commitment.py](partial_commitment.py) | [partial_commitment_output.txt](partial_commitment_output.txt) | [31](../notes/31-partial-commitment.md) |
 | [passage_and_motion.py](passage_and_motion.py) | [passage_and_motion_output.txt](passage_and_motion_output.txt) | [46](../notes/46-passage-motion-and-commitment.md) |
+| [passage_reveals_clocks.py](passage_reveals_clocks.py) | [passage_reveals_clocks_output.txt](passage_reveals_clocks_output.txt) | [107](../notes/107-can-passage-reveal-its-own-clocks.md) |
 | [persistence_and_change.py](persistence_and_change.py) | [persistence_and_change_output.txt](persistence_and_change_output.txt) | [99](../notes/99-persistence-and-change.md) |
 | [places_from_relationships.py](places_from_relationships.py) | [places_from_relationships_output.txt](places_from_relationships_output.txt) | [42](../notes/42-places-and-internal-states.md) |
 | [refinement_and_all_successions.py](refinement_and_all_successions.py) | [refinement_and_all_successions_output.txt](refinement_and_all_successions_output.txt) | [57](../notes/57-refinement-and-all-successions.md) |

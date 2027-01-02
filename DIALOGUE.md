@@ -252,3 +252,11 @@ Outcome: the theorem stands; GPT's objection on free fall is right and note 104 
 Allen: "We have previously questioned whether an individual pattern's absolute turning is observable. Your argument appears to require that it is." He relayed GPT's theorem using only relationships between turning rates, for audit, with seven questions. "Do not assume the centre is zero. Do not assume an antiparticle interpretation. Keep first-order passing as something we should ultimately explain, while allowing it as a working assumption here." He asked for a dedicated prior-art search once the audit was complete. "No changes to the physical rules yet."
 
 Outcome: the objection is right and the argument of note 105 is corrected; GPT's theorem is valid and strictly weaker in its premise; the centre is meaningful only if something reads absolute rates; the result joins the relational findings of notes 97 to 101. See [note 106, result 802](WORKSPACE/notes/106-the-two-halves-from-relative-clocks.md).
+
+### 119. Can passage reveal its own clocks? (2 January 2027)
+
+Allen relayed GPT's device for reading beats across the centre "without independently assuming that they can", for audit, asking in particular whether "our existing physical rules supply the required operations. Distinguish a mathematical matrix operation from something an arrangement can physically do", and "Could passage itself provide the physical accessibility that the relative-clock theorem requires?" "Do not assume that lower branches are independently readable, that they are antiparticles, or that the centre is zero. Keep gravity on hold."
+
+His next objective: "to explain first-order passing itself from the existing principles, or determine exactly what must be independently supplied."
+
+Outcome: GPT's mathematics is right; passage does supply the access at rest, given a push that ignores the inner state; the moving version of the device rests on an unjustified simultaneity, which the argument does not need. See [note 107, result 803](WORKSPACE/notes/107-can-passage-reveal-its-own-clocks.md).

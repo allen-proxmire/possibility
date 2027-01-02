@@ -117,4 +117,12 @@ Audit of GPT's theorem using only differences of turning rates: the additive fre
 
 Results 802:
 
-- **802** A common factor for every beat, through fourth order, gives pairing about a centre, the speed relation and the square root, with no individual rate used.
+- **802** A common factor for every beat, through fourth order, gives pairing about a centre, the speed relation and the square root, with no individual rate used. ⚠
+
+## [107 · Can passage reveal its own clocks?](../notes/107-can-passage-reveal-its-own-clocks.md)
+
+Audit of GPT's device for reading beats across the centre: the overlap formula, stationary frequencies, the accessible subspace; which operations our rules supply; recoil, energy, finite packets and a hidden simultaneity; passage as the source of access.
+
+Results 803:
+
+- **803** Given a push that ignores the inner state, passage gives every linked pair of branches a readable beat at rest; the premise of result 802 then follows.

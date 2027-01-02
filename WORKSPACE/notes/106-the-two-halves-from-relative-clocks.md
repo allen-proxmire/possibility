@@ -1,5 +1,7 @@
 # 106 · The two halves from relative clocks
 
+> **Later corrections.** Exchange 119, [result 803](107-can-passage-reveal-its-own-clocks.md): the access premise of point 5 is narrowed. Given a push that ignores the inner state, passage itself links the branches. Marked in place.
+
 Continues [note 105](105-a-common-turning-law-through-fourth-order.md). Result 802. Exchange 118 (2 January 2027).
 Check: [relative_clocks.py](../checks/relative_clocks.py), [output](../checks/relative_clocks_output.txt). My own implementation.
 Rules used: R7, R8, R22, R30, R33, R36, R58, R80, G33, G34, G37. No rule is changed. First-order passing is a working assumption here, to be explained later.
@@ -34,6 +36,8 @@ The trace facts were also confirmed on 200 generic pencils.
 - *Not assumed: pairing, a zero, negative energies.* The premise speaks of branches and their beats. "Lower half" means below a centre that the theorem finds. In the example nothing is negative.
 - *Assumed: access to every branch.* A subset is not enough. With the rates 3, 1.5, −1 the two upper branches give one beat, which defines F and tests nothing; bringing in the third shows the premise failing at fourth order (the two values of F differ by 1.5 × 10⁻⁴ at v = 0.1 and grow as v⁴). So the theorem needs the beats of the lower branches with the upper.
 - *Existing interactions.* Our rules allow the relative angle of two alternatives of one thing to be examined where a device brings them together (R8, R22, R58). A beat between two inner states of one travelling thing is of that kind: it is a clock the thing carries. That such a device exists for every pair of inner states, including pairs across the centre, is **not** supplied by the rules. It is a physical premise.
+
+  *(Narrowed. Exchange 119, GPT, [result 803](107-can-passage-reveal-its-own-clocks.md): no separate device for each pair is needed. A push that acts alike on every inner state, followed by passage and a return push, gives a resting packet a share on every branch it is linked to, so beats across the centre become readable at rest. The premise that remains is the push that ignores the inner state.)*
 
 **6. What makes the centre physically meaningful?**
 
