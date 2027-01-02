@@ -218,3 +218,9 @@ No investigation. The limitation is marked in place at [result 796](WORKSPACE/no
 Allen established a standing procedure: "Whenever I say 'take stock', pause the investigation, review our position and give me a plain-language assessment" under nine headings. "Use STATUS.md as the single current handover document. Do not create another running record or duplicate the research." "I am pushing a hypothesis to discover how far it goes. I am seeking consilience." "I should not have to explain my objective again." "When I say 'resume', pick up from the last taking-stock assessment unless I direct otherwise."
 
 The procedure is in [CLAUDE.md](CLAUDE.md). The first assessment is [STATUS.md](STATUS.md). No research.
+
+### 114. Independent audit of the inertia papers and of GPT's review (2 January 2027)
+
+Allen brought in the two papers in PAPERS/ on inertia and opposite energies, with GPT's twelve-page mathematical review and its script, and asked for an independent referee: "Attempt to invalidate each substantive result. If you cannot, say so plainly. Do not manufacture objections." "Keep mathematical validity, historical originality, physical motivation and relevance to CO as four separate assessments." "I am not asking whether CO is uniquely necessary, whether the ontology alone produces the mathematics, or whether this constitutes a complete theory of physics." "Do not change the papers, rules, README or research conclusions."
+
+Outcome: no substantive claim found false; the original remainder step had a real gap, repaired by GPT; the relative matching bound stands with a constant far from sharp; no precedent found in a short search. See [note 102, result 797](WORKSPACE/notes/102-audit-of-the-inertia-papers.md).

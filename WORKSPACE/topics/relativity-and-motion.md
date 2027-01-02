@@ -78,3 +78,10 @@ Results 268–275:
 - **274** Construction 3: from becoming.
 - **275** Summary, and attempts to break.
 
+## [102 · Independent audit: the inertia papers and GPT's review of them](../notes/102-audit-of-the-inertia-papers.md)
+
+An audit at Allen's request of the two papers in PAPERS/ on inertia and opposite energies, and of GPT's mathematical review: validity claim by claim, an adversarial numerical attack, and a targeted prior-art search. The papers stay apart from the investigation.
+
+Results 797:
+
+- **797** Audit verdicts: the exact pairing theorem and GPT's additions stand; the original remainder step had a gap.
