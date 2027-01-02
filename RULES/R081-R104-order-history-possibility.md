@@ -34,6 +34,7 @@
 - **Exchange 60 (Allen):** "Take duration adding along a specified route on trial. Keep greatest as a candidate. Keep even scattering as a test arrangement." So: the adding half of (b) is now R84; "greatest" is candidate G23; (c) is a test arrangement, not a rule. (a) stays as identified.
 - **Correction, exchange 60:** "Least is always a single step" was wrong. The least number of direct steps between two places not directly related is small (4 to 6 in the cases computed) but not one. It does not grow with duration (RESULTS 338).
 - Status: superseded in part by R84 and G23. (a) Working.
+- **Classification (Allen, 1 January 2027, after exchange 102):** partially superseded; this entry is kept for its history. "R83a remains a working assumption, R84 is on trial, greatest remains candidate G23, and even scattering is a test arrangement."
 
 <a id="R84"></a>
 **R84. Duration adds along a specified route.** *(On trial, exchange 60)*
@@ -96,6 +97,7 @@
 - Allen: "My speculation that everything eventually returns to absolute possibility is considerably less certain. Keep that separate from the starting premises."
 - Not used in any result.
 - Status: **speculation, separate.**
+- **Classification (Allen, 1 January 2027, after exchange 102):** "Speculation. Keep separate from my working suppositions. Nothing is to depend on it."
 
 <a id="R91"></a>
 **R91. The division of labour.** *(Allen's working supposition, exchange 70; subject to testing)*
@@ -200,6 +202,7 @@
 - **Allen, exchange 97, on what resets:** "Could what resets be what is GIVEN to subsequent possibility, rather than necessarily the alternatives, their odds or the amount of relationship? An outcome becomes a condition." Examined in RESULTS 716–720. On that reading "ends one question" is what it comes to when an answer was open, and "an outcome becomes a condition" covers the certain case too.
 - **Exchange 98 (RESULT 724), a loophole Allen raises:** if openness is judged against the facts in each occurrence's own causal past, two separated linked commitments both have open answers, and order independence is kept. So a requirement of uncertainty in that form is not excluded by R61. The question of inevitable commitments stays open.
 - Status: **Allen's working description.** Not a mechanism, and not a rule for when a commitment occurs.
+- **Classification (Allen, 1 January 2027, after exchange 102):** one of Allen's working descriptions and statements. "They express my understanding of the ontology. They are not additional physical laws or independent assumptions from which to claim further deductions." "R102 describes what happens where the answer was open."
 
 <a id="R103"></a>
 **R103. Possibility can return without history returning.** *(Allen's working statement, exchange 97)*
@@ -207,6 +210,7 @@
 - Says: after a commitment the same alternatives are open again as new instances; the answered question stays answered.
 - From: RESULT 704; R87; R95.
 - Status: **Allen's working statement.**
+- **Classification (Allen, 1 January 2027, after exchange 102):** one of Allen's working descriptions and statements. "They express my understanding of the ontology. They are not additional physical laws or independent assumptions from which to claim further deductions."
 
 <a id="R104"></a>
 **R104. An outcome becomes a condition.** *(Allen's working description of commitment, accepted exchange 98)*
@@ -214,3 +218,5 @@
 - Holds for outcomes that were open and for outcomes that were certain (RESULTS 716–717). R102 is what it comes to when an answer was open.
 - What it cannot do alone (RESULT 729): pick out which stages of a completely determined continuous change are occurrences.
 - Status: **Allen's working description.** The two sentences of R91 remain the central premise.
+- **Classification (Allen, 1 January 2027, after exchange 102):** one of Allen's working descriptions and statements. "They express my understanding of the ontology. They are not additional physical laws or independent assumptions from which to claim further deductions." "R104 is the more general description."
+

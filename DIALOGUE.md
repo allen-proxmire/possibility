@@ -133,3 +133,18 @@ Allen, after GPT checked the reorganisation independently: "I accept the new rep
 He asked for one housekeeping pass before physics resumes, and gave two examples of STATUS.md overstating the position: it attributed addition, the square rule and the pair rules to four principles, and it said "Uncertainty is not required for commitment", where "Whether it is required remains open." His caution: "future sessions will inherit this document."
 
 Done: STATUS.md corrected against the research; a correction notice placed at the head of each note whose results carry later corrections, and ten corrections that had been stated only in a later result now marked in place; substantive unresolved questions recovered into OPEN_QUESTIONS.md; five clear mistakes in the rule classes fixed. No research rewritten, no status changed, nothing in the archive altered. Ambiguous rule classes were put to Allen and not decided.
+
+### 105. Eight rule classifications decided; the reorganisation finished (1 January 2027)
+
+Allen accepted the housekeeping pass and decided the eight ambiguous classes. His principle: "Keep distinct where an idea originated, what presently justifies it, and whether I have accepted it. These need not have the same answer."
+
+- **R20:** "My wording is a foundational premise, with its precise physical interpretation on trial."
+- **R7:** conditionally derived, keeping its experimental motivation; the derivation is not independent support for what it assumes.
+- **R27:** "R27a retired. R27b on trial. Actual probability unspecified."
+- **R68, R69, R76:** a conditional-result class; not independent physical assumptions.
+- **R102–R104:** his working descriptions and statements. "They express my understanding of the ontology. They are not additional physical laws or independent assumptions from which to claim further deductions." R104 is the more general; R102 describes the case where the answer was open.
+- **R4–R6:** supplied starting assumptions, three different things.
+- **R90:** "Speculation. Keep separate from my working suppositions. Nothing is to depend on it."
+- **R83:** partially superseded.
+
+Recorded in the register ([RULES.md](RULES.md)) and on each full entry. "Once complete, the reorganisation is finished."

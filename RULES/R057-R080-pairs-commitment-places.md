@@ -110,6 +110,7 @@
 - Follows from: no signalling (R62), order (R61), history-independence (R65), availability of a distant partner (R66 a).
 - Corrects RESULTS 195 and 196, which read as excluding the pattern altogether.
 - Status: Working (Claude), as a conditional result. Allen has not ruled.
+- **Classification (Allen, 1 January 2027, after exchange 102):** a conditional result. "Preserve each result's individual qualifications and acceptance status. Do not count these as independent physical assumptions."
 
 <a id="R69"></a>
 **R69. An unsuccessful opportunity changes the pattern.** *(Result, conditional; RESULTS 197, 200)*
@@ -118,6 +119,7 @@
 - Needed for: each alternative's total odds to be conserved (R14) and the partner undisturbed (R62).
 - Adds: that the bare opportunity does nothing beyond what its chances require, and changes nothing in the limit of no duration (R10).
 - Status: Working (Claude). Allen has not ruled.
+- **Classification (Allen, 1 January 2027, after exchange 102):** a conditional result. "Preserve each result's individual qualifications and acceptance status. Do not count these as independent physical assumptions."
 
 <a id="R70"></a>
 **R70. Dividing an opportunity changes nothing.** *(Physical; Allen's requirement)*
@@ -183,6 +185,7 @@
 - Follows from things on trial, in the limit (RESULTS 269): repeated ideal commitments to "among the survivors or not," each of which leaves the survivors as they are (R64 with R61, R62, R65), confine the pattern to the survivors and leave their evolution unchanged. Also approached by a wall: a very large energy on the closed alternatives.
 - Kin to what an ideal commitment preserves (RESULTS 159, 171): there the survivors' pattern is kept; here the survivors' arrangement is kept. The first, repeated, gives the second.
 - Status: **Accepted as a conditional result (Allen)**, exchange 51. It rests on R77.
+- **Classification (Allen, 1 January 2027, after exchange 102):** a conditional result. "Preserve each result's individual qualifications and acceptance status. Do not count these as independent physical assumptions."
 
 <a id="R77"></a>
 **R77. Sufficiently frequent ideal commitments are available.** *(Physical; an assumption of availability)*

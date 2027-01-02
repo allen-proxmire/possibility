@@ -44,6 +44,7 @@
 - Also explains: nothing. It is scaffolding.
 - Replaceable: must eventually be replaced if space and time are to be accounted for.
 - Status: Taken for granted.
+- **Classification (Allen, 1 January 2027, after exchange 102):** a supplied starting assumption (the laboratory arrangement). "Distinguish the laboratory arrangement, repeatable odds and route independence. They have different physical content and justification."
 
 <a id="R5"></a>
 **R5. Repeatable odds.** *(Physical)*
@@ -53,6 +54,7 @@
 - Also explains: nothing extra.
 - Replaceable: possibly, by an account of what odds are in terms of possibility.
 - Status: Taken for granted.
+- **Classification (Allen, 1 January 2027, after exchange 102):** a supplied starting assumption (repeatable odds). "Distinguish the laboratory arrangement, repeatable odds and route independence. They have different physical content and justification."
 
 <a id="R6"></a>
 **R6. Routes are independent.** *(Physical)*
@@ -62,6 +64,7 @@
 - Also explains: nothing extra.
 - Replaceable: unknown. Real slits violate it slightly (see RESULTS 10, limitations).
 - Status: Taken for granted.
+- **Classification (Allen, 1 January 2027, after exchange 102):** a supplied starting assumption (route independence). "Distinguish the laboratory arrangement, repeatable odds and route independence. They have different physical content and justification."
 
 ## C. What a pattern carries
 
@@ -79,6 +82,7 @@
   3. *contributions have mathematical opposites:* needs also composition (R99) and addition (R19, provisional).
 - Original motivation, kept: observed cancellation when two routes are open.
 - Status: Working (Claude). Supplied by observation. **Also conditionally derived (exchange 89), on R96–R99, G25, G26 and R19.**
+- **Classification (Allen, 1 January 2027, after exchange 102):** conditionally derived, "retaining its original experimental motivation and all required assumptions. Keep the three levels of opposition distinct. Do not count the conditional derivation as independent support for any assumption it already requires."
 
 <a id="R8"></a>
 **R8. Delay comes in any fraction and leaves a lone route's odds unchanged.** *(Fit)*

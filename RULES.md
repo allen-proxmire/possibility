@@ -2,21 +2,30 @@
 
 The register of every principle and assumption in play: one line each. The full entry for each, with its origin, why it was introduced, what else it explains, whether it is replaceable, Allen's qualifications and its history, is reached by the link on its identifier.
 
-Identifiers are permanent and never reused. R35 and G21 are not in use (G21 became R82). Statuses are as they stood at the reorganisation of 1 January 2027; none was changed by it. The classes below were assigned from each entry's recorded kind and status and should be read with the status beside them.
+Identifiers are permanent and never reused. R35 and G21 are not in use (G21 became R82). Statuses are as they stood at the reorganisation of 1 January 2027; none was changed by it. A class says what presently justifies an entry and whether Allen has accepted it. Where an idea originated is in its full entry. These need not have the same answer. Eight classes were decided by Allen on 1 January 2027; the rest were assigned from each entry's recorded kind and status.
+
+R27 is shown as its two halves, R27a and R27b, which share one full entry.
 
 | Class | Meaning | Count |
 |---|---|---|
-| Foundational premise | Allen's starting premises, granted for the investigation | 5 |
-| Accepted working principle | granted, taken for granted, or accepted by Allen as a working statement or requirement | 13 |
+| Foundational premise | Allen's starting premises, granted for the investigation | 4 |
+| Foundational premise, interpretation on trial | Allen's wording is a premise; its precise physical interpretation is on trial | 1 |
+| Allen's working description or statement | how Allen presently puts the ontology. Not additional physical laws, and not independent assumptions from which to claim further deductions | 3 |
+| Supplied starting assumption | the arrangement and the regularities taken for granted at the outset; each has its own physical content | 3 |
+| Accepted working principle | accepted by Allen as a definition, a requirement or a provisional principle | 6 |
 | On trial | Allen explicitly agreed to try it | 43 |
-| Working assumption, not ruled on | introduced by Claude in an investigation; Allen has not ruled | 10 |
+| Working assumption, not ruled on | introduced by Claude in an investigation; Allen has not ruled | 7 |
+| Conditional result | follows from other entries under stated conditions. Not an independent physical assumption; each keeps its own qualifications and acceptance status | 3 |
+| Conditionally derived | first supplied, since derived under stated assumptions. The derivation gives no independent support to the assumptions it needs | 1 |
 | Borrowed physics or mathematics | taken from established physics or mathematics, and flagged | 12 |
-| Fit or measured input | chosen to reproduce an observation, or uses a measured number; earns no credit for that observation | 10 |
-| Allen's supposition | held by Allen with stated uncertainty | 7 |
+| Fit or measured input | chosen to reproduce an observation, or uses a measured number; earns no credit for that observation | 9 |
+| Allen's supposition | held by Allen with stated uncertainty | 6 |
+| Speculation | Allen's, kept apart from his working suppositions; nothing depends on it | 1 |
 | Lead or candidate | identified, not adopted | 29 |
 | Moved | a candidate since taken up under a rule number | 4 |
+| Partially superseded | part remains in use; see its status | 1 |
 | Retired as stated | withdrawn in its stated form; see its entry | 2 |
-| Retired | withdrawn; reasons in the retired register | 16 |
+| Retired | withdrawn; reasons in the retired register | 17 |
 
 Retired rules: [RULES/retired.md](RULES/retired.md). Standing instructions on when to add or change a rule: [CLAUDE.md](CLAUDE.md).
 
@@ -27,20 +36,20 @@ Retired rules: [RULES/retired.md](RULES/retired.md). Standing instructions on wh
 | [R1](RULES/R001-R019-premises-stage-pattern-odds.md#R1) | Possibility and commitment are the two primitives | Foundational premise | Granted |
 | [R2](RULES/R001-R019-premises-stage-pattern-odds.md#R2) | Three ideas are kept distinct | Foundational premise | Granted |
 | [R3](RULES/R001-R019-premises-stage-pattern-odds.md#R3) | A commitment is a fact | Foundational premise | Granted |
-| [R20](RULES/R017-R029-commitment-first-rules.md#R20) | What a commitment settles | Foundational premise | On trial (Allen) |
+| [R20](RULES/R017-R029-commitment-first-rules.md#R20) | What a commitment settles | Foundational premise, interpretation on trial | Allen's wording is the premise; its precise physical interpretation is on trial (exchange 8). What is preserved about the remaining possibilities is a separate question |
 | [R87](RULES/R081-R104-order-history-possibility.md#R87) | A commitment cannot be made never to have happened | Allen's supposition | Allen's supposition |
 | [R88](RULES/R081-R104-order-history-possibility.md#R88) | Every commitment continues to have consequences for as long as becoming continues | Allen's supposition | Allen's supposition |
 | [R89](RULES/R081-R104-order-history-possibility.md#R89) | Time belongs to patterned possibility; its direction comes from commitments | Allen's supposition | Allen's supposition |
-| [R90](RULES/R081-R104-order-history-possibility.md#R90) | Everything eventually returns to absolute possibility | Allen's supposition | speculation |
+| [R90](RULES/R081-R104-order-history-possibility.md#R90) | Everything eventually returns to absolute possibility | Speculation | Allen's speculation, kept separate from his working suppositions. Nothing is to depend on it |
 | [R91](RULES/R081-R104-order-history-possibility.md#R91) | The division of labour | Foundational premise | a restatement of Allen's premise |
 | [R92](RULES/R081-R104-order-history-possibility.md#R92) | Absolute and patterned possibility | Allen's supposition | Allen's supposition |
 | [R93](RULES/R081-R104-order-history-possibility.md#R93) | Commitment restructures subsequent possibility | Allen's supposition | Allen's supposition |
 | [R94](RULES/R081-R104-order-history-possibility.md#R94) | Maintaining a relationship is an ongoing physical activity requiring possibility | On trial | On trial |
 | [R95](RULES/R081-R104-order-history-possibility.md#R95) | Possibility is conserved | Allen's supposition | Allen's supposition |
 | [R101](RULES/R081-R104-order-history-possibility.md#R101) | There can be truths about the whole that no part can establish | Accepted working principle | Provisionally accepted (Allen) |
-| [R102](RULES/R081-R104-order-history-possibility.md#R102) | A commitment ends one question and supplies the conditions for the next | Accepted working principle | Allen's working description |
-| [R103](RULES/R081-R104-order-history-possibility.md#R103) | Possibility can return without history returning | Accepted working principle | Allen's working statement |
-| [R104](RULES/R081-R104-order-history-possibility.md#R104) | An outcome becomes a condition | Accepted working principle | Allen's working description |
+| [R102](RULES/R081-R104-order-history-possibility.md#R102) | A commitment ends one question and supplies the conditions for the next | Allen's working description or statement | Allen's working description: what R104 comes to where the answer was open |
+| [R103](RULES/R081-R104-order-history-possibility.md#R103) | Possibility can return without history returning | Allen's working description or statement | Allen's working statement |
+| [R104](RULES/R081-R104-order-history-possibility.md#R104) | An outcome becomes a condition | Allen's working description or statement | Allen's working description; the more general one |
 | [G3](RULES/candidates-and-leads.md#G3) | Committing to existence need not mean committing to a location | Lead or candidate | kept open at Allen's direction |
 | [G4](RULES/candidates-and-leads.md#G4) | Turning is not equated with becoming | Lead or candidate | kept distinct at Allen's direction |
 | [G5](RULES/candidates-and-leads.md#G5) | Perhaps turning sets how often something can commit | Lead or candidate | Allen's maybe |
@@ -57,10 +66,10 @@ Retired rules: [RULES/retired.md](RULES/retired.md). Standing instructions on wh
 
 | | Statement | Class | Status |
 |---|---|---|---|
-| [R4](RULES/R001-R019-premises-stage-pattern-odds.md#R4) | A source, distinct routes and a screen with spots, already in space and time | Accepted working principle | Taken for granted |
-| [R5](RULES/R001-R019-premises-stage-pattern-odds.md#R5) | Repeatable odds | Accepted working principle | Taken for granted |
-| [R6](RULES/R001-R019-premises-stage-pattern-odds.md#R6) | Routes are independent | Accepted working principle | Taken for granted |
-| [R7](RULES/R001-R019-premises-stage-pattern-odds.md#R7) | Contributions have opposites | Fit or measured input | Working (Claude) |
+| [R4](RULES/R001-R019-premises-stage-pattern-odds.md#R4) | A source, distinct routes and a screen with spots, already in space and time | Supplied starting assumption | Taken for granted: the laboratory arrangement, already in space and time |
+| [R5](RULES/R001-R019-premises-stage-pattern-odds.md#R5) | Repeatable odds | Supplied starting assumption | Taken for granted: repeatable odds |
+| [R6](RULES/R001-R019-premises-stage-pattern-odds.md#R6) | Routes are independent | Supplied starting assumption | Taken for granted: route independence |
+| [R7](RULES/R001-R019-premises-stage-pattern-odds.md#R7) | Contributions have opposites | Conditionally derived | First a fit to observed cancellation, which remains its motivation. Conditionally derived in three levels (exchange 89) on R96–R99, G25, G26 and R19; gives no independent support to those |
 | [R8](RULES/R001-R019-premises-stage-pattern-odds.md#R8) | Delay comes in any fraction and leaves a lone route's odds unchanged | Fit or measured input | Working (Claude) |
 | [R9](RULES/R001-R019-premises-stage-pattern-odds.md#R9) | Nothing is singled out before commitment | On trial | On trial (Allen) |
 | [R10](RULES/R001-R019-premises-stage-pattern-odds.md#R10) | Smoothness | Working assumption, not ruled on | Working (Claude) |
@@ -91,7 +100,8 @@ Retired rules: [RULES/retired.md](RULES/retired.md). Standing instructions on wh
 | [R24](RULES/R017-R029-commitment-first-rules.md#R24) | Locality: a commitment is determined entirely by local conditions | On trial | On trial (Allen) |
 | [R25](RULES/R017-R029-commitment-first-rules.md#R25) | Multiplicity, with a threshold | Retired as stated | Retired as stated |
 | [R26](RULES/R017-R029-commitment-first-rules.md#R26) | A fact is independent of future events | Accepted working principle | Working requirement (Allen) |
-| [R27](RULES/R017-R029-commitment-first-rules.md#R27) | Commitment carrier by carrier, by chance | On trial | R27a retired (X16) |
+| [R27a](RULES/R017-R029-commitment-first-rules.md#R27) | Commitment carrier by carrier: a chance depending on whether the carrier holds a record | Retired | Retired as X16 |
+| [R27b](RULES/R017-R029-commitment-first-rules.md#R27) | Commitment carrier by carrier: the interaction supplies an opportunity | On trial | On trial (Allen), exchange 40. Actual probability unspecified |
 | [R28](RULES/R017-R029-commitment-first-rules.md#R28) | Commitment between blocks | Working assumption, not ruled on | Working (Claude) |
 | [R61](RULES/R057-R080-pairs-commitment-places.md#R61) | Joint odds do not depend on which commitment is counted first | On trial | On trial (Allen) |
 | [R62](RULES/R057-R080-pairs-commitment-places.md#R62) | Nothing done locally to one thing changes the unconditioned observations of anything else | Accepted working principle | A consistency requirement (Allen) |
@@ -99,12 +109,12 @@ Retired rules: [RULES/retired.md](RULES/retired.md). Standing instructions on wh
 | [R64](RULES/R057-R080-pairs-commitment-places.md#R64) | Asking a question whose answer is already certain changes nothing | On trial | On trial (Allen) |
 | [R65](RULES/R057-R080-pairs-commitment-places.md#R65) | Identical present patterns behave identically, whatever their history | On trial | On trial (Allen) |
 | [R66](RULES/R057-R080-pairs-commitment-places.md#R66) | Two supporting assumptions used with R65 | Borrowed physics or mathematics | Working (Claude) |
-| [R68](RULES/R057-R080-pairs-commitment-places.md#R68) | A chance of commitment may depend on the pattern only as odds do | Working assumption, not ruled on | Working (Claude) |
-| [R69](RULES/R057-R080-pairs-commitment-places.md#R69) | An unsuccessful opportunity changes the pattern | Working assumption, not ruled on | Working (Claude) |
+| [R68](RULES/R057-R080-pairs-commitment-places.md#R68) | A chance of commitment may depend on the pattern only as odds do | Conditional result | Working (Claude), as a conditional result; Allen has not ruled |
+| [R69](RULES/R057-R080-pairs-commitment-places.md#R69) | An unsuccessful opportunity changes the pattern | Conditional result | Working (Claude); Allen has not ruled |
 | [R70](RULES/R057-R080-pairs-commitment-places.md#R70) | Dividing an opportunity changes nothing | On trial | On trial (Allen) |
 | [R71](RULES/R057-R080-pairs-commitment-places.md#R71) | Allen's supposition: the chance is proportional to turning | Lead or candidate | A candidate (Allen) |
 | [R72](RULES/R057-R080-pairs-commitment-places.md#R72) | Energy is conserved in every run | On trial | On trial (Allen) |
-| [R76](RULES/R057-R080-pairs-commitment-places.md#R76) | Alternatives can be closed off, leaving the survivors as they were | Accepted working principle | Accepted as a conditional result (Allen) |
+| [R76](RULES/R057-R080-pairs-commitment-places.md#R76) | Alternatives can be closed off, leaving the survivors as they were | Conditional result | Accepted as a conditional result (Allen), exchange 51 |
 | [R77](RULES/R057-R080-pairs-commitment-places.md#R77) | Sufficiently frequent ideal commitments are available | Working assumption, not ruled on | Working |
 | [G2](RULES/candidates-and-leads.md#G2) | A commitment is fixed by the physical conditions present when and where it occurs | Moved (now R24) | moved |
 | [G13](RULES/candidates-and-leads.md#G13) | An interaction supplies the opportunity; the availability of energy determines whether it can be used | Lead or candidate | — |
@@ -149,7 +159,7 @@ Retired rules: [RULES/retired.md](RULES/retired.md). Standing instructions on wh
 | [R78](RULES/R057-R080-pairs-commitment-places.md#R78) | Places are separate | On trial | On trial (Allen) |
 | [R81](RULES/R081-R104-order-history-possibility.md#R81) | What instruments in a web of threads require beyond threads and mixing | On trial | Working |
 | [R82](RULES/R081-R104-order-history-possibility.md#R82) | Order, as reachability | On trial | On trial |
-| [R83](RULES/R081-R104-order-history-possibility.md#R83) | What was needed to get a route's duration from order and number | Working assumption, not ruled on | superseded in part by R84 and G23 |
+| [R83](RULES/R081-R104-order-history-possibility.md#R83) | What was needed to get a route's duration from order and number | Partially superseded | R83a remains a working assumption. Otherwise superseded: duration along a route is R84 (on trial); "greatest" is candidate G23; even scattering is a test arrangement |
 | [R85](RULES/R081-R104-order-history-possibility.md#R85) | The borrowed rule for adding over successions, and what had to be added to it | Borrowed physics or mathematics | borrowed |
 | [R86](RULES/R081-R104-order-history-possibility.md#R86) | What was needed to make a turning arrow from value and rate of change | On trial | Working |
 | [G7](RULES/candidates-and-leads.md#G7) | Distance is light time | Moved (now R39) | moved |

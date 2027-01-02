@@ -37,6 +37,7 @@
 - **Allen's qualification, exchange 68:** "What remains possible given the commitment stays open. I have not yet stipulated precisely what must be preserved about those possibilities." The fifth statement of the premise is to be read so: *what remains possible given the commitment* stays open, and what is preserved about it is not stipulated.
 - Not included, by Allen's ruling: "Whether the remaining relationships stay intact is a separate question." See R21.
 - Allen's clarification (exchange 9): "By 'whatever necessarily follows,' I mean whatever must be true given the fact that occurred. Whether that makes an earlier event actual retroactively is a separate question. Keep it open." Claude's earlier reading ("strictly tied to it in the pattern") is replaced by this. Retroactive actuality is open (OPEN_QUESTIONS Q14).
+- **Classification (Allen, 1 January 2027, after exchange 102):** his wording is a foundational premise, with its precise physical interpretation on trial. "What remains possible given a commitment stays open. What mathematical properties of those possibilities are preserved is a separate question."
 
 <a id="R21"></a>
 **R21. Relationships among what remains stay intact.** *(Fit)*
@@ -126,6 +127,7 @@
   - **R27a, chance tied to a record:** the chance of commitment depends on whether, or how far, the carrier holds a record of the alternatives. **Fails for every chance above zero:** a distant partner linked to the carrier can choose whether a record forms, and so can signal. Retired: X16.
   - **R27b, chance tied to the interaction:** the chance is supplied by the physical interaction between the alternatives and the carrier, the same whatever the carrier's pattern and whether or not a record results. **Survives** the signalling test. Its cost: commitments occur in interactions that leave no record at all, so every such interaction must degrade interference a little. Observation limits how much. *From memory.*
 - Status: R27a retired (X16). **R27b on trial (Allen)**, exchange 40: "Put the interaction supplying an opportunity on trial. Keep its actual probability open." What the chance may depend on: R68.
+- **Classification (Allen, 1 January 2027, after exchange 102):** the split is shown explicitly in the register. "R27a retired. R27b on trial. Actual probability unspecified."
 
 <a id="R28"></a>
 **R28. Commitment between blocks.** *(Physical)*
