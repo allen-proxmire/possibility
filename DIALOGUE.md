@@ -246,3 +246,9 @@ Outcome: the exact bound stands ([note 103, result 799](WORKSPACE/notes/103-audi
 Allen relayed GPT's theorem pursuing the lead left in note 104, for audit: "universality of the turning budget through fourth order in speed forces opposite pairing, the limiting speed relation and the complete square-root budget, for arbitrarily many finite rest-energy groups, without assuming a speed bound. Try to invalidate it." Then: "reassess what the weak budget supplies and what remains independently assumed", and "examine whether our existing CO principles provide any independent reason for universality through fourth order. Do not assume exactly two rates. Keep that as something we would prefer to explain."
 
 Outcome: the theorem stands; GPT's objection on free fall is right and note 104 is corrected; the principle that no experiment distinguishes states of motion gives the universality at every order. See [note 105, result 801](WORKSPACE/notes/105-a-common-turning-law-through-fourth-order.md).
+
+### 118. Relative clocks (2 January 2027)
+
+Allen: "We have previously questioned whether an individual pattern's absolute turning is observable. Your argument appears to require that it is." He relayed GPT's theorem using only relationships between turning rates, for audit, with seven questions. "Do not assume the centre is zero. Do not assume an antiparticle interpretation. Keep first-order passing as something we should ultimately explain, while allowing it as a working assumption here." He asked for a dedicated prior-art search once the audit was complete. "No changes to the physical rules yet."
+
+Outcome: the objection is right and the argument of note 105 is corrected; GPT's theorem is valid and strictly weaker in its premise; the centre is meaningful only if something reads absolute rates; the result joins the relational findings of notes 97 to 101. See [note 106, result 802](WORKSPACE/notes/106-the-two-halves-from-relative-clocks.md).

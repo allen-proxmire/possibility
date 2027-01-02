@@ -1,0 +1,25 @@
+1. The reduction and the inversions, symbolically
+   e(k) - r - kappa k^2/(2r):  k^3 coefficient = kappa**3*(c*r + d)/r**3    [claimed kappa^3 (c/r^2 + d/r^3)]
+   with c = d = 0:             k^4 coefficient = kappa**4*(b*r + h)/r**4    [claimed kappa^4 (b/r^3 + h/r^4)]
+   quartic coefficient of e^3: 3*kappa**2*(4*b*kappa**2*r + 4*h*kappa**2 + r)/(4*r**2)   -> summed over branches: 3(kappa^4 b + kappa^2/4) S1 + 3 kappa^4 h S2
+   quartic coefficient of e^2: kappa**2*(8*b*kappa**2 + 1)/(4*r**2)   -> (kappa^2/4 + 2 kappa^4 b) S2 once h = 0
+
+2. The trace facts the proof leans on, on generic pencils with every branch at rest (zero diagonal)
+   sum a2, sum a3, sum a4 (tr H affine); sum m a3, sum(2 m a4 + a2^2) (tr H^2 quadratic); sum(3 m^2 a4 + 3 m a2^2) (tr H^3 cubic): worst relative size [0. 0. 0. 0. 0. 0.]
+   and sum 2 m a2 = tr A^2: True
+
+3. GPT's example: every rest energy positive, yet every difference scales alike
+   route rates at rest: [ 8.  9. 11. 12.] ; at v = 3/5: [ 8.4  9.2 10.8 11.6]
+   beat of the inner pair over beat of the outer pair: 0.500000 at rest, 0.500000 moving   (unchanged)
+   beat of the inner pair over the upper rate:         0.181818 at rest (2/11 = 0.181818), 0.148148 moving (4/27 = 0.148148)   (changed)
+   mu = tr M/N = 10.0 ; A^2 = 1: True ; (M - mu)A + A(M - mu) = 0: True ; MA + AM = 0: False
+
+4. Does the earlier fourth-order theorem's premise fail here while the new one holds?
+   m_i E_i'' for the four branches: [11. -9.  6. -4.] -> no common kappa with absolute rest energies;  (m_i - mu) E_i'': [1. 1. 1. 1.] -> common with deviations from the centre
+
+5. Is a subset of branches enough?  Three rates 3, 1.5, -1: the two upper branches alone give one beat, which defines F and tests nothing
+   v = 0.1: F from the beat (3, 1.5) = 0.995120; F from the beat (1.5, -1) = 0.994975; they differ by +1.45e-04  (grows as v^4: the full list fails the premise at fourth order)
+   v = 0.2: F from the beat (3, 1.5) = 0.981811; F from the beat (1.5, -1) = 0.979575; they differ by +2.24e-03  (grows as v^4: the full list fails the premise at fourth order)
+   v = 0.3: F from the beat (3, 1.5) = 0.963793; F from the beat (1.5, -1) = 0.952549; they differ by +1.12e-02  (grows as v^4: the full list fails the premise at fourth order)
+
+All identities confirmed.

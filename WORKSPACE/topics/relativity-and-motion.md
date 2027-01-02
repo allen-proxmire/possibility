@@ -109,4 +109,12 @@ Audit of GPT's theorem that a slowing common to every branch through fourth orde
 
 Results 801:
 
-- **801** Fourth-order universality of the slowing is enough for the two halves, the speed relation and the square-root budget; the principle that no experiment distinguishes states of motion gives that universality at every order.
+- **801** Fourth-order universality of the slowing is enough for the two halves, the speed relation and the square-root budget; the principle that no experiment distinguishes states of motion gives that universality at every order. ⚠
+
+## [106 · The two halves from relative clocks](../notes/106-the-two-halves-from-relative-clocks.md)
+
+Audit of GPT's theorem using only differences of turning rates: the additive freedom, the third trace, the emergent centre; what makes the centre meaningful; the comparisons needed; the bearing on the relational findings; a dedicated prior-art search.
+
+Results 802:
+
+- **802** A common factor for every beat, through fourth order, gives pairing about a centre, the speed relation and the square root, with no individual rate used.

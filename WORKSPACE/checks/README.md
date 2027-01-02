@@ -62,6 +62,7 @@
 | [places_from_relationships.py](places_from_relationships.py) | [places_from_relationships_output.txt](places_from_relationships_output.txt) | [42](../notes/42-places-and-internal-states.md) |
 | [refinement_and_all_successions.py](refinement_and_all_successions.py) | [refinement_and_all_successions_output.txt](refinement_and_all_successions_output.txt) | [57](../notes/57-refinement-and-all-successions.md) |
 | [relationship_becomes_actual.py](relationship_becomes_actual.py) | [relationship_becomes_actual_output.txt](relationship_becomes_actual_output.txt) | [94](../notes/94-relationship-identity-and-the-actual.md) |
+| [relative_clocks.py](relative_clocks.py) | [relative_clocks_output.txt](relative_clocks_output.txt) | [106](../notes/106-the-two-halves-from-relative-clocks.md) |
 | [removing_distinctions.py](removing_distinctions.py) | [removing_distinctions_output.txt](removing_distinctions_output.txt) | [63](../notes/63-commitment-specification.md) |
 | [routes_from_order_and_number.py](routes_from_order_and_number.py) | [routes_from_order_and_number_output.txt](routes_from_order_and_number_output.txt) | [56](../notes/56-routes-from-order-and-number.md) |
 | [self_multiplying.py](self_multiplying.py) | [self_multiplying_output.txt](self_multiplying_output.txt) | [08](../notes/08-multiplying-and-the-fourth-case.md) |

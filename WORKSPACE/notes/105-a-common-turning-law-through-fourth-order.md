@@ -1,5 +1,7 @@
 # 105 · A common turning law through fourth order
 
+> **Later corrections.** Exchange 118, [result 802](106-the-two-halves-from-relative-clocks.md): the clock argument below used one pattern's absolute turning, which cannot be read. What the principle gives is a common factor for *differences* of rates, and the pairing is then about a centre that need not be zero. Marked in place.
+
 Continues [note 104](104-the-origin-of-the-inertia-assumption.md). Result 801. Exchange 117 (2 January 2027).
 Check: [turning_law.py](../checks/turning_law.py), [output](../checks/turning_law_output.txt). My own implementation, with exact arithmetic where it matters.
 Rules used: R30, R33, R36, R38, R58, R75, R80, G37. No rule is changed.
@@ -59,6 +61,8 @@ So "exactly two rates" is no longer needed. Allen asked that it be kept as somet
 **Yes, conditionally: R80 gives it at every order.** R80 (on trial): no experiment whatever distinguishes states of uniform motion.
 
 *Picture.* Two different clocks carried together. If motion slowed one by a different factor from the other, then counting how many ticks of one fall in a tick of the other would tell you how fast the pair was moving.
+
+*(Corrected. Exchange 118, GPT, [result 802](106-the-two-halves-from-relative-clocks.md). The argument below counts relative turns "per own turn", which needs one pattern's absolute turning. By results 792 to 796 that has no consequence and cannot be read. What can be compared is one beat against another. R80 then gives L_i − L_j = (m_i − m_j)F(v), not L_i = m_iF(v): a common offset is left free. The consequences drawn below survive in the form of note 106: pairing about a centre, which is zero only if something reads absolute rates.)*
 
 *Argument.* Two patterns moving together at speed v have own turnings m_B f_B(v) and m_B′ f_B′(v). The number of relative turns per own turn, 1 − m_B′f_B′/(m_Bf_B), is a pure number that an arrangement moving with them can find. By R80 it is what it is at rest, 1 − m_B′/m_B. So f_B = f_B′ at every speed. Nothing is assumed about the form of f, a limiting speed, or the energy law.
 
