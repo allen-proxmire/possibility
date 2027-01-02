@@ -2,7 +2,7 @@
 
 The single current handover. This is the latest **taking-stock assessment** (procedure in [CLAUDE.md](CLAUDE.md)). It is replaced, not appended to; Git history keeps earlier assessments. Detail lives in the research notes.
 
-**Taken after exchange 113 (1 January 2027). Section 9 updated at exchange 116 (2 January 2027). Current investigation: the origin of the inertia assumption (note 104), following the audits of the inertia papers (notes 102 and 103). Next question: section 9.**
+**Taken after exchange 113 (1 January 2027). Section 9 updated at exchange 117 (2 January 2027). Current investigation: the origin of the inertia assumption (notes 104 and 105), following the audits of the inertia papers (notes 102 and 103). Next question: section 9.**
 
 **How to read it.** Nearly every finding is conditional on assumptions that are on trial, borrowed or fitted. "Follows" means follows from those. Allen's suppositions are his, with the uncertainty he stated. Nothing here is established physics that was not established already.
 
@@ -98,7 +98,7 @@ Preserved as directions, not rules.
 
 ## 9. Where to resume
 
-**Next question (Allen's, exchanges 115 and 116).** The physical origin of the inertia assumption within CO. First pass done ([note 104](WORKSPACE/notes/104-the-origin-of-the-inertia-assumption.md)): proportionality of inertia to rest energy, falling alike, and the extension to patterns turning the other way all reduce to one premise, that turning along a route is rest turning times a factor the same for every pattern. The value of the proportion comes out for matter of two rates and is borrowed otherwise. Neither follows from the ontology itself. **Awaiting Allen:** whether to put that premise on trial as a rule; whether matter having exactly two rates is to be explained or taken; why the limiting speed is one speed for every kind. No physical rule has been changed.
+**Next question (Allen's, exchanges 115 to 117).** The physical origin of the inertia assumption within CO. Position ([notes 104](WORKSPACE/notes/104-the-origin-of-the-inertia-assumption.md) and [105](WORKSPACE/notes/105-a-common-turning-law-through-fourth-order.md)): if motion slows every pattern's turning by a common factor, then for a first-order wave agreement through fourth order already forces opposite rest energies in equal numbers, the speed relation and the square-root budget, for any number of rates and with no speed bound (GPT's theorem, audited). The principle that no experiment distinguishes states of motion (R80, on trial) gives that common factor at every order. Falling alike needs a second premise of the same kind. **Awaiting Allen:** whether that principle is to be applied to patterns turning the other way; whether the first-order wave is to be explained or taken. No physical rule has been changed.
 
 **Why it matters to the objective.** The inertia papers show that first-order wave components, inertia equal to rest energy on every branch, and a limiting speed force opposite rest energies in equal numbers and the Dirac algebra, with relative mismatch at most the combined error g ([notes 102](WORKSPACE/notes/102-audit-of-the-inertia-papers.md) and [103](WORKSPACE/notes/103-audit-of-the-sharper-matching-bound.md), audited). If the inertia condition has one source that also gives falling alike and the square-root budget, three supplied things become one. Mathematical validity, physical motivation, originality and relevance to CO stay separately assessed.
 

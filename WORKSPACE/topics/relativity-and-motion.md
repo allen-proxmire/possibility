@@ -101,4 +101,12 @@ Where "inertia is rest energy" could come from within CO: the earlier arguments 
 
 Results 800:
 
-- **800** Proportionality follows from the budget in its weakest form; the value comes out for matter of two rates; neither follows from the ontology itself.
+- **800** Proportionality follows from the budget in its weakest form; the value comes out for matter of two rates; neither follows from the ontology itself. ⚠
+
+## [105 · A common turning law through fourth order](../notes/105-a-common-turning-law-through-fourth-order.md)
+
+Audit of GPT's theorem that a slowing common to every branch through fourth order forces the two halves with no speed bound; what the weak budget then supplies; whether existing principles give the universality.
+
+Results 801:
+
+- **801** Fourth-order universality of the slowing is enough for the two halves, the speed relation and the square-root budget; the principle that no experiment distinguishes states of motion gives that universality at every order.

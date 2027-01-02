@@ -1,5 +1,7 @@
 # 104 · The origin of the inertia assumption
 
+> **Later corrections.** Exchange 117, [result 801](105-a-common-turning-law-through-fourth-order.md): "falling alike comes with it" widened the premise silently and is corrected; the lead on universality beyond second order has been pursued, and "exactly two rates" is no longer needed. Marked in place below.
+
 Result 800. Exchange 116 (2 January 2027).
 Check: [inertia_origin.py](../checks/inertia_origin.py), [output](../checks/inertia_origin_output.txt).
 Rules used: R30, R31, R32, R33, R36, R58, R75, R80. No rule is changed. Allen's hold stands: no change to the physical rules yet.
@@ -53,6 +55,8 @@ One proportion for everything, κ = −1/f″(0), for either sign of m (check, p
 
 **What this does.** It separates the two questions exactly. Universality of the slowing gives the proportionality. The *second derivative at rest* of the slowing function is the value. And it answers the earlier record's objection: if the turning is what motion slows, then the turning is also what measures how readily a thing moves.
 
+*(Corrected. Exchange 117, GPT, [result 801](105-a-common-turning-law-through-fourth-order.md). The premise above is about speed. The paragraph below uses it for "any route", which includes a dent, and that is a second premise: that the slowing near a mass is common to every pattern. Without it, branches can fall differently and have the same free spectrum. Falling alike and inertia in proportion are therefore two premises of the same kind, not one.)*
+
 **Falling alike comes with it.** If the turning along any route is m times a factor the same for every pattern, m drops out of which route is stationary. So everything falls alike. Falling alike and inertia in proportion are one premise, not two, and the papers' argument from free fall is this premise seen in a dent.
 
 **Standing of the premise.** It is Allen's lead that travel and becoming share a budget (START_HERE), with the form of the sharing left open, together with R33. It is R30 with its square root removed. It is not derived from possibility and commitment. Observationally it is the statement that all moving clocks slow alike.
@@ -67,6 +71,8 @@ One proportion for everything, κ = −1/f″(0), for either sign of m (check, p
 | Then, for that matter | The full slowing function comes out too: E² = m² + κk², so f(v) = √(1 − v²/κ) (check, part 2). The square-root budget of R30 is a consequence here, not an input |
 | Three or more rates | **No.** Lopsided sets meet the weak budget to second order (3, 1.5, −1). κ = (limiting speed)² must be supplied; the pairing theorem then applies |
 | That the limiting speed is the same for every kind, and is light's | **No.** Not supplied. R80 (no experiment distinguishes states of motion, on trial) would bear on it |
+
+*(Pursued. Exchange 117, [result 801](105-a-common-turning-law-through-fourth-order.md): universality through fourth order already forces pairing, the speed relation and the square-root budget for any number of rates. The rows above for "just two rates" and "three or more" are superseded by that.)*
 
 A stronger premise is available and was not pursued: a slowing function universal at *all* speeds, of unknown form. For the three lopsided rates the branches share the curvature at rest and differ beyond it (check, part 2), so that premise would exclude them without any speed bound. Recorded as a lead.
 
