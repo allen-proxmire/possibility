@@ -125,4 +125,17 @@ Audit of GPT's device for reading beats across the centre: the overlap formula, 
 
 Results 803:
 
-- **803** Given a push that ignores the inner state, passage gives every linked pair of branches a readable beat at rest; the premise of result 802 then follows.
+- **803** Given a push that ignores the inner state, passage gives every linked pair of branches a readable beat at rest; the premise of result 802 then follows. ⚠
+
+## [108 · When a limit on signals forces first-order passing](../notes/108-when-a-limit-on-signals-forces-first-order-passing.md)
+
+Audit of GPT's argument from the signal limit to strict reach to first-order passing; comparison with the published 2015 theorem; which of continuous space, continuous time, translation symmetry, finite components and reversibility are necessary; one requirement behind the push and the reversal; the rest-clock step repaired by a local carried readout.
+
+Results 804–805:
+
+- **804** Strict reach forces first-order passing with bounded speed and both signs of energy; continuous time and space are necessary; it follows from the signal limit only if place is answerable on its own, exactly.
+- **805** Any fixed local readout carried along a route beats at the differences of route turnings, whatever its channel and its "at once".
+
+## [109 · The chain from the signal limit to the square-root budget](../notes/109-the-chain-from-the-signal-limit-to-the-square-root-budget.md)
+
+Stock-taking of one chain (exchange 120): each step from the wave and the signal limit through first-order passing to inertia, the two halves and the square-root budget, classed as supplied, our principle, standard mathematics, or deduction. No new result.

@@ -4,7 +4,7 @@ An index to what has been found. The full text of every numbered result, with wh
 
 **How to use it.** Find a subject below and open its topic index, which lists every investigation and every result by number and title. Or look a result number up in the table at the foot of this page.
 
-**Reading a result.** Each is marked as a deduction, a calculation, an agreement with experiment, or a conjecture. Corrections are made in place and dated by exchange; where a statement has been corrected or withdrawn, the marked correction is the current position. 121 of the 803 results carry a dated correction, withdrawal or qualification and are flagged ⚠ in the topic indexes.
+**Reading a result.** Each is marked as a deduction, a calculation, an agreement with experiment, or a conjecture. Corrections are made in place and dated by exchange; where a statement has been corrected or withdrawn, the marked correction is the current position. 122 of the 805 results carry a dated correction, withdrawal or qualification and are flagged ⚠ in the topic indexes.
 
 **Overall.** Nearly everything recovered is established physics reached by another route, and much of it was borrowed before it was recovered. Most results are conditional: if these assumptions hold, this follows. The current position is summarised in [STATUS.md](STATUS.md); a critical review is in [note 60](WORKSPACE/notes/60-review-of-the-programme.md).
 
@@ -169,3 +169,5 @@ Charged plates and the capacitor reversed; no intrinsic scale; grouping for char
 | 801 | [105 · A common turning law through fourth order](WORKSPACE/notes/105-a-common-turning-law-through-fourth-order.md) | [Relativity and motion](WORKSPACE/topics/relativity-and-motion.md) |
 | 802 | [106 · The two halves from relative clocks](WORKSPACE/notes/106-the-two-halves-from-relative-clocks.md) | [Relativity and motion](WORKSPACE/topics/relativity-and-motion.md) |
 | 803 | [107 · Can passage reveal its own clocks?](WORKSPACE/notes/107-can-passage-reveal-its-own-clocks.md) | [Relativity and motion](WORKSPACE/topics/relativity-and-motion.md) |
+| 804 | [108 · When a limit on signals forces first-order passing](WORKSPACE/notes/108-when-a-limit-on-signals-forces-first-order-passing.md) | [Relativity and motion](WORKSPACE/topics/relativity-and-motion.md) |
+| 805 | [108 · When a limit on signals forces first-order passing](WORKSPACE/notes/108-when-a-limit-on-signals-forces-first-order-passing.md) | [Relativity and motion](WORKSPACE/topics/relativity-and-motion.md) |

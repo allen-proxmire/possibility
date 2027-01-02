@@ -1,5 +1,7 @@
 # 107 · Can passage reveal its own clocks?
 
+> **Later corrections.** Exchange 120, [results 804 and 805](108-when-a-limit-on-signals-forces-first-order-passing.md): step 3 of the rest-clock argument asserted what a moving clock reads; a local carried readout supplies it, and the simultaneity objection does not touch that version. Marked in place.
+
 Continues [note 106](106-the-two-halves-from-relative-clocks.md). Result 803. Exchange 119 (2 January 2027).
 Check: [passage_reveals_clocks.py](../checks/passage_reveals_clocks.py), [output](../checks/passage_reveals_clocks_output.txt). My own implementation, including finite packets.
 Rules used: R8, R19, R22, R23, R29, R58, R72, R80, G37. No rule is changed. Gravity stays on hold. Lower branches are not assumed readable, nor antiparticles, nor the centre zero. First-order passing is the working model.
@@ -47,6 +49,8 @@ Rules used: R8, R19, R22, R23, R29, R58, R72, R80, G37. No rule is changed. Grav
 - **Finite packets.** Not treated in GPT's note. With a packet of momenta the signal of a line survives only if the kicked route keeps travelling with the untouched one. At a stationary kick the kicked route travels at v; so **the input must itself travel at v** (check, part 4: the signal holds at 0.997 after a long wait when it does, and decays when it does not). The stationary kick is the one that keeps the two routes together, which is why it reads the beat of clocks moving together. GPT's remark that the input need not travel at v holds only for ideal single momenta.
 - **A hidden state of motion: the serious one.** Two branches moving together at v have different momenta, so their relative phase winds along the packet. To read the fourth-order term the packet must span about one winding or more (part 5). The kick is applied to the whole packet "at once", and the calculation takes that to mean at one time in the frame in which H(k) is written. For an apparatus moving at v, whether its own "at once" is that one is exactly what has not been established, and it enters at leading order. So GPT's moving device, used as an experiment to which R80 applies, rests on a simultaneity taken from the frame of the wave. GPT flags this possibility; it is real.
 
+  *(Narrowed. Exchange 120, [result 805](108-when-a-limit-on-signals-forces-first-order-passing.md): this applies to the return kick across a moving packet. A local readout carried along the route gives the same frequencies whatever its "at once".)*
+
 ## 6. Passage provides the access, at rest
 
 The difficulty above belongs to the moving device, and the theorem does not need it.
@@ -54,6 +58,8 @@ The difficulty above belongs to the moving device, and the theorem does not need
 1. **At rest**, a kick out and back, with a wait between, returns a resting packet whose inner state is e^{−iτH(q)}w. By the accessible-subspace result this has shares on every rest level the input is linked to. That is a resting packet in a superposition of rest levels: a clock the thing carries, whose beats are the differences of rest energies, including differences across the centre. A second excursion and recombination reads them. All branches travel at zero together, so there is no winding and no question of simultaneity along the packet.
 2. **Counts are facts.** The number of beats of such a clock between two events on its own route is a count. It does not depend on who describes it.
 3. **R80** then says the whole arrangement, carried at v, yields the same counts in the same ratios. For the wave this is L_i(v) − L_j(v) = (m_i − m_j)F(v): the premise of result 802.
+
+   *(Corrected. Exchange 120, GPT: this identification was asserted, not shown. Counts being facts does not say what a moving instrument reads. [Result 805](108-when-a-limit-on-signals-forces-first-order-passing.md) supplies it: any fixed local readout carried along the route beats at L_i(v) − L_j(v).)*
 
 So the answer to Allen's question is yes, conditionally: **passage itself links the branches**, because the matrix of passage gives a kicked state a share on every branch of its reducing subspace, and that is what makes beats across the centre readable without assuming that lower branches are readable on their own. No antiparticle reading is used and the centre is not assumed zero. What is needed beyond passage is the scalar kick.
 

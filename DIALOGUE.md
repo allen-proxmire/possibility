@@ -260,3 +260,11 @@ Allen relayed GPT's device for reading beats across the centre "without independ
 His next objective: "to explain first-order passing itself from the existing principles, or determine exactly what must be independently supplied."
 
 Outcome: GPT's mathematics is right; passage does supply the access at rest, given a push that ignores the inner state; the moving version of the device rests on an unjustified simultaneity, which the argument does not need. See [note 107, result 803](WORKSPACE/notes/107-can-passage-reveal-its-own-clocks.md).
+
+### 120. First-order passing, and the chain taken stock of (2 January 2027)
+
+Allen: "Yes, begin the investigation into first-order passing." He relayed GPT's argument that "strict finite propagation implies an affine momentum generator under stated conditions", with a published precedent, for audit. "Keep continuous space, continuous time, translation symmetry, finite components and reversible linear evolution separate. Establish which are actually necessary." "Examine whether a push that acts alike on every internal state and a localized phase reversal could follow from one underlying requirement."
+
+Then: "take stock specifically of the entire chain from our existing principles through first-order passage to inertia, the two halves and the square-root budget. Identify what has genuinely been consolidated, what is standard mathematics being employed, and what physical assumptions remain independently supplied. Keep gravity on hold. Change no rule status yet."
+
+Outcome: [note 108, results 804 and 805](WORKSPACE/notes/108-when-a-limit-on-signals-forces-first-order-passing.md); the chain in [note 109](WORKSPACE/notes/109-the-chain-from-the-signal-limit-to-the-square-root-budget.md). STATUS.md was not replaced: this was a stock-taking of one chain, not the general assessment.

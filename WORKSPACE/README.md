@@ -13,7 +13,7 @@ The detailed research. Each investigation is one note in [notes/](notes/), holdi
 | [Relationships, capacity and the preservation of distinctions](topics/relationships-and-capacity.md) | 14 (notes 69–79, 85–87) | 155 |
 | [Identity and physical distinction](topics/identity-and-physical-distinction.md) | 8 (notes 94–101) | 51 |
 | [History and time](topics/history-and-time.md) | 2 (notes 61–62) | 25 |
-| [Relativity and motion](topics/relativity-and-motion.md) | 11 (notes 11–12, 45–47, 102–107) | 38 |
+| [Relativity and motion](topics/relativity-and-motion.md) | 13 (notes 11–12, 45–47, 102–109) | 40 |
 | [Space and passage](topics/space-and-passage.md) | 14 (notes 38, 41–44, 48–53, 55–57) | 96 |
 | [Energy, binding and matter](topics/energy-and-matter.md) | 3 (notes 22, 34–35) | 20 |
 | [Gravity](topics/gravity.md) | 9 (notes 13–21) | 50 |

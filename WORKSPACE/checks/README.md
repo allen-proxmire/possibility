@@ -35,6 +35,7 @@
 | [exclusive_alternatives.py](exclusive_alternatives.py) | [exclusive_alternatives_output.txt](exclusive_alternatives_output.txt) | [55](../notes/55-alternatives-and-counting.md) |
 | [fact_and_possibility.py](fact_and_possibility.py) | [fact_and_possibility_output.txt](fact_and_possibility_output.txt) | [66](../notes/66-fact-and-possibility.md) |
 | [fallers_and_exactness.py](fallers_and_exactness.py) | [fallers_and_exactness_output.txt](fallers_and_exactness_output.txt) | [15](../notes/15-natural-passage-fallers-and-exactness.md) |
+| [first_order_passage.py](first_order_passage.py) | [first_order_passage_output.txt](first_order_passage_output.txt) | [108](../notes/108-when-a-limit-on-signals-forces-first-order-passing.md) |
 | [four_linked_patterns.py](four_linked_patterns.py) | [four_linked_patterns_output.txt](four_linked_patterns_output.txt) | [88](../notes/88-four-linked-patterns.md) |
 | [four_ring_direction.py](four_ring_direction.py) | [four_ring_direction_output.txt](four_ring_direction_output.txt) | [101](../notes/101-direction-of-circulation-and-the-absent-reference.md) |
 | [gravity_and_light.py](gravity_and_light.py) | [gravity_and_light_output.txt](gravity_and_light_output.txt) | [13](../notes/13-light-bending-and-travel-time.md) |
