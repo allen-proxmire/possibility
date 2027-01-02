@@ -97,4 +97,12 @@ Whether enduring things in a dynamic world motivate the angle: what persists wit
 
 Results 794:
 
-- **794** With signs alone, what persists takes no part in change.
+- **794** With signs alone, what persists takes no part in change. ⚠
+
+## [100 · Circulation and balance](../notes/100-circulation-and-balance.md)
+
+Allen's drain and pump; GPT's three-alternative rule; whether a balanced circulation is traffic or balance; the least arrangement for steady circulation; the turning as internal passage no question reaches.
+
+Results 795:
+
+- **795** A balanced circulation is a fact about the law and the pattern together; under the existing rules it is not an activity.

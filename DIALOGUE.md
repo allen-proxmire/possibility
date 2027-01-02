@@ -184,3 +184,13 @@ His larger question: "Could the requirement that patterned possibility support e
 GPT, relayed: a persistent pattern with signs alone (three contributions turning about the equal pattern); exact cancellation with rates 1 and 3; and the arrangement of device, steady passage and device reversed.
 
 Outcome: both of GPT's points stand; its arrangement shows an equivalence, not a derivation; a moving form is the break. See [note 99, result 794](WORKSPACE/notes/99-persistence-and-change.md).
+
+### 110. A drain and a pump at equal rates; circulation and balance (1 January 2027)
+
+Allen: "This brings me back to an earlier intuition: a drain and pump operating at equal rates." "Treat this as an independent philosophical lead" (G36). "Do not assume that mathematical contributions represent physical traffic. That is precisely what I want examined."
+
+On "what endures takes part in change": "keep … as a candidate, rather than adopt it as a premise yet" (G35). "I want to distinguish an enduring thing remaining in one place from its constituent relationships remaining unchanged. A stationary whole might be constituted by continuing internal activity." The resemblance between signs alone and light is kept available and not pursued.
+
+GPT, relayed: under da/dt = k(c − b), db/dt = k(a − c), dc/dt = k(b − a) the equal pattern persists while each equation holds two opposing terms.
+
+Outcome: result 794 was overstated; the circulation is definite and is not distinguishable from balance under the existing rules; three is the least for steady circulation. See [note 100, result 795](WORKSPACE/notes/100-circulation-and-balance.md).

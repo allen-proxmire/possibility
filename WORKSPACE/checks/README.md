@@ -21,6 +21,7 @@
 | [charged_plates.py](charged_plates.py) | [charged_plates_output.txt](charged_plates_output.txt) | [23](../notes/23-charged-plates.md) |
 | [checks.py](checks.py) | [output.txt](output.txt) | early investigations, notes 01–09 (standard library only) |
 | [chessboard.py](chessboard.py) | [chessboard_output.txt](chessboard_output.txt) | [43](../notes/43-passage-and-interaction.md) |
+| [circulation_and_balance.py](circulation_and_balance.py) | [circulation_and_balance_output.txt](circulation_and_balance_output.txt) | [100](../notes/100-circulation-and-balance.md) |
 | [closing_off_and_rest.py](closing_off_and_rest.py) | [closing_off_and_rest_output.txt](closing_off_and_rest_output.txt) | [47](../notes/47-closing-off-and-rest.md) |
 | [coarse_commitment.py](coarse_commitment.py) | [coarse_commitment_output.txt](coarse_commitment_output.txt) | [93](../notes/93-which-distinctions-can-become-actual.md) |
 | [commitment_concentrates.py](commitment_concentrates.py) | [commitment_concentrates_output.txt](commitment_concentrates_output.txt) | [91](../notes/91-determination-occurrence-and-the-given.md) |

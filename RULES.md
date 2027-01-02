@@ -12,7 +12,7 @@ R27 is shown as its two halves, R27a and R27b, which share one full entry.
 | Foundational premise, interpretation on trial | Allen's wording is a premise; its precise physical interpretation is on trial | 1 |
 | Allen's working description or statement | how Allen presently puts the ontology. Not additional physical laws, and not independent assumptions from which to claim further deductions | 3 |
 | Supplied starting assumption | the arrangement and the regularities taken for granted at the outset; each has its own physical content | 3 |
-| Accepted working principle | accepted by Allen as a definition, a requirement or a provisional principle || 7 |
+| Accepted working principle | accepted by Allen as a definition, a requirement or a provisional principle | 7 |
 | On trial | Allen explicitly agreed to try it | 43 |
 | Working assumption, not ruled on | introduced by Claude in an investigation; Allen has not ruled | 7 |
 | Conditional result | follows from other entries under stated conditions. Not an independent physical assumption; each keeps its own qualifications and acceptance status | 3 |
@@ -21,7 +21,7 @@ R27 is shown as its two halves, R27a and R27b, which share one full entry.
 | Fit or measured input | chosen to reproduce an observation, or uses a measured number; earns no credit for that observation | 9 |
 | Allen's supposition | held by Allen with stated uncertainty | 6 |
 | Speculation | Allen's, kept apart from his working suppositions; nothing depends on it | 1 |
-| Lead or candidate | identified, not adopted || 30 |
+| Lead or candidate | identified, not adopted | 32 |
 | Moved | a candidate since taken up under a rule number | 4 |
 | Partially superseded | part remains in use; see its status | 1 |
 | Retired as stated | withdrawn in its stated form; see its entry | 2 |
@@ -63,6 +63,8 @@ Retired rules: [RULES/retired.md](RULES/retired.md). Standing instructions on wh
 | [G32](RULES/candidates-and-leads.md#G32) | Continuous becoming, discrete occurrences, and the resolution of particular alternatives may be three different things | Lead or candidate | Kept open |
 | [G33](RULES/candidates-and-leads.md#G33) | Reality is relational and dynamic to the bones | Lead or candidate | Philosophical leads |
 | [G34](RULES/candidates-and-leads.md#G34) | Two alternatives can drift in how they combine, while neither's own odds change and nothing passes between them | Lead or candidate | Candidate |
+| [G35](RULES/candidates-and-leads.md#G35) | What endures takes part in change | Lead or candidate | Candidate |
+| [G36](RULES/candidates-and-leads.md#G36) | A drain and a pump operating at equal rates | Lead or candidate | Philosophical lead |
 
 ## The stage, what a pattern carries, and opposition
 
