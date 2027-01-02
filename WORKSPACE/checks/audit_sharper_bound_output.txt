@@ -1,0 +1,41 @@
+1. Constants of the proposed proof
+   smallest eigenvalue at g = 1/256: 0.595992; less g and sqrt(2g): 0.503697; least over 0 < g <= 1/256: 0.503697 (>= 1/2)
+   spectrum window: [0.7071, 1.4451] inside [0.70, 1.46];  (0.38/1.08)^2 = 0.12380 < 1/8
+   bootstrap at g = 1/256: from rho <= 5g the coefficient is 2.0142 (<= 3); from rho <= g/(1-3g) it is 1.4308 (<= 3/2); its limit as g -> 0 is 10/7 = 1.4286
+
+2. Every intermediate inequality, on hard instances
+   two levels at the edge                                     g = 3.906e-03  largest rho/g = 1.00000  (22 inequalities hold)
+   two levels at the edge                                     g = 3.333e-03  largest rho/g = 1.00000  (22 inequalities hold)
+   two levels at the edge                                     g = 1.000e-05  largest rho/g = 1.00000  (22 inequalities hold)
+   three pairs, mass ratio 1e+03                              g = 3.345e-03  largest rho/g = 0.33217  (66 inequalities hold)
+   three pairs, mass ratio 1e+08                              g = 3.348e-03  largest rho/g = 0.33186  (66 inequalities hold)
+   three pairs, mass ratio 1e+12                              g = 3.345e-03  largest rho/g = 0.33219  (66 inequalities hold)
+   close levels 1e-03, partners mixed, one side shifted       g = 2.222e-03  largest rho/g = 0.50000  (44 inequalities hold)
+   close levels 1e-07, partners mixed, one side shifted       g = 2.222e-03  largest rho/g = 0.50000  (44 inequalities hold)
+   close levels 1e-11, partners mixed, one side shifted       g = 2.222e-03  largest rho/g = 0.50000  (44 inequalities hold)
+   family B, h = 0.03                                         g = 2.011e-03  largest rho/g = 0.11194  (44 inequalities hold)
+   family B, h = 0.01                                         g = 2.236e-04  largest rho/g = 0.11182  (44 inequalities hold)
+   ancilla pair coupled to the deficient level, tau = 1e-09   g = 1.301e-03  largest rho/g = 0.85420  (22 inequalities hold)
+   ancilla pair coupled to the deficient level, tau = 1e-08   g = 1.711e-03  largest rho/g = 0.64948  (22 inequalities hold)
+   600 random near-paired instances (142 with g <= 1/256 and a mismatch): all hold. Total inequalities: 3652. Largest rho/g met: 1.00000
+
+3. Are the relaxed examples above 1 realisable?
+   levels [ 0.001     1.       -0.001    -0.992188]: mismatch rho = 0.003922; relaxed least g = 0.003906 = rho/(1+rho) = 0.003906; ratio 1.00392
+   relaxed optimum T (rows: +small, +heavy, -small, -heavy):
+   [[0.       0.       0.998047 0.001953]
+    [0.       0.       0.       0.996094]
+    [0.998047 0.       0.       0.001953]
+    [0.001953 0.996094 0.001953 0.      ]]
+   row sums: [1.       0.996094 1.       1.      ]
+   least operator norm over the phases of a Hermitian matrix with |a_ij|^2 = T: 1.03028 (> 1 for every relative phase: not a contraction)
+   rescaled to a contraction its g is 0.23532, so rho/g = 0.0167 (< 1)
+   reason: three rows of T are saturated. A saturated row of a Hermitian contraction lies in the space where a^2 = 1, which a maps to itself;
+           that space would then contain the fourth level too, whose row is not saturated. Contradiction.
+   the same structure with actual contractions (tiny pair s+, s-; heavy pair P, Q; Q uncoupled from the tiny pair): least g over the family
+   with coupling T = 2*m2 > 0: least g = 0.003932 (at m2 = 1.0e-12, slack theta = 1.0e-05) against rho = 0.003922; without coupling g = rho exactly.
+     m2 = 1e-05, theta = 1e-03: forced shortfall of the tiny pair delta = 1.99e-02  (about m2(1 + 2/theta) = 2.00e-02); gain to the heavy level 2 m2 = 2e-05
+     m2 = 1e-04, theta = 1e-02: forced shortfall of the tiny pair delta = 1.99e-02  (about m2(1 + 2/theta) = 2.01e-02); gain to the heavy level 2 m2 = 2e-04
+     m2 = 1e-03, theta = 2e-02: forced shortfall of the tiny pair delta = 9.75e-02  (about m2(1 + 2/theta) = 1.01e-01); gain to the heavy level 2 m2 = 2e-03
+   the contraction makes the tiny pair pay about 2/theta times what the heavy level gains. Coupling never helps in this family.
+
+All assertions passed.

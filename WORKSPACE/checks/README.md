@@ -10,6 +10,7 @@
 | [arrows_for_routes.py](arrows_for_routes.py) | [arrows_for_routes_output.txt](arrows_for_routes_output.txt) | [27](../notes/27-arrows-for-routes.md) |
 | [audit_record_dependence.py](audit_record_dependence.py) | [audit_record_dependence_output.txt](audit_record_dependence_output.txt) | [64](../notes/64-audit-of-the-specification.md) |
 | [audit_inertia_papers.py](audit_inertia_papers.py) | [audit_inertia_papers_output.txt](audit_inertia_papers_output.txt) | [102](../notes/102-audit-of-the-inertia-papers.md) |
+| [audit_sharper_bound.py](audit_sharper_bound.py) | [audit_sharper_bound_output.txt](audit_sharper_bound_output.txt) | [103](../notes/103-audit-of-the-sharper-matching-bound.md) |
 | [availability.py](availability.py) | [availability_output.txt](availability_output.txt) | [86](../notes/86-remaining-available.md) |
 | [binding.py](binding.py) | [binding_output.txt](binding_output.txt) | [34](../notes/34-binding.md) |
 | [borrowed_rule_and_interference.py](borrowed_rule_and_interference.py) | [borrowed_rule_and_interference_output.txt](borrowed_rule_and_interference_output.txt) | [58](../notes/58-borrowed-rule-and-interference.md) |

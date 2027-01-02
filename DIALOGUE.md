@@ -224,3 +224,11 @@ The procedure is in [CLAUDE.md](CLAUDE.md). The first assessment is [STATUS.md](
 Allen brought in the two papers in PAPERS/ on inertia and opposite energies, with GPT's twelve-page mathematical review and its script, and asked for an independent referee: "Attempt to invalidate each substantive result. If you cannot, say so plainly. Do not manufacture objections." "Keep mathematical validity, historical originality, physical motivation and relevance to CO as four separate assessments." "I am not asking whether CO is uniquely necessary, whether the ontology alone produces the mathematics, or whether this constitutes a complete theory of physics." "Do not change the papers, rules, README or research conclusions."
 
 Outcome: no substantive claim found false; the original remainder step had a real gap, repaired by GPT; the relative matching bound stands with a constant far from sharp; no precedent found in a short search. See [note 102, result 797](WORKSPACE/notes/102-audit-of-the-inertia-papers.md).
+
+### 115. The inertia papers brought in; the sharper matching bound (2 January 2027)
+
+Allen: "Yes, bring the two inertia papers into the investigation. Preserve their original text and provenance. Add the missing README link." "Keep mathematical validity, physical motivation, originality and relevance to CO separately assessed." GPT has confirmed the two further weakenings of note 102 for the exact model.
+
+He relayed GPT's proposed improvement of the stability theorem to g/(1 − 3g/2), with its proof, for independent audit: "Keep the original proof intact until this new argument has survived review." And: "After that, I want to investigate the physical origin of the inertia assumption within CO. No changes to the physical rules yet."
+
+Outcome: the improvement survives review; the exact bound is unproved with no counterexample; the relaxed examples above 1 are not realisable. See [note 103, result 798](WORKSPACE/notes/103-audit-of-the-sharper-matching-bound.md). Provenance of the papers is recorded at the foot of [note 102](WORKSPACE/notes/102-audit-of-the-inertia-papers.md).

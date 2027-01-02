@@ -21,7 +21,7 @@ Notation: units c = ħ = 1. One direction at a time: H(t) = M + tA + R(t), M and
 | 7 | Smallest-magnitude proof; one-sided, group-mean condition; repeated levels | **Valid as stated** |
 | 8 | Four-component blocks in three dimensions; weights of the two halves | **Valid as stated** |
 | 9 | What survives with zero levels; without the speed bound | **Valid as stated** |
-| 10 | Stability theorem: equal counts and \|p_j − q_j\|/(p_j + q_j) ≤ 5g for g ≤ 1/256 | **Valid as stated.** Could not be invalidated. The constant is far from sharp |
+| 10 | Stability theorem: equal counts and \|p_j − q_j\|/(p_j + q_j) ≤ 5g for g ≤ 1/256 | **Valid as stated.** Could not be invalidated. The constant is far from sharp *(exchange 115: sharpened to g/(1 − 3g/2), [note 103](103-audit-of-the-sharper-matching-bound.md))* |
 | 11 | Finite-scale theorem, bound (6), corollary with orders ε^(2/3) and ε^(1/3) | **Valid as stated** |
 | 12 | Two four-state families; speed-capped modification; optimal exponents | **Valid as stated** (an asymptotic proof; the script illustrates it) |
 | 13 | Counterexamples to relaxed assumptions (GPT p. 11) | **All verified** |
@@ -159,3 +159,5 @@ Nothing identical, and nothing that directly implies these, was found. That is a
 ## Standing
 
 An audit. No rule, paper or conclusion is changed. Whether to bring the result into the investigation is Allen's decision.
+
+*(Exchange 115, Allen: "Yes, bring the two inertia papers into the investigation. Preserve their original text and provenance." They are brought in. Their text is unaltered. **Provenance:** `inertia_and_opposites.md` was supplied by Allen and added in commit d31586f (1 January 2027), with its script in 7909e66; `the_two_halves.md` was uploaded by Allen in commit 2004272 (2 January 2027). Both cite folders and scripts of the earlier formalisation (`../every_state_falls/`, `../why_the_least/`, `the_two_halves.py`, `close_rates.py`) which are not in this repository and have not been consulted. Mathematical validity, physical motivation, originality and relevance to CO remain separately assessed, as above. GPT has since confirmed the two weakenings of Part 5 for the exact model. The sharper matching bound is audited in [note 103](103-audit-of-the-sharper-matching-bound.md). No physical rule has been changed.)*

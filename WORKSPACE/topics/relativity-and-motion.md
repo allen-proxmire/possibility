@@ -85,3 +85,11 @@ An audit at Allen's request of the two papers in PAPERS/ on inertia and opposite
 Results 797:
 
 - **797** Audit verdicts: the exact pairing theorem and GPT's additions stand; the original remainder step had a gap.
+
+## [103 · Audit of the sharper matching bound](../notes/103-audit-of-the-sharper-matching-bound.md)
+
+GPT's improvement of the stability theorem to g/(1 − 3g/2), checked step by step; why the relaxed examples above 1 are not realisable; the exact bound left open.
+
+Results 798:
+
+- **798** The sharper matching bound stands; whether the mismatch is exactly at most g is open.

@@ -71,7 +71,7 @@ Rules for it:
 ## Repository boundaries
 
 - Work only in this repository. Do not consult any earlier version of CO or any other repository of Allen's unless he asks. Treat his earlier statements as philosophical leads only.
-- The two papers in `PAPERS/` are kept apart from the investigation unless Allen brings them in.
+- The two inertia papers in `PAPERS/` (`inertia_and_opposites.md`, `the_two_halves.md`) were brought into the investigation by Allen on 2 January 2027 (exchange 115). Their text and provenance are preserved; see [note 102](WORKSPACE/notes/102-audit-of-the-inertia-papers.md). Keep their mathematical validity, physical motivation, originality and relevance to CO separately assessed. The third paper, on the actualization of quantum alternatives, stays apart unless Allen brings it in.
 - Commit straight to `main` and push. No branches. No rewriting history.
 
 ## Research method

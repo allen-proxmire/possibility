@@ -64,6 +64,7 @@ This is not an established physical theory. It is an attempt to find out how far
 
 - [Constraints on the Actualization of Quantum Alternatives](PAPERS/Constraints_on_the_Actualization_of_Quantum_Alternatives.md). What it costs, and what is left, when one of several quantum alternatives becomes a fact.
 - [Inertia equal to rest energy, and the need for opposites](PAPERS/inertia_and_opposites.md). A proof that waves whose inertia equals their rest energy must come in opposite pairs.
+- [The two halves](PAPERS/the_two_halves.md). A working note on the same result: what fixes the energy of the partner.
 
 ## Explore the research
 

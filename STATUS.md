@@ -2,7 +2,7 @@
 
 The single current handover. This is the latest **taking-stock assessment** (procedure in [CLAUDE.md](CLAUDE.md)). It is replaced, not appended to; Git history keeps earlier assessments. Detail lives in the research notes.
 
-**Taken after exchange 113 (1 January 2027). Current investigation: the one assumption behind the angle (notes 97 to 101). Next question: section 9.**
+**Taken after exchange 113 (1 January 2027). Section 9 updated at exchange 115 (2 January 2027). Current investigation: the inertia papers, audited and brought in (notes 102 and 103). Next question: section 9.**
 
 **How to read it.** Nearly every finding is conditional on assumptions that are on trial, borrowed or fitted. "Follows" means follows from those. Allen's suppositions are his, with the uncertainty he stated. Nothing here is established physics that was not established already.
 
@@ -98,13 +98,11 @@ Preserved as directions, not rules.
 
 ## 9. Where to resume
 
-**Next question (Allen's, exchange 112).** Keep three questions distinct, and ask whether they are separate assumptions or follow from one another with the existing principles:
+**Next question (Allen's, exchange 115).** The physical origin of the inertia assumption within CO: why inertia should equal rest energy on every branch, including the branches of negative energy. No physical rule is to be changed yet.
 
-1. Why is there no absolute reference?
-2. Why can relative orientation have physical consequences?
-3. Why does relative orientation change?
+**Why it matters to the objective.** The two inertia papers, now brought in, show that first-order wave components, inertia equal to rest energy on every branch, and a limiting speed together force opposite rest energies in equal numbers and the Dirac algebra ([note 102](WORKSPACE/notes/102-audit-of-the-inertia-papers.md), audited; [note 103](WORKSPACE/notes/103-audit-of-the-sharper-matching-bound.md)). That removes one supplied structure at the price of one strong assumption. If the assumption has a source in what the investigation already holds (the budget, mass as rate of turning, falling alike), a piece of structure stops being put in. If not, we know what is being supplied. Mathematical validity, physical motivation, originality and relevance to CO are to be kept separately assessed.
 
-**Why it matters to the objective.** The angle is one of the few places where a fit has been reduced to a single isolated assumption. If that assumption splits into parts that existing principles supply, a piece of quantum structure stops being put in by hand. If it does not, we know exactly what is being supplied.
+**Queued behind it (Allen's, exchange 112).** Three questions to keep distinct: why there is no absolute reference; why relative orientation can have physical consequences; why relative orientation changes; and whether they are separate assumptions.
 
 **Held.**
 - Any commitment mechanism, threshold, new constant, new web or formulation of N.
@@ -112,7 +110,8 @@ Preserved as directions, not rules.
 - Order from reachability; propagation weights; what stops possibility at a place.
 - Why gravity answers to volume; tension in empty space; gravitational propagation; deriving arrow addition; universal geometry.
 - The kind of structure that accumulates. What excludes more than two components.
-- The earlier formalisation of CO and Allen's other repositories: not consulted. The two papers in PAPERS/: kept apart.
+- The earlier formalisation of CO and Allen's other repositories: not consulted, including the folders the inertia papers cite. The paper on the actualization of quantum alternatives in PAPERS/: kept apart.
+- Physical rules: no change on account of the inertia papers until Allen decides.
 - Rule statuses: unchanged unless Allen decides.
 
 **Decisions needed from Allen.** None to resume. Older undecided items are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
