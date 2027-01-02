@@ -9,6 +9,7 @@
 | [arrival_channels.py](arrival_channels.py) | [arrival_channels_output.txt](arrival_channels_output.txt) | [51](../notes/51-arrival-channels-and-threads.md) |
 | [arrows_for_routes.py](arrows_for_routes.py) | [arrows_for_routes_output.txt](arrows_for_routes_output.txt) | [27](../notes/27-arrows-for-routes.md) |
 | [audit_record_dependence.py](audit_record_dependence.py) | [audit_record_dependence_output.txt](audit_record_dependence_output.txt) | [64](../notes/64-audit-of-the-specification.md) |
+| [audit_exact_bound.py](audit_exact_bound.py) | [audit_exact_bound_output.txt](audit_exact_bound_output.txt) | [103](../notes/103-audit-of-the-sharper-matching-bound.md) |
 | [audit_inertia_papers.py](audit_inertia_papers.py) | [audit_inertia_papers_output.txt](audit_inertia_papers_output.txt) | [102](../notes/102-audit-of-the-inertia-papers.md) |
 | [audit_sharper_bound.py](audit_sharper_bound.py) | [audit_sharper_bound_output.txt](audit_sharper_bound_output.txt) | [103](../notes/103-audit-of-the-sharper-matching-bound.md) |
 | [availability.py](availability.py) | [availability_output.txt](availability_output.txt) | [86](../notes/86-remaining-available.md) |
@@ -38,6 +39,7 @@
 | [four_ring_direction.py](four_ring_direction.py) | [four_ring_direction_output.txt](four_ring_direction_output.txt) | [101](../notes/101-direction-of-circulation-and-the-absent-reference.md) |
 | [gravity_and_light.py](gravity_and_light.py) | [gravity_and_light_output.txt](gravity_and_light_output.txt) | [13](../notes/13-light-bending-and-travel-time.md) |
 | [grouping_for_charges.py](grouping_for_charges.py) | [grouping_for_charges_output.txt](grouping_for_charges_output.txt) | [26](../notes/26-grouping-for-charges.md) |
+| [inertia_origin.py](inertia_origin.py) | [inertia_origin_output.txt](inertia_origin_output.txt) | [104](../notes/104-the-origin-of-the-inertia-assumption.md) |
 | [keeping_distinctions.py](keeping_distinctions.py) | [keeping_distinctions_output.txt](keeping_distinctions_output.txt) | [85](../notes/85-the-stronger-principle-and-the-eraser.md) |
 | [law_of_passage.py](law_of_passage.py) | [law_of_passage_output.txt](law_of_passage_output.txt) | [77](../notes/77-routing-rule-law-preparation.md) |
 | [lifetime_and_speed.py](lifetime_and_speed.py) | [lifetime_and_speed_output.txt](lifetime_and_speed_output.txt) | [12](../notes/12-lifetime-and-speed.md) |

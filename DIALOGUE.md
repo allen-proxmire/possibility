@@ -232,3 +232,11 @@ Allen: "Yes, bring the two inertia papers into the investigation. Preserve their
 He relayed GPT's proposed improvement of the stability theorem to g/(1 − 3g/2), with its proof, for independent audit: "Keep the original proof intact until this new argument has survived review." And: "After that, I want to investigate the physical origin of the inertia assumption within CO. No changes to the physical rules yet."
 
 Outcome: the improvement survives review; the exact bound is unproved with no counterexample; the relaxed examples above 1 are not realisable. See [note 103, result 798](WORKSPACE/notes/103-audit-of-the-sharper-matching-bound.md). Provenance of the papers is recorded at the foot of [note 102](WORKSPACE/notes/102-audit-of-the-inertia-papers.md).
+
+### 116. The exact pairing bound; the origin of the inertia assumption (2 January 2027)
+
+Allen relayed GPT's proof of the exact bound, mismatch at most g, for audit: "Attempt to invalidate the argument before accepting it." "If it holds, record the result alongside the earlier bounds, preserving their provenance."
+
+Then: "return to the physical origin of the inertia assumption. Begin with our existing rules. Bring in the specific earlier arguments on which the two papers rely, clearly identifying their provenance and assumptions." "Distinguish why inertia should be proportional to rest energy from why the proportionality should have the particular value fixed by the universal limiting speed. Determine whether CO supplies either or both, independently of the paired structure we are trying to explain. Do not assume the relativistic energy law, the Dirac algebra, or exact pairing to establish the inertia condition."
+
+Outcome: the exact bound stands ([note 103, result 799](WORKSPACE/notes/103-audit-of-the-sharper-matching-bound.md)). On the origin: proportionality from the budget in its weakest form; the value for two-rate matter; neither from the ontology itself ([note 104, result 800](WORKSPACE/notes/104-the-origin-of-the-inertia-assumption.md)).

@@ -14,7 +14,7 @@ Sub-questions in play:
 
 - Can something be actual in some respects while remaining patterned possibility in others? Existence without location. (Notes 94–96.)
 - What are the aspects of relational richness, and does any of them bear on what becomes actual? Seven identified; N is not formulated.
-- **Where to resume (Allen, exchange 115).** The physical origin of the inertia assumption within CO: why inertia should equal rest energy on every branch, negative-energy branches included. Background: the two inertia papers, audited and brought in (notes 102 and 103, results 797 and 798). No physical rule changed yet.
+- **Where to resume (Allen, exchanges 115 and 116).** The physical origin of the inertia assumption. First pass in note 104 (result 800): one premise, turning along a route is rest turning times a universal factor, gives proportionality, falling alike and the extension to the other sense of turning; the value comes out for two-rate matter. Open: whether that premise goes on trial; why matter should have exactly two rates; why one limiting speed for every kind.
 - **Queued (Allen, exchange 112).** Three questions to be kept distinct: (1) why is there no absolute reference? (2) why can relative orientation have physical consequences? (3) why does relative orientation change? Are these genuinely different assumptions, or can any be obtained from the others together with the existing principles? Background: the one assumption the angle needs (candidates G34, G35, G37; notes 98 to 101, results 793 to 796). Not yet investigated. Kept open: whether passage is physical activity without being a commitment; whether a relationship might itself constitute an activity; what excludes more than two components.
 - Continuous becoming, discrete occurrences and the resolution of alternatives as three things, with no third primitive: a reading, not adopted.
 
@@ -35,7 +35,6 @@ Older, still undecided:
 
 ## Important unresolved questions
 
-- *Mathematical, from the audit (note 103):* is the relative mismatch of the paired rest energies exactly at most g, or only at most g/(1 − 3g/2)? Unproved; no counterexample found.
 
 - **What makes a commitment occur?** No rule for when. (Q250.)
 - **What is a physical event**, where nothing is selected? (Q246.)

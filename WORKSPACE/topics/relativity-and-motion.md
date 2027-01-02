@@ -90,6 +90,15 @@ Results 797:
 
 GPT's improvement of the stability theorem to g/(1 − 3g/2), checked step by step; why the relaxed examples above 1 are not realisable; the exact bound left open.
 
-Results 798:
+Results 798–799:
 
-- **798** The sharper matching bound stands; whether the mismatch is exactly at most g is open.
+- **798** The sharper matching bound stands; whether the mismatch is exactly at most g is open. ⚠
+- **799** The exact bound: the mismatch is at most g, and that is optimal.
+
+## [104 · The origin of the inertia assumption](../notes/104-the-origin-of-the-inertia-assumption.md)
+
+Where "inertia is rest energy" could come from within CO: the earlier arguments brought in with their provenance; proportionality from the budget in its weakest form; the value for two-rate matter; what stays borrowed.
+
+Results 800:
+
+- **800** Proportionality follows from the budget in its weakest form; the value comes out for matter of two rates; neither follows from the ontology itself.

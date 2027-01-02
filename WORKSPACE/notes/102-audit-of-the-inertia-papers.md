@@ -21,7 +21,7 @@ Notation: units c = ħ = 1. One direction at a time: H(t) = M + tA + R(t), M and
 | 7 | Smallest-magnitude proof; one-sided, group-mean condition; repeated levels | **Valid as stated** |
 | 8 | Four-component blocks in three dimensions; weights of the two halves | **Valid as stated** |
 | 9 | What survives with zero levels; without the speed bound | **Valid as stated** |
-| 10 | Stability theorem: equal counts and \|p_j − q_j\|/(p_j + q_j) ≤ 5g for g ≤ 1/256 | **Valid as stated.** Could not be invalidated. The constant is far from sharp *(exchange 115: sharpened to g/(1 − 3g/2), [note 103](103-audit-of-the-sharper-matching-bound.md))* |
+| 10 | Stability theorem: equal counts and \|p_j − q_j\|/(p_j + q_j) ≤ 5g for g ≤ 1/256 | **Valid as stated.** Could not be invalidated. The constant is far from sharp *(exchange 115: sharpened to g/(1 − 3g/2); exchange 116: sharpened to g exactly, which is optimal; both in [note 103](103-audit-of-the-sharper-matching-bound.md))* |
 | 11 | Finite-scale theorem, bound (6), corollary with orders ε^(2/3) and ε^(1/3) | **Valid as stated** |
 | 12 | Two four-state families; speed-capped modification; optimal exponents | **Valid as stated** (an asymptotic proof; the script illustrates it) |
 | 13 | Counterexamples to relaxed assumptions (GPT p. 11) | **All verified** |

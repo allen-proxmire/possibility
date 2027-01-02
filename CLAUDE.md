@@ -72,6 +72,7 @@ Rules for it:
 
 - Work only in this repository. Do not consult any earlier version of CO or any other repository of Allen's unless he asks. Treat his earlier statements as philosophical leads only.
 - The two inertia papers in `PAPERS/` (`inertia_and_opposites.md`, `the_two_halves.md`) were brought into the investigation by Allen on 2 January 2027 (exchange 115). Their text and provenance are preserved; see [note 102](WORKSPACE/notes/102-audit-of-the-inertia-papers.md). Keep their mathematical validity, physical motivation, originality and relevance to CO separately assessed. The third paper, on the actualization of quantum alternatives, stays apart unless Allen brings it in.
+- At exchange 116 Allen asked for "the specific earlier arguments on which the two papers rely" to be brought in. Three documents of his earlier CO repository were read for that purpose and are summarised with their provenance in [note 104](WORKSPACE/notes/104-the-origin-of-the-inertia-assumption.md). That is the whole of the exception: the rest of the earlier formalisation stays unconsulted, and that repository is private, so its text is summarised here, not copied.
 - Commit straight to `main` and push. No branches. No rewriting history.
 
 ## Research method

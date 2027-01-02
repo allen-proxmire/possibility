@@ -1,0 +1,33 @@
+1. From a universal slowing function f(v) to the dispersion: k = -m f'(v), E = m (f - v f')
+   f = sqrt(1 - v^2)           m = +0.7: m x curvature of E(k) at rest = 1.00000   (-1/f''(0) = 1.0)
+   f = sqrt(1 - v^2)           m = -0.7: m x curvature of E(k) at rest = 1.00000   (-1/f''(0) = 1.0)
+   f = 1 - v^2/2 (no top speed) m = +0.7: m x curvature of E(k) at rest = 1.00000   (-1/f''(0) = 1.0)
+   f = 1 - v^2/2 (no top speed) m = -0.7: m x curvature of E(k) at rest = 1.00000   (-1/f''(0) = 1.0)
+   f = cos(v)                   m = +0.7: m x curvature of E(k) at rest = 1.00000   (-1/f''(0) = 1.0)
+   f = cos(v)                   m = -0.7: m x curvature of E(k) at rest = 1.00000   (-1/f''(0) = 1.0)
+   f = sqrt(1 - v^2/0.49)       m = +0.7: m x curvature of E(k) at rest = 0.49000   (-1/f''(0) = 0.49)
+   f = sqrt(1 - v^2/0.49)       m = -0.7: m x curvature of E(k) at rest = 0.49000   (-1/f''(0) = 0.49)
+   the rest energy times the curvature is the same number for every m of either sign: it is fixed by f alone.
+
+2. Is the premise met by waves we have?  Own turning E - k dE/dk, divided by m, against speed, for each branch
+   two rates 1, -1, passing of strength 1 (Dirac's form)  
+       k = 0.05 : (v=-0.050: 0.9988) (v=+0.050: 0.9988)
+       k = 0.3 : (v=-0.287: 0.9578) (v=+0.287: 0.9578)
+       k = 1.0 : (v=-0.707: 0.7071) (v=+0.707: 0.7071)
+   two rates 1, -1, passing of strength 0.7             
+       k = 0.05 : (v=-0.024: 0.9994) (v=+0.024: 0.9994)
+       k = 0.3 : (v=-0.144: 0.9787) (v=+0.144: 0.9787)
+       k = 1.0 : (v=-0.401: 0.8192) (v=+0.401: 0.8192)
+   three rates 3, 1.5, -1 (right inertia, speed 1.22)   
+       k = 0.05 : (v=-0.050: 0.9988) (v=+0.033: 0.9994) (v=+0.017: 0.9999)
+       k = 0.3 : (v=-0.291: 0.9570) (v=+0.189: 0.9816) (v=+0.102: 0.9949)
+       k = 1.0 : (v=-0.768: 0.6661) (v=+0.382: 0.9141) (v=+0.386: 0.9317)
+   Dirac's form: every branch gives the same function sqrt(1 - v^2) of its speed. Strength 0.7: the same function of v/0.7.
+   three lopsided rates: the branches give different functions of speed. They share only the curvature at rest.
+
+3. Two rates and one proportion, nothing about speed assumed (the earlier argument 'opposites traced', re-derived)
+   1+1 states at +1 and -1, proportion kappa = 0.49: m x curvature = [0.49 0.49] ; top speed^2 = 0.4900 = kappa
+   2+2 states at +1 and -1, proportion kappa = 1.7: m x curvature = [1.7 1.7 1.7 1.7] ; top speed^2 = 1.7000 = kappa
+   3+3 states at +1 and -1, proportion kappa = 0.2: m x curvature = [0.2 0.2 0.2 0.2 0.2 0.2] ; top speed^2 = 0.2000 = kappa
+   with two rates the proportion IS the square of that matter's own limiting speed. It is not a further input.
+   (that two rates with one proportion must be opposite, in equal numbers, is the rank argument checked in note 102.)

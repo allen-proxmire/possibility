@@ -2,7 +2,7 @@
 
 The single current handover. This is the latest **taking-stock assessment** (procedure in [CLAUDE.md](CLAUDE.md)). It is replaced, not appended to; Git history keeps earlier assessments. Detail lives in the research notes.
 
-**Taken after exchange 113 (1 January 2027). Section 9 updated at exchange 115 (2 January 2027). Current investigation: the inertia papers, audited and brought in (notes 102 and 103). Next question: section 9.**
+**Taken after exchange 113 (1 January 2027). Section 9 updated at exchange 116 (2 January 2027). Current investigation: the origin of the inertia assumption (note 104), following the audits of the inertia papers (notes 102 and 103). Next question: section 9.**
 
 **How to read it.** Nearly every finding is conditional on assumptions that are on trial, borrowed or fitted. "Follows" means follows from those. Allen's suppositions are his, with the uncertainty he stated. Nothing here is established physics that was not established already.
 
@@ -98,9 +98,9 @@ Preserved as directions, not rules.
 
 ## 9. Where to resume
 
-**Next question (Allen's, exchange 115).** The physical origin of the inertia assumption within CO: why inertia should equal rest energy on every branch, including the branches of negative energy. No physical rule is to be changed yet.
+**Next question (Allen's, exchanges 115 and 116).** The physical origin of the inertia assumption within CO. First pass done ([note 104](WORKSPACE/notes/104-the-origin-of-the-inertia-assumption.md)): proportionality of inertia to rest energy, falling alike, and the extension to patterns turning the other way all reduce to one premise, that turning along a route is rest turning times a factor the same for every pattern. The value of the proportion comes out for matter of two rates and is borrowed otherwise. Neither follows from the ontology itself. **Awaiting Allen:** whether to put that premise on trial as a rule; whether matter having exactly two rates is to be explained or taken; why the limiting speed is one speed for every kind. No physical rule has been changed.
 
-**Why it matters to the objective.** The two inertia papers, now brought in, show that first-order wave components, inertia equal to rest energy on every branch, and a limiting speed together force opposite rest energies in equal numbers and the Dirac algebra ([note 102](WORKSPACE/notes/102-audit-of-the-inertia-papers.md), audited; [note 103](WORKSPACE/notes/103-audit-of-the-sharper-matching-bound.md)). That removes one supplied structure at the price of one strong assumption. If the assumption has a source in what the investigation already holds (the budget, mass as rate of turning, falling alike), a piece of structure stops being put in. If not, we know what is being supplied. Mathematical validity, physical motivation, originality and relevance to CO are to be kept separately assessed.
+**Why it matters to the objective.** The inertia papers show that first-order wave components, inertia equal to rest energy on every branch, and a limiting speed force opposite rest energies in equal numbers and the Dirac algebra, with relative mismatch at most the combined error g ([notes 102](WORKSPACE/notes/102-audit-of-the-inertia-papers.md) and [103](WORKSPACE/notes/103-audit-of-the-sharper-matching-bound.md), audited). If the inertia condition has one source that also gives falling alike and the square-root budget, three supplied things become one. Mathematical validity, physical motivation, originality and relevance to CO stay separately assessed.
 
 **Queued behind it (Allen's, exchange 112).** Three questions to keep distinct: why there is no absolute reference; why relative orientation can have physical consequences; why relative orientation changes; and whether they are separate assumptions.
 
