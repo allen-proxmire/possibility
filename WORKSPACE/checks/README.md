@@ -17,6 +17,7 @@
 | [budget_for_composites.py](budget_for_composites.py) | [budget_for_composites_output.txt](budget_for_composites_output.txt) | [45](../notes/45-budget-for-composites.md) |
 | [challenging_the_eight.py](challenging_the_eight.py) | [challenging_the_eight_output.txt](challenging_the_eight_output.txt) | [67](../notes/67-the-eight-challenged.md) |
 | [chance_and_signalling.py](chance_and_signalling.py) | [chance_and_signalling_output.txt](chance_and_signalling_output.txt) | [36](../notes/36-chance-and-signalling.md) |
+| [change_within_an_alternative.py](change_within_an_alternative.py) | [change_within_an_alternative_output.txt](change_within_an_alternative_output.txt) | [98](../notes/98-change-within-an-alternative.md) |
 | [charged_plates.py](charged_plates.py) | [charged_plates_output.txt](charged_plates_output.txt) | [23](../notes/23-charged-plates.md) |
 | [checks.py](checks.py) | [output.txt](output.txt) | early investigations, notes 01–09 (standard library only) |
 | [chessboard.py](chessboard.py) | [chessboard_output.txt](chessboard_output.txt) | [43](../notes/43-passage-and-interaction.md) |

@@ -1,0 +1,33 @@
+1. One real component. Linear changes that keep its size: multiply by +1 or by -1.
+   No such change is arbitrarily small and different from 'leave alone'. So it cannot affect combination gradually.
+
+2. Two components. Generator of the smallest change: a quarter-turn scaled by a rate w.
+   w = 1.0: after a small time 0.01 the combination's odds |v+u|^2 go from 4 to 3.99990; own odds stay 1.00000;
+           at time pi/w = 3.1416 the contribution is [-1.  0.]: the exact opposite; combination's odds 1.5e-32
+   w = 0.37: after a small time 0.01 the combination's odds |v+u|^2 go from 4 to 3.99999; own odds stay 1.00000;
+           at time pi/w = 8.4908 the contribution is [-1.  0.]: the exact opposite; combination's odds 3.2e-31
+
+3. Four components, two planes turning at rates 1 and sqrt(2) (no common measure).
+   up to time    10: closest approach to the opposite 0.5243 (at t = 2.53)
+   up to time   100: closest approach to the opposite 0.0214 (at t = 91.10)
+   up to time  1000: closest approach to the opposite 0.0030 (at t = 530.93)
+   up to time  4000: closest approach to the opposite 0.0030 (at t = 530.93)
+   so complete cancellation is approached and never reached.
+   rates 1 and 3 (a common measure): 1.6e-05 -> reached
+
+4. Three components, one of them left alone by the change.
+   closest approach to the opposite: 1.4142 ; least odds of the combination with an equal partner: 2.0000 (4 = full reinforcement, 0 = complete cancellation)
+
+5. The same odds from an internal pair of alternatives that mix.
+   Two routes, amounts a and b; on each the thing has an internal pair of real alternatives; one route's internal arrow is turned by th.
+   th = 0.000: odds at the reinforcing exit |a uA + b uB|^2 / 2 = 1.000 ; a^2+b^2+2ab cos(th) over 2 = 1.000
+   th = 1.047: odds at the reinforcing exit |a uA + b uB|^2 / 2 = 0.750 ; a^2+b^2+2ab cos(th) over 2 = 0.750
+   th = 1.571: odds at the reinforcing exit |a uA + b uB|^2 / 2 = 0.500 ; a^2+b^2+2ab cos(th) over 2 = 0.500
+   th = 3.142: odds at the reinforcing exit |a uA + b uB|^2 / 2 = 0.000 ; a^2+b^2+2ab cos(th) over 2 = 0.000
+   at th = pi/2 the internal arrows are at right angles: asked the internal question, the answer would tell the route.
+
+6. Steady passage between two alternatives at rate g = 1: is there a pattern all of whose odds stay as they are?
+   two signs, no angle: over every starting pattern, the least swing in the odds of the first alternative is 1.000 (none stays)
+   with the angle: pattern [-0.7071  0.7071] keeps its odds (swing 2.8e-16) and turns as a whole at rate -1.0
+   with the angle: pattern [0.7071 0.7071] keeps its odds (swing 2.8e-16) and turns as a whole at rate +1.0
+   the same passage, described by the patterns that persist under it, is each of them turning, at rates that differ.

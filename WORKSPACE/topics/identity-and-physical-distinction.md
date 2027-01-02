@@ -81,4 +81,12 @@ Conceptual: what a law supplies as reference; related, not independent, aspects;
 
 Results 792:
 
-- **792** What the angle needs.
+- **792** What the angle needs. ⚠
+
+## [98 · Change within an alternative](../notes/98-change-within-an-alternative.md)
+
+Why anything should go on in a lone alternative: four grades, which one is the assumption, the weaker requirement that suffices, and whether earlier results supply it without containing it.
+
+Results 793:
+
+- **793** Four grades of "something goes on", and which is the assumption.

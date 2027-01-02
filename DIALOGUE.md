@@ -164,3 +164,13 @@ Allen asked that the connection be examined: "I am interested in whether relatio
 GPT's two challenges, relayed: a world of one variable with values −1, 0, +1 under exchange of the opposites; and a point turning round a circle, whose two coordinates are given by one angle.
 
 Outcome: his intuition is borne out, and "independently variable" was too strong. See [note 97, result 792](WORKSPACE/notes/97-a-pattern-as-its-own-reference.md).
+
+### 108. Why should anything go on within a lone alternative? (1 January 2027)
+
+Allen found useful "the distinction between change that requires passage between alternatives and change that can occur within an alternative", and kept "related, and neither independent nor redundant" as a philosophical lead, with GPT's qualification: "Independence of preparation and independence of evolution are different things."
+
+His correction: "If its stage has consequences only when compared with another alternative, the reference is still supplied by a relationship between alternatives. I don't think we have established that a lone alternative is its own reference."
+
+His four grades of what might go on, his question whether requiring that a contribution reach its opposite assumed more than necessary, and his request to keep open "whether duration is simply the measure of such change, rather than something through which the change occurs."
+
+Outcome: the correction stands; the weaker requirement suffices; earlier results give no independent reason. See [note 98, result 793](WORKSPACE/notes/98-change-within-an-alternative.md).

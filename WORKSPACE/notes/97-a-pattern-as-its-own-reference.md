@@ -1,5 +1,7 @@
 # 97 · A pattern as its own reference: the angle
 
+> **Later corrections.** Exchange 108, [result 793](98-change-within-an-alternative.md): a lone alternative is not shown to be its own reference; requiring that a contribution reach its opposite was more than necessary; "neither independent nor redundant" is qualified. Marked in place at result 792.
+
 Continues [note 96](96-successive-response-and-minimum-structures.md). Result 792. Exchange 107. Conceptual; no calculation. No commitment mechanism, threshold, constant or N. "One is none, two to do, three to be" stays a lead and the numbers are not made to work.
 
 Rules touched: R7 (opposites), R8 and R12 (delay; one angle: both fits), R10 (smoothness), R19 (adding), R58 (a device acts the same whenever used), R65 (history-independence), R85 (borrowed), G26 (preservation of distinctions, a candidate).
@@ -48,6 +50,8 @@ Allen's intuition: two aspects of one thing can supply contrast **because** they
 So contrast within one thing needs two aspects that are neither independent nor redundant.
 
 ## Result 792. What the angle needs
+
+*(Qualified. Exchange 108, [result 793](98-change-within-an-alternative.md). (1) Allen: a lone alternative is not shown to be its own reference. Its stage has consequences only by comparison with another alternative, so the reference is still a relationship between alternatives. What stands is that a pattern can carry an internal stage with nothing passing between alternatives. (2) Step 2 asked for more than necessary: it suffices that an arbitrarily small change confined to one alternative can affect later combination. Complete cancellation then follows only with two components or one rate. (3) GPT: the two components are independent in how they can be prepared and related in how they change.)*
 
 *(Deduction, conditional. Narrows result 791.)*
 

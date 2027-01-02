@@ -14,14 +14,14 @@ Sub-questions in play:
 
 - Can something be actual in some respects while remaining patterned possibility in others? Existence without location. (Notes 94–96.)
 - What are the aspects of relational richness, and does any of them bear on what becomes actual? Seven identified; N is not formulated.
-- The angle as the least structure by which one alternative carries its own contrast through change with nothing passing between alternatives (note 97, result 792). It needs one added assumption: that something goes on in a lone alternative. Why should it? And what excludes more than two components?
+- Why two alternatives should drift in how they combine while neither's own odds change and nothing passes between them (note 98, result 793). This is the one assumption the angle needs beyond opposites, preservation of distinctions, history-independence and continuous reversible change. No earlier result supplies it without containing it. A lead: where passage goes on steadily, some pattern persists. What excludes more than two components is left open.
 - Continuous becoming, discrete occurrences and the resolution of alternatives as three things, with no third primitive: a reading, not adopted.
 
 ## Decisions awaiting Allen
 
 From the end of exchange 102:
 
-1. Does "two aspects that are related, and neither independent nor redundant" state what he means by identity through contrast?
+1. Should "where passage goes on steadily, some pattern persists" be examined as the home for the assumption behind the angle (note 98)?
 2. Does "blindness is needed only in what is left behind, unless becoming is continual" bear on whether he wants continuous becoming?
 3. Does he expect one underlying minimum relational structure for identity, physical distinction and actualization, or is it acceptable that they differ?
 
