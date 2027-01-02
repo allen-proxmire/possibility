@@ -212,3 +212,9 @@ GPT, relayed: the absence of an absolute reference "does not by itself explain w
 Allen's three questions, to be kept distinct: "1. Why is there no absolute reference? 2. Why can relative orientation have physical consequences? 3. Why does relative orientation change?" "This is where I want to resume tomorrow. Do not begin the investigation yet."
 
 No investigation. The limitation is marked in place at [result 796](WORKSPACE/notes/101-direction-of-circulation-and-the-absent-reference.md).
+
+### 113. A permanent taking-stock procedure; the first assessment (1 January 2027)
+
+Allen established a standing procedure: "Whenever I say 'take stock', pause the investigation, review our position and give me a plain-language assessment" under nine headings. "Use STATUS.md as the single current handover document. Do not create another running record or duplicate the research." "I am pushing a hypothesis to discover how far it goes. I am seeking consilience." "I should not have to explain my objective again." "When I say 'resume', pick up from the last taking-stock assessment unless I direct otherwise."
+
+The procedure is in [CLAUDE.md](CLAUDE.md). The first assessment is [STATUS.md](STATUS.md). No research.

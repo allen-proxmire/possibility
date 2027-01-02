@@ -1,87 +1,129 @@
 # STATUS
 
-Where the investigation stands. Kept current by replacing what is out of date. Last updated after exchange 112 (1 January 2027); audited against the research in the housekeeping pass that followed the reorganisation.
+The single current handover. This is the latest **taking-stock assessment** (procedure in [CLAUDE.md](CLAUDE.md)). It is replaced, not appended to; Git history keeps earlier assessments. Detail lives in the research notes.
 
-**How to read it.** Nearly every finding below is conditional on assumptions that are on trial, borrowed or fitted. "Follows" means follows from those. Allen's suppositions are his, held with the uncertainty he stated. Nothing here is established physics that was not established already.
+**Taken after exchange 113 (1 January 2027). Current investigation: the one assumption behind the angle (notes 97 to 101). Next question: section 9.**
 
-## The premise
+**How to read it.** Nearly every finding is conditional on assumptions that are on trial, borrowed or fitted. "Follows" means follows from those. Allen's suppositions are his, with the uncertainty he stated. Nothing here is established physics that was not established already.
+
+## 1. The hypothesis
+
+**Central premises (Allen's).** Reality begins with possibility and becomes actual through commitment.
 
 > Possibility supplies the structure of what can happen.
 > Commitment supplies the particularity of what does happen.
 
-Reality begins with possibility and becomes actual through commitment. Absolute possibility has no differentiation. Patterned possibility has form and relationships with outcomes open. A commitment is a fact: something that happened, whether anybody knows it or not.
+Absolute possibility has no differentiation. Patterned possibility has form and relationships, with outcomes open. A commitment is a fact: something that happened, whether anybody knows it or not. Time is part of what is to be accounted for.
 
-The question: how much of the observed structure of the universe can be accounted for without independently specifying that structure.
+**Evolving ideas (his, not premises).** "An outcome becomes a condition" as the working description of commitment (R104). "Possibility can return without history returning" (R103). Possibility as conserved, meaning not yet fixed. Travel and becoming sharing a budget. Relationships of passage as what we call space. Reality as "relational and dynamic to the bones".
 
-Allen's working description of commitment is **"An outcome becomes a condition"** ([R104](RULES.md)). Working statement: **"Possibility can return without history returning"** (R103).
+## 2. The objective
 
-## Most important current findings
+Grant the premises and find out how much observed physics can be accounted for without independently supplying it. Allen is pushing a hypothesis to see how far it goes, and seeking consilience. Not required: proof that this ontology is the only possible foundation, a new prediction, or the derivation of every constant. Recovering standard physics is expected and counts, weighed by how much had to be put in.
 
-All are conditional, and nearly all recover established physics.
+## 3. Where we stand
 
-1. **The form of how possibilities combine is conditional on several separate groups of assumptions.**
-   - *Adding before squaring, and the square rule:* from opposites (R7, first a fit), nothing singled out and the grouping clauses (R9, R15, R19), smoothness and no wrap-around (R10, R11), a spot's odds depending on its own total (R13), conservation of total odds under gradual mixing (R14), and a borrowed power-rule form (R16). Linear mixing had to be assumed separately. One angle was a fit (R12).
-   - *How pairs combine:* from those, the turning rules (R30, R32, R33), a device acting the same whenever used (R58), and a pair's contributions being built from its members' (R59).
-   - *What a commitment does to a linked pair:* from order independence (R61), no signalling (R62), a certain answer changing nothing (R64) and history-independence (R65), with two supporting assumptions (R66) and the rules above.
-   
-   The four principles named in the third group are the core of the commitment results only. They do not give addition or the square rule. [Interference and opposition](WORKSPACE/topics/interference-and-opposition.md), [quantum structure](WORKSPACE/topics/quantum-structure.md).
-2. **Opposition is conditionally derived** without using observed interference, in three levels, each with its own requirements: spreading and its reversal (R96, R97, on trial), isolation and composition (R98, R99, on trial), an isolated route not telling the entrance (G25, a candidate), and for signed numbers that contributions add (R19). Reversibility does not follow from nothing being actual. In the rivals examined that avoid opposition, an open alternative cannot be told from a settled fact nobody knows; that is an observation about those rivals, not a proof. [Note 83](WORKSPACE/notes/83-cancellation.md), [note 84](WORKSPACE/notes/84-levels-of-opposition-and-keeping-distinctions.md).
-3. **Two principles about the present may work together.** Everything the past can still influence is carried by the present (R65, on trial). Until something becomes actual, every difference between patterns of the whole is kept (a candidate only, G26/G27, with Allen's reservation about examinations that can never be performed). If both hold, histories can merge only where something happens. Read back over earlier results, the second connects several of them qualitatively; it supplies no amounts. [Notes 85–88](WORKSPACE/topics/relationships-and-capacity.md).
-4. **Under the joint commitment rule, a relationship constrains what becomes actual without being demonstrable from any one place.** That rests on R61 (on trial) with Allen's premise that a fact needs no one to know it, and commits the picture to truths about the whole that no part can establish (R101, provisionally accepted by Allen). It cannot be tested in the case that shows it. In the cases calculated, what can be settled depends on the pattern, on what can pass, and on other relationships held, which are spent in use. [Notes 87–89](WORKSPACE/topics/quantum-structure.md).
-5. **The commitment problem, provisionally restated (Allen accepts the wording as provisional):** the gap between a distinction being *physically distinguished* (something would respond to it differently, R22, on trial) and being *actual*. **Whether a commitment requires an open outcome is undecided.** Requiring it relative to everything that has happened is excluded by order independence; requiring it relative to each occurrence's causal past is not excluded; Allen is reluctant to require it. A reading under examination: determination narrows what can happen, commitment is its happening. [Notes 90–93](WORKSPACE/topics/commitment-and-actualization.md).
-6. **Relational structure** (calculated under the pair rules, with R22). A relationship can become actual with neither member definite. Some distinctions exist only for several members taken together. Such a distinction can be gathered by one carrier meeting the members in turn, if nothing is settled on the way. Whether any of this bears on when something becomes actual is not shown. [Notes 94–96](WORKSPACE/topics/identity-and-physical-distinction.md).
-7. **Gravity, time and motion.** A budget between travel and turning (borrowed and fitted, then tested on a case it was not chosen from); two qualities near a mass, fitted to light bending and equal in size for an unexplained reason, after which the extra travel time follows; a volume rule and an amount rule on trial; stress as how energy answers to stretching. Largely borrowed and then recovered. [Gravity](WORKSPACE/topics/gravity.md), [relativity and motion](WORKSPACE/topics/relativity-and-motion.md).
+| Area | Position |
+|---|---|
+| How possibilities combine (interference, the square rule) | Recovered conditionally from several separate groups of assumptions. Linear mixing and the single angle were put in. [Interference](WORKSPACE/topics/interference-and-opposition.md) |
+| Opposites | Conditionally derived without using observed interference, from spreading, reversal, isolation and composition (on trial). The cleanest reduction so far. [Note 83](WORKSPACE/notes/83-cancellation.md) |
+| The angle | Now a conditional consequence, with exactly one assumption left over (section 5). Not derived. [Notes 97–101](WORKSPACE/topics/identity-and-physical-distinction.md) |
+| Linked pairs | What a commitment does to a linked pair follows from order independence, no signalling, a certain answer changing nothing, and history-independence. [Quantum structure](WORKSPACE/topics/quantum-structure.md) |
+| Commitment | The rules say what a commitment does and leaves. There is no rule for when one occurs. Restated as the gap between *physically distinguished* and *actual*. Whether it needs an open outcome is undecided. [Commitment](WORKSPACE/topics/commitment-and-actualization.md) |
+| Relationships and identity | A relationship can become actual with neither member definite; some distinctions exist only for several members together; contrast within one thing needs related aspects. Calculated, conditional. |
+| History and time | "Possibility returns, history accumulates" is consistent with the rules. The direction of time is not derived. Time is taken for granted in "continuous" and "steady". [History and time](WORKSPACE/topics/history-and-time.md) |
+| Space | Largely taken for granted. No web of places examined gives exact conservation without a detectable rest. Webs are paused. [Space](WORKSPACE/topics/space-and-passage.md) |
+| Motion, mass, clocks | The budget between travel and turning is borrowed, then passed tests it was not chosen from (matter wavelength, lifetimes). [Relativity and motion](WORKSPACE/topics/relativity-and-motion.md) |
+| Gravity and light | Two qualities near a mass fitted to light bending; the extra travel time then follows. Volume and amount rules on trial. Largely borrowed and recovered. [Gravity](WORKSPACE/topics/gravity.md) |
+| Charge, energy, binding | Stress as how energy answers to stretching did a second job on the charged plates. Charges and fields themselves are supplied. [Electromagnetism](WORKSPACE/topics/electromagnetism.md), [energy and matter](WORKSPACE/topics/energy-and-matter.md) |
 
-A critical assessment, including the strongest reasons for doubt, is [note 60](WORKSPACE/notes/60-review-of-the-programme.md).
+## 4. What we gained since last time
 
-## Major assumptions still on trial
+First assessment. Measured from the end of the reorganisation (exchange 105); exchanges 106 to 112.
 
-- That the alternatives are those the surroundings would respond to differently (R22).
-- Order independence (R61), a certain answer changes nothing (R64), history-independence (R65). No signalling (R62) is held by Allen as a consistency requirement.
-- Spreading without anything becoming actual, and its reversal (R96, R97); isolation and composition (R98, R99); averaging for genuine mixtures (R100).
-- The budget for turning (R30, R75); exact conservation, separate places and the stronger relativity principle (R48, R78, R80).
-- The gravity rules (R36–R52), several fitted or borrowed.
-- Candidates, not adopted: preservation of distinctions (G26, G27); two kinds of relationship (G28); "Interaction reorganises possibility. Commitment establishes a fact around which subsequent possibility is organised" (G29); continuous becoming, discrete occurrences and resolution as three things (G32).
+- **A successful reduction.** The angle, previously a fit, is a conditional consequence of opposites, continuity, preservation of distinctions, history-independence, and one further assumption. That assumption was weakened from "a contribution can reach its opposite" to "two alternatives can drift in how they combine while neither's own odds change and nothing passes between them" (G34). Results 792, 793.
+- **An informative failure.** No earlier result supplies that assumption without already containing it. Delay, the budget, mass as turning at rest, and value-with-rate were each checked for circularity. Result 793.
+- **An unexpected connection.** Persistence and change. With signs alone, what persists changes in nothing; with the angle, all change is change among persistent patterns. Result 794.
+- **Another.** Passage between alternatives and turning within one are the same law. They differ only in whether anything stands outside the pair to refer it to. Result 796.
+- **A reduction.** The direction of a circulation is the relative sign of neighbours together with the law. That something passes adds nothing obtainable. Results 795, 796.
+- **Corrections, all prompted by GPT or Allen.** "Independently variable" was too strong; a lone alternative is not its own reference; complete cancellation does not show two components; "some pattern persists" is not enough; "what endures does nothing" and "not an activity" overreached; "no question can examine the components" was false; the absent reference does not explain change.
+
+## 5. What we still have to supply
+
+Ordered by how much explanatory weight each appears to carry.
+
+1. **When a commitment occurs.** Never supplied. It entered as a premise and remains one. Everything about actuality rests on it.
+2. **That contributions add** (R19, on trial). Entered at the first interference results. Linearity, and with it most of the quantum structure, leans here.
+3. **The assumption behind the angle** (G34). Entered as a fit to the fringe (R8, R12). Now isolated, in several wordings.
+4. **The four principles about the present** (R61, R62, R64, R65). Entered for linked pairs. Together close to saying patterns combine and update linearly.
+5. **Space and time themselves.** Taken for granted from the start (R4 to R6).
+6. **The budget for turning** (R30, R33), borrowed with measured inputs: the speed of light, Planck's constant, each mass.
+7. **The gravity rules** (R36 to R52), several fitted. The equal size of the two qualities near a mass is unexplained.
+8. **That alternatives are what the surroundings would respond to differently** (R22, on trial). Used almost everywhere.
 
 The register is [RULES.md](RULES.md).
 
-## Central unresolved problems
+## 6. Consilience
 
-- **What makes a commitment occur.** No rule. The rules say what a commitment does and leaves.
-- **What constitutes a physical event**, where nothing is selected.
-- **Space and time** are still largely taken for granted. None of the webs of places examined has given exact conservation without a detectable rest.
-- **What N measures**, and what physical capacity is. Nothing selected.
-- **Why contributions add**, and why an angle and not two signs.
+**Assumptions that did a second job, unadjusted** (from [note 60](WORKSPACE/notes/60-review-of-the-programme.md), still standing): history-independence (introduced for steering; later required the present to include how it is changing, and now enters the angle argument); a device acting the same whenever used (one angle for routes; then the product rule for pairs); stress as energy's answer to stretching (springs; then charged plates); the budget (matter wavelength; then lifetimes); a commitment settling only what became actual (the eraser; then pairs).
 
-## Currently investigating
+**Apparently different assumptions that might be one.**
+- G34, "what endures takes part in change" (G35), and "a pair in passage has no outside reference" (G37). These are one assumption in different words. **One credit, not three.**
+- Order independence, no signalling, a certain answer changing nothing, history-independence: possibly one principle. Not carried out.
+- The several places contributions add. Not carried out.
 
-The relational nature of patterned possibility and what it says about what can become actual: identity through relationship, the aspects of relational richness (strength, number responding, independent distinctions, relationships between relationships, self-distinction, order, integration), and whether something can be actual in some respects while open in others.
+**Merely equivalent descriptions.** Passage between two components and the turning of one contribution. Circulation and the relative sign of neighbours. Steady mixing and components each turning. No credit for any of these as explanations.
 
-Three questions were put to Allen at the end of exchange 102 and are unanswered. They are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
+## 7. Honest assessment
 
-## Explicitly paused or held
+- **From the ontology itself:** very little physics. The two premises give the distinction between open and actual, facts that need no knower, and history that accumulates. They give no rule of combination, no space, no amounts.
+- **Consolidated conditionally:** a good deal of standard quantum structure and some of relativity and gravity, on a set of assumptions that is smaller and better sorted than it was. Opposites and the angle have moved from fits to conditional consequences.
+- **Still borrowed, fitted or unexplained:** adding; the budget and its constants; the gravity qualities; space and time; when anything becomes actual.
+- **Most pressure:** commitment. The hypothesis's distinctive primitive still does no quantitative work and has no rule. Second: almost everything recovered is standard physics by another route, so the test is whether the assumptions reduce, and the largest ones have not.
+- **Since last assessment:** modestly improved. One fit became a conditional consequence with its remaining assumption isolated and weakened. Nothing was obtained from the ontology itself, and the search for an independent reason for that assumption failed.
 
+## 8. Allen's current thinking
+
+Preserved as directions, not rules.
+
+- Reality may be relational and dynamic to the bones. "One is none, two to do, three to be" is a lead only; the numbers are not to be made to work.
+- Two aspects of one thing can supply contrast *because* they are related. Independence of preparation and of evolution differ.
+- The absence of an independent reference is close to what he means by relational. A candidate interpretation (G37).
+- A drain and a pump at equal rates (G36). Both homes stay open: simultaneous balance, and continuous internal turning.
+- He is reluctant to separate activity from relationship: "A relationship might itself constitute an activity." Passage might be physical activity without being a commitment.
+- A thing may be a pattern that persists through continuing change in its relationships. A stationary whole might be constituted by internal activity. "What endures takes part in change" is a candidate, not a premise.
+- "A change that could never make any difference is no change" is adopted provisionally as a criterion of physical significance only (R105), not as a statement about existence.
+- He is comfortable with commitment being a premise. He is reluctant to require uncertainty for it. Continuous becoming, discrete occurrences and resolution of alternatives may be three things.
+- The resemblance between signs alone and light is kept available, not pursued.
+
+## 9. Where to resume
+
+**Next question (Allen's, exchange 112).** Keep three questions distinct, and ask whether they are separate assumptions or follow from one another with the existing principles:
+
+1. Why is there no absolute reference?
+2. Why can relative orientation have physical consequences?
+3. Why does relative orientation change?
+
+**Why it matters to the objective.** The angle is one of the few places where a fit has been reduced to a single isolated assumption. If that assumption splits into parts that existing principles supply, a piece of quantum structure stops being put in by hand. If it does not, we know exactly what is being supplied.
+
+**Held.**
 - Any commitment mechanism, threshold, new constant, new web or formulation of N.
-- The thread web (a candidate, with its successes and failures kept) and any further web.
-- The search for places where more must go into less.
+- The thread web and any further web; the search for places where more must go into less.
 - Order from reachability; propagation weights; what stops possibility at a place.
-- Why gravity answers to volume (the count); tension in empty space; gravitational propagation; deriving arrow addition; universal geometry.
-- The kind of structure that accumulates.
+- Why gravity answers to volume; tension in empty space; gravitational propagation; deriving arrow addition; universal geometry.
+- The kind of structure that accumulates. What excludes more than two components.
 - The earlier formalisation of CO and Allen's other repositories: not consulted. The two papers in PAPERS/: kept apart.
 - Rule statuses: unchanged unless Allen decides.
+
+**Decisions needed from Allen.** None to resume. Older undecided items are in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md).
 
 ## Where to find things
 
 | | |
 |---|---|
-| [CLAUDE.md](CLAUDE.md) | Standing instructions for a session |
 | [RESULTS.md](RESULTS.md) | Index of findings by subject, and every result number |
 | [RULES.md](RULES.md) | Register of principles and assumptions |
 | [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md) | Current open questions |
 | [WORKSPACE/README.md](WORKSPACE/README.md) | Investigations by subject; checks |
 | [DIALOGUE.md](DIALOGUE.md) | The exchanges in order |
 | [ARCHIVE/README.md](ARCHIVE/README.md) | The original documents, abandoned approaches, earlier questions |
-
-## The next useful question
-
-Allen's, from exchange 99: **what makes a distinction one that can become actual, rather than one we can merely use to describe an arrangement.** The immediate form of it: what a pattern needs in order to supply its own contrast. **To resume from (Allen, exchange 112):** why there is no absolute reference; why relative orientation can have physical consequences; why relative orientation changes; and whether these are different assumptions or follow from one another with the existing principles. Not yet begun. As of exchange 111, the angle is a conditional consequence of opposites, continuity, preservation of distinctions, history-independence and one further assumption, kept as candidate G34: two alternatives can drift in how they combine while neither's own odds change and nothing passes between them (notes 97 to 101, results 792 to 796). No earlier result supplies it without containing it. Other wordings of the same assumption: what endures takes part in change (candidate G35); a pair in passage has no reference outside it, so only its orientation relative to another pattern can be examined (note 101, result 796). With signs alone a thing can endure by being left alone, by moving whole, or by internal passage within one place, so persistence alone does not require the angle. A balanced circulation among three or more alternatives is a fact about law and pattern together. Its direction is physical and is the relative sign of neighbours; that something passes is neither established nor excluded, and whether passage is physical activity without being a commitment is kept open. A lone alternative is not shown to be its own reference. Open: whether there is one least relational structure for identity, physical distinction and actualization, or several.

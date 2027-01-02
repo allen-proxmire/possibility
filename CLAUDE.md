@@ -4,14 +4,38 @@ Standing instructions for any session working in this repository. This is the au
 
 ## Starting a session
 
-Read, in this order, and no more unless the work needs it:
+Read, in this order:
 
 1. [START_HERE.md](START_HERE.md): Allen's own statement of the question and how he wants to work. Never modify it without his approval.
-2. [STATUS.md](STATUS.md): where things stand.
-3. [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md): what is open and what is held.
-4. The one or two notes in [WORKSPACE/](WORKSPACE/README.md) that the current question concerns.
+2. This file.
+3. [STATUS.md](STATUS.md): the latest taking-stock assessment. It is the single current handover.
 
-Do not read the archive, the whole of RESULTS, or the historical dialogue unless a specific point requires it. Use the indexes.
+Then re-establish the purpose of the investigation before continuing: grant Allen's premises and find how much observed physics can be accounted for without independently supplying it. He is seeking consilience. He should not have to explain his objective again.
+
+Read further only as the work needs: [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md), and the one or two notes in [WORKSPACE/](WORKSPACE/README.md) that the current question concerns. Do not read the archive, the whole of RESULTS, or the historical dialogue unless a specific point requires it. Use the indexes.
+
+When Allen says **"resume"**, pick up from section 9 of the last taking-stock assessment unless he directs otherwise.
+
+## Taking stock
+
+When Allen says **"take stock"**, pause the investigation, review the position, and give him a plain-language assessment under the nine headings below. Then replace STATUS.md with it. Do not start new research during it.
+
+1. **The hypothesis.** What Allen is proposing about reality, in his own terms. Keep his central premises apart from his evolving ideas.
+2. **The objective.** Grant his premises and investigate how much observed physics can be accounted for without independently supplying it. He is pushing a hypothesis to discover how far it goes, and seeking consilience. He does not require proof that his ontology is the only possible foundation, a new prediction, or the derivation of every constant.
+3. **Where we stand.** Brief assessment by major area of physics and ontology.
+4. **What we gained since last time.** Only substantive progress: unexpected connections, successful reductions, informative failures, corrections.
+5. **What we still have to supply.** The important outstanding assumptions, where they entered, and which appear to carry the most explanatory weight.
+6. **Consilience.** Which independently motivated assumptions explained something beyond their original purpose; which apparently different assumptions might be one; which connections are merely equivalent descriptions. Do not give independent credit twice.
+7. **Honest assessment.** How much follows from the ontology itself; how much physics has been consolidated conditionally; what remains borrowed, fitted or unexplained; where the hypothesis is under the most pressure; whether the explanatory position has improved, stayed the same or weakened since the last assessment, and why.
+8. **Allen's current thinking.** His recent philosophical intuitions, analogies, changes of mind, reservations and uncertainties. Preserve the *maybe*. These are directions for investigation, not automatically new rules.
+9. **Where to resume.** One recommended next question, why it matters to the central objective, what is currently held, and any decisions genuinely needed from him.
+
+Rules for it:
+
+- Understandable to someone returning after several days away.
+- STATUS.md is the only place it is written. Replace stale material. No second running record, and no copy of the research: the notes hold the detail and Git history holds earlier assessments.
+- Keep the current investigation, the exchange number and the next question consistent throughout STATUS.md and with OPEN_QUESTIONS.md.
+- "Since last time" is measured from the previous assessment, whose exchange number STATUS.md states.
 
 ## The governing principle
 
@@ -30,7 +54,7 @@ Do not read the archive, the whole of RESULTS, or the historical dialogue unless
 - **RULES.md**: change only when an assumption's wording, classification or status actually changes. An exploratory thought, clarification or restatement is not a new rule. Full entries live in `RULES/`; the register has one line each.
 - **RESULTS.md**: change only for a substantive finding worth indexing.
 - **OPEN_QUESTIONS.md**: change only when an important question is introduced, resolved, deferred or retired. The questions at the end of a reply are not permanent research questions.
-- **STATUS.md**: change when the position or direction materially changes. Replace; do not append.
+- **STATUS.md**: the single current handover, in the taking-stock form above. Rewrite it when Allen says "take stock". Between assessments, change only the exchange number and section 9 when the next question or the holds change. Replace; do not append.
 - **README.md**: a stable public introduction. Change only when the premise, overall assessment, major direction or navigation changes.
 - **DIALOGUE.md**: Allen's substantive statements, decisions, corrections and original ideas, briefly, with a link to the note. Keep his wording where it is meaningful. Do not copy his whole prompt, the reply and the investigation.
 - **Abandoned approaches**: one line with the reason in [ARCHIVE/abandoned-approaches.md](ARCHIVE/abandoned-approaches.md).
@@ -65,7 +89,7 @@ From START_HERE, and from Allen's later instructions:
 - Say when space or time is being taken for granted.
 - Keep two assessments apart: what follows from the ontology itself, and how much supplied physics is consolidated once it is adopted.
 - GPT is a second model Allen consults. Its work arrives only through Allen. Say when a construction has been rebuilt from his description. Check its claims independently.
-- Honour the holds listed in [STATUS.md](STATUS.md).
+- Honour the holds listed in section 9 of [STATUS.md](STATUS.md).
 
 ## Replying to Allen
 
